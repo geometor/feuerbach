@@ -52,7 +52,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Biographical profiles of Karl Wilhelm Feuerbach, Karl Buzengeiger, Leonhard Euler, and John Casey
-      * :doc:`Bibliography <bibliography>` — 1822 Nuremberg first edition and primary sources
+      * :doc:`Bibliography </bibliography/index>` — 1822 Nuremberg first edition and primary sources
       * :doc:`Concordance <concordance>` & :doc:`Glossary <glossary>` — Cross-corpus mapping to Euler, Casey, and ETC triangle centers
 
    .. container:: home-col
@@ -69,7 +69,7 @@ Reference & Project
 
    feuerbach_1822/index
    people/index
-   bibliography
+   bibliography/index
    glossary
    concordance
    about/index
