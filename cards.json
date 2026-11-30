@@ -28,33 +28,274 @@
         "about-feuerbach"
       ]
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/brianchon-poncelet-1821": {
+      "id": "bibliography/brianchon-poncelet-1821",
+      "docname": "bibliography/brianchon-poncelet-1821",
+      "type": "reference",
+      "title": "Charles Julien Brianchon & Jean-Victor Poncelet — Recherches sur la détermination d’une hyperbole équilatère (1821)",
+      "url": "https://geometor.github.io/feuerbach/bibliography/brianchon-poncelet-1821.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Citation Key: brianchon_poncelet_1821 Publication / Locus: Annales de mathématiques pures et appliquées, Tom. XI (1820–1821), pp. 205–220. Context: Independent projective proof that the circle through the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Charles Julien Brianchon & Jean-Victor Poncelet — Recherches sur la détermination d’une hyperbole équilatère (1821)",
+      "facets": {
+        "year": "1820",
+        "year_sort": 1820,
+        "year_display": "1820",
+        "edition_year": "1821"
+      },
+      "bib": {
+        "citation_key": "brianchon_poncelet_1821"
+      },
+      "labels": [
+        "cite-brianchon-poncelet-1821"
+      ]
+    },
+    "bibliography/ceva-1678": {
+      "id": "bibliography/ceva-1678",
+      "docname": "bibliography/ceva-1678",
+      "type": "reference",
+      "title": "Giovanni Ceva — De lineis rectis se invicem secantibus statica constructio (1678)",
+      "url": "https://geometor.github.io/feuerbach/bibliography/ceva-1678.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Citation Key: ceva_1678 Publication / Locus: Mediolani: Ex Typographia Ludovici Montiae, 1678. Context: Establishes the necessary and sufficient cyclic ratio criterion for cevian concurrency underlying the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Giovanni Ceva — De lineis rectis se invicem secantibus statica constructio (1678)",
+      "facets": {
+        "year": "1678",
+        "year_sort": 1678,
+        "year_display": "1678"
+      },
+      "bib": {
+        "citation_key": "ceva_1678"
+      },
+      "labels": [
+        "cite-ceva-1678"
+      ]
+    },
+    "bibliography/euclid-data": {
+      "id": "bibliography/euclid-data",
+      "docname": "bibliography/euclid-data",
+      "type": "reference",
+      "title": "Euclid of Alexandria — Data",
+      "url": "https://geometor.github.io/feuerbach/bibliography/euclid-data.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Citation Key: euclid_data Publication / Locus: Euclidis Data, Greek text of ancient geometric analysis. Context: Praised by Karl Buzengeiger in the 1822 Vorrede (p. IV) as the classical model for analytical…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Euclid of Alexandria — Data",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1822"
+      },
+      "bib": {
+        "citation_key": "euclid_data"
+      },
+      "labels": [
+        "cite-euclid-data"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Euclid of Alexandria — Elements (Stoicheia)",
+      "url": "https://geometor.github.io/feuerbach/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Citation Key: euclid_elements Publication / Locus: Books I–IV & VI, ed. T. L. Heath, Cambridge University Press, 1908. Context: Axiomatic foundation for the circumcircle (IV.5), incircle (IV.4), and every…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Euclid of Alexandria — Elements (Stoicheia)",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/euler-1765": {
+      "id": "bibliography/euler-1765",
+      "docname": "bibliography/euler-1765",
+      "type": "reference",
+      "title": "Leonhard Euler — Solutio facilis problematum quorumdam geometricorum difficillimorum (1765/1767)",
+      "url": "https://geometor.github.io/feuerbach/bibliography/euler-1765.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Citation Key: euler_1765 (Eneström E325) Publication / Locus: Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae, Tom. XI pro Anno MDCCLXV (Petropoli, 1767), pp. 103–123, Tab. II Fig. 1–9. ……",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Leonhard Euler — Solutio facilis problematum quorumdam geometricorum difficillimorum (1765/1767)",
+      "facets": {
+        "year": "1765",
+        "year_sort": 1765,
+        "year_display": "1765",
+        "edition_year": "1767"
+      },
+      "bib": {
+        "citation_key": "euler_1765"
+      },
+      "labels": [
+        "cite-euler-1765"
+      ]
+    },
+    "bibliography/fagnano-1775": {
+      "id": "bibliography/fagnano-1775",
+      "docname": "bibliography/fagnano-1775",
+      "type": "reference",
+      "title": "Giovanni Francesco Fagnano — Problemata quaedam ad methodum maximorum et minimorum spectantia (1775)",
+      "url": "https://geometor.github.io/feuerbach/bibliography/fagnano-1775.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Citation Key: fagnano_1775 Publication / Locus: Nova Acta Eruditorum, Leipzig, 1775. Context: Cited by Feuerbach in § 19 (p. 15) for the minimal-perimeter property of the orthic triangle triangle MNP.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Giovanni Francesco Fagnano — Problemata quaedam ad methodum maximorum et minimorum spectantia (1775)",
+      "facets": {
+        "year": "1775",
+        "year_sort": 1775,
+        "year_display": "1775"
+      },
+      "bib": {
+        "citation_key": "fagnano_1775"
+      },
+      "labels": [
+        "cite-fagnano-1775"
+      ]
+    },
+    "bibliography/feuerbach-1822": {
+      "id": "bibliography/feuerbach-1822",
+      "docname": "bibliography/feuerbach-1822",
+      "type": "reference",
+      "title": "Karl Wilhelm Feuerbach — Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks (1822)",
+      "url": "https://geometor.github.io/feuerbach/bibliography/feuerbach-1822.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Citation Key: feuerbach_1822 Publication / Locus: Mit einer Vorrede von Karl Buzengeiger. Nürnberg: Riegel und Wießner, 1822, pp. I–XVI, 1–62, Tab. I–II (Fig. 1–17). Context: Composed at age twenty-two…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Karl Wilhelm Feuerbach — Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks (1822)",
+      "facets": {
+        "year": "1822",
+        "year_sort": 1822,
+        "year_display": "1822"
+      },
+      "bib": {
+        "citation_key": "feuerbach_1822"
+      },
+      "labels": [
+        "cite-feuerbach-1822"
+      ]
+    },
+    "bibliography/fuss-1797": {
+      "id": "bibliography/fuss-1797",
+      "docname": "bibliography/fuss-1797",
+      "type": "reference",
+      "title": "Nicolaus Fuß — De quadrilateris quibus circulum tam inscribere quam circumscribere licet (1797)",
+      "url": "https://geometor.github.io/feuerbach/bibliography/fuss-1797.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Citation Key: fuss_1797 Publication / Locus: Nova Acta Academiae Scientiarum Imperialis Petropolitanae, Tom. X (1797), pp. 103–125. Context: Cited alongside Euler’s E325 by Feuerbach in § 49 (p. 34) on…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Nicolaus Fuß — De quadrilateris quibus circulum tam inscribere quam circumscribere licet (1797)",
+      "facets": {
+        "year": "1797",
+        "year_sort": 1797,
+        "year_display": "1797"
+      },
+      "bib": {
+        "citation_key": "fuss_1797"
+      },
+      "labels": [
+        "cite-fuss-1797"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/feuerbach/bibliography.html",
+      "url": "https://geometor.github.io/feuerbach/bibliography/",
       "kicker": "GEOMETOR • feuerbach",
-      "description": "Every inline :cite: reference across the Euler (1765/1767) and Feuerbach (1822) codices links directly to its entry below.",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 1834).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-euler-1765",
-        "cite-feuerbach-1822",
-        "cite-ceva-1678",
-        "cite-menelaus-sphaerica",
-        "cite-euclid-elements",
-        "cite-euclid-data",
-        "cite-lhuilier-1810",
-        "cite-fagnano-1775",
-        "cite-fuss-1797",
-        "cite-brianchon-poncelet-1821",
-        "cite-terquem-1842",
-        "cite-altshiller-court-1952",
-        "cite-kimberling-etc",
-        "cite-wildberger-2005"
+        "bibliography"
+      ]
+    },
+    "bibliography/kimberling-etc": {
+      "id": "bibliography/kimberling-etc",
+      "docname": "bibliography/kimberling-etc",
+      "type": "reference",
+      "title": "Clark Kimberling — Encyclopedia of Triangle Centers (ETC)",
+      "url": "https://geometor.github.io/feuerbach/bibliography/kimberling-etc.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Citation Key: kimberling_etc Publication / Locus: Online & Book Codex in sister repository geometor/etc. Context: Canonical indexing of X(1)–X(5) and the Feuerbach point X(11).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Clark Kimberling — Encyclopedia of Triangle Centers (ETC)",
+      "bib": {
+        "citation_key": "kimberling_etc"
+      },
+      "labels": [
+        "cite-kimberling-etc"
+      ]
+    },
+    "bibliography/lhuilier-1810": {
+      "id": "bibliography/lhuilier-1810",
+      "docname": "bibliography/lhuilier-1810",
+      "type": "reference",
+      "title": "Simon Antoine Jean L’Huilier — Analogies entre les triangles plans et sphériques (1810)",
+      "url": "https://geometor.github.io/feuerbach/bibliography/lhuilier-1810.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Citation Key: lhuilier_1810 Publication / Locus: Annales de mathématiques pures et appliquées (ed. J. D. Gergonne), Tom. I, Nov. 1810, pp. 149–159. Context: Cited by Feuerbach in § 2 (p. 2) for symmetric…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Simon Antoine Jean L’Huilier — Analogies entre les triangles plans et sphériques (1810)",
+      "facets": {
+        "year": "1810",
+        "year_sort": 1810,
+        "year_display": "1810"
+      },
+      "bib": {
+        "citation_key": "lhuilier_1810"
+      },
+      "labels": [
+        "cite-lhuilier-1810"
+      ]
+    },
+    "bibliography/menelaus-sphaerica": {
+      "id": "bibliography/menelaus-sphaerica",
+      "docname": "bibliography/menelaus-sphaerica",
+      "type": "reference",
+      "title": "Menelaus of Alexandria — Sphaerica (c. 100 CE)",
+      "url": "https://geometor.github.io/feuerbach/bibliography/menelaus-sphaerica.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Citation Key: menelaus_sphaerica Publication / Locus: Sphaerica, Book III, Lemma 1. Context: Dual transversal collinearity theorem governing projective collinearity and harmonic cross-ratios along the Euler…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Menelaus of Alexandria — Sphaerica (c. 100 CE)",
+      "facets": {
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE"
+      },
+      "bib": {
+        "citation_key": "menelaus_sphaerica"
+      },
+      "labels": [
+        "cite-menelaus-sphaerica"
       ]
     },
     "changelog": {
@@ -81,7 +322,10 @@
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Cross-Treatise Concordance",
       "labels": [
-        "concordance"
+        "concordance",
+        "cite-terquem-1842",
+        "cite-altshiller-court-1952",
+        "cite-wildberger-2005"
       ]
     },
     "demos/index": {
@@ -2960,22 +3204,22 @@
     "about": "about/index",
     "about-index": "about/index",
     "about-feuerbach": "about/index",
-    "bibliography": "bibliography",
-    "cite-euler-1765": "bibliography",
-    "cite-feuerbach-1822": "bibliography",
-    "cite-ceva-1678": "bibliography",
-    "cite-menelaus-sphaerica": "bibliography",
-    "cite-euclid-elements": "bibliography",
-    "cite-euclid-data": "bibliography",
-    "cite-lhuilier-1810": "bibliography",
-    "cite-fagnano-1775": "bibliography",
-    "cite-fuss-1797": "bibliography",
-    "cite-brianchon-poncelet-1821": "bibliography",
-    "cite-terquem-1842": "bibliography",
-    "cite-altshiller-court-1952": "bibliography",
-    "cite-kimberling-etc": "bibliography",
-    "cite-wildberger-2005": "bibliography",
+    "cite-brianchon-poncelet-1821": "bibliography/brianchon-poncelet-1821",
+    "cite-ceva-1678": "bibliography/ceva-1678",
+    "cite-euclid-data": "bibliography/euclid-data",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-euler-1765": "bibliography/euler-1765",
+    "cite-fagnano-1775": "bibliography/fagnano-1775",
+    "cite-feuerbach-1822": "bibliography/feuerbach-1822",
+    "cite-fuss-1797": "bibliography/fuss-1797",
+    "bibliography": "bibliography/index",
+    "cite-kimberling-etc": "bibliography/kimberling-etc",
+    "cite-lhuilier-1810": "bibliography/lhuilier-1810",
+    "cite-menelaus-sphaerica": "bibliography/menelaus-sphaerica",
     "concordance": "concordance",
+    "cite-terquem-1842": "concordance",
+    "cite-altshiller-court-1952": "concordance",
+    "cite-wildberger-2005": "concordance",
     "demos": "demos/index",
     "fb-01": "feuerbach_1822/abschnitt_1/index",
     "fb-01-container": "feuerbach_1822/abschnitt_1/index",

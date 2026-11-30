@@ -141,3 +141,23 @@ Theorem & Proposition Concordance
      - **§ 57** (pp. 37–38, Tab. II Fig. 7)
      - ``etc`` ``X(11)``; ``altshiller-court`` § 215
      - :math:`LS = |\frac{1}{2}R - r|,\; LS^{(k)} = \frac{1}{2}R + r^{(k)}`
+
+Subsequent Scholarship & Mathematical Lineage
+---------------------------------------------
+
+Later studies, commentaries, and mathematical developments written after the original author's lifetime—housed here in the Concordance rather than the primary :doc:`Bibliography <bibliography/index>`:
+
+.. _cite-terquem-1842:
+
+* **Olry Terquem — Considérations sur le triangle rectiligne (1842)** (1842)
+  Citation Key: terquem_1842 Publication / Locus: Nouvelles annales de mathématiques, Tom. I (1842), pp. 79–84, 196–200. * Context: Introduced the enduring name cercle des neuf points ("nine-point circle") and…
+
+.. _cite-altshiller-court-1952:
+
+* **Nathan Altshiller-Court — College Geometry (1952)** (1952)
+  Citation Key: altshiller_court_1952 Publication / Locus: 2nd ed., New York: Barnes & Noble, 1952, Chapters IV–V. * Context: Modern synthetic exposition of the Euler line, nine-point circle, orthic triangle, and…
+
+.. _cite-wildberger-2005:
+
+* **Norman J. Wildberger — Divine Proportions: Rational Trigonometry to Universal Geometry (2005)** (2005)
+  Citation Key: wildberger_2005 Publication / Locus: Sydney: Wild Egg Books, 2005. Sister repository geometor/wildberger. * Context: Formulates metric geometry purely in rational quadrance and spread invariants.
