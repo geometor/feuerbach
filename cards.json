@@ -17,6 +17,7 @@
       "type": "article",
       "title": "About",
       "url": "https://geometor.github.io/feuerbach/about/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Karl Wilhelm Feuerbach presents in a complete, synchronized 4-track Digital Scriptorium edition the foundational 1822 Nuremberg monograph: Karl Wilhelm Feuerbach’s Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -33,6 +34,7 @@
       "type": "article",
       "title": "Bibliography",
       "url": "https://geometor.github.io/feuerbach/bibliography.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Every inline :cite: reference across the Euler (1765/1767) and Feuerbach (1822) codices links directly to its entry below.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -61,6 +63,7 @@
       "type": "section",
       "title": "Changelog",
       "url": "https://geometor.github.io/feuerbach/changelog.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Ensure canonical GEOMETOR logo.png and favicon.ico brand assets are provisioned in docsrc/_static/ and rendered in site headers and browser tabs.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -72,6 +75,7 @@
       "type": "article",
       "title": "Cross-Treatise Concordance",
       "url": "https://geometor.github.io/feuerbach/concordance.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Because Leonhard Euler (1765/1767) and Karl Wilhelm Feuerbach (1822) wrote prior to modern standardized notation—and crucially reused letters such as G, O, and r with different meanings—this concordance maps every center, circle…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -86,6 +90,7 @@
       "type": "article",
       "title": "Exact Symbolic Demonstrations",
       "url": "https://geometor.github.io/feuerbach/demos/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Unlike floating-point dynamic geometry sketches, every theorem in Euler (1765) and Feuerbach (1822) is executed and verified symbolically in geometor.feuerbach with zero floating-point approximations.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -101,6 +106,7 @@
       "type": "section",
       "title": "First Section: On the Centers of the Four Tritangent Circles (§§ 1–18)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Section I establishes the metric foundations of the four tritangent circles (one incircle, three excircles). Feuerbach discovers that triangle ABC is the orthic (pedal) triangle of the excentral triangle S’S’’S’’’, with incenter S as its…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -116,10 +122,17 @@
       "type": "section",
       "title": "§. 1. Die vier berührenden Kreise S, S’, S’’, S’’’",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_01/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Bekanntlich sind für jedes beliebige Dreieck ABC vier unterschiedene, seine drei Seiten berührende Kreise möglich, von welchen nur einer innerhalb, die übrigen aber ausserhalb des Dreiecks liegen (Fig. 1). Der erste innerhalb berührende…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§. 1. Die vier berührenden Kreise S, S’, S’’, S’’’",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-01-de",
         "fb-de-s01"
@@ -131,10 +144,17 @@
       "type": "section",
       "title": "§ 1: The Four Tritangent Circles and the Excentral Orthocentric System",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_01/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "As is well known, for any triangle ABC whatever, four distinct circles touching its three sides [tritangent circles] are possible, of which only one lies within, whereas the remaining three lie outside the triangle (Fig. 1). The first…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 1: The Four Tritangent Circles and the Excentral Orthocentric System",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-01-en",
         "fb-en-s01"
@@ -146,10 +166,17 @@
       "type": "section",
       "title": "§ 1: § 1: The Four Tritangent Circles and the Excentral Orthocentric System — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_01/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Already on page 6, Feuerbach explicitly articulates the algebraic transformation that governs his entire monograph: replacing +a by -a while holding +b, +c and the positive magnitude of \\Delta fixed sends",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 1: § 1: The Four Tritangent Circles and the Excentral Orthocentric System — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-01-notes",
         "fb-notes-s01"
@@ -161,10 +188,17 @@
       "type": "section",
       "title": "§ 1: § 1: The Four Tritangent Circles and the Excentral Orthocentric System — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_01/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§ 1 — The Excentral Orthocentric System: For every rectilinear triangle ABC, there exist four distinct tritangent circles: one incircle (center S = X_1, radius r) and three excircles (centers S', S'', S''' opposite A, B, C, radii r', r''…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 1: § 1: The Four Tritangent Circles and the Excentral Orthocentric System — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-01-summary",
         "fb-summary-s01"
@@ -176,10 +210,17 @@
       "type": "section",
       "title": "§. 2. Ausdrücke der vier Halbmesser und Satz von L’Huilier",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_02/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Man bezeichne die Halbmesser der Kreise um die Mittelpunkte S, S', S'', S''' der Ordnung nach durch die Buchstaben r, r', r'', r''' so sind bekanntlich die Werthe derselben:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§. 2. Ausdrücke der vier Halbmesser und Satz von L’Huilier",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s02"
       ]
@@ -190,10 +231,17 @@
       "type": "section",
       "title": "§ 2: Expressions of the Four Radii and L’Huilier’s Theorem",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_02/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Let the radii of the circles around the centers S, S', S'', S''' be denoted in order by the letters r, r', r'', r'''; then as is well known their values are:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 2: Expressions of the Four Radii and L’Huilier’s Theorem",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s02"
       ]
@@ -204,10 +252,17 @@
       "type": "section",
       "title": "§ 2: § 2: Expressions of the Four Radii and L’Huilier’s Theorem — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_02/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Already on page 6, Feuerbach explicitly articulates the algebraic transformation that governs his entire monograph: replacing +a by -a while holding +b, +c and the positive magnitude of \\Delta fixed sends",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 2: § 2: Expressions of the Four Radii and L’Huilier’s Theorem — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s02"
       ]
@@ -218,10 +273,17 @@
       "type": "section",
       "title": "§ 2: § 2: Expressions of the Four Radii and L’Huilier’s Theorem — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_02/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§ 2 — L’Huilier’s Area Theorem (1810): Denoting the radii of the four tritangent circles by r, r', r'', r''', multiplying their values together yields:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 2: § 2: Expressions of the Four Radii and L’Huilier’s Theorem — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s02"
       ]
@@ -232,10 +294,17 @@
       "type": "section",
       "title": "§§. 3–7. Symmetrische Relationen unter den Halbmessern r, r’, r’’, r’’’",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_03/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§. 3. Multiplicirt man je zwei und zwei Werthe der r', r'', r''' in einander und addirt die Produkte, so wird, wenn man den Werth von \\Delta substituirt:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§. 3–7. Symmetrische Relationen unter den Halbmessern r, r’, r’’, r’’’",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s03"
       ]
@@ -246,10 +315,17 @@
       "type": "section",
       "title": "§§ 3–7: Symmetric Polynomial Laws Among the Four Tritangent Radii",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_03/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§ 3 (Pairwise Exradius Sum): Multiplying the values of r', r'', r''' two by two and summing the products yields",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 3–7: Symmetric Polynomial Laws Among the Four Tritangent Radii",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s03"
       ]
@@ -260,10 +336,17 @@
       "type": "section",
       "title": "§§ 3–7: §§ 3–7: Symmetric Polynomial Laws Among the Four Tritangent Radii — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_03/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Already on page 6, Feuerbach explicitly articulates the algebraic transformation that governs his entire monograph: replacing +a by -a while holding +b, +c and the positive magnitude of \\Delta fixed sends",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 3–7: §§ 3–7: Symmetric Polynomial Laws Among the Four Tritangent Radii — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s03"
       ]
@@ -274,10 +357,17 @@
       "type": "section",
       "title": "§§ 3–7: §§ 3–7: Symmetric Polynomial Laws Among the Four Tritangent Radii — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_03/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 3–7 — Elementary Symmetric Polynomials of the Radii: - § 3: r'r'' + r'r''' + r''r''' = s^2 = \\frac{1}{4}(a + b + c)^2. - § 4: r'r''r''' = r(r'r'' + r'r''' + r''r''') = s\\Delta \\iff \\frac{1}{r'} + \\frac{1}{r''} + \\frac{1}{r'''} =…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 3–7: §§ 3–7: Symmetric Polynomial Laws Among the Four Tritangent Radii — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s03"
       ]
@@ -288,10 +378,17 @@
       "type": "section",
       "title": "§§. 8–11. Berührungsdreiecke δ, δ’, δ’’, δ’’’ und Abstände von den Ecken",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_08/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§. 8–9. (S. 5–6) Bedeuten \\delta, \\delta', \\delta'', \\delta''' die Inhalte derjenigen Dreiecke, welche durch die Berührungspunkte der Kreise von den Halbmessern r, r', r'', r''' bestimmt sind (indem man für das erste -a statt +a, für das…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§. 8–11. Berührungsdreiecke δ, δ’, δ’’, δ’’’ und Abstände von den Ecken",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s08"
       ]
@@ -302,10 +399,17 @@
       "type": "section",
       "title": "§§ 8–11: Contact Triangles δ, δ’, δ’’, δ’’’ and Vertex-to-Center Products",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_08/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 8–9 (Areas of the Four Contact Triangles, pp. 5–6): Let \\delta = \\triangle DEF denote the area of the contact triangle formed by the points where the incircle touches the three sides of \\triangle ABC, and let \\delta', \\delta''…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 8–11: Contact Triangles δ, δ’, δ’’, δ’’’ and Vertex-to-Center Products",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s08"
       ]
@@ -316,10 +420,17 @@
       "type": "section",
       "title": "§§ 8–11: §§ 8–11: Contact Triangles δ, δ’, δ’’, δ’’’ and Vertex-to-Center Products — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_08/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Already on page 6, Feuerbach explicitly articulates the algebraic transformation that governs his entire monograph: replacing +a by -a while holding +b, +c and the positive magnitude of \\Delta fixed sends",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 8–11: §§ 8–11: Contact Triangles δ, δ’, δ’’, δ’’’ and Vertex-to-Center Products — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s08"
       ]
@@ -330,10 +441,17 @@
       "type": "section",
       "title": "§§ 8–11: §§ 8–11: Contact Triangles δ, δ’, δ’’, δ’’’ and Vertex-to-Center Products — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_08/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 8–11 — Contact Triangles & Center Products: - §§ 8–9: Areas of the contact triangles satisfy \\frac{\\delta}{r} = \\frac{\\delta'}{r'} = \\frac{\\delta''}{r''} = \\frac{\\delta'''}{r'''} = \\frac{\\Delta}{2R} and \\delta' + \\delta'' + \\delta''' =…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 8–11: §§ 8–11: Contact Triangles δ, δ’, δ’’, δ’’’ and Vertex-to-Center Products — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s08"
       ]
@@ -344,10 +462,17 @@
       "type": "section",
       "title": "§§. 12–18. Gegenseitige Abstände A, B, C, A’, B’, C’ der vier Mittelpunkte",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_12/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§. 13–14. (S. 10) Für die Halbmesser \\mathfrak{A}, \\mathfrak{B}, \\mathfrak{C} der Kreise durch S und je zwei Winkelpunkte des Dreiecks gilt:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§. 12–18. Gegenseitige Abstände A, B, C, A’, B’, C’ der vier Mittelpunkte",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s12"
       ]
@@ -358,10 +483,17 @@
       "type": "section",
       "title": "§§ 12–18: Sub-Circumradii and the Six Mutual Distances Among S, S’, S’’, S’’’",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_12/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 12–14 (Circumradii of the Sub-Triangles, p. 10): Denoting by \\mathfrak{A}, \\mathfrak{B}, \\mathfrak{C} the circumradii of \\triangle BCS, \\triangle ACS, \\triangle ABS (and by \\mathfrak{A}^{(k)}, \\mathfrak{B}^{(k)}, \\mathfrak{C}^{(k)}…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 12–18: Sub-Circumradii and the Six Mutual Distances Among S, S’, S’’, S’’’",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s12"
       ]
@@ -372,10 +504,17 @@
       "type": "section",
       "title": "§§ 12–18: §§ 12–18: Sub-Circumradii and the Six Mutual Distances Among S, S’, S’’, S’’’ — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_12/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Already on page 6, Feuerbach explicitly articulates the algebraic transformation that governs his entire monograph: replacing +a by -a while holding +b, +c and the positive magnitude of \\Delta fixed sends",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 12–18: §§ 12–18: Sub-Circumradii and the Six Mutual Distances Among S, S’, S’’, S’’’ — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s12"
       ]
@@ -386,10 +525,17 @@
       "type": "section",
       "title": "§§ 12–18: §§ 12–18: Sub-Circumradii and the Six Mutual Distances Among S, S’, S’’, S’’’ — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_12/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 12–18 — Orthocentric Quadrangle Metric Laws: - Distances A = SS', B = SS'', C = SS''', A' = S''S''', B' = S'S''', C' = S'S''. - Six-chord sum of squares: A^2 + B^2 + C^2 + A'^2 + B'^2 + C'^2 = 48R^2. - Opposite-pair diameter law (§…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 12–18: §§ 12–18: Sub-Circumradii and the Six Mutual Distances Among S, S’, S’’, S’’’ — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s12"
       ]
@@ -400,6 +546,7 @@
       "type": "section",
       "title": "Second Section: The Orthocenter, Orthic Triangle & Inradius ρ (§§ 19–48)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Section II investigates the orthocenter O = X(4) and Fagnano’s minimal-perimeter orthic triangle MNP (§ 19). Feuerbach introduces the signed orthic inradius rho = 2R cos alpha cos beta cos gamma as a fundamental third radius invariant (§…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -415,10 +562,17 @@
       "type": "section",
       "title": "§. 19. Das Fußpunktdreieck MNP kleinsten Umfangs",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_19/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Wenn man aus den drei Winkelpunkten eines beliebigen Dreiecks ABC auf die gegenüberliegenden Seiten desselben die Senkrechten AM, BN, CP fällt, welche sich bekanntlich in einem und eben demselben Punkt O schneiden, so bestimmen die…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§. 19. Das Fußpunktdreieck MNP kleinsten Umfangs",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-02-de",
         "fb-de-s19"
@@ -430,10 +584,17 @@
       "type": "section",
       "title": "§ 19: Fagnano’s Minimal-Perimeter Orthic Triangle MNP",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_19/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "When from the three vertices of any triangle ABC one drops upon its opposite sides the perpendiculars AM, BN, CP—which, as is well known, intersect in one and the same point O [X_4]—the feet of these perpendiculars [M, N, P] determine a…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 19: Fagnano’s Minimal-Perimeter Orthic Triangle MNP",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-02-en",
         "fb-en-s19"
@@ -445,10 +606,17 @@
       "type": "section",
       "title": "§ 19: § 19: Fagnano’s Minimal-Perimeter Orthic Triangle MNP — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_19/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Comparing § 27 (a^2 + b^2 + c^2 = 8R^2 + 4\\rho R) with Euler’s § 14 (EH^2 = 9R^2 - (a^2 + b^2 + c^2)) immediately yields",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 19: § 19: Fagnano’s Minimal-Perimeter Orthic Triangle MNP — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-02-notes",
         "fb-notes-s19"
@@ -460,10 +628,17 @@
       "type": "section",
       "title": "§ 19: § 19: Fagnano’s Minimal-Perimeter Orthic Triangle MNP — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_19/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§ 19 — Fagnano’s Orthic Triangle Perimeter: The feet of the altitudes M, N, P form the orthic triangle MNP of least perimeter (Fagnano 1775). Sides: NP = a\\cos\\alpha, MP = b\\cos\\beta, MN = c\\cos\\gamma. Perimeter: MN + MP + NP =…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 19: § 19: Fagnano’s Minimal-Perimeter Orthic Triangle MNP — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-02-summary",
         "fb-summary-s19"
@@ -475,10 +650,17 @@
       "type": "section",
       "title": "§§. 23–28. Der Halbmesser ρ des Kreises in ΔMNP und der Umkreishalbmesser ½R",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_23/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§. 24. (S. 18) Wenn \\rho den Halbmesser vom innerhalb berührenden Kreise des Dreiecks MNP vorstellt und \\rho^{(1)}, \\rho^{(2)}, \\rho^{(3)} der Ordnung nach die Halbmesser seiner ausserhalb berührenden in den Ebenen der Winkel PMN, MNP…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§. 23–28. Der Halbmesser ρ des Kreises in ΔMNP und der Umkreishalbmesser ½R",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s24"
       ]
@@ -489,10 +671,17 @@
       "type": "section",
       "title": "§§ 23–28: Area of ΔMNP, the Orthic Inradius ρ, and Circumradius ½R",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_23/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§ 23 (Area of ΔMNP): Since \\triangle ANP = \\Delta\\cos^2\\alpha, \\triangle BMP = \\Delta\\cos^2\\beta, \\triangle CMN = \\Delta\\cos^2\\gamma and 1 - (\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma) = 2\\cos\\alpha\\cos\\beta\\cos\\gamma, the area of the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 23–28: Area of ΔMNP, the Orthic Inradius ρ, and Circumradius ½R",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s23"
       ]
@@ -503,10 +692,17 @@
       "type": "section",
       "title": "§§ 23–28: §§ 23–28: Area of ΔMNP, the Orthic Inradius ρ, and Circumradius ½R — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_23/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Comparing § 27 (a^2 + b^2 + c^2 = 8R^2 + 4\\rho R) with Euler’s § 14 (EH^2 = 9R^2 - (a^2 + b^2 + c^2)) immediately yields",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 23–28: §§ 23–28: Area of ΔMNP, the Orthic Inradius ρ, and Circumradius ½R — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s23"
       ]
@@ -517,10 +713,17 @@
       "type": "section",
       "title": "§§ 23–28: §§ 23–28: Area of ΔMNP, the Orthic Inradius ρ, and Circumradius ½R — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_23/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 23–28 — The Orthic Invariant ρ and Nine-Point Radius ½R: - § 24: Orthic inradius \\rho = 2R\\cos\\alpha\\cos\\beta\\cos\\gamma, with \\triangle MNP : \\Delta = \\rho : R. - § 26: Circumradius of \\triangle MNP equals \\frac{1}{2}R (first…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 23–28: §§ 23–28: Area of ΔMNP, the Orthic Inradius ρ, and Circumradius ½R — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s23"
       ]
@@ -531,10 +734,17 @@
       "type": "section",
       "title": "§§. 30–36. Abstände der Ecken von den Seiten von ΔMNP und Höhenabschnitte",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_30/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§. 30–31. (S. 21) Für die Senkrechten Am = \\frac{2\\Delta\\cos\\alpha}{a}, Bn = \\frac{2\\Delta\\cos\\beta}{b}, Cp = \\frac{2\\Delta\\cos\\gamma}{c} (welche zugleich die Halbmesser \\rho^{(1)}, \\rho^{(2)}, \\rho^{(3)} der ausserhalb berührenden…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§. 30–36. Abstände der Ecken von den Seiten von ΔMNP und Höhenabschnitte",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s30"
       ]
@@ -545,10 +755,17 @@
       "type": "section",
       "title": "§§ 30–36: Exradii of ΔMNP and Altitude-Segment Products Through O",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_30/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 30–31 (p. 21): The perpendiculars Am, Bn, Cp dropped from A, B, C onto the opposite sides of \\triangle MNP are the three exradii \\rho^{(1)}, \\rho^{(2)}, \\rho^{(3)} of \\triangle MNP:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 30–36: Exradii of ΔMNP and Altitude-Segment Products Through O",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s30"
       ]
@@ -559,10 +776,17 @@
       "type": "section",
       "title": "§§ 30–36: §§ 30–36: Exradii of ΔMNP and Altitude-Segment Products Through O — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_30/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Comparing § 27 (a^2 + b^2 + c^2 = 8R^2 + 4\\rho R) with Euler’s § 14 (EH^2 = 9R^2 - (a^2 + b^2 + c^2)) immediately yields",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 30–36: §§ 30–36: Exradii of ΔMNP and Altitude-Segment Products Through O — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s30"
       ]
@@ -573,10 +797,17 @@
       "type": "section",
       "title": "§§ 30–36: §§ 30–36: Exradii of ΔMNP and Altitude-Segment Products Through O — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_30/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 30–36 — Exradii and Orthocenter Chord Products: - Perpendiculars Am, Bn, Cp are the exradii \\rho^{(1)}, \\rho^{(2)}, \\rho^{(3)} of \\triangle MNP, with Am + Bn + Cp = \\rho + 2R. - Sub-triangle circumradii R(BCO) = R(ACO) = R(ABO) = R (§…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 30–36: §§ 30–36: Exradii of ΔMNP and Altitude-Segment Products Through O — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s30"
       ]
@@ -587,10 +818,17 @@
       "type": "section",
       "title": "§§. 41–48. Höhenschnitte M’, N’, P’ der Eckdreiecke und Teilumkreise R’, R’’, R’’’",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_41/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§. 41–42. (S. 28) Stellen M', N', P' die Durchschnittspunkte der Perpendikel in den Dreiecken ANP, BMP, CMN vor (Fig. 5), so ist AM' = 2R\\cos^2\\alpha, BN' = 2R\\cos^2\\beta, CP' = 2R\\cos^2\\gamma, mithin:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§. 41–48. Höhenschnitte M’, N’, P’ der Eckdreiecke und Teilumkreise R’, R’’, R’’’",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s41"
       ]
@@ -601,10 +839,17 @@
       "type": "section",
       "title": "§§ 41–48: Corner Orthocenters M’, N’, P’ and Circumcenter Sub-Circles",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_41/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 41–42 (p. 28): Let M', N', P' be the orthocenters of the corner triangles \\triangle ANP, \\triangle BMP, \\triangle CMN. Since AO is the diameter of circle (ANP), AM' = AO\\cos\\alpha = 2R\\cos^2\\alpha, whence:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 41–48: Corner Orthocenters M’, N’, P’ and Circumcenter Sub-Circles",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s41"
       ]
@@ -615,10 +860,17 @@
       "type": "section",
       "title": "§§ 41–48: §§ 41–48: Corner Orthocenters M’, N’, P’ and Circumcenter Sub-Circles — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_41/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Comparing § 27 (a^2 + b^2 + c^2 = 8R^2 + 4\\rho R) with Euler’s § 14 (EH^2 = 9R^2 - (a^2 + b^2 + c^2)) immediately yields",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 41–48: §§ 41–48: Corner Orthocenters M’, N’, P’ and Circumcenter Sub-Circles — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s41"
       ]
@@ -629,10 +881,17 @@
       "type": "section",
       "title": "§§ 41–48: §§ 41–48: Corner Orthocenters M’, N’, P’ and Circumcenter Sub-Circles — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_2/sec_41/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 41–48 — Corner Triangles and Circumcenter Sub-Circles: - Orthocenters M', N', P' of corner triangles satisfy AM' + BN' + CP' = 2(R - \\rho). - Circumcenter distances Ka = \\frac{1}{2}AO, Kb = \\frac{1}{2}BO, Kc = \\frac{1}{2}CO (§ 47).…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 41–48: §§ 41–48: Corner Orthocenters M’, N’, P’ and Circumcenter Sub-Circles — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s41"
       ]
@@ -643,6 +902,7 @@
       "type": "section",
       "title": "Third Section: Distances from the Circumcenter and Orthocenter (§§ 49–53)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Section III determines the exact mutual quadrances between the circumcenter K = X(3), orthocenter O = X(4), and the four tritangent centers S, S’, S’’, S’’’. Feuerbach cites Euler (1765) and Fuß (1797) for KS^2 = R^2 - 2rR (§ 49), proves…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -658,10 +918,17 @@
       "type": "section",
       "title": "§. 49. Abstände KS, KS’, KS’’, KS’’’ — Verweis auf Euler (1765) und Fuß (1797)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_49/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "[Aus \\overline{KS}^2 = R^2 - 2rR auf S. 33 folgt durch Vertauschung von +a, +b, +c mit -a, -b, -c auf S. 34:]",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§. 49. Abstände KS, KS’, KS’’, KS’’’ — Verweis auf Euler (1765) und Fuß (1797)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s49"
       ]
@@ -672,10 +939,17 @@
       "type": "section",
       "title": "§ 49: Distances from Circumcenter K to S, S’, S’’, S’’’ — Euler (1765) & Fuß (1797)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_49/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Denoting by K [X_3] the center of the circumscribed circle of \\triangle ABC, the squared distance from K to the incenter S [X_1] is \\overline{KS}^2 = R^2 - 2rR, and substituting -a, -b, -c successively for +a, +b, +c yields on page 34:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 49: Distances from Circumcenter K to S, S’, S’’, S’’’ — Euler (1765) & Fuß (1797)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s49"
       ]
@@ -686,10 +960,17 @@
       "type": "section",
       "title": "§ 49: § 49: Distances from Circumcenter K to S, S’, S’’, S’’’ — Euler (1765) & Fuß (1797) — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_49/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "When encoding every equation of Feuerbach (1822) §§ 49–60 in geometor.feuerbach.euler.prove_euler_1765_identities() over \\mathbb{Q}(a, b, c) in sympy, a striking philological fact emerged on pages 35, 36, and 40–41:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 49: § 49: Distances from Circumcenter K to S, S’, S’’, S’’’ — Euler (1765) & Fuß (1797) — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s49"
       ]
@@ -700,10 +981,17 @@
       "type": "section",
       "title": "§ 49: § 49: Distances from Circumcenter K to S, S’, S’’, S’’’ — Euler (1765) & Fuß (1797) — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_49/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§ 49 — Euler & Fuß Incenter–Circumcenter Formulas: - Distance from circumcenter K to incenter S: \\overline{KS}^2 = R^2 - 2rR (Euler 1765 § 18 VI, Fuß 1797 § 32). - Distances to excenters: \\overline{KS^{(k)}}^2 = R^2 + 2r^{(k)}R.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 49: § 49: Distances from Circumcenter K to S, S’, S’’, S’’’ — Euler (1765) & Fuß (1797) — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s49"
       ]
@@ -714,10 +1002,17 @@
       "type": "section",
       "title": "§. 50. Summe der Quadrate von KS, KS’, KS’’, KS’’’",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_50/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Addirt man die gefundenen Werthe der Quadrate von KS, KS', KS'', KS''', so kommt, weil (§. 5.) r' + r'' + r''' = r + 4R:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§. 50. Summe der Quadrate von KS, KS’, KS’’, KS’’’",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s50"
       ]
@@ -728,10 +1023,17 @@
       "type": "section",
       "title": "§ 50: Sum of Squared Distances from K to the Four Tritangent Centers",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_50/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Adding the values found for the squares of KS, KS', KS'', KS''', since (§ 5) r' + r'' + r''' = r + 4R, one obtains:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 50: Sum of Squared Distances from K to the Four Tritangent Centers",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s50"
       ]
@@ -742,10 +1044,17 @@
       "type": "section",
       "title": "§ 50: § 50: Sum of Squared Distances from K to the Four Tritangent Centers — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_50/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "When encoding every equation of Feuerbach (1822) §§ 49–60 in geometor.feuerbach.euler.prove_euler_1765_identities() over \\mathbb{Q}(a, b, c) in sympy, a striking philological fact emerged on pages 35, 36, and 40–41:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 50: § 50: Sum of Squared Distances from K to the Four Tritangent Centers — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s50"
       ]
@@ -756,10 +1065,17 @@
       "type": "section",
       "title": "§ 50: § 50: Sum of Squared Distances from K to the Four Tritangent Centers — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_50/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§ 50 — Sum of Circumcenter Quadrances: Summing the four squared distances from K via r' + r'' + r''' - r = 4R:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 50: § 50: Sum of Squared Distances from K to the Four Tritangent Centers — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s50"
       ]
@@ -770,10 +1086,17 @@
       "type": "section",
       "title": "§. 51. Quadrate der Abstände OS, OS’, OS’’, OS’’’",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_51/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Wenn O wie bisher der Durchschnittspunkt der Perpendikel AM, BN, CP des Dreiecks ABC ist, und man zieht OS, so ist:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§. 51. Quadrate der Abstände OS, OS’, OS’’, OS’’’",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s51"
       ]
@@ -784,10 +1107,17 @@
       "type": "section",
       "title": "§ 51: Squared Distance from the Orthocenter O to S (and the Excenter Sign Slip)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_51/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "If O [X_4] is as hitherto the intersection point of the altitudes AM, BN, CP of triangle ABC, and one draws OS, then \\overline{OS}^2 = (AF - AP)^2 + (OP - SF)^2, where F is the contact point of the incircle on AB. Now since AF =…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 51: Squared Distance from the Orthocenter O to S (and the Excenter Sign Slip)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s51"
       ]
@@ -798,10 +1128,17 @@
       "type": "section",
       "title": "§ 51: § 51: Squared Distance from the Orthocenter O to S (and the Excenter Sign Slip) — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_51/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "When encoding every equation of Feuerbach (1822) §§ 49–60 in geometor.feuerbach.euler.prove_euler_1765_identities() over \\mathbb{Q}(a, b, c) in sympy, a striking philological fact emerged on pages 35, 36, and 40–41:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 51: § 51: Squared Distance from the Orthocenter O to S (and the Excenter Sign Slip) — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s51"
       ]
@@ -812,10 +1149,17 @@
       "type": "section",
       "title": "§ 51: § 51: Squared Distance from the Orthocenter O to S (and the Excenter Sign Slip) — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_51/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§ 51 — Orthocenter-to-Incenter Distance: Direct calculation on base c yields the 100% exact incenter distance:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§ 51: § 51: Squared Distance from the Orthocenter O to S (and the Excenter Sign Slip) — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s51"
       ]
@@ -826,10 +1170,17 @@
       "type": "section",
       "title": "§§. 52–53. Summe der Quadrate von OS und das Quadrat des Abstands KO",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_52/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Addirt man die gefundenen Werthe der Quadrate von OS, OS', OS'', OS''', so kommt, weil (§. 28.) r^2 + r'^2 + r''^2 + r'''^2 = 4R(2R - \\rho):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§. 52–53. Summe der Quadrate von OS und das Quadrat des Abstands KO",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s52",
         "fb-de-s53"
@@ -841,10 +1192,17 @@
       "type": "section",
       "title": "§§ 52–53: Sum of Orthocenter Quadrances & The Distance KO",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_52/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§ 52: Adding the found values of the squares of OS, OS', OS'', OS''' (§ 51), there comes, since (§ 28) r^2 + r'^2 + r''^2 + r'''^2 = 4R(2R - \\rho):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 52–53: Sum of Orthocenter Quadrances & The Distance KO",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s52"
       ]
@@ -855,10 +1213,17 @@
       "type": "section",
       "title": "§§ 52–53: §§ 52–53: Sum of Orthocenter Quadrances & The Distance KO — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_52/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "When encoding every equation of Feuerbach (1822) §§ 49–60 in geometor.feuerbach.euler.prove_euler_1765_identities() over \\mathbb{Q}(a, b, c) in sympy, a striking philological fact emerged on pages 35, 36, and 40–41:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 52–53: §§ 52–53: Sum of Orthocenter Quadrances & The Distance KO — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s52"
       ]
@@ -869,10 +1234,17 @@
       "type": "section",
       "title": "§§ 52–53: §§ 52–53: Sum of Orthocenter Quadrances & The Distance KO — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_3/sec_52/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 52–53 — Orthocenter Sum and Exact Distance KO: - § 52: Sum of orthocenter squared distances to the tritangent centers: true exact sum is 16R(R - \\rho). - § 53: Squared distance between circumcenter K and orthocenter O:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 52–53: §§ 52–53: Sum of Orthocenter Quadrances & The Distance KO — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s52"
       ]
@@ -883,6 +1255,7 @@
       "type": "section",
       "title": "Fourth Section: The Nine-Point Circle & Feuerbach’s Tangency Theorem (§§ 54–60)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Section IV forms the historical climax of the entire monograph. Feuerbach establishes that the circumcenter L = X(5) of the orthic triangle MNP bisects the segment KO (§§ 54–55), proves that circle (L, R/2) bisects all three sides of the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -899,11 +1272,18 @@
       "type": "section",
       "title": "§§. 54–57. Der Neunpunktekreis und der Feuerbachsche Berührungssatz",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_54/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Man nehme L für den Mittelpunkt des um das Dreieck MNP beschriebenen Kreises, dessen Halbmesser (§. 26.) gleich \\frac{1}{2}R gefunden wurde, und ziehe die Gerade OL; so ist, weil O zugleich der Mittelpunkt des in das Dreieck MNP…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image": "https://geometor.github.io/feuerbach/_static/constructions/feuerbach_tangency.svg",
       "image_alt": "Feuerbach's Theorem (§ 57): Nine-point circle tangent internally to the incircle at X(11) and externally to the three excircles at F1, F2, F3",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-03-de",
         "fb-de-s54",
@@ -918,11 +1298,18 @@
       "type": "section",
       "title": "§§ 54–57: Feuerbach’s Nine-Point Circle Tangency Theorem",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_54/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§ 54 (Relation KO = 2 OL): Let L [X_5] be taken for the center of the circle [(MNP)] circumscribed about the orthic triangle MNP, whose radius was found (§ 26) equal to \\tfrac{1}{2}R, and draw OL. Because O is simultaneously the center of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image": "https://geometor.github.io/feuerbach/_static/constructions/feuerbach_tangency.svg",
       "image_alt": "Feuerbach's Theorem (§ 57): Nine-point circle tangent internally to the incircle at X(11) and externally to the three excircles at F1, F2, F3",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s57",
         "fb-03",
@@ -936,11 +1323,18 @@
       "type": "section",
       "title": "§§ 54–57: §§ 54–57: Feuerbach’s Nine-Point Circle Tangency Theorem — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_54/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Crucially, Feuerbach’s algebraic slip on the excenters in § 51 has zero impact on the validity of the Nine-Point Tangency Theorem in § 57:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image": "https://geometor.github.io/feuerbach/_static/constructions/feuerbach_tangency.svg",
       "image_alt": "Feuerbach's Theorem (§ 57): Nine-point circle tangent internally to the incircle at X(11) and externally to the three excircles at F1, F2, F3",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-03-notes",
         "fb-notes-s54"
@@ -952,11 +1346,18 @@
       "type": "section",
       "title": "§§ 54–57: §§ 54–57: Feuerbach’s Nine-Point Circle Tangency Theorem — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_54/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 54–57 — Feuerbach’s Nine-Point Circle Tangency Theorem: - § 54: Center L = X_5 with radius \\frac{1}{2}R satisfies \\overline{OL}^2 = \\frac{1}{4}R^2 - \\rho R = \\frac{1}{4}\\overline{KO}^2 \\implies KO = 2\\,OL. - § 55: Points O, L, K lie on…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image": "https://geometor.github.io/feuerbach/_static/constructions/feuerbach_tangency.svg",
       "image_alt": "Feuerbach's Theorem (§ 57): Nine-point circle tangent internally to the incircle at X(11) and externally to the three excircles at F1, F2, F3",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-03-summary",
         "fb-summary-s54"
@@ -968,10 +1369,17 @@
       "type": "section",
       "title": "§§. 58–60. Summen der Abstände von L und der Schwerpunkt G auf KO",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_58/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Nimmt man die gefundenen Werthe der Geraden LS, LS', LS'', LS''' zusammen, so wird (§. 5.):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§. 58–60. Summen der Abstände von L und der Schwerpunkt G auf KO",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s59",
         "fb-de-s60",
@@ -984,10 +1392,17 @@
       "type": "section",
       "title": "§§ 58–60: Linear & Quadratic Center Sums and the Centroid G on KO",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_58/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§ 58 (Sum of Center Distances from L): Summing LS, LS', LS'', LS''' via (§ 5) r' + r'' + r''' - r = 4R:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 58–60: Linear & Quadratic Center Sums and the Centroid G on KO",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s58"
       ]
@@ -998,10 +1413,17 @@
       "type": "section",
       "title": "§§ 58–60: §§ 58–60: Linear & Quadratic Center Sums and the Centroid G on KO — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_58/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "In § 60 (p. 40), Feuerbach connects the centroid G = X(2) with the orthocenter O = X(4), circumcenter K = X(3), and nine-point center L = X(5) along the Euler line:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 58–60: §§ 58–60: Linear & Quadratic Center Sums and the Centroid G on KO — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s58"
       ]
@@ -1012,10 +1434,17 @@
       "type": "section",
       "title": "§§ 58–60: §§ 58–60: Linear & Quadratic Center Sums and the Centroid G on KO — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_58/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 58–60 — Center Distance Sums and Centroid G: - § 58: Linear sum: LS + LS' + LS'' + LS''' = 6R = 3(2R). - § 59: Quadratic sum: \\sum \\overline{LS_i}^2 = R(13R - 4\\rho). - § 60: The centroid G = X_2 lies on KO with GK = \\frac{1}{3}KO…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 58–60: §§ 58–60: Linear & Quadratic Center Sums and the Centroid G on KO — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s58"
       ]
@@ -1026,6 +1455,7 @@
       "type": "section",
       "title": "Fifth Section: Comparative Proportions Among Derived Triangles (§§ 61–87)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Section V establishes harmonic and homothetic proportions among the contact triangles and orthic triangles. Feuerbach proves that the orthic triangle MNP is the mean proportional between triangle ABC and the contact triangle def (§ 61)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1041,10 +1471,17 @@
       "type": "section",
       "title": "§§. 61–62. Mittlere Proportionalität des Dreiecks MNP",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/sec_61/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Es seyen im Dreieck ABC, M, N, P die Fußpunkte der aus den Winkelpunkten A, B, C auf die gegenüberliegenden Seiten gefällten Senkrechten, deren Durchschnittspunkt O; ferner im Dreieck MNP, d, e, f die Berührungspunkte seines innerhalb…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§. 61–62. Mittlere Proportionalität des Dreiecks MNP",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-04-de",
         "fb-de-s61"
@@ -1056,10 +1493,17 @@
       "type": "section",
       "title": "§§ 61–62: Mean Geometric Proportionality of ΔMNP and ΔABC",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/sec_61/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Let M, N, P in triangle ABC be the feet of the altitudes dropped from A, B, C upon the opposite sides, intersecting in O, and in triangle MNP let d, e, f be the contact points of its inscribed circle (inradius \\rho), while d', e', f' are…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 61–62: Mean Geometric Proportionality of ΔMNP and ΔABC",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-04",
         "fb-04-en",
@@ -1072,10 +1516,17 @@
       "type": "section",
       "title": "§§ 61–62: §§ 61–62: Mean Geometric Proportionality of ΔMNP and ΔABC — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/sec_61/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "In any acute triangle ABC with angles (\\alpha, \\beta, \\gamma):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 61–62: §§ 61–62: Mean Geometric Proportionality of ΔMNP and ΔABC — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-04-notes",
         "fb-notes-s61"
@@ -1087,10 +1538,17 @@
       "type": "section",
       "title": "§§ 61–62: §§ 61–62: Mean Geometric Proportionality of ΔMNP and ΔABC — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/sec_61/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 61–62 — Mean Geometric Proportionality: - \\triangle def : \\triangle MNP = \\triangle MNP : \\Delta. - Orthic triangle MNP is the geometric mean proportional between \\triangle ABC and the contact triangle def of its incenter. - Perimeter…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 61–62: §§ 61–62: Mean Geometric Proportionality of ΔMNP and ΔABC — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-04-summary",
         "fb-summary-s61"
@@ -1102,10 +1560,17 @@
       "type": "section",
       "title": "§§. 63–65. Die Fußpunktdreiecke μ, μ’, μ’’, μ’’’ in den vier Berührungsdreiecken",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/sec_63/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§. 63. (S. 43–44) Bezeichnet man gleichwie in §. 8. durch \\delta, \\delta', \\delta'', \\delta''' die Inhalte derjenigen Dreiecke, welche durch die Berührungspunkte der Kreise von den Halbmessern r, r', r'', r''' bestimmt werden; ferner…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§. 63–65. Die Fußpunktdreiecke μ, μ’, μ’’, μ’’’ in den vier Berührungsdreiecken",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s63"
       ]
@@ -1116,10 +1581,17 @@
       "type": "section",
       "title": "§§ 63–65: Orthic Triangles μ, μ’, μ’’, μ’’’ Inside the Four Contact Triangles",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/sec_63/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§ 63 (Mean-Proportional Chain): Let D, E, F be the contact points of the incircle of \\triangle ABC, and let m, n, p be the feet of the altitudes of \\triangle DEF intersecting at its orthocenter J (Fig. 9). Because \\angle FDE = 90^\\circ…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 63–65: Orthic Triangles μ, μ’, μ’’, μ’’’ Inside the Four Contact Triangles",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s63"
       ]
@@ -1130,10 +1602,17 @@
       "type": "section",
       "title": "§§ 63–65: §§ 63–65: Orthic Triangles μ, μ’, μ’’, μ’’’ Inside the Four Contact Triangles — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/sec_63/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "In any acute triangle ABC with angles (\\alpha, \\beta, \\gamma):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 63–65: §§ 63–65: Orthic Triangles μ, μ’, μ’’, μ’’’ Inside the Four Contact Triangles — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s63"
       ]
@@ -1144,10 +1623,17 @@
       "type": "section",
       "title": "§§ 63–65: §§ 63–65: Orthic Triangles μ, μ’, μ’’, μ’’’ Inside the Four Contact Triangles — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/sec_63/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 63–65 — Orthic Triangles Inside Contact Triangles: - Fourfold geometric-mean chain: \\mu^{(k)} : \\delta^{(k)} = \\delta^{(k)} : \\Delta. - Five-triangle area sum law (§ 64): \\mu + \\mu' + \\mu'' + \\mu''' + \\triangle MNP = 2\\Delta.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 63–65: §§ 63–65: Orthic Triangles μ, μ’, μ’’, μ’’’ Inside the Four Contact Triangles — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s63"
       ]
@@ -1158,10 +1644,17 @@
       "type": "section",
       "title": "§§. 71–87. Inkreise O’, O’’, O’’’ der Eckdreiecke und Höhenschnitt S von ΔO’O’’O’’’",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/sec_71/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§. 71–73. (S. 48) Bedeutet \\mathfrak{r} = \\frac{r^2}{2R} den Inkreishalbmesser von \\triangle mnp, und beschreibt man in die Dreiecke ANP, BMP, CMN Kreise (Fig. 11) mit Mittelpunkten O', O'', O''' und Halbmessern \\rho' = r\\cos\\alpha…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§. 71–87. Inkreise O’, O’’, O’’’ der Eckdreiecke und Höhenschnitt S von ΔO’O’’O’’’",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-s71"
       ]
@@ -1172,10 +1665,17 @@
       "type": "section",
       "title": "§§ 71–87: Corner Inradii ρ’, ρ’’, ρ’’’ and the Orthocenter of ΔO’O’’O’’’",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/sec_71/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 71–73 (Corner Orthic Inradii, p. 48): Denoting by \\mathfrak{r} = \\frac{r^2}{2R} the inradius of \\triangle mnp (§ 66), and inscribing circles of centers O', O'', O''' and radii \\rho', \\rho'', \\rho''' in the three corner triangles…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 71–87: Corner Inradii ρ’, ρ’’, ρ’’’ and the Orthocenter of ΔO’O’’O’’’",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-s71"
       ]
@@ -1186,10 +1686,17 @@
       "type": "section",
       "title": "§§ 71–87: §§ 71–87: Corner Inradii ρ’, ρ’’, ρ’’’ and the Orthocenter of ΔO’O’’O’’’ — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/sec_71/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "In any acute triangle ABC with angles (\\alpha, \\beta, \\gamma):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 71–87: §§ 71–87: Corner Inradii ρ’, ρ’’, ρ’’’ and the Orthocenter of ΔO’O’’O’’’ — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-s71"
       ]
@@ -1200,10 +1707,17 @@
       "type": "section",
       "title": "§§ 71–87: §§ 71–87: Corner Inradii ρ’, ρ’’, ρ’’’ and the Orthocenter of ΔO’O’’O’’’ — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_5/sec_71/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "§§ 71–87 — Corner Inradii and Orthocenter S: - Corner inradii: \\rho' = r\\cos\\alpha, \\rho'' = r\\cos\\beta, \\rho''' = r\\cos\\gamma. - Triangle O'O''O''' is congruent to \\triangle DEF with parallel sides. - Closing theorem (§ 87): The incenter…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "§§ 71–87: §§ 71–87: Corner Inradii ρ’, ρ’’, ρ’’’ and the Orthocenter of ΔO’O’’O’’’ — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-s71"
       ]
@@ -1214,10 +1728,17 @@
       "type": "section",
       "title": "1.–4. Satz: Euklidische Vorbereitungssätze",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_01/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "1. Satz: Im Dreieck ABC mit Umkreismittelpunkt K, Höhenschnittpunkt O und Seitenmitte D von AB ist CO = 2\\,KD.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "1.–4. Satz: Euklidische Vorbereitungssätze",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-05-de",
         "fb-de-anhang-1-4"
@@ -1229,10 +1750,17 @@
       "type": "section",
       "title": "Propositions 1–4 (1.–4. Satz): Pure Euclidean Metric Lemmas",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_01/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "In the closing Anhang, Feuerbach demonstrates the foundational metric lemmas of Sections II and III purely synthetically from Books I–IV and VI of Euclid’s Elements, without trigonometric functions or coordinate algebra:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Propositions 1–4 (1.–4. Satz): Pure Euclidean Metric Lemmas",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-05",
         "fb-05-en",
@@ -1245,10 +1773,17 @@
       "type": "section",
       "title": "Propositions 1–4 (1.–4. Satz): Pure Euclidean Metric Lemmas — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_01/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "A widespread claim in mathematical history asserts that Feuerbach noticed only six points on the nine-point circle (the three altitude feet and three side midpoints) and that the three Euler midpoints were only added later by Olry Terquem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Propositions 1–4 (1.–4. Satz): Pure Euclidean Metric Lemmas — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-anhang-01"
       ]
@@ -1259,10 +1794,17 @@
       "type": "section",
       "title": "Propositions 1–4 (1.–4. Satz): Pure Euclidean Metric Lemmas — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_01/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Propositions 1–4 — Euclidean Metric Lemmas: - 1. Satz: CO = 2\\,KD (altitude segment is twice circumcenter distance to opposite side). - 2. Satz: \\overline{AB}^2 + \\overline{CO}^2 = 4R^2 = (2R)^2. - 3.–4. Satz: r(AB + AC + BC) = R(MN + MP…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Propositions 1–4 (1.–4. Satz): Pure Euclidean Metric Lemmas — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-anhang-01"
       ]
@@ -1273,10 +1815,17 @@
       "type": "section",
       "title": "5. Satz: Verhältnis des Inhalts des Dreiecks MNP zu ΔABC",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_05/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Der Inhalt des Dreiecks MNP, welches die Fußpunkte der Perpendikel im spitzwinkligen Dreieck ABC bilden, verhält sich zum Inhalt des Dreiecks ABC, wie der Halbmesser des in jenes zum Halbmesser des um dieses beschriebenen Kreises.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "5. Satz: Verhältnis des Inhalts des Dreiecks MNP zu ΔABC",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-anhang-5"
       ]
@@ -1287,10 +1836,17 @@
       "type": "section",
       "title": "5th Proposition (5. Satz): Ratio of the Orthic Area to ΔABC",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_05/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Enunciation. The area of triangle MNP, which the feet of the altitudes form in an acute-angled triangle ABC, bears to the area of triangle ABC the same ratio as the radius of the circle inscribed in the former bears to the radius of the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "5th Proposition (5. Satz): Ratio of the Orthic Area to ΔABC",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-anhang-5"
       ]
@@ -1301,10 +1857,17 @@
       "type": "section",
       "title": "5th Proposition (5. Satz): Ratio of the Orthic Area to ΔABC — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_05/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "A widespread claim in mathematical history asserts that Feuerbach noticed only six points on the nine-point circle (the three altitude feet and three side midpoints) and that the three Euler midpoints were only added later by Olry Terquem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "5th Proposition (5. Satz): Ratio of the Orthic Area to ΔABC — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-anhang-05"
       ]
@@ -1315,10 +1878,17 @@
       "type": "section",
       "title": "5th Proposition (5. Satz): Ratio of the Orthic Area to ΔABC — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_05/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "5th Proposition (5. Satz) — Area Ratio: The area of triangle MNP bears to triangle ABC the same ratio as the inradius of the former bears to the circumradius of the latter:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "5th Proposition (5. Satz): Ratio of the Orthic Area to ΔABC — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-anhang-05"
       ]
@@ -1329,10 +1899,17 @@
       "type": "section",
       "title": "6. Satz: Höhenabschnitts-Rechteck CO · OP = 2Rρ",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_06/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Der Durchschnittspunkt O der Perpendikel im spitzwinkligen Dreieck ABC theilt jeden derselben CP in zwei solche Abschnitte CO, OP, daß das Rechteck aus diesen gleich ist dem Rechteck aus dem Durchmesser des um das Dreieck ABC…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "6. Satz: Höhenabschnitts-Rechteck CO · OP = 2Rρ",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-anhang-6"
       ]
@@ -1343,10 +1920,17 @@
       "type": "section",
       "title": "6th Proposition (6. Satz): Altitude-Segment Rectangle CO · OP = 2Rρ",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_06/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Enunciation. The intersection point O of the altitudes in an acute-angled triangle ABC divides each of them CP into two such segments CO, OP that the rectangle contained by them equals the rectangle contained by the diameter of the circle…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "6th Proposition (6. Satz): Altitude-Segment Rectangle CO · OP = 2Rρ",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-anhang-6"
       ]
@@ -1357,10 +1941,17 @@
       "type": "section",
       "title": "6th Proposition (6. Satz): Altitude-Segment Rectangle CO · OP = 2Rρ — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_06/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "A widespread claim in mathematical history asserts that Feuerbach noticed only six points on the nine-point circle (the three altitude feet and three side midpoints) and that the three Euler midpoints were only added later by Olry Terquem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "6th Proposition (6. Satz): Altitude-Segment Rectangle CO · OP = 2Rρ — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-anhang-06"
       ]
@@ -1371,10 +1962,17 @@
       "type": "section",
       "title": "6th Proposition (6. Satz): Altitude-Segment Rectangle CO · OP = 2Rρ — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_06/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "6th Proposition (6. Satz) — Altitude Chord Rectangle: The orthocenter O divides each altitude CP into segments whose rectangle equals the circumdiameter times the orthic inradius:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "6th Proposition (6. Satz): Altitude-Segment Rectangle CO · OP = 2Rρ — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-anhang-06"
       ]
@@ -1385,10 +1983,17 @@
       "type": "section",
       "title": "7. Satz: Summe der Seitenquadrate AB² + AC² + BC² = 8R² + 4ρR",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_07/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Die Summe der Quadrate von den Seiten eines spitzwinkligen Dreiecks ABC ist gleich dem doppelten Quadrat vom Durchmesser des umbeschriebenen Kreises, sammt dem Rechteck aus diesem Durchmesser in den Durchmesser des in das Dreieck MNP…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "7. Satz: Summe der Seitenquadrate AB² + AC² + BC² = 8R² + 4ρR",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-anhang-7"
       ]
@@ -1399,10 +2004,17 @@
       "type": "section",
       "title": "7th Proposition (7. Satz): Sum of Squared Sides AB² + AC² + BC² = 8R² + 4ρR",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_07/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Enunciation. The sum of the squares on the sides of an acute-angled triangle ABC equals twice the square on the diameter of the circumscribed circle, increased by the rectangle contained by this diameter and the diameter of the circle…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "7th Proposition (7. Satz): Sum of Squared Sides AB² + AC² + BC² = 8R² + 4ρR",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-anhang-7"
       ]
@@ -1413,10 +2025,17 @@
       "type": "section",
       "title": "7th Proposition (7. Satz): Sum of Squared Sides AB² + AC² + BC² = 8R² + 4ρR — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_07/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "A widespread claim in mathematical history asserts that Feuerbach noticed only six points on the nine-point circle (the three altitude feet and three side midpoints) and that the three Euler midpoints were only added later by Olry Terquem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "7th Proposition (7. Satz): Sum of Squared Sides AB² + AC² + BC² = 8R² + 4ρR — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-anhang-07"
       ]
@@ -1427,10 +2046,17 @@
       "type": "section",
       "title": "7th Proposition (7. Satz): Sum of Squared Sides AB² + AC² + BC² = 8R² + 4ρR — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_07/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "7th Proposition (7. Satz) — Side Squares Sum: The sum of the squares on the sides of an acute triangle equals twice the square on the circumdiameter plus the rectangle of circumdiameter and orthic diameter:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "7th Proposition (7. Satz): Sum of Squared Sides AB² + AC² + BC² = 8R² + 4ρR — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-anhang-07"
       ]
@@ -1441,10 +2067,17 @@
       "type": "section",
       "title": "8. Satz: Strecke GH gleich dem halben Umfang des Dreiecks MNP",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_08/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Wenn man aus irgend einem Fußpunkte P der Perpendikel im spitzwinkligen Dreieck ABC in der Seite AB auf die beiden andern Seiten AC, BC die Senkrechten PG, PH fällt (Fig. 16); so ist die gerade Linie GH, welche die Fußpunkte dieser…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "8. Satz: Strecke GH gleich dem halben Umfang des Dreiecks MNP",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-anhang-8"
       ]
@@ -1455,10 +2088,17 @@
       "type": "section",
       "title": "8th Proposition (8. Satz): Pedal Segment GH Equals Semiperimeter of ΔMNP",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_08/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Enunciation. When from any altitude foot P in side AB of an acute-angled triangle ABC one drops upon the other two sides AC, BC the perpendiculars PG, PH (Fig. 16), the straight line GH joining the feet of these perpendiculars equals the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "8th Proposition (8. Satz): Pedal Segment GH Equals Semiperimeter of ΔMNP",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-anhang-8"
       ]
@@ -1469,10 +2109,17 @@
       "type": "section",
       "title": "8th Proposition (8. Satz): Pedal Segment GH Equals Semiperimeter of ΔMNP — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_08/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "A widespread claim in mathematical history asserts that Feuerbach noticed only six points on the nine-point circle (the three altitude feet and three side midpoints) and that the three Euler midpoints were only added later by Olry Terquem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "8th Proposition (8. Satz): Pedal Segment GH Equals Semiperimeter of ΔMNP — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-notes-anhang-08"
       ]
@@ -1483,10 +2130,17 @@
       "type": "section",
       "title": "8th Proposition (8. Satz): Pedal Segment GH Equals Semiperimeter of ΔMNP — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_08/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "8th Proposition (8. Satz) — Orthic Perimeter Unfolding: Dropping perpendiculars PG, PH from any altitude foot P onto the other two sides yields pedal segment GH equal to the semiperimeter of triangle MNP:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "8th Proposition (8. Satz): Pedal Segment GH Equals Semiperimeter of ΔMNP — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-summary-anhang-08"
       ]
@@ -1497,11 +2151,18 @@
       "type": "section",
       "title": "9. Satz: Synthetischer Beweis des Neunpunktekreises",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_09/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Der Halbmesser des um das Dreieck MNP beschriebenen Kreises, welches die Fußpunkte der Perpendikel im Dreieck ABC bilden, ist halb so groß als der Halbmesser des um das Dreieck ABC beschriebenen Kreises; und der Ort L des Mittelpunkts…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image": "https://geometor.github.io/feuerbach/_static/constructions/nine_point_circle.svg",
       "image_alt": "Synthetic Euclidean construction of the nine-point center L = mid(OK) with LM = LN = LP = LD = R/2 (9. Satz)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-de-anhang-9"
       ]
@@ -1512,11 +2173,18 @@
       "type": "section",
       "title": "9th Proposition (9. Satz): Pure Euclidean Proof of the Nine-Point Circle",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_09/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Enunciation. The radius of the circle circumscribed about triangle MNP, which the feet of the altitudes form in triangle ABC, is half as great as the radius of the circle circumscribed about triangle ABC; and the locus L of the center of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image": "https://geometor.github.io/feuerbach/_static/constructions/nine_point_circle.svg",
       "image_alt": "Synthetic Euclidean construction of the nine-point center L = mid(OK) with LM = LN = LP = LD = R/2 (9. Satz)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-en-anhang-9"
       ]
@@ -1527,11 +2195,18 @@
       "type": "section",
       "title": "9th Proposition (9. Satz): Pure Euclidean Proof of the Nine-Point Circle — Notes",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_09/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "A widespread claim in mathematical history asserts that Feuerbach noticed only six points on the nine-point circle (the three altitude feet and three side midpoints) and that the three Euler midpoints were only added later by Olry Terquem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image": "https://geometor.github.io/feuerbach/_static/constructions/nine_point_circle.svg",
       "image_alt": "Synthetic Euclidean construction of the nine-point center L = mid(OK) with LM = LN = LP = LD = R/2 (9. Satz)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-05-notes",
         "fb-notes-anhang-09"
@@ -1543,11 +2218,18 @@
       "type": "section",
       "title": "9th Proposition (9. Satz): Pure Euclidean Proof of the Nine-Point Circle — Summary",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/anhang_09/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "9th Proposition (9. Satz) — Euclidean Proof of the Nine-Point Circle: The radius of the circle circumscribed about triangle MNP is half the circumradius of triangle ABC, and its center L bisects the segment OK:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image": "https://geometor.github.io/feuerbach/_static/constructions/nine_point_circle.svg",
       "image_alt": "Synthetic Euclidean construction of the nine-point center L = mid(OK) with LM = LN = LP = LD = R/2 (9. Satz)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-05-summary",
         "fb-summary-anhang-09"
@@ -1559,6 +2241,7 @@
       "type": "section",
       "title": "Synthetic Appendix: Pure Euclidean Proofs of Nine Theorems (pp. 56–62)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/anhang/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "The Synthetischer Anhang demonstrates the foundational metric properties of the orthocenter, orthic triangle, and nine-point circle purely synthetically from Euclid’s Elements Books I–IV and VI without coordinate algebra or trigonometry.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1575,7 +2258,7 @@
       "title": "Properties of Remarkable Points of the Rectilinear Triangle",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/",
       "subtitle": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks — K. W. Feuerbach (1822)",
-      "kicker": "Nuremberg Edition · 1822 · 7 Units · 4 Synchronized Tracks",
+      "kicker": "GEOMETOR • feuerbach",
       "hero_kicker": "Nuremberg Edition · 1822 · 7 Units · 4 Synchronized Tracks",
       "description": "Properties of Remarkable Points of the Rectilinear Triangle (Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks).",
       "description_source": "meta",
@@ -1586,7 +2269,11 @@
         "author": "Karl Wilhelm Feuerbach",
         "year": "1822",
         "year_sort": 1822,
-        "year_display": "1822"
+        "year_display": "1822",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "labels": [
         "feuerbach-1822-index",
@@ -1600,13 +2287,18 @@
       "title": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/title-de.html",
       "subtitle": "Und mehrerer durch sie bestimmten Linien und Figuren — K. W. Feuerbach (Nürnberg, 1822)",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "„In jedem Dreieck trifft der Kreis, welcher durch die Fußpunkte seiner Perpendikel geht, zugleich die Seiten desselben in ihren Mitten. […] Der Kreis, welcher durch die Fußpunkte der Perpendikel eines Dreiecks geht, berührt alle vier die…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image": "https://geometor.github.io/feuerbach/_static/constructions/nine_point_circle.svg",
       "image_alt": "Feuerbach's nine-point circle centered at L = X(5) passing through the three altitude feet, three side midpoints, and three Euler midpoints",
       "facets": {
-        "author": "Karl Wilhelm Feuerbach"
+        "author": "Karl Wilhelm Feuerbach",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "labels": [
         "feuerbach-1822-title-de"
@@ -1618,10 +2310,17 @@
       "type": "section",
       "title": "Vorrede von Karl Buzengeiger (März 1822)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/vorrede/de.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Titelblatt der Erstausgabe (1822)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Vorrede von Karl Buzengeiger (März 1822)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-00-de",
         "fb-de-vorrede-titel",
@@ -1636,10 +2335,17 @@
       "type": "section",
       "title": "Preface (Vorrede) by Karl Buzengeiger (March 1822)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/vorrede/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "I. Mathematics as Science (Wissenschaft) and as Art (Kunst)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Preface (Vorrede) by Karl Buzengeiger (March 1822)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-00",
         "fb-00-en",
@@ -1654,10 +2360,17 @@
       "type": "section",
       "title": "Critical Notes — Karl Buzengeiger’s Vorrede (pp. III–XVI)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/vorrede/notes.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Feuerbach’s Academic Formation: Karl Wilhelm Feuerbach (born 30 May 1800 in Jena, son of the jurist Paul Johann Anselm Ritter von Feuerbach and brother of the philosopher Ludwig Feuerbach) studied first at the University of Erlangen and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Critical Notes — Karl Buzengeiger’s Vorrede (pp. III–XVI)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-00-notes"
       ]
@@ -1668,10 +2381,17 @@
       "type": "section",
       "title": "Summary — Karl Buzengeiger’s Vorrede (pp. III–XVI)",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/vorrede/summary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Dual Aspect of Mathematics (pp. III–IV): Karl Buzengeiger opens with a classical distinction between mathematics as deductive science (Wissenschaft — exemplified above all by Euclid’s Elements) and mathematics as heuristic art (Kunst…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Summary — Karl Buzengeiger’s Vorrede (pp. III–XVI)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fb-00-summary"
       ]
@@ -1682,6 +2402,7 @@
       "type": "article",
       "title": "Technical Glossary",
       "url": "https://geometor.github.io/feuerbach/glossary.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Every inline :term: role links directly to its entry below.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1706,6 +2427,7 @@
       "type": "project",
       "title": "Karl Wilhelm Feuerbach",
       "url": "https://geometor.github.io/feuerbach/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Karl Wilhelm Feuerbach (1800–1834), writing at twenty-two in Nuremberg, unveiled one of the crown jewels of triangle geometry: the nine-point circle passing through the feet of a triangle’s altitudes and the midpoints of its sides…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1718,6 +2440,7 @@
       "type": "article",
       "title": "Research & Editorial Log",
       "url": "https://geometor.github.io/feuerbach/log/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Transcribed and translated Leonhard Euler’s Solutio facilis problematum quorumdam geometricorum difficillimorum (E325, 1765/1767, §§ 1–34, pp. 103–123) and Karl Wilhelm Feuerbach’s Eigenschaften einiger merkwürdigen Punkte des…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1729,6 +2452,7 @@
       "type": "article",
       "title": "src.geometor.feuerbach.__main__",
       "url": "https://geometor.github.io/feuerbach/modules/api/src/geometor/feuerbach/__main__/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Command-line entrypoint for verifying Euler–Feuerbach symbolic proofs and exporting SVGs.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1740,6 +2464,7 @@
       "type": "article",
       "title": "src.geometor.feuerbach.concordance",
       "url": "https://geometor.github.io/feuerbach/modules/api/src/geometor/feuerbach/concordance/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Structured loader and validator for the Euler–Feuerbach concordance and source manifest.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1751,6 +2476,7 @@
       "type": "article",
       "title": "src.geometor.feuerbach.euler",
       "url": "https://geometor.github.io/feuerbach/modules/api/src/geometor/feuerbach/euler/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Symbolic proofs and Euclidean construction for Euler’s 1765 memoir (E325) and Feuerbach (1822).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1762,6 +2488,7 @@
       "type": "article",
       "title": "src.geometor.feuerbach.primitives",
       "url": "https://geometor.github.io/feuerbach/modules/api/src/geometor/feuerbach/primitives/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Euclidean compass-and-straightedge sub-constructions for triangle geometry.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1773,6 +2500,7 @@
       "type": "article",
       "title": "src.geometor.feuerbach.render",
       "url": "https://geometor.github.io/feuerbach/modules/api/src/geometor/feuerbach/render/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Theme-adaptive .euclid-graphic SVG exporter for Euler (1765) and Feuerbach (1822).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1784,6 +2512,7 @@
       "type": "article",
       "title": "src.geometor.feuerbach.tangency",
       "url": "https://geometor.github.io/feuerbach/modules/api/src/geometor/feuerbach/tangency/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Exact Euclidean construction and deductive proof of Feuerbach’s Theorem (1822, § 57).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1795,6 +2524,7 @@
       "type": "article",
       "title": "Modules",
       "url": "https://geometor.github.io/feuerbach/modules/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Exact symbolic constructions, polynomial proofs, and codex concordance for Euler (1765) and Feuerbach (1822).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1806,6 +2536,7 @@
       "type": "person",
       "title": "Nathan Altshiller-Court",
       "url": "https://geometor.github.io/feuerbach/people/altshiller-court.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Polish-American Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1828,6 +2559,7 @@
       "type": "person",
       "title": "Apollonius of Perga",
       "url": "https://geometor.github.io/feuerbach/people/apollonius.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Greek Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1850,6 +2582,7 @@
       "type": "person",
       "title": "Charles Julien Brianchon",
       "url": "https://geometor.github.io/feuerbach/people/brianchon.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "French Projective Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1870,6 +2603,7 @@
       "type": "person",
       "title": "Karl Heribert Ignaz Buzengeiger",
       "url": "https://geometor.github.io/feuerbach/people/buzengeiger.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Professor of Mathematics at the University of Freiburg",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1890,6 +2624,7 @@
       "type": "person",
       "title": "Giovanni Ceva",
       "url": "https://geometor.github.io/feuerbach/people/ceva.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Italian Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1912,6 +2647,7 @@
       "type": "person",
       "title": "Euclid of Alexandria",
       "url": "https://geometor.github.io/feuerbach/people/euclid.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Greek Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1934,6 +2670,7 @@
       "type": "person",
       "title": "Leonhard Euler",
       "url": "https://geometor.github.io/feuerbach/people/euler.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Swiss Mathematician & Natural Philosopher",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1956,6 +2693,7 @@
       "type": "person",
       "title": "Giovanni Francesco Fagnano dei Toschi",
       "url": "https://geometor.github.io/feuerbach/people/fagnano.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Italian Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1976,6 +2714,7 @@
       "type": "person",
       "title": "Karl Wilhelm Feuerbach",
       "url": "https://geometor.github.io/feuerbach/people/feuerbach.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "German Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -1998,6 +2737,7 @@
       "type": "person",
       "title": "Nicolaus Fuß",
       "url": "https://geometor.github.io/feuerbach/people/fuss.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Swiss-Russian Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -2018,6 +2758,7 @@
       "type": "article",
       "title": "People",
       "url": "https://geometor.github.io/feuerbach/people/",
+      "kicker": "GEOMETOR • feuerbach",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "People",
@@ -2031,6 +2772,7 @@
       "type": "person",
       "title": "Clark Kimberling",
       "url": "https://geometor.github.io/feuerbach/people/kimberling.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "American Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -2051,6 +2793,7 @@
       "type": "person",
       "title": "Simon Antoine Jean L’Huilier",
       "url": "https://geometor.github.io/feuerbach/people/lhuilier.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Swiss Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -2071,6 +2814,7 @@
       "type": "person",
       "title": "Menelaus of Alexandria",
       "url": "https://geometor.github.io/feuerbach/people/menelaus.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Greco-Roman Mathematician & Astronomer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -2093,6 +2837,7 @@
       "type": "person",
       "title": "Pappus of Alexandria",
       "url": "https://geometor.github.io/feuerbach/people/pappus.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Greek Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -2115,6 +2860,7 @@
       "type": "person",
       "title": "Jean-Victor Poncelet",
       "url": "https://geometor.github.io/feuerbach/people/poncelet.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "French Geometer & Engineer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -2135,6 +2881,7 @@
       "type": "person",
       "title": "Matthew Stewart",
       "url": "https://geometor.github.io/feuerbach/people/stewart.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Scottish Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -2155,6 +2902,7 @@
       "type": "person",
       "title": "Olry Terquem",
       "url": "https://geometor.github.io/feuerbach/people/terquem.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "French Mathematician & Historian of Mathematics",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -2175,6 +2923,7 @@
       "type": "person",
       "title": "Norman J. Wildberger",
       "url": "https://geometor.github.io/feuerbach/people/wildberger.html",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "Canadian-Australian Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
@@ -2197,6 +2946,7 @@
       "type": "section",
       "title": "Usage",
       "url": "https://geometor.github.io/feuerbach/usage/",
+      "kicker": "GEOMETOR • feuerbach",
       "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
