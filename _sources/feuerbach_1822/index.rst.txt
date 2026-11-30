@@ -11,6 +11,9 @@
 :year: 1822
 :tracks: English: index | German: title-de
 :excerpt: Feuerbach's 1822 Nuremberg monograph discovering the nine-point circle, proving its fourfold tangency with the incircle and excircles of every triangle, and formulating the orthic inradius.
+:kicker: Nuremberg Edition · 1822 · 7 Units · 4 Synchronized Tracks
+:description: Properties of Remarkable Points of the Rectilinear Triangle (Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks).
+:card_image: _static/constructions/feuerbach_tangency.svg
 
 .. _feuerbach-1822-index:
 
