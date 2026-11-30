@@ -15,26 +15,9 @@ Karl Wilhelm Feuerbach
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/constructions/feuerbach_tangency.svg
-         :alt: Feuerbach's Theorem (1822, § 57): Nine-Point Circle tangent to incircle and three excircles
-         :target: feuerbach_1822/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Nuremberg Edition · 1822 · 7 Units · 4 Synchronized Tracks
-
-      **Properties of Remarkable Points of the Rectilinear Triangle** (*Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks*) — Complete folio-verified edition across Buzengeiger's Preface, Sections I–V (§§ 1–87), and the 9-proposition Synthetic Appendix in **English · German · Summary · Notes** tracks.
-
-      .. container:: home-actions
-
-         * :doc:`Open Feuerbach (1822) → <feuerbach_1822/index>`
-         * :doc:`Section IV (Nine-Point Circle & § 57) → <feuerbach_1822/abschnitt_4/index>`
-         * :doc:`Synthetic Appendix → <feuerbach_1822/anhang/index>`
-         * :doc:`Symbolic Demos → <demos/index>`
+.. card:: feuerbach_1822/index
+   :layout: hero
+   :highlights: Section IV (Nine-Point Circle & § 57) <feuerbach_1822/abschnitt_4/index>, Synthetic Appendix <feuerbach_1822/anhang/index>, Symbolic Demos <demos/index>
 
 Key Features
 ------------
