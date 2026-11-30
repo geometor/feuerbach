@@ -13,7 +13,7 @@ Bibliography
 
 Works cited and referenced inside the original treatises (through 1834). Each record provides standardized citations (*Chicago · MLA · APA · BibTeX*) and automated section backlinks into the English text.
 
-*See also subsequent mathematical developments in :doc:`Concordance <../concordance>`.*
+*See also subsequent mathematical developments in :doc:`Concordance <../concordance/index>`.*
 
 .. reference-directory::
    :sort: year

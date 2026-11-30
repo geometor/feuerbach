@@ -16,7 +16,7 @@ About This Edition
 
 *Karl Wilhelm Feuerbach* presents in a complete, synchronized 4-track Digital Scriptorium edition the foundational 1822 Nuremberg monograph: :person:`Karl Wilhelm Feuerbach <feuerbach>`'s *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks* (Nürnberg: Riegel und Wießner, 1822, with :person:`Karl Buzengeiger <buzengeiger>`'s *Vorrede*). Feuerbach's treatise discovered the :term:`Nine-Point Circle <nine-point-circle>` centered at :math:`X(5)`, introduced the orthic inradius :math:`\rho = 2R\cos\alpha\cos\beta\cos\gamma`, proved the celebrated fourfold tangency theorem (§ 57) at the :term:`Feuerbach Point <feuerbach-point>` :math:`X(11)` and the three excircles, and established nine pure synthetic Euclidean propositions.
 
-For :person:`Leonhard Euler <euler>`'s foundational 1765 memoir discovering the Euler line and the six mutual center quadrances, see sister codex :cite:`Euler (1765) <euler_1765>` in ``geometor/euler`` and the cross-treatise :doc:`/concordance`.
+For :person:`Leonhard Euler <euler>`'s foundational 1765 memoir discovering the Euler line and the six mutual center quadrances, see sister codex :cite:`Euler (1765) <euler_1765>` in ``geometor/euler`` and the cross-treatise :doc:`/concordance/index`.
 
 The GEOMETOR Mission
 --------------------
@@ -44,4 +44,4 @@ Archival Sources
 Digital Scriptorium Methodology
     * **Parallel Bilingual Presentation**: Verbatim historical German transcription is paired section-by-section with original GEOMETOR English translation, detailed scholarly notes, and summary synopses.
     * **Zero-Float Verification**: All triangle centers, distances, and tangency points are computed symbolically over rational coordinates on the canonical Heronian triangle :math:`A = (0, 0)`, :math:`B = (14, 0)`, :math:`C = (5, 12)`, verifying Feuerbach's Theorem (:math:`X(5)` circle tangent internally to :math:`X(1)` incircle at :math:`X(11)` and externally to the three excircles) without floating-point approximations.
-    * **Cross-Treatise Concordance**: See :doc:`/concordance` for side-by-side mapping of Euler's 1765 and Feuerbach's 1822 notations and centers, :doc:`/people/index` for biographical profiles, and :doc:`/bibliography/index` for full archival citations.
+    * **Cross-Treatise Concordance**: See :doc:`/concordance/index` for side-by-side mapping of Euler's 1765 and Feuerbach's 1822 notations and centers, :doc:`/people/index` for biographical profiles, and :doc:`/bibliography/index` for full archival citations.

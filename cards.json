@@ -132,7 +132,7 @@
       "title": "Leonhard Euler — Solutio facilis problematum quorumdam geometricorum difficillimorum (1765/1767)",
       "url": "https://geometor.github.io/feuerbach/bibliography/euler-1765.html",
       "kicker": "GEOMETOR • feuerbach",
-      "description": "Citation Key: euler_1765 (Eneström E325) Publication / Locus: Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae, Tom. XI pro Anno MDCCLXV (Petropoli, 1767), pp. 103–123, Tab. II Fig. 1–9. ……",
+      "description": "Citation Key: euler_1765 (Eneström E325) Publication / Locus: Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae, Tom. XI pro Anno MDCCLXV (Petropoli, 1767), pp. 103–123, Tab. II Fig. 1–9. …",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Leonhard Euler — Solutio facilis problematum quorumdam geometricorum difficillimorum (1765/1767)",
@@ -310,21 +310,96 @@
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/altshiller-court-1952": {
+      "id": "concordance/altshiller-court-1952",
+      "docname": "concordance/altshiller-court-1952",
+      "type": "reference",
+      "title": "Altshiller Court 1952",
+      "url": "https://geometor.github.io/feuerbach/concordance/altshiller-court-1952.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Nathan Altshiller-Court — College Geometry (1952) (1952) Citation Key: altshiller_court_1952 Publication / Locus: 2nd ed., New York: Barnes & Noble, 1952, Chapters IV–V. Context: Modern synthetic exposition of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Altshiller Court 1952",
+      "facets": {
+        "year": "1952",
+        "year_sort": 1952,
+        "year_display": "1952",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "altshiller_court_1952"
+      },
+      "labels": [
+        "cite-altshiller-court-1952"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Cross-Treatise Concordance",
-      "url": "https://geometor.github.io/feuerbach/concordance.html",
+      "url": "https://geometor.github.io/feuerbach/concordance/",
       "kicker": "GEOMETOR • feuerbach",
       "description": "Because Leonhard Euler (1765/1767) and Karl Wilhelm Feuerbach (1822) wrote prior to modern standardized notation—and crucially reused letters such as G, O, and r with different meanings—this concordance maps every center, circle…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Cross-Treatise Concordance",
       "labels": [
-        "concordance",
-        "cite-terquem-1842",
-        "cite-altshiller-court-1952",
+        "concordance"
+      ]
+    },
+    "concordance/terquem-1842": {
+      "id": "concordance/terquem-1842",
+      "docname": "concordance/terquem-1842",
+      "type": "reference",
+      "title": "Terquem 1842",
+      "url": "https://geometor.github.io/feuerbach/concordance/terquem-1842.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Olry Terquem — Considérations sur le triangle rectiligne (1842) (1842) Citation Key: terquem_1842 Publication / Locus: Nouvelles annales de mathématiques, Tom. I (1842), pp. 79–84, 196–200. Context: Introduced…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Terquem 1842",
+      "facets": {
+        "year": "1842",
+        "year_sort": 1842,
+        "year_display": "1842",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "terquem_1842"
+      },
+      "labels": [
+        "cite-terquem-1842"
+      ]
+    },
+    "concordance/wildberger-2005": {
+      "id": "concordance/wildberger-2005",
+      "docname": "concordance/wildberger-2005",
+      "type": "reference",
+      "title": "Wildberger 2005",
+      "url": "https://geometor.github.io/feuerbach/concordance/wildberger-2005.html",
+      "kicker": "GEOMETOR • feuerbach",
+      "description": "Norman J. Wildberger — Divine Proportions: Rational Trigonometry to Universal Geometry (2005) (2005) Citation Key: wildberger_2005 Publication / Locus: Sydney: Wild Egg Books, 2005. Sister repository…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
+      "image_alt": "Wildberger 2005",
+      "facets": {
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "wildberger_2005"
+      },
+      "labels": [
         "cite-wildberger-2005"
       ]
     },
@@ -3216,10 +3291,10 @@
     "cite-kimberling-etc": "bibliography/kimberling-etc",
     "cite-lhuilier-1810": "bibliography/lhuilier-1810",
     "cite-menelaus-sphaerica": "bibliography/menelaus-sphaerica",
-    "concordance": "concordance",
-    "cite-terquem-1842": "concordance",
-    "cite-altshiller-court-1952": "concordance",
-    "cite-wildberger-2005": "concordance",
+    "cite-altshiller-court-1952": "concordance/altshiller-court-1952",
+    "concordance": "concordance/index",
+    "cite-terquem-1842": "concordance/terquem-1842",
+    "cite-wildberger-2005": "concordance/wildberger-2005",
     "demos": "demos/index",
     "fb-01": "feuerbach_1822/abschnitt_1/index",
     "fb-01-container": "feuerbach_1822/abschnitt_1/index",
