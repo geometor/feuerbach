@@ -3,6 +3,8 @@
 :breadcrumb_title: Section IV
 :order: 5
 :title: Fourth Section: The Nine-Point Circle & Feuerbach's Tangency Theorem (§§ 54–60)
+:excerpt: Historical climax of Feuerbach's 1822 treatise: the nine-point circle centered at L bisecting KO, fourfold tangency with the incircle and excircles (§ 57), and the harmonic range (O, G; L, K) = −1 (§§ 54–60).
+:card_image: _static/constructions/feuerbach_tangency.svg
 
 .. _fb-04-container:
 .. _fb-abschnitt-4:

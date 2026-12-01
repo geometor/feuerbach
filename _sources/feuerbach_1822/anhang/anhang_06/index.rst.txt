@@ -4,6 +4,7 @@
 :order: 3
 :folio: 6. Satz
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: 6th Proposition (6. Satz): Synthetic proof that orthocenter O divides each altitude CP into segments whose rectangle CO · OP equals 2Rρ.
 
 .. _fb-en-anhang-6:
 

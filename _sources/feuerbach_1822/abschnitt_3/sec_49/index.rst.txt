@@ -4,6 +4,7 @@
 :order: 1
 :folio: § 49
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Euler's and Fuß's squared-distance formulas KS² = R² − 2rR and KS^(k)² = R² + 2r^(k)R from the circumcenter K to the four tritangent centers (§ 49).
 
 .. _fb-en-s49:
 

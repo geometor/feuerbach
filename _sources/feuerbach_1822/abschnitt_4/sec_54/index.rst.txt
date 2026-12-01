@@ -4,6 +4,7 @@
 :order: 1
 :folio: §§ 54–55
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Proof that the nine-point center L bisects KO (§§ 54–55), concyclicity of the nine remarkable points (§ 56), and Feuerbach's Theorem establishing LS = R/2 − r and LS^(k) = R/2 + r^(k) (§ 57).
 
 .. _fb-03:
 .. _fb-03-en:

@@ -4,6 +4,7 @@
 :order: 1
 :folio: §§ 61–62
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Mean geometric proportionality linking the orthic triangle ΔMNP, its nested orthic triangle, and the reference triangle ΔABC (§§ 61–62).
 
 .. _fb-04:
 .. _fb-04-en:

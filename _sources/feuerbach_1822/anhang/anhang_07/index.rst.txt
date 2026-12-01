@@ -4,6 +4,7 @@
 :order: 4
 :folio: 7. Satz
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: 7th Proposition (7. Satz): Synthetic proof that the sum of squares on the sides of an acute triangle satisfies AB² + AC² + BC² = 8R² + 4ρR.
 
 .. _fb-en-anhang-7:
 

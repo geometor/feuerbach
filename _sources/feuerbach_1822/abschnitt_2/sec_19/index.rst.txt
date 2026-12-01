@@ -4,6 +4,7 @@
 :order: 1
 :folio: § 19
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Altitude feet M, N, P forming Fagnano's minimal-perimeter orthic triangle, with orthocenter O bisecting its interior angles and vertices A, B, C serving as its excenters (§§ 19–22).
 
 .. _fb-02-en:
 .. _fb-en-s19:

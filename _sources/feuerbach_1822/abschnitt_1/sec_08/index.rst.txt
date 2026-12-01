@@ -4,6 +4,7 @@
 :order: 4
 :folio: §§ 8–11
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Areas of the four contact triangles δ, δ', δ'', δ''' scaling linearly with the tritangent radii, together with vertex-to-center distance product laws (§§ 8–11).
 
 .. _fb-en-s08:
 

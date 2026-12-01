@@ -4,6 +4,7 @@
 :order: 3
 :folio: § 51
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Squared distance OS² = 2r² − 2ρR from the orthocenter O to the incenter S and the corresponding excenter formulas OS^(k)² = 2r^(k)² − 2ρR (§ 51).
 
 .. _fb-en-s51:
 

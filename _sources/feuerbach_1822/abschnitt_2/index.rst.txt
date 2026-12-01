@@ -3,6 +3,8 @@
 :breadcrumb_title: Section II
 :order: 3
 :title: Second Section: The Orthocenter, Orthic Triangle & Inradius ρ (§§ 19–48)
+:excerpt: Orthocenter O as incenter of Fagnano's minimal-perimeter orthic triangle MNP, the signed orthic inradius ρ = 2R cos α cos β cos γ, orthic circumradius R/2, and corner sub-circles (§§ 19–48).
+:card_image: _static/constructions/nine_point_circle.svg
 
 .. _fb-02:
 .. _fb-02-container:

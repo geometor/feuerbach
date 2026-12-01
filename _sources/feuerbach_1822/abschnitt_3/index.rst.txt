@@ -3,6 +3,8 @@
 :breadcrumb_title: Section III
 :order: 4
 :title: Third Section: Distances from the Circumcenter and Orthocenter (§§ 49–53)
+:excerpt: Exact squared distances from circumcenter K and orthocenter O to the four tritangent centers S, S', S'', S''', citing Euler (1765) and Fuß (1797), culminating in KO² = R² − 4ρR (§§ 49–53).
+:card_image: _static/constructions/euler_1765_centers.svg
 
 .. _fb-03-container:
 .. _fb-abschnitt-3:
