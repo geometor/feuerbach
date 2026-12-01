@@ -4,6 +4,7 @@
 :order: 1
 :folio: Anhang, 1.–4. Satz
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Pure Euclidean synthetic proofs of Propositions 1–4: CO = 2KD, AB² + CO² = 4R², and the orthic perimeter identity r(AB + AC + BC) = R(MN + MP + NP) (1.–4. Satz, pp. 56–59).
 
 .. _fb-05:
 .. _fb-05-en:
@@ -15,7 +16,7 @@
 Propositions 1–4 (1.–4. Satz): Pure Euclidean Metric Lemmas
 ===========================================================
 
-In the closing *Anhang*, :person:`Feuerbach <feuerbach>` demonstrates the foundational metric lemmas of Sections II and III purely synthetically from Books I–IV and VI of :person:`Euclid <euclid>`'s :cite:`*Elements* <euclid_elements>`, without trigonometric functions or coordinate algebra:
+In the closing *Anhang*, :person:`Feuerbach <feuerbach>` demonstrates the foundational metric lemmas of Sections II and III purely synthetically from :ref:`Book I <euclid:book-i>`–:ref:`IV <euclid:book-iv>` and :ref:`VI <euclid:book-vi>` of :person:`Euclid <euclid>`'s :ref:`Elements <euclid:heath-edition>` (:cite:`*Elements* <euclid_elements>`), without trigonometric functions or coordinate algebra:
 
 * **1st Proposition (*1. Satz*)**: In any triangle :math:`ABC` with circumcenter :math:`K`, orthocenter :math:`O`, and midpoint :math:`D` of side :math:`AB`, the altitude segment from the opposite vertex equals twice the distance of the circumcenter from that side: :math:`CO = 2\,KD`.
 * **2nd Proposition (*2. Satz*)**: The square on any side :math:`AB` added to the square on the opposite vertex-to-orthocenter segment :math:`CO` equals the square on the diameter of the circumscribed circle: :math:`\overline{AB}^2 + \overline{CO}^2 = 4R^2`.

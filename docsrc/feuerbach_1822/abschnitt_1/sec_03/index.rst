@@ -4,6 +4,7 @@
 :order: 3
 :folio: §§ 3–5
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Elementary symmetric polynomial identities among the four tritangent radii, including pairwise exradius sums s², reciprocal sum 1/r, and r' + r'' + r''' = r + 4R (§§ 3–7).
 
 .. _fb-en-s03:
 

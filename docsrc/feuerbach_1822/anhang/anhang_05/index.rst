@@ -4,6 +4,7 @@
 :order: 2
 :folio: 5. Satz
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: 5th Proposition (5. Satz): Synthetic proof that the orthic triangle area ΔMNP bears to ΔABC the ratio of the orthic inradius ρ to the circumradius R.
 
 .. _fb-en-anhang-5:
 

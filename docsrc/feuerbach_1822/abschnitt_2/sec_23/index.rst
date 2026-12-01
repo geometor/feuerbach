@@ -4,6 +4,7 @@
 :order: 2
 :folio: §§ 23–28
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Area of the orthic triangle ΔMNP, definition of the orthic inradius ρ = 2R cos α cos β cos γ, circumradius R/2, and the quadratic tritangent radius sum 4R(2R − ρ) (§§ 23–28).
 
 .. _fb-en-s23:
 

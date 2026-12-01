@@ -4,6 +4,7 @@
 :order: 6
 :folio: 9. Satz
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: 9th Proposition (9. Satz): Pure Euclidean demonstration that the nine-point circle centered at midpoint L of OK has radius R/2 and passes through all nine remarkable points.
 
 .. _fb-en-anhang-9:
 

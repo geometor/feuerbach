@@ -99,7 +99,7 @@ Theorem & Proposition Concordance
    * - **Cevian Concurrency of Classical Centers**
      - §§ 2–5 (Tab. II Fig. 1–4)
      - § 1, § 19, § 60, Anhang 1.–4. Satz
-     - ``ceva`` (1678); ``euclid`` IV.4, IV.5
+     - ``ceva`` (1678); ``euclid`` :ref:`IV.4 <euclid:iv.4>`, :ref:`IV.5 <euclid:iv.5>`
      - :math:`\frac{AF}{FB}\frac{BD}{DC}\frac{CE}{EA} = 1`
    * - **Euler Line & Harmonic Cross-Ratio**
      - §§ 16–18 (:math:`EH = \frac{3}{2}EF`)
@@ -129,7 +129,7 @@ Theorem & Proposition Concordance
    * - **Orthic Perimeter & Area Mean**
      - —
      - § 19 (cites Fagnano 1775), §§ 61–65, Anhang 5.–8. Satz
-     - ``euclid`` VI.4, VI.16
+     - ``euclid`` :ref:`VI.4 <euclid:vi.4>`, :ref:`VI.16 <euclid:vi.16>`
      - :math:`\mu : \delta = \delta : \Delta`
    * - **Nine-Point Circle Locus**
      - —
