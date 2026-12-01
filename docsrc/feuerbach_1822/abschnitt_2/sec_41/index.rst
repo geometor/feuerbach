@@ -4,6 +4,7 @@
 :order: 4
 :folio: §§ 41–48
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Corner orthocenters M', N', P' of the three corner triangles ANP, BMP, CMN and equal circumradii R of triangles BCO, ACO, and ABO (§§ 41–48).
 
 .. _fb-en-s41:
 

@@ -4,6 +4,7 @@
 :order: 1
 :folio: § 1
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Characterization of the four tritangent circles of triangle ABC and proof that ABC is the pedal (orthic) triangle of the excentral triangle S'S''S''' with incenter S as orthocenter (§ 1).
 
 .. _fb-01-en:
 .. _fb-en-s01:

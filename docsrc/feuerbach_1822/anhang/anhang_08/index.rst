@@ -4,6 +4,7 @@
 :order: 5
 :folio: 8. Satz
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: 8th Proposition (8. Satz): Synthetic Schwarz-reflection proof that the join GH of pedal feet dropped from altitude foot P equals the semiperimeter of ΔMNP.
 
 .. _fb-en-anhang-8:
 

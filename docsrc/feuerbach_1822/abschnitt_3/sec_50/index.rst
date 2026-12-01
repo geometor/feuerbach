@@ -4,6 +4,7 @@
 :order: 2
 :folio: § 50
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Exact quadratic sum KS² + KS'² + KS''² + KS'''² = 12R² of squared distances from the circumcenter K to all four tritangent centers (§ 50).
 
 .. _fb-en-s50:
 

@@ -4,6 +4,7 @@
 :order: 5
 :folio: §§ 12–18
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Circumradii of the sub-triangles formed by S, S', S'', S''' and the six mutual center-chord laws A² + A'² = B² + B'² = C² + C'² = 16R² (§§ 12–18).
 
 .. _fb-en-s12:
 

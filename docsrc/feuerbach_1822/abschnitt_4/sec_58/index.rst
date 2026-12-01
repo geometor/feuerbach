@@ -4,6 +4,7 @@
 :order: 2
 :folio: §§ 58–60
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Linear and quadratic center-distance sums from the nine-point center L (LS + LS' + LS'' + LS''' = 6R) and harmonic placement of centroid G on the Euler line KO (§§ 58–60).
 
 .. _fb-en-s58:
 

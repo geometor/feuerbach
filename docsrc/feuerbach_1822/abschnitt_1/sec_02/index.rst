@@ -4,6 +4,7 @@
 :order: 2
 :folio: § 2
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Closed-form expressions for the inradius r and three exradii r', r'', r''' in terms of area Δ and semiperimeter s, yielding L'Huilier's symmetric product law rr'r''r''' = Δ² (§ 2).
 
 .. _fb-en-s02:
 

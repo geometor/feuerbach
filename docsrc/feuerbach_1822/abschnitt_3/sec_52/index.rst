@@ -4,6 +4,7 @@
 :order: 4
 :folio: §§ 52–53
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Sum of orthocenter-to-tritangent squared distances and derivation of the fundamental circumcenter–orthocenter quadrance KO² = R² − 4ρR (§§ 52–53).
 
 .. _fb-en-s52:
 

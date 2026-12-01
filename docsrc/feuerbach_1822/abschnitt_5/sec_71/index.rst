@@ -4,6 +4,7 @@
 :order: 3
 :folio: §§ 71–87
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Corner orthic inradii ρ', ρ'', ρ''' and the closing duality theorem (§ 87) proving that the incenter S is the orthocenter of the excentral orthocenter triangle ΔO'O''O''' (§§ 71–87).
 
 .. _fb-en-s71:
 

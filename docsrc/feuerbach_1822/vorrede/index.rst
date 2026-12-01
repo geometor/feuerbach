@@ -4,6 +4,7 @@
 :order: 1
 :folio: Vorrede
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Karl Buzengeiger's March 1822 Freiburg preface contrasting deductive science (Wissenschaft) with heuristic geometric analysis (Kunst) and commending his pupil Feuerbach (pp. III–XVI).
 
 .. _fb-00:
 .. _fb-00-en:

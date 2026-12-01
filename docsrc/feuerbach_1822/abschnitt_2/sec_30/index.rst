@@ -4,6 +4,7 @@
 :order: 3
 :folio: §§ 30–36
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Exradii of the orthic triangle ΔMNP dropped from A, B, C and constant altitude-segment product laws through the orthocenter O (§§ 30–36).
 
 .. _fb-en-s30:
 

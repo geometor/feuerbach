@@ -3,6 +3,8 @@
 :breadcrumb_title: Section V
 :order: 6
 :title: Fifth Section: Comparative Proportions Among Derived Triangles (§§ 61–87)
+:excerpt: Geometric-mean area proportions among contact triangles and orthic triangles, the five-triangle area law, corner-circle inradii, and proof that incenter S is the orthocenter of ΔO'O''O''' (§§ 61–87).
+:card_image: _static/constructions/feuerbach_incircle_zoom.svg
 
 .. _fb-05-container:
 .. _fb-abschnitt-5:

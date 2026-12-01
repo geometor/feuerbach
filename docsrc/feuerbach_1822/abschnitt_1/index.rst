@@ -3,6 +3,8 @@
 :breadcrumb_title: Section I
 :order: 2
 :title: First Section: On the Centers of the Four Tritangent Circles (§§ 1–18)
+:excerpt: Incenter S and excenters S', S'', S''' as an orthocentric system, L'Huilier's theorem rr'r''r''' = Δ², symmetric exradius laws, contact triangle areas, and the six mutual center-chord identities (§§ 1–18).
+:card_image: _static/constructions/feuerbach_tangency.svg
 
 .. _fb-01:
 .. _fb-01-container:

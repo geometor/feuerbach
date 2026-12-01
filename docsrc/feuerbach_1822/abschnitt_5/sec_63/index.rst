@@ -4,6 +4,7 @@
 :order: 2
 :folio: §§ 63–65
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Geometric-mean area chain μ^(k) : δ^(k) = δ^(k) : Δ for orthic triangles inside the four contact triangles, the five-triangle area sum 2Δ, and the half-perimeter law (§§ 63–65).
 
 .. _fb-en-s63:
 
