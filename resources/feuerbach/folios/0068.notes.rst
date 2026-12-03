@@ -1,0 +1,13 @@
+Folio 0068 — Editorial & Transcription Notes (p. 48)
+====================================================
+
+- **Printed page**: ``48`` (centered between rules ``— 48 —``).
+- **Sections**: Entirety of ``§. 71.`` and ``§. 72.``, plus opening of ``§. 73.`` (first folio of unit ``feuerbach_1822/abschnitt_5/sec_71``).
+- **Figure citations**: Left-margin ``Fig. 8. 9.`` beside ``§. 71.``; left-margin ``Fig. 11`` (no trailing period) beside ``§. 72.``; inline ``(Fig. 9.)`` in ``§. 72.``.
+- **Key equations verified on scan**:
+  - ``§. 71.``: :math:`OM + ON + OP = \rho + 2(r + \mathfrak{r})` (acute) and :math:`OM - ON - OP = 2(r + \mathfrak{r}) - \overset{(1)}{\rho}` (obtuse at :math:`A`).
+  - ``§. 72.``: :math:`\rho' = r\cos\alpha`, :math:`\rho'' = r\cos\beta`, :math:`\rho''' = r\cos\gamma`; :math:`\rho' + \rho'' + \rho''' = r + 2\mathfrak{r}` (acute) and :math:`\rho'' + \rho''' - \rho' = r + 2\mathfrak{r}` (obtuse at :math:`A`).
+  - ``§. 73.``: :math:`OM + ON + OP = r + \rho + \rho' + \rho'' + \rho'''`.
+- **1822 printing anomaly & orthography**:
+  - Line-break dittography in ``§. 73.``, lines 1–2: printed ``gefun-fundenen``, emended cleanly to ``gefundenen``.
+  - Preserved 1822 notation ``\cos\alpha^2`` (for :math:`\cos^2\alpha`), Fraktur :math:`\mathfrak{r}` vs. Roman :math:`r`, and 1822 spellings ``sammt``, ``Werthe``, ``Substituirt``, ``Werth``, ``ergiebt``.

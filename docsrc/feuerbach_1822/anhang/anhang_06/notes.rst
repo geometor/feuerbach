@@ -1,32 +1,56 @@
 :layout: book
+:type: notes
 :canonical_id: 6. Satz (Notes)
 :breadcrumb_title: Notes
 :order: 3
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0080
+:page: 60
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
 .. _fb-notes-anhang-06:
 
-6th Proposition (6. Satz): Altitude-Segment Rectangle CO · OP = 2Rρ — Notes
-===========================================================================
+Critical & Symbolic Notes — Synthetic Appendix, 6th Proposition
+===============================================================
 
-.. rubric:: Historical, Philological & Symbolic Commentary
+.. rubric:: Synthetic Proof of the Orthic Incenter & Exact Verification (Folio 0080, Tab. IV Fig. 15)
 
-GEOMETOR Commentary & Symbolic Notes
-------------------------------------
+1. Dual Achievement of 6. Satz
+------------------------------
 
-1. Did Feuerbach Already Construct the Euler Midpoints in 1822?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Within a single compact paragraph on folio ``0080`` (p. 60), :person:`Feuerbach <feuerbach>` accomplishes two foundational synthetic demonstrations:
 
-A widespread claim in mathematical history asserts that :person:`Feuerbach <feuerbach>` noticed only *six* points on the nine-point circle (the three altitude feet and three side midpoints) and that the three Euler midpoints were only added later by Olry Terquem (1842).
+* First, he proves synthetically (using :ref:`Euclid III.22 <euclid:iii.22>`, :ref:`III.21 <euclid:iii.21>`, :ref:`I.15 <euclid:i.15>`, and :ref:`IV.4 <euclid:iv.4>`) that in any acute triangle :math:`\triangle ABC`, the orthocenter :math:`O = X(4)` is the incenter of the :term:`orthic triangle <orthic-triangle>` :math:`\triangle MNP`—the exact geometric basis of the orthic inradius :math:`\rho = OJ` introduced analytically in § 24.
+* Second, he proves :math:`CO \cdot OP = 2R\rho` (the synthetic counterpart of § 37 and the exact invariant bridging **2. Satz** into **7. Satz**). In modern projective geometry, :math:`CO \cdot OP = AO \cdot OM = BO \cdot ON = \frac{1}{2}(R^2 - OK^2)` represents minus half the power of the orthocenter :math:`O` with respect to the circumcircle :math:`(K, R)`.
 
-**Inspection of page 62 (`9. Satz`) refutes that claim!**
+2. Exact Rational Verification on the Canonical (15, 13, 14) Triangle
+---------------------------------------------------------------------
 
-Feuerbach's synthetic construction explicitly draws line :math:`DL` from side midpoint :math:`D = \operatorname{mid}(AB)` through :math:`L = \operatorname{mid}(OK)` to meet altitude :math:`CP` at :math:`J`. By congruent triangles :math:`\triangle OLJ \cong \triangle KLD` :just:`[I. 26] <I.26>`:
+For :math:`A = (0, 0), B = (14, 0), C = (5, 12)` (:math:`P = (5, 0)`, :math:`O = (5, \frac{15}{4})`, :math:`R = \frac{65}{8}`, :math:`\rho = \frac{99}{52}`):
 
-* :math:`OJ = KD = \frac{1}{2}CO` — **so** :math:`J` **is literally the Euler midpoint** :g:`E_3 <0038.g1:E3>` bisecting :math:`CO`!
-* :math:`JL = DL = \frac{1}{2}CK = \frac{1}{2}R` — **so** :math:`J` lies at distance :math:`\frac{1}{2}R` from :math:`L`, diametrically opposite :math:`D`!
+.. math::
 
-2. Reflection Unfolding in 8. Satz (Schwarz Anticipation)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   CO = 12 - \frac{15}{4} = \frac{33}{4}, \qquad OP = \frac{15}{4}, \qquad
+   CO \cdot OP = \frac{495}{16} = 2 \cdot \frac{65}{8} \cdot \frac{99}{52} = 2R\rho.
 
-In `8. Satz` (pp. 61–62), dropping perpendiculars :math:`PG, PH` from an altitude foot :math:`P` onto the other two sides and prolonging them to :math:`J, K` unfolds the perimeter of :math:`\triangle MNP` into a single straight line :math:`JK = 2\,GH`. This reflection construction directly anticipated H. A. Schwarz's famous 1890 reflection solution of :person:`Fagnano <fagnano>`'s problem!
+3. 1822 Witness Details
+-----------------------
+
+Folio ``0080`` prints ``(III. 31)`` without a trailing period after ``31`` and omits the period after ``Rectg`` in the closing equation; both diplomatic details are logged in ``0080.notes.rst``.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1822 p.
+     - Calibrated Assets
+     - Witness Notes & Archival Links
+   * - `0080 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0080.png>`__
+     - 60
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0080.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0080.notes.rst>`__)

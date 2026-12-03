@@ -1,0 +1,46 @@
+:folio: 0041
+:page: 21
+:language: de
+:unit: feuerbach_1822/abschnitt_2/sec_30
+
+:math:`Cp`, so ist :math:`Am = \frac{2 \triangle ANP}{NP}` und, da aus §. 19. 23. :math:`NP = a \cos \alpha` und :math:`\triangle ANP = \Delta \cos \alpha^2`, so kommt:
+
+.. math::
+
+   Am = \frac{2\Delta \cos \alpha}{a}; \quad \text{eben so } Bn = \frac{2\Delta \cos \beta}{b}, \quad \text{und } Cp = \frac{2\Delta \cos \gamma}{c}.
+
+Addirt man diese drei Ausdrücke, so kommt, weil:
+
+.. math::
+
+   ab \cos \gamma + ac \cos \beta + bc \cos \alpha = \frac{1}{2}(a^2 + b^2 + c^2),
+
+.. math::
+
+   a^2 + b^2 + c^2 = 4R(Am + Bn + Cp)
+
+d. h. Die Summe der Quadrate von den Seiten des Dreiecks :math:`ABC` ist gleich dem doppelten Rechteck aus dem Durchmesser seines umbeschriebenen Kreises in die Summe aus den drei Abständen seiner Winkelpunkte von den diesen gegenüberliegenden Seiten des Dreiecks :math:`MNP`.
+
+In Verbindung mit §. 27. ergiebt sich hieraus sogleich noch:
+
+.. math::
+
+   Am + Bn + Cp = \rho + 2R;
+
+welche beide hier gefundenen Relationen vollkommen mit den in §. 16. 5. gegebenen übereinstimmen, wenn man nur bedenkt, daß die Senkrechten :math:`Am, Bn, Cp` nichts anderes sind, als die Halbmesser :math:`\overset{(1)}{\rho}, \overset{(2)}{\rho}, \overset{(3)}{\rho}` (§. 24.) der ausserhalb berührenden Kreise des Dreiecks :math:`MNP`, und daß der Halbmesser des um das Dreieck :math:`MNP` beschriebenen Kreises gleich :math:`\frac{1}{2} R` ist (§. 26.). Man wird nach dieser Bemerkung unmittelbar aus §. 2. 5. 4. 7. noch folgende Relationen erhalten, wobei ich erinnere, daß (§. 20.) :math:`Q = \frac{1}{2}(MN + MP + NP)`:
+
+.. math::
+
+   \rho \cdot Am \cdot Bn \cdot Cp &= \triangle \overline{MNP}^2 \\
+   Am \cdot Bn + Am \cdot Cp + Bn \cdot Cp &= Q^2 \\
+   Am \cdot Bn \cdot Cp &= \rho Q^2 = Q \cdot \triangle MNP \\
+   \overline{Am}^2 + \overline{Bn}^2 + \overline{Cp}^2 &= (\rho + 2R)^2 - 2Q^2
+
+§. 31.
+------
+
+Multiplicirt man die in §. 19. gegebenen Werthe der Seiten des Dreiecks :math:`MNP` in einander, ferner die Abschnitte :math:`AP = b \cos \alpha`, :math:`BM = c \cos \beta`, :math:`CN = a \cos \gamma` (*Fig. 2.*), so wie auch die :math:`BP = a \cos \beta`, :math:`CM = b \cos \gamma`, :math:`AN = c \cos \alpha`, so kommt, weil §. 23. 24. :math:`\cos \alpha \cos \beta \cos \gamma = \frac{\triangle MNP}{2\Delta} = \frac{\rho}{2R}`:
+
+.. math::
+
+   AP \cdot BM \cdot CN = AN \cdot BP \cdot CM = MN \cdot MP \cdot NP = 2R \cdot \triangle MNP = 2\rho\Delta

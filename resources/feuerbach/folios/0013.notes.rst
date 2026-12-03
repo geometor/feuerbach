@@ -1,0 +1,7 @@
+Folio 0013 — Editorial Notes (Vorrede, p. IX)
+=============================================
+
+- **Witness**: ``0013.png`` (printed header ``— IX —``, gathering signature ``b`` at bottom).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Orthography**: Preserved 1822 forms *seyn*, *einigermassen* (double long-s ``ſſ``), *quadriren*, *Summirung*, *spätern*, *Kreisbogen*, *Konstruktion*, *Vortheil*, *Irrthümer*, *Sinuse*, *Kosinuse*.
+- **Continuity**: Completes ``glän-`` from folio ``0012`` (p. VIII) and closes that paragraph with an em-dash; opens a new paragraph at *Um sich einigermassen...* and breaks mid-word ``zwi-`` onto folio ``0014`` (p. X).

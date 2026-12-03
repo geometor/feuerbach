@@ -1,49 +1,98 @@
 :layout: book
-:canonical_id: §§ 41–48 (Notes)
+:type: notes
+:canonical_id: §§ 41–44 (Notes)
 :breadcrumb_title: Notes
 :order: 4
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0048, 0049
+:page: 28–29
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
 .. _fb-notes-s41:
 
-§§ 41–48: §§ 41–48: Corner Orthocenters M', N', P' and Circumcenter Sub-Circles — Notes
-=======================================================================================
+§§ 41–44. Corner-Triangle Orthocenters — Scholarly & Symbolic Notes
+===================================================================
 
-.. rubric:: Historical, Philological & Symbolic Commentary
+.. rubric:: Copperplate Fig. 5 Parallelogram Discovery, § 44 Sign Slip & Rational Verification (pp. 28–29)
 
-GEOMETOR Commentary & Symbolic Notes
-------------------------------------
+1. Geometric Equivalence of Corner Orthocenters and Copperplate Parallelogram Reflections (*Fig. 5*)
+----------------------------------------------------------------------------------------------------
 
-1. Exact Bridge Between Feuerbach's ρ and Euler's (p, q, r)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Comparing **§ 27** (:math:`a^2 + b^2 + c^2 = 8R^2 + 4\rho R`) with :person:`Euler <euler>`'s **§ 14** (:math:`EH^2 = 9R^2 - (a^2 + b^2 + c^2)`) immediately yields
+Direct Ink-to-Vector pixel calibration of ``0085.g5.svg`` (**98.82% stroke-to-ink alignment**) revealed a striking geometric fact about *Tab. I, Fig. 5*: the points :math:`M', N', P'` engraved on the 1822 copperplate are **not** the Euler midpoints of :math:`OA, OB, OC`, but rather the fourth vertices of the three parallelograms :math:`ONM'P`, :math:`OMN'P`, and :math:`OMP'N`:
 
 .. math::
 
-   \overline{KO}^2 = EH^2 = R^2 - 4\rho R = R(R - 4\rho),
+   M' = N + P - O, \qquad N' = M + P - O, \qquad P' = M + N - O.
 
-which is precisely **§ 53** of Feuerbach's monograph! Expressing :math:`\rho R` in terms of the side squares (**§ 24** and :math:`R = \frac{abc}{4\Delta}`):
+Crucially, these parallelogram reflections are **identically** Feuerbach's corner-triangle orthocenters defined in **§ 41**:
+
+- Because :math:`BN \perp AC` and :math:`CP \perp AB`, the line through :math:`P` parallel to :math:`ON` is perpendicular to :math:`AN`, and the line through :math:`N` parallel to :math:`OP` is perpendicular to :math:`AP` (:ref:`Euclid I.29 <euclid:i.29>`).
+- Their intersection :math:`M' = N + P - O` is therefore simultaneously the orthocenter of :math:`\triangle ANP` and the vertex completing parallelogram :math:`ONM'P` (:ref:`Euclid I.34 <euclid:i.34>`).
+- Moreover, :math:`M' + M = N' + N = P' + P = M + N + P - O`, so :math:`\triangle M'N'P'` is the exact point-reflection of :math:`\triangle MNP` across :math:`\frac{1}{2}(M + N + P - O)`, generating the centrally symmetric hexagon :math:`NP'MN'PM'` engraved cleanly on *Tab. I, Fig. 5*.
+
+2. Critical Erratum: The 1822 Sign Slip in § 44 (p. 29, Folio `0049`)
+---------------------------------------------------------------------
+
+In **§ 44** (the closing paragraph of *Zweiter Abschnitt*, omitted from Feuerbach's p. 63 *Berichtigungen*), substituting :math:`AM' + BN' + CP' = 2(R - \rho)` (§ 41) and :math:`AM'\cdot BN' + AM'\cdot CP' + BN'\cdot CP' = Q^2 - \rho(4R - \rho)` (§§ 39, 42) into Newton's sum-of-squares identity yields:
 
 .. math::
 
-   \rho R = \frac{(-a^2 + b^2 + c^2)(a^2 - b^2 + c^2)(a^2 + b^2 - c^2)}{64\Delta^2}.
+   \overline{AM'}^2 + \overline{BN'}^2 + \overline{CP'}^2
+   &= 4(R - \rho)^2 - 2\bigl[Q^2 - \rho(4R - \rho)\bigr] \\
+   &= (4R^2 - 8\rho R + 4\rho^2) - 2Q^2 + 8\rho R - 2\rho^2 \\
+   &= 4R^2 + 2(\rho^2 - Q^2).
 
-Observe that **every side** :math:`a, b, c` **enters** :math:`\rho R` **exclusively through its square** :math:`a^2, b^2, c^2`! Consequently, :math:`\rho R` is strictly **invariant** under :math:`a \mapsto -a` (because :math:`R \mapsto -R` and :math:`\rho \mapsto -\rho` simultaneously).
+The 1822 Nuremberg print drops the minus sign on :math:`-2Q^2`, printing :math:`4R^2 + 2(\rho^2 + Q^2)` and repeating the positive sign in the verbal statement (*"sammt dem halben Quadrat vom Umfange dieses Dreiecks"* instead of *"weniger ..."*). Notice how immediately the equilateral test (:math:`R = 1`, :math:`\alpha = \beta = \gamma = 60^\circ`) confirms the corrected sign:
 
-2. Duality Between Sections I and II (§ 1 vs. § 24)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.. math::
 
-Feuerbach systematically exploits the self-duality of orthocentric quadrangles:
+   AM' = BN' = CP' = 2(1)\left(\frac{1}{2}\right)^2 = \frac{1}{2}, \qquad
+   \rho = \frac{1}{4}, \qquad
+   Q^2 = \frac{27}{16},
 
-* For the **excentral quadrangle** :math:`(S, S', S'', S''')`, the pedal triangle is :math:`\triangle ABC` (circumradius :math:`R = \frac{1}{2}R_{\text{ex}}`).
-* For the **orthocentric quadrangle** :math:`(O, A, B, C)`, the pedal triangle is :math:`\triangle MNP` (circumradius :math:`R_{MNP} = \frac{1}{2}R`), so every identity of Section I (§§ 2–7) carries over instantaneously to :math:`(\rho, \rho^{(1)}, \rho^{(2)}, \rho^{(3)})` in **§ 30** (p. 21)!
+giving :math:`\overline{AM'}^2 + \overline{BN'}^2 + \overline{CP'}^2 = \frac{3}{4} = 4 + 2\bigl(\frac{1}{16} - \frac{27}{16}\bigr)`, whereas the printed ``+ Q^2`` would give :math:`\frac{15}{2}`.
 
-3. Exact Rational Values on the Canonical (15, 13, 14) Triangle
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3. Exact Rational Verification on (15, 13, 14)
+----------------------------------------------
 
-On :math:`A = (0, 0), B = (14, 0), C = (5, 12)` (:math:`a = 15, b = 13, c = 14`, :math:`\Delta = 84`, :math:`R = \frac{65}{8}`):
+For :math:`A = (0, 0)`, :math:`B = (14, 0)`, :math:`C = (5, 12)` (:math:`R = \frac{65}{8}`, :math:`\rho = \frac{99}{52}`, :math:`Q = \frac{672}{65}`), with altitude feet :math:`M = \bigl(\frac{224}{25}, \frac{168}{25}\bigr)`, :math:`N = \bigl(\frac{350}{169}, \frac{840}{169}\bigr)`, :math:`P = (5, 0)` and orthocenter :math:`O = \bigl(5, \frac{15}{4}\bigr)`:
 
-* Cosine product: :math:`\cos\alpha = \frac{33}{65}`, :math:`\cos\beta = \frac{3}{5}`, :math:`\cos\gamma = \frac{5}{13}`, so :math:`\cos\alpha\cos\beta\cos\gamma = \frac{99}{845}`, whence :math:`\rho = 2 \cdot \frac{65}{8} \cdot \frac{99}{845} = \frac{99}{52}`.
-* Check **§ 27**: :math:`8R^2 + 4\rho R = 8 \cdot \frac{4225}{64} + 4 \cdot \frac{99}{52} \cdot \frac{65}{8} = \frac{4225}{8} + \frac{495}{8} = 590 = 15^2 + 13^2 + 14^2`!
-* Check **§ 28**: :math:`4R(2R - \rho) = \frac{65}{2}\left(\frac{65}{4} - \frac{99}{52}\right) = \frac{65}{2} \cdot \frac{746}{52} = \frac{1865}{4} = 4^2 + 14^2 + \left(\frac{21}{2}\right)^2 + 12^2 = \frac{1865}{4}`!
+- **Exact Parallelogram / Orthocenter Coordinates**:
+
+  .. math::
+
+     M' = \left(\frac{350}{169},\; \frac{825}{676}\right), \qquad
+     N' = \left(\frac{224}{25},\; \frac{297}{100}\right), \qquad
+     P' = \left(\frac{25481}{4225},\; \frac{134193}{16900}\right),
+
+  each satisfying all three exact orthogonality inner products (:math:`(M' - A)\cdot(N - P) = (M' - N)\cdot(A - P) = (M' - P)\cdot(A - N) = 0`).
+- **§ 41**: :math:`AM' = \frac{125}{52}`, :math:`BN' = \frac{117}{20}`, :math:`CP' = \frac{1089}{260}`, summing to :math:`\frac{647}{52} = 2(R - \rho)`.
+- **§ 42**: :math:`AM' \cdot BN' = \frac{225}{16} = \overline{OP}^2`, :math:`AM' \cdot CP' = \frac{27225}{2704} = \overline{ON}^2`, :math:`BN' \cdot CP' = \frac{9801}{400} = \overline{OM}^2`, and :math:`AM' \cdot BN' \cdot CP' = \frac{49005}{832} = OM \cdot ON \cdot OP`.
+- **§ 43**: :math:`\overline{AO}^2 + \overline{BO}^2 + \overline{CO}^2 = \frac{3235}{16} = 2\bigl(\frac{65}{8}\bigr)\bigl(\frac{647}{52}\bigr) = 2R(AM' + BN' + CP')`.
+- **§ 44 (Corrected)**: :math:`\overline{AM'}^2 + \overline{BN'}^2 + \overline{CP'}^2 = \frac{3889987}{67600} = 4R^2 + 2(\rho^2 - Q^2)` (whereas the 1822 printed ``+ Q^2`` evaluates to :math:`\frac{32791363}{67600}`, exceeding the true value by :math:`4Q^2 = \frac{1806336}{4225}`).
+
+4. Section Boundary Note
+------------------------
+
+Folio `0049` (p. 29) closes *Zweiter Abschnitt* with a centered ornamental rule immediately beneath **§ 44**; *Dritter Abschnitt* (*On the Center of the Circle Circumscribed About a Triangle*, §§ 45–48) opens at the top of p. 30 (folio `0050`).
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1822 p.
+     - Calibrated Assets
+     - Witness Notes & Archival Links
+   * - `0048 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0048.png>`__
+     - 28
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0048.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0048.notes.rst>`__)
+   * - `0049 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0049.png>`__
+     - 29
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0049.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0049.notes.rst>`__)

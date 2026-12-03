@@ -1,0 +1,94 @@
+{
+  "folio": "0091",
+  "image": "0091.png",
+  "plate": "Tab. IV",
+  "width": 2002,
+  "height": 2386,
+  "graphics": [
+    {
+      "id": "g0",
+      "file": "0091.g0.png",
+      "svg_file": "",
+      "bbox": [
+        10,
+        270,
+        1740,
+        1640
+      ],
+      "white_point": 169,
+      "type": "plate_sheet",
+      "kind": "plate_sheet",
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Tab. IV (Fig. 14–17) — Kupfertafel IV aus Feuerbach (1822)"
+    },
+    {
+      "id": "g1",
+      "file": "0091.g1.png",
+      "svg_file": "0091.g1.svg",
+      "bbox": [
+        5,
+        385,
+        795,
+        745
+      ],
+      "white_point": 168,
+      "type": "diagram",
+      "kind": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 14 — Synthetischer Anhang, 1.–3. Satz: Dreieck ABC mit Punkten D, E, F, O, K"
+    },
+    {
+      "id": "g2",
+      "file": "0091.g2.png",
+      "svg_file": "0091.g2.svg",
+      "bbox": [
+        790,
+        590,
+        860,
+        625
+      ],
+      "white_point": 168,
+      "type": "diagram",
+      "kind": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 15 — Synthetischer Anhang, 6.–7. Satz: Dreieck ABC im Umkreis mit M, N, P, O, J, K, D, G"
+    },
+    {
+      "id": "g3",
+      "file": "0091.g3.png",
+      "svg_file": "0091.g3.svg",
+      "bbox": [
+        90,
+        1195,
+        810,
+        500
+      ],
+      "white_point": 170,
+      "type": "diagram",
+      "kind": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 16 — Synthetischer Anhang, 8. Satz: Dreieck ABC, Fußpunktdreieck MNP und Lotfußpunkte G, H, J, K"
+    },
+    {
+      "id": "g4",
+      "file": "0091.g4.png",
+      "svg_file": "0091.g4.svg",
+      "bbox": [
+        940,
+        1255,
+        785,
+        615
+      ],
+      "white_point": 170,
+      "type": "diagram",
+      "kind": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 17 — Synthetischer Anhang, 9. Satz: Synthetischer Beweis des Neunpunktekreises (L halbiert OK)"
+    }
+  ]
+}

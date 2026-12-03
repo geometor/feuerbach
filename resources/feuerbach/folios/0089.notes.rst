@@ -1,0 +1,32 @@
+Philological & Calibration Notes — Folio 0089 (Tab. III, Fig. 8–13)
+====================================================================
+
+Witness Provenance
+------------------
+
+* **Source witness**: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Riegel und Wießner, 1822), folding copperplate **Tab. III** (`Fig. 8`–`Fig. 13`).
+* **Digital facsimile**: Bayerische Staatsbibliothek München (MDZ `bsb10053455`), rendered at 300 DPI (`0089.png`, `2253 × 2499 px`, grayscale).
+* **Physical condition**: A gentle vertical binding/folding crease runs through the right-hand third of the sheet (`x ≈ 1715` on the full plate), producing a slight ~3–6 px downward tenting toward vertex `B` in `Fig. 9`, `Fig. 11`, and `Fig. 13`.
+
+Crop Manifest & Plate Sheet Handling
+------------------------------------
+
+* ``0089.g0.png`` (`bbox: [50, 90, 2080, 2240]`, `white_point: 198`): Full cropped copperplate sheet **Tab. III**, marked `kind: "plate_sheet"`, `publish_png: true`, `invert_png: true` so `publish assemble` preserves and inverts the archival plate cleanly.
+* ``0089.g1.png``–``0089.g6.png``: Individual archival figure crops (`kind: "diagram"`, `publish_png: false`), each paired with a calibrated 5-layer `.euclid-graphic` mathematical vector SVG (`0089.g1.svg`–`0089.g6.svg`).
+
+Ink-to-Vector Calibration & Geometric Findings
+----------------------------------------------
+
+Every vector graphic was constructed from exact Euclidean straight lines, circles, and circular arcs calibrated directly against the 300-DPI copperplate ink (zero raster/Hough tracing) and verified via 1:1 Inkscape visual overlays:
+
+1. **Fig. 8** (``0089.g1.svg``, `990 × 765`, overlap `96.9%` @ 3 px / `99.0%` @ 4 px): Pure Euclidean construction from fitted triangle vertices `A, B, C`. Direct vision verification confirmed that the excircle arc :math:`d'e'f'` of the orthic triangle :math:`MNP` in the sector of :math:`\angle PMN` is centered exactly at vertex `A`, with radius segment `Ad'` engraved on the plate alongside the full contact triangle :math:`d'e'f'` and extensions of `MN` past `f'` and `MP` past `e'`.
+2. **Fig. 9** (``0089.g2.svg``, `910 × 580`, overlap `92.7%` @ 3 px / `95.9%` @ 4 px): High-resolution scan inspection revealed three engraved perpendiculars dropped from the orthocenter `J` of the contact triangle :math:`DEF` onto the three sides `AB`, `BC`, `CA` of :math:`\triangle ABC` (used in §§ 66–70 to measure the distances of `J` from the sides of :math:`\triangle ABC`). All three perpendiculars are preserved in ``0089.g2.svg`` alongside `DEF`, `mnp`, and the incircle `(DEF)`.
+3. **Fig. 10** (``0089.g3.svg``, `1155 × 880`, overlap `96.5%` @ 3 px / `98.2%` @ 4 px): Excircle arc opposite `A` touching `BC` at `D'` and extended sides `AC`, `AB` at `E'`, `F'`; obtuse contact triangle :math:`D'E'F'` with altitude feet `m'` on `E'F'`, `n'` on `F'D'` extended, and `p'` on `E'D'` extended, forming :math:`\triangle m'n'p'` with sides parallel to :math:`\triangle ABC`.
+4. **Fig. 11** (``0089.g4.svg``, `910 × 585`, overlap `95.2%` @ 3 px / `97.4%` @ 4 px): Contrast-enhanced inspection confirmed three concurrent perpendiculars dropped from the three corner incenters `O'`, `O''`, `O'''` of :math:`\triangle ANP, \triangle BMP, \triangle CMN` onto the opposite sides `BC`, `AC`, `AB` (parallel to altitudes `AM`, `BN`, `CP` and concurring at the orthologic center `J`). All three corner incircles, their angle bisectors, and these three perpendiculars are calibrated cleanly.
+5. **Fig. 12** (``0089.g5.svg``, `935 × 615`, overlap `98.9%` @ 3 px / `99.6%` @ 4 px): Combines the incircle `(S, DEF)`, altitudes `AM, BN, CP` and orthic triangle :math:`MNP`, the congruent antiparallel triangle :math:`O'O''O'''`, central rays `SO'`, `SO''`, `SO'''`, `SF`, and vertical altitudes `E–O'–e` and `D–O''–d` perpendicular to `AB`.
+6. **Fig. 13** (``0089.g6.svg``, `960 × 610`, overlap `95.4%` @ 3 px / `97.3%` @ 4 px): Illustrates § 87: the incircle centered at `S` circumscribing :math:`DEF` and the congruent circle of equal radius circumscribing :math:`O'O''O'''` (centered at `J`), orthic triangle :math:`mnp`, segment `JS`, and vertical drops `O'e` and `Jg` onto `AB`.
+
+Lettering & Interactive ``data-id`` Conventions
+-----------------------------------------------
+
+* Primed 1822 labels (`d', e', f'`, `D', E', F'`, `m', n', p'`, `O', O'', O'''`) are rendered typographically with Unicode primes (`′`, `″`, `‴`) and assigned clean alphanumeric canonical `data-id` / `data-ref` tokens (`d1, e1, f1`, `D1, E1, F1`, `m1, n1, p1`, `O1, O2, O3`) paired with ASCII and Unicode prime `data-aliases` so both `:g:` forms resolve cleanly.

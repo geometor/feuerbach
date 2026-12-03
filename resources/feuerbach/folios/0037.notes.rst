@@ -1,0 +1,12 @@
+Folio 0037 — Diplomatic Notes (p. 17, §. 20. end – §. 23.)
+==========================================================
+
+- **Printed page**: 17 (centered header ``— 17 —``; quire signature ``3`` centered at bottom).
+- **Sections**: End of ``§. 20.``, full ``§. 21.`` and ``§. 22.`` (unit ``feuerbach_1822/abschnitt_2/sec_19``); mid-page ``.. unit-break:: feuerbach_1822/abschnitt_2/sec_23`` before ``§. 23.``.
+- **Figure citations**: Marginal right citation ``Fig. 2.`` at line 1 of ``§. 21.``.
+- **Equations verified on scan**:
+  - ``§. 21.``: :math:`AM = \frac{2\Delta}{a}`, :math:`BN = \frac{2\Delta}{b}`, :math:`CP = \frac{2\Delta}{c}`, :math:`AM \cdot BN \cdot CP = \frac{8\Delta^3}{abc}`, :math:`MN + MP + NP = \frac{8\Delta^2}{abc}`, and :math:`AM \cdot BN \cdot CP = (MN + MP + NP)\Delta`.
+  - ``§. 22.``: :math:`2\Delta = r(a + b + c)`, :math:`MN + MP + NP = \frac{r(a + b + c)}{R}`, and :math:`MN + MP + NP : a + b + c = r : R`.
+  - ``§. 23.``: :math:`\triangle ANP = \Delta \cos \alpha^2`, :math:`\triangle BMP = \Delta \cos \beta^2`, :math:`\triangle CMN = \Delta \cos \gamma^2`, :math:`\triangle MNP = \Delta(1 - \cos \alpha^2 - \cos \beta^2 - \cos \gamma^2)`, :math:`\cos \gamma^2 = (\cos \alpha \cos \beta - \sin \alpha \sin \beta)^2`, :math:`\sin \alpha^2 \sin \beta^2 = 1 - \cos \alpha^2 - \cos \beta^2 + \cos \alpha^2 \cos \beta^2`, :math:`\cos \alpha^2 + \cos \beta^2 + \cos \gamma^2 = 1 - 2 \cos \alpha \cos \beta \cos \gamma`, and :math:`\triangle MNP = 2\Delta \cos \alpha \cos \beta \cos \gamma = \frac{(-a^2 + b^2 + c^2)(a^2 - b^2 + c^2)(a^2 + b^2 - c^2)}{4 a^2 b^2 c^2}\Delta`.
+- **Orthography & typography**: Authentic 1822 plural ``Umfange`` (without umlaut) and ``respektive`` preserved verbatim. The 1822 print uses the same upright triangle glyph for both triangle prefixes (e.g., :math:`\triangle ANP`) and triangle area :math:`\Delta`; distinguished cleanly in LaTeX.
+- **Cross-folio continuity**: Ends cleanly with a period after the display equation of ``§. 23.``.

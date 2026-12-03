@@ -1,0 +1,13 @@
+Folio 0027 — Editorial Notes (Erster Abschnitt, p. 7, §. 10.)
+==============================================================
+
+- **Witness**: ``0027.png`` (printed header ``— 7 —``).
+- **Sections**: Continuation of ``§. 10.`` (unit ``feuerbach_1822/abschnitt_1/sec_08``).
+- **Equations Verified on Scan**:
+  - :math:`EF = 2r \cos \frac{1}{2}\alpha`, :math:`DF = 2r \cos \frac{1}{2}\beta`, :math:`DE = 2r \cos \frac{1}{2}\gamma`.
+  - :math:`a(-a+b+c) + b(a-b+c) + c(a+b-c) = (-a+b+c)(a-b+c) + (-a+b+c)(a+b-c) + (a-b+c)(a+b-c)`.
+  - :math:`\cos \frac{1}{2}\alpha^2 + \cos \frac{1}{2}\beta^2 + \cos \frac{1}{2}\gamma^2 = \frac{r + 4R}{2R}` (1822 exponent notation :math:`\cos \frac{1}{2}\alpha^2 \equiv \cos^2 \frac{1}{2}\alpha` preserved diplomatically).
+  - :math:`\overline{DE}^2 + \overline{DF}^2 + \overline{EF}^2 = \frac{2r^2(r' + r'' + r''')}{R}`, proportion :math:`\overline{DE}^2 + \overline{DF}^2 + \overline{EF}^2 : 2r^2 = r' + r'' + r''' : R`.
+  - Sign-reversal substitution (:math:`+a \mapsto -a` sends :math:`(r, r', r'', r''', R) \mapsto (r', r, -r''', -r'', -R)`): :math:`\overline{D'E'}^2 + \overline{D'F'}^2 + \overline{E'F'}^2 = \frac{2r'^2(r'' + r''' - r)}{R}`.
+- **Typography & Orthography**: Slight metal-type vinculum shift over ``E`` in ``DE`` (line 8) and over primed letters in ``D'F'``, ``D'E'``, ``E'F'`` normalized to full segment vincula :math:`\overline{DE}^2`, :math:`\overline{D'E'}^2`, etc. Note order :math:`\overline{D'F'}^2 + \overline{D'E'}^2 + \overline{E'F'}^2` in paragraph 4 opening vs. :math:`\overline{D'E'}^2 + \overline{D'F'}^2 + \overline{E'F'}^2` four lines below. Preserved *ausserhalb*, *umbeschriebenen*, *seze*, *gleichwie*, *sezt*, *daß*.
+- **Continuity**: Breaks after ``erhalten wird:`` onto folio ``0028`` (p. 8).

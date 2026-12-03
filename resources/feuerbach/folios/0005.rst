@@ -1,0 +1,38 @@
+:folio: 0005
+:page: I
+:language: de
+:unit: title-de
+
+Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks
+===================================================================
+
+.. centered::
+   **Eigenschaften**
+   einiger
+   merkwürdigen Punkte
+   des
+   **geradlinigen Dreiecks**
+   und
+   mehrerer durch sie bestimmten
+   Linien und Figuren.
+
+.. centered::
+   Eine
+   analytisch-trigonometrische Abhandlung
+   von
+   **Karl Wilhelm Feuerbach**,
+   der Philosophie Doktor.
+
+----
+
+.. centered::
+   Mit einer Vorrede
+   von
+   **Karl Buzengeiger**,
+   ordentlichem Professor der Mathematik an der großherz. badischen Universität zu Freiburg.
+
+----
+
+.. centered::
+   Nürnberg, 1822.
+   Bei Riegel und Wießner.

@@ -1,0 +1,27 @@
+:folio: 0036
+:page: 16
+:language: de
+:unit: feuerbach_1822/abschnitt_2/sec_19
+
+Zugleich ist :math:`R(MN + MP + NP) = 2\Delta`.
+
+d. h. Das Rechteck aus dem Umfang des Dreiecks :math:`MNP` in den Halbmesser des um das Dreieck :math:`ABC` beschriebenen Kreises, ist gleich dem doppelten Inhalt Inhalt des letzten Dreiecks.
+
+Ist das Dreieck :math:`ABC` stumpfwinklig z. B. bei :math:`A`, so wird die, diesem stumpfen Winkel gegenüberliegende, Seite :math:`NP` des Dreiecks :math:`MNP` im Umfange negativ, so daß alsdann :math:`MN + MP - NP = \frac{2\Delta}{R}`. Diese Bemerkung gilt eben so für die folgenden Sätze.
+
+§. 20.
+------
+
+Man fälle in eben diesem Dreiecke :math:`ABC` aus irgend einem der betrachteten Fußpunkte (*Fig. 3.*) z. B. aus :math:`P` in der Seite :math:`AB` auf die beiden andern Seiten :math:`AC`, :math:`BC` die Senkrechten :math:`PG`, :math:`PH`, und verbinde die Fußpunkte :math:`G`, :math:`H` derselben durch die Gerade :math:`GH`, welche wir in Zukunft durch :math:`Q` vorstellen wollen. Weil sich nun um das Viereck :math:`CGPH` ein Kreis beschreiben läßt, so ist der Winkel :math:`GPH = 180 - \gamma` und :math:`GHP = 90 - \alpha`, folglich :math:`Q = PG \frac{\sin \gamma}{\cos \alpha}`; allein, weil :math:`CP = \frac{2\Delta}{c}`, so ist :math:`PG = \frac{2\Delta}{c} \cos \alpha`, und da auch :math:`\sin \gamma = \frac{c}{2R}`, so wird :math:`Q = \frac{\Delta}{R}` und:
+
+.. math::
+
+   QR = \Delta.
+
+Da übrigens in dem Werthe von :math:`Q` jede der drei Seiten des Dreiecks :math:`ABC` gleichförmig vorkommt, so wird man durch die nämliche Construktion auf den Seiten :math:`AC`, :math:`BC` jedesmal eine Linie der nämlichen Grösse wie :math:`Q` erhalten, so daß sich der Satz ergiebt:
+
+Wenn man aus dem Fußpunkte irgend eines der drei Perpendikel eines Dreiecks auf die beiden andern Seiten desselben Senkrechte fällt, so ist die Gerade, welche die Fußpunkte dieser beiden Senkrechten mit einander verbindet, von der Beschaffenheit, daß das Rechteck aus ihr in den Halbmesser des um das Dreieck beschriebenen Kreises gleich ist dem Inhalte des Dreiecks.
+
+Da nun in §. 19. :math:`MN + MP + NP = \frac{2\Delta}{R}` war, so folgt auch :math:`MN + MP + NP = 2Q`.
+
+d. h. Der Umfang des Dreiecks :math:`MNP` ist doppelt so groß als die Gerade, welche die Fußpunkte derjenigen beiden Senkrechten mit einander verbindet, die

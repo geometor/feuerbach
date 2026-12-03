@@ -1,0 +1,11 @@
+Folio 0015 — Editorial Notes (Vorrede, p. XI)
+=============================================
+
+- **Witness**: ``0015.png`` (printed header ``— XI —``).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Equations & Notation Verified**:
+  - Fractional exponent :math:`\frac{1}{m}` and :math:`m^{\text{ten}}` root (*m*-th root, printed ``m`` with raised ``ten``).
+- **Orthography & Typography**:
+  - Preserved 1822 forms *Nepers* (Napier), *Muth*, *seyn*, *muthig*, *that*, *Theil*, *andern*, *zweitheiligen*.
+  - Lines 19–20 print standard historical German ``k=`` / ``k`` line-break hyphenation ``entwik=`` / ``kelt`` for *entwickelt*.
+- **Continuity**: Continues mid-sentence from folio ``0014`` (p. X) and breaks mid-sentence (*die entspringt,*) onto folio ``0016`` (p. XII).

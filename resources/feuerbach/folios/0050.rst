@@ -1,0 +1,47 @@
+:folio: 0050
+:page: 30
+:language: de
+:unit: feuerbach_1822/abschnitt_3/sec_45
+
+Dritter Abschnitt.
+==================
+
+**Vom Mittelpunkte des Kreises, welcher um ein Dreieck beschrieben ist.**
+
+§. 45.
+------
+
+*Fig. 6.*
+
+Wenn :math:`K` der Mittelpunkt des um das beliebige Dreieck :math:`ABC` beschriebenen Kreises ist, und man fällt aus demselben auf die Seiten :math:`BC, AC, AB` die Senkrechten :math:`Ka, Kb, Kc`, so ist, wenn man :math:`AK` zieht, :math:`Kc = AK \cdot \cos AKc`; und, weil :math:`AK = R` und der Winkel :math:`AKc = ACB`, so wird:
+
+.. math::
+
+   Kc = R \cos \gamma; \quad \text{eben so } Kb = R \cos \beta, \quad \text{und } Ka = R \cos \alpha.
+
+Vergleicht man diese Werthe mit den in §. 32. gefundenen der Geraden :math:`AO, BO, CO`, wo :math:`O` wie bisher der Durchschnittspunkt der Perpendikel :math:`AM, BN, CP` im Dreiecke :math:`ABC`, so ergiebt sich sogleich:
+
+.. math::
+
+   AO &= 2Ka \\
+   BO &= 2Kb \\
+   CO &= 2Kc
+
+d. h. In jedem Dreieck ist der Abstand des Mittelpunkts des umbeschriebenen Kreises von irgend einer Seite desselben halb so groß, als der Abstand des Durchschnittspunkts seiner Perpendikel von dem dieser Seite gegenüberliegenden Winkelpunkte.
+
+§. 46.
+------
+
+Substituirt man demnach in §. 32. 33. 34. 45. 36. (2) statt der Geraden :math:`AO, BO, CO` jene doppelten Senkrechten :math:`Ka, Kb, Kc`, so erhält man folgende Relationen:
+
+.. math::
+
+   Ka + Kb + Kc &= r + R \qquad (1) \\
+   \left.\begin{aligned}
+   a^2 + 4\overline{Ka}^2 &= 4R^2 \\
+   b^2 + 4\overline{Kb}^2 &= 4R^2 \\
+   c^2 + 4\overline{Kc}^2 &= 4R^2
+   \end{aligned}\right\} &\qquad (2) \\
+   \overline{Ka}^2 + \overline{Kb}^2 + \overline{Kc}^2 &= R^2 - \rho R \qquad (3) \\
+   OM \cdot Ka = ON \cdot Kb = OP \cdot Kc &= \rho R \qquad (4) \\
+   Ka \cdot Kb \cdot Kc &= \frac{1}{2}\rho R^2 \qquad (5)

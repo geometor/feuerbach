@@ -1,0 +1,38 @@
+:folio: 0074
+:page: 54
+:language: de
+:unit: feuerbach_1822/abschnitt_5/sec_71
+
+Nun ist aber:
+
+.. math::
+
+   \begin{aligned}
+   Pe &= \frac{1}{2}(-AN + AP + NP) = \frac{(a + b - c)(-a^2 + b^2 + c^2)}{4bc}, \\
+   Pd &= \frac{1}{2}(-BM + BP + MP) = \frac{(a + b - c)(a^2 - b^2 + c^2)}{4ac};
+   \end{aligned}
+
+Ferner, wenn man die Werthe der Halbmesser :math:`\rho', \rho''` (§. 72.) durch die Seiten des Dreiecks :math:`ABC` ausdrückt:
+
+.. math::
+
+   \rho'' - \rho' = \frac{\triangle}{abc(a + b + c)}\left[-a(-a^2 + b^2 + c^2) + b(a^2 - b^2 + c^2)\right].
+
+Substituirt man nun im Ausdrucke für :math:`\overline{O'O''}^2`, so kommt endlich :math:`\overline{O'O''}^2 = \frac{4(a + b - c)\triangle^2}{ab(a + b + c)}`, und, wenn man :math:`a + b - c = \frac{4ab\cos\frac{1}{2}\gamma^2}{a + b + c}` setzt, :math:`\overline{O'O''}^2 = 4r^2\cos\frac{1}{2}\gamma^2` oder:
+
+.. math::
+
+   \begin{aligned}
+   O'O'' &= 2r\cos\frac{1}{2}\gamma. \\
+   \text{Eben so findet man}\qquad O'O''' &= 2r\cos\frac{1}{2}\beta \\
+   \text{und}\qquad O''O''' &= 2r\cos\frac{1}{2}\alpha
+   \end{aligned}
+
+Welche Werthe der Geraden :math:`O'O''`, :math:`O'O'''`, :math:`O''O'''` die nämlichen sind, welche wir in §. 10. für die Seiten :math:`DE, DF, EF` des Dreiecks :math:`DEF` angegeben haben, und es ergiebt sich demnach der Satz:
+
+Wenn man die Mittelpunkte der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise durch gerade Linien verbindet, so entspringt das nämliche Dreieck, welches die Berührungspunkte des in das Dreieck :math:`ABC` beschriebenen Kreises bilden.
+
+§. 86.
+------
+
+Verlängert man die Senkrechte :math:`O'e` bis sie die Seite :math:`AC` in :math:`E` trifft, so ist :math:`AE = \frac{Ae}{\cos\alpha}`, und, weil :math:`Ae = \frac{1}{4}(-a + b + c)\cos\alpha`, :math:`AE = \frac{1}{2}(-a + b + c)`; woraus man erkennt, daß :math:`E` derjenige Punkt ist, in welchem der in das Dreieck :math:`ABC` beschriebenen Kreis die Seite :math:`AC` berührt. Eben so wird gezeigt, daß die Verlängerung der Senkrechten :math:`O''d` die Seite :math:`BC` in ihrem Berührungspunkte :math:`D` mit jenen einbeschriebenen Kreise trifft. Da nun :math:`O''D` mit :math:`O'E` parallel geht, und aus §. 85. bekannt ist, daß :math:`DE = O'O''`, so folgt auch, daß :math:`DE` parallel mit :math:`O'O''` geht.

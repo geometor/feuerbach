@@ -1,0 +1,11 @@
+Folio 0051 — Diplomatic Notes (p. 31, §. 46. end – §. 47.)
+==========================================================
+
+- **Printed page**: 31 (centered header ``— 31 —``; no quire signature).
+- **Sections**: Continuation/verbal theorems of ``§. 46.`` (items ``1.)``–``5.)`` and Carnot citation) and start of ``§. 47.`` (unit ``feuerbach_1822/abschnitt_2/sec_41``; structurally within *Dritter Abschnitt*).
+- **Figure citations**: None on page (continues Tab. I, Fig. 6).
+- **Equations verified on scan**:
+  - ``§. 47.``: :math:`R' = \frac{aR^2}{4 \triangle BCK}`, :math:`\triangle BCK = \frac{1}{2} aR \cos \alpha`, :math:`R' = \frac{R}{2\cos \alpha}`, :math:`R'' = \frac{R}{2\cos \beta}`, :math:`R''' = \frac{R}{2\cos \gamma}`, and :math:`2R' \cdot Ka = 2R'' \cdot Kb = 2R''' \cdot Kc = R^2`.
+- **1822 misprint in ``§. 46.`` item 1.)**: Prints ``vom ein- und umbeschrieben Kreise.`` (missing inflected ending ``-en`` on ``umbeschriebenen``); preserved verbatim in ``0051.rst``.
+- **Typography & orthography**: ``*Carnot's*`` is letter-spaced (Sperrdruck) in the 1822 print while ``Geometrie der Stellung.`` is set in regular Fraktur. Authentic 1822 spellings preserved (``Mittelpunkts``, ``sammt``, ``Abstands``, ``Durchschnittspunkt``, ``eben so``, ``Multiplicirt``, ``Werthe``).
+- **Cross-folio continuity**: Ends mid-word with ``Mittelpunk-`` (printed ``Mittelpunk=``), continuing with ``tes`` at the top of p. 32 / folio ``0052``.

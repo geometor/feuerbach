@@ -1,0 +1,34 @@
+:folio: 0070
+:page: 50
+:language: de
+:unit: feuerbach_1822/abschnitt_5/sec_71
+
+d\. h. Das senkrechte Parallelepiped aus den Halbmessern der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise, ist gleich dem senkrechten Parallelepiped aus den Halbmessern der in die Dreiecke :math:`mnp`, (Fig. 9.), :math:`MNP`, :math:`ABC` beschriebenen Kreise.
+
+§. 77.
+------
+
+Bezeichnet man den Inhalt des Dreiecks, welches die Halbmesser :math:`\rho', \rho'', \rho'''` bestimmen, durch :math:`\triangle'` und den Inhalt des Dreiecks aus den Geraden :math:`AO, BO, CO` durch :math:`\triangle''`, ferner das Produkt :math:`(\cos\alpha + \cos\beta + \cos\gamma)(-\cos\alpha + \cos\beta + \cos\gamma)(\cos\alpha - \cos\beta + \cos\gamma)(\cos\alpha + \cos\beta - \cos\gamma)` durch :math:`P`; so ist :math:`\triangle' = \frac{1}{4}r^2\sqrt{P}` und :math:`\triangle'' = R^2\sqrt{P}`, folglich weil :math:`r^2 = 2\mathfrak{r}R`:
+
+.. math::
+
+   \triangle' : \triangle'' = \mathfrak{r} : 2R
+
+d\. h. Der Inhalt des Dreiecks aus den Halbmessern der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise, verhält sich zum Inhalt des Dreiecks aus den Geraden :math:`AO, BO, CO`, wie der Halbmesser des in das Dreieck :math:`mnp` (Fig. 9.) beschriebenen Kreises zum Durchmesser des um das Dreieck :math:`ABC` beschriebenen.
+
+§. 78.
+------
+
+Wenn :math:`O', O'', O'''` die Mittelpunkte der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise sind, und man zieht die Geraden :math:`AO'`, :math:`BO''`, :math:`CO'''`, so ist:
+
+.. math::
+
+   AO' = \frac{\rho'}{\sin\frac{1}{2}\alpha}, \quad BO'' = \frac{\rho''}{\sin\frac{1}{2}\beta}, \quad CO''' = \frac{\rho'''}{\sin\frac{1}{2}\gamma}
+
+folglich :math:`AO' \cdot BO'' \cdot CO''' = \frac{\rho'\rho''\rho'''}{\sin\frac{1}{2}\alpha \sin\frac{1}{2}\beta \sin\frac{1}{2}\gamma}`. Nun ist aber (§. 76.) :math:`\rho'\rho''\rho''' = \mathfrak{r}\rho r` und :math:`\sin\frac{1}{2}\alpha \sin\frac{1}{2}\beta \sin\frac{1}{2}\gamma = \frac{r}{4R}`, folglich:
+
+.. math::
+
+   AO' \cdot BO'' \cdot CO''' = 4\mathfrak{r}\rho R = 2\rho r^2
+
+d\. h. Das senkrechte Parallelepiped aus den Abständen :math:`AO'`, :math:`BO''`, :math:`CO'''` ist gleich dem senkrechten Parallelepiped, dessen Grundfläche das Quadrat vom Halbmesser des in das Dreieck :math:`ABC` beschriebenen Kreises ist, und dessen Höhe der Durchmesser des in das Dreieck :math:`MNP` beschriebenen.

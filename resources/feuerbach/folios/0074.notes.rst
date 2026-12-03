@@ -1,0 +1,14 @@
+Folio 0074 — Editorial & Transcription Notes (p. 54)
+====================================================
+
+- **Printed page**: ``54`` (centered between rules ``— 54 —``).
+- **Sections**: Continuation and close of ``§. 85.``, followed by the entirety of ``§. 86.`` (unit ``feuerbach_1822/abschnitt_5/sec_71``).
+- **Key equations verified on scan**:
+  - ``§. 85.`` (cont.): :math:`Pe`, :math:`Pd`, :math:`\rho'' - \rho'`, :math:`\overline{O'O''}^2 = 4r^2\cos\frac{1}{2}\gamma^2`, yielding :math:`O'O'' = 2r\cos\frac{1}{2}\gamma`, :math:`O'O''' = 2r\cos\frac{1}{2}\beta`, :math:`O''O''' = 2r\cos\frac{1}{2}\alpha` (proving :math:`\triangle O'O''O''' \cong \triangle DEF`).
+  - ``§. 86.``: :math:`AE = \frac{Ae}{\cos\alpha} = \frac{1}{2}(-a + b + c)` and :math:`DE \parallel O'O''`.
+- **1822 printing anomalies & manuscript corrections**:
+  - In ``§. 85.``, line 3 (``Pd = ...``), the opening parenthesis ``(`` of ``(a + b - c)`` slipped down to the baseline beside the fraction rule.
+  - Heading of ``§. 86.`` is misprinted ``§. 36.`` in the 1822 text; normalized to ``§. 86.`` for canonical paragraph sequence (``§. 85.`` is cited correctly inside ``§. 86.``).
+  - In ``§. 86.``, line 2 prints :math:`Ae = \frac{1}{4}(-a + b + c)\cos\alpha` (misprint for :math:`\frac{1}{2}`); a 19th-century reader overwrote ``4`` with ``2`` and wrote ``\frac{1}{2}`` in ink in the white space directly above, left of ``§. 36.``. Preserved printed ``\frac{1}{4}`` verbatim in diplomatic text.
+  - In ``§. 86.``, line 4 prints ``der ... beschriebenen Kreis`` (for ``beschriebene``), and line 5 prints ``mit jenen`` (corrected in ink by a reader crossing out ``n`` and writing ``m`` in the right margin to read ``jenem``). Both printed forms preserved verbatim.
+  - Preserved 1822 notation ``\cos\frac{1}{2}\gamma^2`` and spellings ``Werthe``, ``Substituirt``, ``ergiebt``.

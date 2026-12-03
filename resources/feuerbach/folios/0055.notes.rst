@@ -1,0 +1,16 @@
+Folio 0055 — Diplomatic Notes (p. 35, §. 51.)
+=============================================
+
+- **Printed page**: 35 (centered header ``— 35 —``; no quire signature).
+- **Sections**: Continuation of ``§. 51.`` (unit ``feuerbach_1822/abschnitt_3/sec_51``; structurally within *Vierter Abschnitt*).
+- **Figure citations**: None on page (continues Tab. I, Fig. 7).
+- **Equations verified on scan**:
+  - :math:`\overline{OS}^2 = (AF - AP)^2 + (OP - SF)^2.`,
+  - :math:`AF = \frac{1}{2}(-a + b + c)`, :math:`AP = \frac{-a^2 + b^2 + c^2}{2c}`, :math:`AF - AP = \frac{(a - b + c)(a + b - c) - c(a + b - c)}{2c};` (identically equal to :math:`\frac{(a - b)(a + b - c)}{2c}`),
+  - :math:`OP = \frac{(-a^2 + b^2 + c^2)(a^2 - b^2 + c^2)}{8c\Delta}`, :math:`SF = \frac{2\Delta}{a + b + c}`, :math:`OP - SF = \frac{(-a^2 + b^2 + c^2)(a^2 - b^2 + c^2) - c(-a + b + c)(a - b + c)(a + b - c)}{8c\Delta}.`,
+  - :math:`\overline{OS}^2 = \frac{(-a + b + c)^2 (a - b + c)^2 (a + b - c)^2 - (-a^2 + b^2 + c^2)(a^2 - b^2 + c^2)(a^2 + b^2 - c^2)}{32\Delta^2},`,
+  - :math:`\overline{OS}^2 = 2r^2 - 2\rho R`,
+  - Printed excenter equations: :math:`\overline{OS'}^2 = 2r'^2 + 2\rho R`, :math:`\overline{OS''}^2 = 2r''^2 + 2\rho R`, :math:`\overline{OS'''}^2 = 2r'''^2 + 2\rho R`.
+- **1822 sign error in excenter equations of ``§. 51.``**: Because the second term :math:`\frac{(-a^2 + b^2 + c^2)(a^2 - b^2 + c^2)(a^2 + b^2 - c^2)}{32\Delta^2} = 2\rho R` is even in :math:`a, b, c` (both :math:`R` and :math:`\rho` negate when :math:`a \mapsto -a`), the true excenter identities are :math:`\overline{OS'}^2 = 2r'^2 - 2\rho R`, :math:`\overline{OS''}^2 = 2r''^2 - 2\rho R`, :math:`\overline{OS'''}^2 = 2r'''^2 - 2\rho R` (e.g., equilateral triangle with :math:`R = 1, r' = \frac{3}{2}, \rho = \frac{1}{4}`: :math:`OS' = 2`, :math:`\overline{OS'}^2 = 4 = 2(\frac{9}{4}) - 2(\frac{1}{4})(1)`). The 1822 print writes ``+ 2\rho R`` in all three equations and ``sammt dem Rechteck ...`` in the verbal statement; preserved verbatim in ``0055.rst``.
+- **Orthography**: Authentic 1822 forms preserved (``Substituirt``, ``Ausdrucke``, ``ergiebt``, ``Durchschnittspunkts``, ``Setzt`` [Fraktur ``tz`` ligature], ``nach einander``, ``Punkts``, ``Abstande``, ``Mittelpunkte``, ``ausserhalb``, ``sammt``).
+- **Cross-folio continuity**: Continues ``so ist:`` from folio ``0054`` (p. 34); ends mid-word with ``Halb-`` (printed ``Halb=``), continuing with ``messer`` at the top of p. 36 / folio ``0056``.

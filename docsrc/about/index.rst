@@ -38,7 +38,7 @@ Sources, Provenance & Methodology
 This edition synthesizes primary archival sources and rigorous symbolic computation:
 
 Archival Sources
-    * **Karl Wilhelm Feuerbach (1822)**: *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks und mehrerer durch sie bestimmten Linien und Figuren. Eine analytisch-trigonometrische Abhandlung*, with a *Vorrede* by :person:`Karl Buzengeiger <buzengeiger>` (Nürnberg: Bei Riegel und Wießner, 1822), pp. I–XVI, 1–62, with Tabulae I–II.
+    * **Karl Wilhelm Feuerbach (1822)**: *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks und mehrerer durch sie bestimmten Linien und Figuren. Eine analytisch-trigonometrische Abhandlung*, with a *Vorrede* by :person:`Karl Buzengeiger <buzengeiger>` (Nürnberg: Bei Riegel und Wießner, 1822), pp. I–XVI, 1–62, p. [63] *Berichtigungen*, with **Tabulae I–IV** (`Fig. 1–17`), digitized from 96 archival scans (BSB München ``bsb10053455``) and deterministically assembled via ``src/geometor/feuerbach/assemble.py``.
     * **Leonhard Euler (1767)**: *Solutio facilis problematum quorumdam geometricorum difficillimorum*, E325 (Petropoli, 1767; see standalone codex ``geometor/euler``).
 
 Digital Scriptorium Methodology

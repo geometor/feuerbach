@@ -1,0 +1,13 @@
+Folio 0079 — Editorial & Transcription Notes (p. 59)
+====================================================
+
+- **Printed page**: ``59`` (centered between rules ``— 59 —``).
+- **Sections**: Conclusion of ``2. Satz.``, complete ``3. Satz.``, and complete ``4. Satz.`` (closing unit ``feuerbach_1822/anhang/anhang_01``).
+- **Key synthetic proofs & Euclid citations verified on scan**:
+  - ``2. Satz.`` (cont.): cites Euclid ``VI. 4.``, ``III. 3.``, and ``1ten Satz`` (:math:`CO = 2KD = BG`), concluding :math:`\overline{AB}^2 + \overline{CO}^2 = \overline{AG}^2`.
+  - ``3. Satz.`` (:math:`2\triangle ABC = R(MN + MP + NP)`): cites Euclid ``III. 22.``, ``III. 21.`` (:math:`N\hat{C}O = N\hat{M}O`), ``VI. 4.`` (:math:`CO : MN = AC : AM`), ``III. 31.`` (:math:`A\hat{B}G = R`), ``III. 21.`` (:math:`A\hat{G}B = A\hat{C}B`), ``VI. 4.`` (:math:`AC : AM = AG : AB`), ``1ten Satz``, and ``VI. 16.`` (:math:`2\triangle ABK = \text{Rectg.}\; AK \cdot MN`, summed over the three subtriangles around :math:`K` to :math:`2\triangle ABC = \text{Rectg}\; AK(MN + MP + NP)`).
+  - ``4. Satz.`` (synthetic proof of ``§. 22.``): combines :math:`2\triangle ABC = r(AB + AC + BC)` with ``3. Satz.`` and Euclid ``VI. 16.`` to yield :math:`MN + MP + NP : AB + AC + BC = r : R`.
+- **1822 printing anomalies & typography**:
+  - Line 1 (``2. Satz.``): mechanical turned sort ``siud`` (inverted ``n``) for ``sind``; silently normalized to ``sind`` in ``0079.rst`` and logged here.
+  - In ``3. Satz.``, ``Rectg.`` is printed with a period in its first two occurrences (``Rectg. KD . AB``, ``Rectg. AK . MN``) and without a period in its last three occurrences (``Rectg CK . MP``, ``Rectg BK . NP``, ``Rectg AK (MN + MP + NP)``); exact period presence preserved verbatim.
+  - Preserved 1822 forms ``1ten Satz``, ``d. i.``, ``Eben so``, ``zusammen genommen``, ``Inhalte``, and unparenthesized proportion :math:`MN + MP + NP : AB + AC + BC = r : R`.

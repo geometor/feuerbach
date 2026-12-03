@@ -1,0 +1,16 @@
+Folio 0063 — Editorial & Transcription Notes (p. 43)
+====================================================
+
+- **Printed page**: ``43`` (centered between rules ``— 43 —``).
+- **Sections**: Opens ``§. 63.`` (unit ``feuerbach_1822/abschnitt_5/sec_63``), continuing mid-sentence onto folio ``0064`` (p. 44).
+- **Figure citations**: Right-margin ``Fig. 9.`` beside line 1; inline ``(Fig. 10.)`` in paragraph 5.
+- **Key equations verified on scan**:
+  - :math:`FDE = 90 - \frac{1}{2}\alpha`, :math:`DEF = 90 - \frac{1}{2}\beta`, :math:`EFD = 90 - \frac{1}{2}\gamma`.
+  - :math:`\triangle mnp = 2\triangle DEF \cdot \sin\frac{1}{2}\alpha \sin\frac{1}{2}\beta \sin\frac{1}{2}\gamma`, :math:`\sin\frac{1}{2}\alpha \sin\frac{1}{2}\beta \sin\frac{1}{2}\gamma = \frac{r}{4R}`, :math:`\frac{\triangle DEF}{\triangle} = \frac{r}{2R}`, hence :math:`\triangle mnp : \triangle DEF = \triangle DEF : \triangle`.
+  - :math:`\mu : \delta = \delta : \triangle`, :math:`\mu' : \delta' = \delta' : \triangle`, :math:`\mu'' : \delta'' = \delta'' : \triangle`, :math:`\mu''' : \delta''' = \delta''' : \triangle`.
+  - :math:`F'E'D' = BF'D' = \frac{1}{2}ABC` and :math:`m'n'p' = ABC`.
+- **1822 orthography, printing anomalies & marginalia**:
+  - Displayed equation line 8: the second :math:`\triangle` in ``= \triangle DEF`` is dropped slightly below baseline against the ``=`` sign in the 1822 setting.
+  - Mechanical printer typos emended in text and logged here: ``Berührunpspunkte`` → ``Berührungspunkte`` (paragraph 4) and ``Perpendiikel`` → ``Perpendikel`` (paragraph 5).
+  - Paragraph 5 prints ``so ist Winkel AE'F'`` without ``der``; a 19th-century reader inserted ``der`` in ink above the line. Printed wording preserved verbatim.
+  - Preserved 1822 spellings: ``seyen``, ``gleichwie``, ``Werthe``, ``Proportionaldreieck``, ``ausserhalb``, ``ergiebt``, and orthocenter label ``J`` of :math:`\triangle DEF`. Final line begins Sperrdruck emphasis continuing onto p. 44.

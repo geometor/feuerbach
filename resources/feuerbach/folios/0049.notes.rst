@@ -1,0 +1,12 @@
+Folio 0049 — Diplomatic Notes (p. 29, §. 43. – §. 44., end of Zweiter Abschnitt)
+================================================================================
+
+- **Printed page**: 29 (centered header ``— 29 —``; no quire signature; centered ornamental horizontal rule closing *Zweiter Abschnitt* below ``§. 44.``).
+- **Sections**: Complete ``§. 43.`` and complete ``§. 44.`` (concluding *Zweiter Abschnitt* and unit ``feuerbach_1822/abschnitt_2/sec_41``).
+- **Figure citations**: None on page (continues Tab. I, Fig. 5).
+- **Equations verified on scan**:
+  - ``§. 43.``: :math:`\overline{AO}^2 + \overline{BO}^2 + \overline{CO}^2 = 4R(R - \rho)` and :math:`\overline{AO}^2 + \overline{BO}^2 + \overline{CO}^2 = 2R(AM' + BN' + CP')`.
+  - ``§. 44.``: :math:`\overline{AM'}^2 + \overline{BN'}^2 + \overline{CP'}^2 = (AM' + BN' + CP')^2 - 2(AM' \cdot BN' + AM' \cdot CP' + BN' \cdot CP')`, :math:`AM' \cdot BN' + AM' \cdot CP' + BN' \cdot CP' = Q^2 - \rho(4R - \rho)`, :math:`AM' + BN' + CP' = 2(R - \rho)`, and printed result :math:`\overline{AM'}^2 + \overline{BN'}^2 + \overline{CP'}^2 = 4R^2 + 2(\rho^2 + Q^2)`.
+- **1822 printed sign error in ``§. 44.``**: Algebraically, :math:`4(R - \rho)^2 - 2\bigl(Q^2 - \rho(4R - \rho)\bigr) = 4R^2 + 2(\rho^2 - Q^2)`, not :math:`4R^2 + 2(\rho^2 + Q^2)` (e.g., for an equilateral triangle with :math:`R = 1`, :math:`\overline{AM'}^2 + \overline{BN'}^2 + \overline{CP'}^2 = \frac{3}{4}`, :math:`\rho = \frac{1}{4}`, :math:`Q^2 = \frac{27}{16}`, giving :math:`4 + 2(\frac{1}{16} - \frac{27}{16}) = \frac{3}{4}`). The 1822 text prints ``+ Q^2`` and carries the sign error into the verbal theorem (``sammt dem halben Quadrat vom Umfange dieses Dreiecks`` instead of ``weniger ...``); preserved verbatim in ``0049.rst``.
+- **Orthography**: Authentic 1822 forms preserved (``Punktes``, ``sammt``, ``Umfange``).
+- **Cross-folio continuity**: Concludes *Zweiter Abschnitt* at ``§. 44.`` (note that *Zweiter Abschnitt* ends at ``§. 44.``, not ``§. 48.``); *Dritter Abschnitt* begins on p. 30 / folio ``0050``.

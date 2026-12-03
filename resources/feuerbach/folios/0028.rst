@@ -1,0 +1,41 @@
+:folio: 0028
+:page: 8
+:language: de
+:unit: feuerbach_1822/abschnitt_1/sec_08
+
+.. math::
+
+   d'^2 + e'^2 + f'^2 : 2r'^2 &= r'' + r''' - r : R \\
+   d''^2 + e''^2 + f''^2 : 2r''^2 &= r' + r''' - r : R \\
+   d'''^2 + e'''^2 + f'''^2 : 2r'''^2 &= r' + r'' - r : R
+
+d\. h. In jedem Dreieck verhält sich die Summe der Quadrate von den Seiten desjenigen Dreiecks, welches die Berührungspunkte irgend eines seiner ausserhalb berührenden Kreise bilden, zum doppelten Quadrat vom Halbmesser dieses Kreises, wie sich verhält die Summe der Halbmesser der beiden übrigen ausserhalb berührenden Kreise, weniger dem Halbmesser des einbeschriebenen zum Halbmesser des umbeschriebenen Kreises.
+
+Wir werden übrigens auf die Betrachtung der Seiten dieser Dreiecke :math:`\delta`, :math:`\delta'`, :math:`\delta''`, :math:`\delta'''` noch einmal §. 69. 70. zurückkommen.
+
+§. 11.
+------
+
+Es ist :math:`AS = \frac{r}{\sin \frac{1}{2}\alpha}`, :math:`BS = \frac{r}{\sin \frac{1}{2}\beta}`, :math:`CS = \frac{r}{\sin \frac{1}{2}\gamma}`; also :math:`AS \cdot BS \cdot CS = \frac{r^3}{\sin \frac{1}{2}\alpha \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma}`.
+
+Nun ist aber wenn man die Sinus dieser halben Winkel durch die Seiten darstellt:
+
+.. math::
+
+   \sin \frac{1}{2}\alpha \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma = \frac{(-a+b+c)(a-b+c)(a+b-c)}{8abc} = \frac{r}{4R};
+
+folglich:
+
+.. math::
+
+   AS \cdot BS \cdot CS = 4r^2 R
+
+Sezt man hierinn nach und nach :math:`a`, :math:`b`, :math:`c` negativ, so erhält man ferner, wenn man von dem Zeichen :math:`(-)`, mit welchem diese Resultate erscheinen werden, als ohne Einfluß auf die Betrachtung ihrer absoluten Größe, abstrahirt;
+
+.. math::
+
+   AS' \cdot BS' \cdot CS' &= 4r'^2 R \\
+   AS'' \cdot BS'' \cdot CS'' &= 4r''^2 R \\
+   AS''' \cdot BS''' \cdot CS''' &= 4r'''^2 R
+
+d\. h. Der Mittelpunkt jedes die drei Seiten eines Dreiecks berührenden Kreises liegt also, daß das senkrechte Parallelepiped aus seinen drei Abständen von den Winkelpunkten des Dreiecks gleich ist dem senkrechten Parallelepiped,

@@ -1,0 +1,34 @@
+:folio: 0057
+:page: 37
+:language: de
+:unit: feuerbach_1822/abschnitt_4/sec_52
+
+Kreises, gleich dem Quadrat vom Halbmesser dieses Kreises, weniger dem doppelten Rechteck aus eben diesem Halbmesser in den Durchmesser desjenigen Kreises, welcher in das durch die Fußpunkte jener Perpendikel bestimmte Dreieck beschrieben ist.
+
+.. unit-break:: feuerbach_1822/abschnitt_4/sec_54
+
+§. 54.
+------
+
+Man nehme :math:`L` für den Mittelpunkt des um das Dreieck :math:`MNP` beschriebenen Kreises, dessen Halbmesser (§. 26.) gleich :math:`\frac{1}{2} R` gefunden wurde, und ziehe die Gerade :math:`OL`; so ist, weil :math:`O` zugleich der Mittelpunkt des in das Dreieck :math:`MNP` beschriebenen Kreises, (§. 49.) :math:`\overline{OL}^2 = \frac{1}{4} R^2 - \rho R` und, da wir so eben :math:`\overline{KO}^2 = R^2 - 4\rho R` hatten, so folgt :math:`\overline{KO}^2 = 4\overline{OL}^2` oder:
+
+.. math::
+
+   KO = 2OL
+
+Wäre das Dreieck :math:`ABC` stumpfwinklig, z. B. bei :math:`A`, so würde man aus den Werthen :math:`\overline{OL}^2 = \frac{1}{4} R^2 + \overset{(1)}{\rho} R` und :math:`\overline{KO}^2 = R^2 + 4\overset{(1)}{\rho} R` das nämliche Resultat finden, so daß man den Satz erhält:
+
+In jedem Dreieck ist der Durchschnittspunkt seiner Perpendikel vom Mittelpunkt des umbeschriebenen Kreises noch einmal so weit entfernt als vom Mittelpunkte desjenigen Kreises, welcher durch die Fußpunkte jener Perpendikel geht.
+
+§. 55.
+------
+
+Man fälle aus dem Mittelpunkte :math:`L` auf die Geraden :math:`AB, CP` die Senkrechten :math:`LJ, LH`, so ist :math:`LJ = PH` und, weil bei :math:`H` ein rechter Winkel, so ist bekanntlich im Dreieck :math:`OPL`, :math:`PH = \frac{-\overline{OL}^2 + \overline{OP}^2 + \overline{LP}^2}{2OP}`. Nun ist aber :math:`LP = \frac{1}{2} R` und (§. 54.) :math:`\overline{OL}^2 = \frac{1}{2} R^2 - \rho R`, ferner (§. 35. 45.) :math:`OP \cdot Kc = \rho R`, folglich :math:`\overline{LP}^2 - \overline{OL}^2 = OP \cdot Kc`. Substituirt man diesen Ausdruck in :math:`PH = LJ` so ergiebt sich:
+
+.. math::
+
+   LJ = \frac{1}{2}(OP + Kc)
+
+Aus welcher Eigenschaft man bekanntlich schließt, daß die Punkte :math:`O, L, K` in ein und derselben geraden Linie liegen, und es erhellet der Satz:
+
+In jedem Dreieck liegen der Mittelpunkt des umbeschriebenen Kreises, der

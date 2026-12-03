@@ -1,0 +1,35 @@
+:folio: 0051
+:page: 31
+:language: de
+:unit: feuerbach_1822/abschnitt_3/sec_45
+
+d. h. Den drei Abständen des Mittelpunkts des um das Dreieck :math:`ABC` beschriebenen Kreises von den Seiten dieses Dreiecks kommen folgende Eigenschaften zu:
+
+1.) Ihre Summe ist gleich der Summe der Halbmesser vom ein- und umbeschrieben Kreise.
+
+2.) Das Quadrat jeder Seite eines Dreiecks sammt dem vierfachen Quadrat ihres Abstands vom Mittelpunkt des umbeschriebenen Kreises, ist gleich dem Quadrat vom Durchmesser dieses Kreises.
+
+3.) Die Summe ihrer Quadrate ist gleich dem Quadrat vom Halbmesser des umbeschriebenen Kreises, weniger dem Rechteck aus diesem Halbmesser in den Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises.
+
+4.) Das Rechteck aus irgend einem dieser Abstände in den Abstand der nämlichen Seite vom Durchschnittspunkt der Perpendikel im Dreieck :math:`ABC`, ist gleich dem Rechteck aus den Halbmessern des in das Dreieck :math:`MNP` und um das Dreieck :math:`ABC` beschriebenen Kreises.
+
+5.) Das senkrechte Parallelepiped aus ihnen ist halb so groß als das senkrechte Parallelepiped, dessen Grundfläche das Quadrat vom Halbmesser des umbeschriebenen Kreises ist, und dessen Höhe der Halbmesser des in das Dreieck :math:`MNP` beschriebenen.
+
+Die erste dieser Relationen, so wie der Satz im vorigen §., findet sich schon in *Carnot's* Geometrie der Stellung.
+
+§. 47.
+------
+
+Bezeichnet man die Halbmesser der um die Dreiecke :math:`BCK, ACK, ABK` beschriebenen Kreise der Ordnung nach durch :math:`R', R'', R'''`, so ist :math:`R' = \frac{aR^2}{4 \triangle BCK}` und, weil :math:`\triangle BCK = \frac{1}{2} aR \cos \alpha`, so kommt:
+
+.. math::
+
+   R' = \frac{R}{2\cos \alpha}; \quad \text{eben so } R'' = \frac{R}{2\cos \beta}, \quad \text{und } R''' = \frac{R}{2\cos \gamma}.
+
+Multiplicirt man diese Werthe in die von :math:`Ka, Kb, Kc`, so wird:
+
+.. math::
+
+   2R' \cdot Ka = 2R'' \cdot Kb = 2R''' \cdot Kc = R^2
+
+d. h. In jedem Dreieck ist das Rechteck aus dem Abstand des Mittelpunk-

@@ -1,23 +1,25 @@
 :layout: book
-:canonical_id: Section III
-:breadcrumb_title: Section III
 :order: 4
-:title: Third Section: Distances from the Circumcenter and Orthocenter (§§ 49–53)
-:excerpt: Exact squared distances from circumcenter K and orthocenter O to the four tritangent centers S, S', S'', S''', citing Euler (1765) and Fuß (1797), culminating in KO² = R² − 4ρR (§§ 49–53).
-:card_image: _static/constructions/euler_1765_centers.svg
+:breadcrumb_title: Section III (§§ 45–48)
+:title: Section III: The Circumcenter of the Triangle (§§ 45–48)
+:tracks: English: index | Summary: summary
+:folios: 0050, 0051, 0052
+:page: 30–32
+:excerpt: Feuerbach's short third section dedicated to the circumcenter K, its perpendicular distances to the sides, Carnot's identity Ka + Kb + Kc = R + r, and its distances to the vertices of the orthic triangle (§§ 45–48, pp. 30–32, Tab. I Fig. 6).
+:card_image: sec_45/0085.g6.svg
+:media_style: vector
 
-.. _fb-03-container:
-.. _fb-abschnitt-3:
+.. _feuerbach-abschnitt-3:
 
-Third Section: Distances from the Circumcenter and Orthocenter (§§ 49–53)
-=========================================================================
+Section III: The Circumcenter of the Triangle (§§ 45–48)
+========================================================
 
-.. rubric:: Karl Wilhelm Feuerbach — *Properties of Several Remarkable Points of the Rectilinear Triangle* (1822, pp. 33–36)
-
-Section III determines the exact mutual quadrances between the circumcenter K = X(3), orthocenter O = X(4), and the four tritangent centers S, S', S'', S'''. Feuerbach cites Euler (1765) and Fuß (1797) for KS^2 = R^2 - 2rR (§ 49), proves sum(KS_i^2) = 12R^2 (§ 50), deduces OS^2 = 2r^2 - 2rho R (§ 51), and proves the foundational distance KO^2 = R^2 - 4rho R (§ 53).
-
-Sections
---------
+.. rubric:: *Dritter Abschnitt: Vom Mittelpunkte des Kreises, welcher um ein Dreieck beschrieben ist* (pp. 30–32, §§ 45–48, Tab. I Fig. 6)
 
 .. collection::
    :sort: order
+
+.. toctree::
+   :hidden:
+
+   summary

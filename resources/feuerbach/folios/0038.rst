@@ -1,0 +1,29 @@
+:folio: 0038
+:page: 18
+:language: de
+:unit: feuerbach_1822/abschnitt_2/sec_23
+
+§. 24.
+------
+
+Wenn :math:`\rho` den Halbmesser vom innerhalb berührenden Kreise des Dreiecks :math:`MNP` vorstellt und :math:`\overset{(1)}{\rho}, \overset{(2)}{\rho}, \overset{(3)}{\rho}` der Ordnung nach die Halbmesser seiner ausserhalb berührenden in den Ebenen der Winkel :math:`PMN`, :math:`MNP`, :math:`NPM` befindlichen Kreise, so sind nach §. 2. 23. für das spitzwinklige Dreieck :math:`ABC`:
+
+.. math::
+
+   \rho = \frac{4\Delta \cos \alpha \cos \beta \cos \gamma}{a \cos \alpha + b \cos \beta + c \cos \gamma}, \qquad \overset{(1)}{\rho} = \frac{4\Delta \cos \alpha \cos \beta \cos \gamma}{-a \cos \alpha + b \cos \beta + c \cos \gamma},
+
+und für ein bei :math:`A` stumpfwinkliges Dreieck :math:`ABC`:
+
+.. math::
+
+   \rho = -\frac{4\Delta \cos \alpha \cos \beta \cos \gamma}{-a \cos \alpha + b \cos \beta + c \cos \gamma}, \qquad \overset{(1)}{\rho} = -\frac{4\Delta \cos \alpha \cos \beta \cos \gamma}{a \cos \alpha + b \cos \beta + c \cos \gamma}.
+
+Da nun allgemein aus §. 19. :math:`a \cos \alpha + b \cos \beta + c \cos \gamma = \frac{2\Delta}{R}`, so erhält man für das spitzwinklige Dreieck :math:`ABC`:
+
+.. math::
+
+   \rho = 2R \cos \alpha \cos \beta \cos \gamma = \frac{(-a^2 + b^2 + c^2)(a^2 - b^2 + c^2)(a^2 + b^2 - c^2)}{16abc\Delta},
+
+hingegen für das bei :math:`A` stumpfwinklige :math:`\overset{(1)}{\rho} = -2R \cos \alpha \cos \beta \cos \gamma`; woraus man offenbar sieht, daß allgemein, wenn das Dreieck :math:`ABC` stumpfwinklig z. B. bei :math:`A` wird, der Werth von :math:`\rho` oder dem Halbmesser vom innerhalb berührenden Kreise des Dreiecks :math:`MNP` übergeht in den negativen Werth von :math:`\overset{(1)}{\rho}` oder dem Halbmesser desjenigen ausserhalb berührenden Kreises dieses Dreiecks, welcher die, diesem stumpfen Winkel :math:`A` gegenüberliegende, Seite :math:`NP` selbst berührt. Wir werden uns daher von nun an, da wir den Halbmesser :math:`\rho` in den Kalkul einführen, füglich auf das spitzwinklige Dreieck beschränken können, indem man die folgenden Sätze sogleich für das stumpfwinklige Dreieck umformen kann, wenn man :math:`\rho` in :math:`-\overset{(1)}{\rho}`, :math:`-\overset{(2)}{\rho}`, :math:`-\overset{(3)}{\rho}` verwandelt, je nachdem der Winkel :math:`A`, :math:`B`, :math:`C` stumpf angenommen wird.
+
+Man bemerke auch, daß die Winkelpunkte :math:`A, B, C` sammt dem Durchschnittspunkt :math:`O` der Perpendikel des Dreiecks :math:`ABC` zugleich die Mittelpunkte der vier Kreise sind, welche die drei Seiten des Dreiecks :math:`MNP` berühren, und daß für das spitzwinklige Dreieck :math:`ABC` der Durchschnittspunkt seiner Perpendikel für das stumpfwinklige hingegen der Scheitel des stumpfen Winkels jedesmal in den Mittelpunkt des innerhalb berührenden Kreises des Dreiecks :math:`MNP` falle. Dieses ergiebt sich sehr leicht aus der Betrachtung, daß, weil um die Vierecke :math:`ANOP`, :math:`BMOP` Kreise beschrieben werden können, der Winkel :math:`APN = BPM`; was eben so bei :math:`M` und :math:`N` statt

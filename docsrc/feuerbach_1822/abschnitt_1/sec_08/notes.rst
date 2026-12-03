@@ -1,43 +1,73 @@
 :layout: book
+:type: notes
 :canonical_id: §§ 8–11 (Notes)
 :breadcrumb_title: Notes
 :order: 4
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0025, 0026, 0027, 0028, 0029
+:page: 5–9
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
 .. _fb-notes-s08:
 
-§§ 8–11: §§ 8–11: Contact Triangles δ, δ', δ'', δ''' and Vertex-to-Center Products — Notes
-==========================================================================================
+§§ 8–11. Contact Triangles — Scholarly & Symbolic Notes
+=======================================================
 
-.. rubric:: Historical, Philological & Symbolic Commentary
+.. rubric:: 1822 Errata, Sign-Involution Method & Rational Benchmark Verification (pp. 5–9)
 
-GEOMETOR Commentary & Symbolic Notes
-------------------------------------
+1. 1822 Witness Typography & Feuerbach's *Berichtigungen* (p. 63)
+-----------------------------------------------------------------
 
-1. The Algebraic Sign-Flip Principle (§ 8, p. 6)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Two entries in Feuerbach's p. 63 *Berichtigungen* (folio `0083`) pertain to §§ 8–11:
 
-Already on page 6, :person:`Feuerbach <feuerbach>` explicitly articulates the algebraic transformation that governs his entire monograph: replacing :math:`+a` by :math:`-a` while holding :math:`+b, +c` and the positive magnitude of :math:`\Delta` fixed sends
+- **p. 5 (folio `0025`, § 8)**: *"S. 5 Z. 11 v. O. lies das Komma vor des nach Kreises"* (adjusting comma placement in the description of :math:`\triangle D'E'F'`).
+- **p. 8 (folio `0028`, § 11)**: *"S. 8 Z. 9 v. U. st. hierinn l. hierin"* (normalizing doubled ``nn``).
+- **Exponent Convention (§ 10, p. 7)**: Throughout 1822, Feuerbach sets :math:`\cos \frac{1}{2}\alpha^2` to mean :math:`(\cos \frac{1}{2}\alpha)^2 = \cos^2 \frac{1}{2}\alpha`, preserved diplomatically in the German track and written in standard modern LaTeX in the English track for clarity.
 
-.. math::
+2. Algebraic Structure of Feuerbach's Side-Negation Rule
+--------------------------------------------------------
 
-   r = \frac{2\Delta}{a+b+c} \longmapsto r' = \frac{2\Delta}{-a+b+c},
-   \qquad
-   R = \frac{abc}{4\Delta} \longmapsto \frac{(-a)bc}{4\Delta} = -R.
+Replacing :math:`a \mapsto -a` in Heron's factors permutes :math:`(a+b+c) \leftrightarrow (-a+b+c)` and sends :math:`(a-b+c) \mapsto -(a+b-c)`, :math:`(a+b-c) \mapsto -(a-b+c)`. Consequently the product :math:`16\triangle^2` is strictly invariant (so :math:`\triangle` keeps its positive branch), while :math:`R = \frac{abc}{4\triangle}` negates and :math:`(r, r', r'', r''') \mapsto (r', r, -r''', -r'')`. Every rational function of :math:`(a, b, c)` constructed from the incircle thus generates its three excircle counterparts mechanically—an algebraic duality that Feuerbach wields throughout Sections I, IV, and V.
 
-Notice how carefully Feuerbach records ``+R zu -R`` on p. 6! In §§ 8, 11, 13, and 57 this rule works without flaw because :math:`R` appears linearly (or after :math:`\rho` has cancelled). In **§ 51** (p. 35), however, applying the same rule mechanically to :math:`\overline{OS}^2 = 2r^2 - 2\rho R` without tracking that :math:`\rho` *also* negates under :math:`a \mapsto -a` produces the celebrated sign slip analyzed in :ref:`Chapter III Notes <fb-03-notes>`.
+3. Exact Rational Verification on (15, 13, 14)
+----------------------------------------------
 
-2. Circumcircle of ABC as Nine-Point Circle of the Excentral Triangle
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+For :math:`(a, b, c) = (15, 13, 14)`, :math:`\triangle = 84`, :math:`R = \frac{65}{8}`, :math:`(r, r', r'', r''') = (4, 14, \frac{21}{2}, 12)`:
 
-In **§ 1** (p. 2) Feuerbach proves that :math:`\triangle ABC` is the :term:`orthic triangle <orthic-triangle>` of the excentral triangle :math:`\triangle S'S''S'''`, with :math:`S = X(1)` as its orthocenter. Combined with **§ 17** (:math:`SS'^2 + S''S'''^2 = (4R)^2`), this means that the circumcircle :math:`(ABC)` of radius :math:`R` is simultaneously the :term:`nine-point circle <nine-point-circle>` of :math:`\triangle S'S''S'''`, whose circumradius is :math:`R_{\text{ex}} = 2R`!
+- **§ 8 (Contact Areas)**: :math:`\delta = \frac{1344}{65}`, :math:`\delta' = \frac{4704}{65}`, :math:`\delta'' = \frac{3528}{65}`, :math:`\delta''' = \frac{4032}{65}`; every ratio :math:`\delta^{(k)}/r^{(k)} = \frac{336}{65} = \frac{\triangle}{2R}`.
+- **§ 9 (Area Sum)**: :math:`\delta' + \delta'' + \delta''' = \frac{12264}{65} = \frac{1344}{65} + 168 = \delta + 2\triangle`.
+- **§ 10 (Incontact Side-Square Sum)**: :math:`\overline{DE}^2 + \overline{DF}^2 + \overline{EF}^2 = \frac{2 \cdot 16 \cdot (73/2)}{65/8} = \frac{9344}{65}`.
+- **§ 11 (Vertex-Distance Products)**: :math:`AS \cdot BS \cdot CS = 4(16)\bigl(\frac{65}{8}\bigr) = 520` and :math:`AS' \cdot BS' \cdot CS' = 4(196)\bigl(\frac{65}{8}\bigr) = 6370`.
 
-3. Exact Benchmark Values on the Canonical (15, 13, 14) Triangle
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
 
-In :func:`~geometor.feuerbach.primitives.construct_fundamental_centers` and :func:`~geometor.feuerbach.tangency.construct_feuerbach_tangency`, with :math:`(a, b, c) = (15, 13, 14)`, :math:`\Delta = 84`, :math:`s = 21`, :math:`R = \frac{65}{8}`:
+Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
 
-* Centers: :math:`S = (6, 4)`, :math:`S' = J_a = (21, 14)`, :math:`S'' = J_b = (-7, \frac{21}{2})`, :math:`S''' = J_c = (8, -12)`.
-* Tritangent radii: :math:`r = 4`, :math:`r' = r_a = 14`, :math:`r'' = r_b = \frac{21}{2}`, :math:`r''' = r_c = 12`.
-* Verification of **§ 2**: :math:`rr'r''r''' = 4 \cdot 14 \cdot \frac{21}{2} \cdot 12 = 7056 = 84^2 = \Delta^2`.
-* Verification of **§ 5**: :math:`r' + r'' + r''' - r = 14 + \frac{21}{2} + 12 - 4 = \frac{65}{2} = 4 \cdot \frac{65}{8} = 4R`.
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1822 p.
+     - Calibrated Assets
+     - Witness Notes & Archival Links
+   * - `0025 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0025.png>`__
+     - 5
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0025.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0025.notes.rst>`__)
+   * - `0026 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0026.png>`__
+     - 6
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0026.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0026.notes.rst>`__)
+   * - `0027 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0027.png>`__
+     - 7
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0027.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0027.notes.rst>`__)
+   * - `0028 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0028.png>`__
+     - 8
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0028.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0028.notes.rst>`__)
+   * - `0029 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0029.png>`__
+     - 9
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0029.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0029.notes.rst>`__)

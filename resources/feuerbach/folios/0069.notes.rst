@@ -1,0 +1,13 @@
+Folio 0069 — Editorial & Transcription Notes (p. 49)
+====================================================
+
+- **Printed page**: ``49`` (centered between rules ``— 49 —``); quire signature ``7`` below the bottom line.
+- **Sections**: Conclusion of ``§. 73.``, entirety of ``§. 74.`` and ``§. 75.``, and opening of ``§. 76.`` (unit ``feuerbach_1822/abschnitt_5/sec_71``).
+- **Figure citations**: Inline ``(Fig. 9.)`` in both ``§. 74.`` and ``§. 75.``.
+- **Key equations verified on scan**:
+  - ``§. 73.`` (obtuse at :math:`A`): :math:`OM - ON - OP = r - \overset{(1)}{\rho} - \rho' + \rho'' + \rho'''`.
+  - ``§. 74.``: :math:`\rho'^2 + \rho''^2 + \rho'''^2 = 2\mathfrak{r}(R - \rho)`.
+  - ``§. 75.``: :math:`\rho'\rho'' + \rho'\rho''' + \rho''\rho''' = 2\mathfrak{r}^2 + \mathfrak{r}(\rho + 2r)`.
+  - ``§. 76.``: :math:`\rho'\rho''\rho''' = \mathfrak{r}\rho r` (Fraktur :math:`\mathfrak{r}` first, Greek :math:`\rho`, Roman :math:`r` last).
+- **1822 orthography & notation**:
+  - Preserved 1822 notation ``\cos\alpha^2 + \cos\beta^2 + \cos\gamma^2``, Fraktur :math:`\mathfrak{r}` vs. Roman :math:`r`, and spellings ``Werthe``, ``addirt``, ``ergiebt``, ``sammt``, ``Multiplicirt``, ``in einander``.

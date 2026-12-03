@@ -1,0 +1,12 @@
+Folio 0039 — Diplomatic Notes (p. 19, §. 24. end – §. 27.)
+==========================================================
+
+- **Printed page**: 19 (centered header ``— 19 —``).
+- **Sections**: End of ``§. 24.``, complete ``§. 25.``, ``§. 26.``, and ``§. 27.`` (unit ``feuerbach_1822/abschnitt_2/sec_23``).
+- **Figure citations**: Implicit reference to *Fig. 2.* (``der nämlichen Figur``) in ``§. 24.``.
+- **Equations verified on scan**:
+  - ``§. 25.``: :math:`\triangle MNP : \Delta = \rho : R`.
+  - ``§. 26.``: Circumradius of orthic triangle :math:`\frac{MN \cdot MP \cdot NP}{4 \triangle MNP} = \frac{abc \cos \alpha \cos \beta \cos \gamma}{8\Delta \cos \alpha \cos \beta \cos \gamma} = \frac{1}{2} R`.
+  - ``§. 27.``: :math:`\rho + 2R = 2R(1 + \cos \alpha \cos \beta \cos \gamma)`, polynomial identity :math:`16\Delta^2 (a^2 + b^2 + c^2) = 8a^2 b^2 c^2 + (-a^2 + b^2 + c^2)(a^2 - b^2 + c^2)(a^2 + b^2 - c^2)`, :math:`\rho + 2R = \frac{a^2 + b^2 + c^2}{4R}`, and :math:`a^2 + b^2 + c^2 = 4R(\rho + 2R) = 4\rho R + 8R^2`.
+- **Orthography**: Authentic 1822 forms preserved (``sammt``, ``Quadrat``, ``Durchschnittspunkte``). No comma printed after ``(§. 24.)``.
+- **Cross-folio continuity**: Ends cleanly with a period at the end of ``§. 27.``.

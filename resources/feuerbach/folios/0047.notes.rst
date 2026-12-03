@@ -1,0 +1,11 @@
+Folio 0047 — Diplomatic Notes (p. 27, §. 39. end – §. 40.)
+==========================================================
+
+- **Printed page**: 27 (centered header ``— 27 —``; no quire signature).
+- **Sections**: End of ``§. 39.`` and complete ``§. 40.`` (concluding unit ``feuerbach_1822/abschnitt_2/sec_30``).
+- **Figure citations**: None on page (continues Tab. I, Fig. 2).
+- **Equations verified on scan**:
+  - ``§. 39.``: :math:`\cos \alpha^2 \cos \beta^2 + \cos \alpha^2 \cos \gamma^2 + \cos \beta^2 \cos \gamma^2 = \frac{\Delta^2 - \rho R^2 (4R - \rho)}{4R^4}` and :math:`\overline{OM}^2 + \overline{ON}^2 + \overline{OP}^2 = Q^2 - \rho(4R - \rho)` with :math:`\Delta = QR` and :math:`Q = \frac{1}{2}(MN + MP + NP)`.
+  - ``§. 40.``: :math:`AB \cdot AO \cdot BO = 4cR^2 \cos \alpha \cos \beta`, :math:`\triangle ABO = cR \cos \alpha \cos \beta`, circumradius :math:`= \frac{AB \cdot AO \cdot BO}{4 \triangle ABO} = R` (orthocentric system theorem and dual theorem for the incenter/excenters).
+- **Orthography**: Authentic 1822 forms preserved (``Werthe``, ``substituirt``, ``so eben``, ``ergiebt``, ``Überschuß``, ``eben so``, ``sammt``, ``Grösse`` [twice with double long-s ``ſſ``], ``ausserhalb``, ``dargethan``, ``zu einander``). Note semicolon after ``ist;`` introducing the displayed equation.
+- **Cross-folio continuity**: Continues ``auf diesen:`` from folio ``0046`` (p. 26); concludes ``§. 40.`` at page bottom, leading into ``§. 41.`` on p. 28 / folio ``0048``.

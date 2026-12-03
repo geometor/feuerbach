@@ -1,0 +1,12 @@
+Folio 0059 — Diplomatic Notes (p. 39, §. 58. – §. 60.)
+======================================================
+
+- **Printed page**: 39 (centered header ``— 39 —``; no quire signature).
+- **Sections**: Complete ``§. 58.``, complete ``§. 59.``, and start of ``§. 60.`` (starts unit ``feuerbach_1822/abschnitt_4/sec_58`` at top of page). Structurally still within *Vierter Abschnitt*.
+- **Figure citations**: None on page (continues Tab. I, Fig. 7).
+- **Equations verified on scan**:
+  - ``§. 58.``: :math:`LS + LS' + LS'' + LS''' = 6R`.
+  - ``§. 59.``: :math:`\overline{LS}^2 + \overline{LS'}^2 + \overline{LS''}^2 + \overline{LS'''}^2 = 13R^2 - 4\rho R;`, :math:`\overline{KO}^2 + \overline{KS}^2 + \overline{KS'}^2 + \overline{KS''}^2 + \overline{KS'''}^2 = \overline{LS}^2 + \overline{LS'}^2 + \overline{LS''}^2 + \overline{LS'''}^2`, and :math:`\overline{KO}^2 = 4\overline{KL}^2`.
+  - ``§. 60.`` (Euler line / centroid :math:`G`): :math:`Gc : GC = Kc : OC`, :math:`OC = 2Kc`, :math:`GC = 2Gc`.
+- **Typography & orthography**: ``*Carnot*`` is letter-spaced (Sperrdruck); parenthetical citation reads ``(a. O.)``. Authentic 1822 spellings preserved (``Werthe``, ``addirt``, ``Mittelpunkte`` / ``Mittelpunkt``, ``Abstande``, ``von einander``, ``seyn``, ``Theile``, ``getheilt``, ``Theilungspunkte``, ``Punkts``). Note comma after ``gleich ist,`` in ``§. 58.`` and missing comma after ``OC = 2Kc`` in ``§. 60.``.
+- **Cross-folio continuity**: Begins cleanly with ``§. 58.`` at top of p. 39; ends mid-sentence with ``Abstände dieses Punkts von den`` continuing at the top of p. 40 / folio ``0060``.

@@ -1,0 +1,8 @@
+Folio 0008 — Editorial Notes (Vorrede, p. IV)
+=============================================
+
+- **Witness**: ``0008.png`` (printed header ``— IV —``).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Printing Anomaly (Dittography)**: Lines 12–13 print ``von einer ganz be=`` / ``besondern Natur`` (compositor's syllable repetition across the line break). Emended to ``besondern`` in the reading transcription while recorded here.
+- **Orthography**: Preserved 1822 forms *andern*, *besondern*, *Hilfe*, *studirt*, *Reichthum*, *Hilfsmitteln*, *Vortheile*, *blos*, *Cylinder*, *Theile*.
+- **Continuity**: Continues the opening paragraph from folio ``0007`` (p. III) and continues without a paragraph break onto folio ``0009`` (p. V).

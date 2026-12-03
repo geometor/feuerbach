@@ -1,0 +1,12 @@
+Folio 0052 — Diplomatic Notes (p. 32, §. 47. end – §. 48.)
+==========================================================
+
+- **Printed page**: 32 (centered header ``— 32 —``; no quire signature).
+- **Sections**: End of ``§. 47.`` and complete ``§. 48.`` (concluding unit ``feuerbach_1822/abschnitt_2/sec_41``; structurally within *Dritter Abschnitt*).
+- **Figure citations**: None on page (continues Tab. I, Fig. 6).
+- **Equations verified on scan**:
+  - ``§. 47.``: :math:`R' \cdot AO = R'' \cdot BO = R''' \cdot CO = R^2`.
+  - ``§. 48.``: :math:`\cos \alpha \cos \beta \cos \gamma = \frac{\rho}{2R}`, :math:`\cos \alpha \cos \beta + \cos \alpha \cos \gamma + \cos \beta \cos \gamma = \frac{r^2 + R(\rho + 2r)}{2R^2}`, :math:`2\rho (R' + R'' + R''') = r^2 + R(\rho + 2r)`, :math:`R' + R'' + R''' : OM + ON + OP = R : 2\rho`, and obtuse variant :math:`R'' + R''' - R' : OM - ON - OP = R : 2\overset{(1)}{\rho}.`.
+- **1822 sign discrepancy in obtuse formula of ``§. 48.``**: When :math:`\alpha > 90^\circ` (so :math:`\rho = -\overset{(1)}{\rho}` and :math:`R' = -\frac{R}{2\cos \alpha} > 0`), substituting :math:`\rho = -\overset{(1)}{\rho}` yields :math:`R'' + R''' - R' : ON + OP - OM = R : 2\overset{(1)}{\rho}` (equivalently :math:`R' - R'' - R''' : OM - ON - OP = R : 2\overset{(1)}{\rho}`); for example, with :math:`\alpha = 120^\circ, \beta = \gamma = 30^\circ, R = 1`, :math:`R'' + R''' - R' = \frac{2 - \sqrt{3}}{\sqrt{3}} > 0` while :math:`OM - ON - OP = \frac{3}{2} - \sqrt{3} < 0`. The 1822 text prints ``OM - ON - OP`` without reversing the sign; preserved verbatim in ``0052.rst``.
+- **Orthography**: Authentic 1822 forms preserved (``Quadrate``, ``Setzt``, ``gleichgeltenden``, ``Werthe``, ``Abstande``, ``Durchschnittspunkts``, ``andern``, ``Addirt``, ``Werth``).
+- **Cross-folio continuity**: Completes ``Mittelpunk-`` / ``tes`` from folio ``0051`` (p. 31) and concludes ``§. 48.`` at bottom of p. 32, leading into ``§. 49.`` on p. 33 / folio ``0053``.

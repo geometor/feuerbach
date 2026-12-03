@@ -1,0 +1,40 @@
+:folio: 0072
+:page: 52
+:language: de
+:unit: feuerbach_1822/abschnitt_5/sec_71
+
+Substituirt man demnach diese Werthe in obigen Ausdrücken, so erhält man nach gehöriger Umformung:
+
+.. math::
+
+   p' = \frac{b(a^2 - b^2 + c^2) + c(a^2 + b^2 - c^2) + 2abc}{abc(a + b + c)}\triangle,
+
+und, wenn man hier wieder die Halbmesser :math:`\rho', \rho'', r` einführt:
+
+.. math::
+
+   \begin{aligned}
+   p' &= \rho'' + \rho''' + r \\
+   \text{Eben so}\qquad p'' &= \rho' + \rho''' + r \\
+   \text{und}\qquad p''' &= \rho' + \rho'' + r
+   \end{aligned}
+
+d\. h. Jede der Senkrechten aus den Mittelpunkten :math:`O', O'', O'''` auf diejenige Seite des Dreiecks :math:`ABC`, welche der zugehörige Kreis nicht berührt, ist gleich der Summe aus dem Halbmesser des in das Dreieck :math:`ABC` beschriebenen Kreises und den Halbmessern derjenigen Kreise, welche den beiden andern Mittelpunkten angehören.
+
+§. 81.
+------
+
+Addirt man in jeder der so eben gefundenen Gleichungen auf beiden Seiten den fehlenden Halbmesser der :math:`\rho', \rho'', \rho'''` so erhält man sogleich nach §. 72.:
+
+.. math::
+
+   p' + \rho' = p'' + \rho'' = p''' + \rho''' = r + \rho' + \rho'' + \rho''' = 2(r + \mathfrak{r})
+
+d\. h. Die §. 80. beschriebenen Senkrechten :math:`p', p'', p'''` werden alle einander gleich, wenn man zu jeder den Halbmesser desjenigen Kreises hinzuthut, aus dessen Mittelpunkt sie gefällt wurde; und zwar gleich der Summe aus den Durchmessern der in die Dreiecke :math:`mnp` (Fig. 9.) und :math:`ABC` beschriebenen Kreise.
+
+§. 82.
+------
+
+*[Fig. 9.]*
+
+Wenn man aus dem Durchschnittspunkt :math:`J` der Perpendikel im Dreieck :math:`DEF` Senkrechte auf die Seiten :math:`BC`, :math:`AC`, :math:`AB` des Dreiecks :math:`ABC` fällt, und diese drei Senkrechten der Ordnung durch :math:`\pi', \pi'', \pi'''` bezeichnet, so ist :math:`\pi' = DJ \sin JDC`; allein (§. 32.) :math:`DJ = 2r\sin\frac{1}{2}\alpha` und der Winkel :math:`JDC = EDC + EDJ = 90 + \frac{1}{2}(\beta - \gamma)`, folglich :math:`\pi' = 2r\sin\frac{1}{2}\alpha \cos\frac{1}{2}(\beta - \gamma)`. Nun ist aber :math:`\sin\frac{1}{2}\alpha = \cos\frac{1}{2}(\beta + \gamma)` und :math:`2\cos\frac{1}{2}(\beta + \gamma)\cos\frac{1}{2}(\beta - \gamma) = \cos\beta + \cos\gamma`, also erhält man :math:`\pi' = r(\cos\beta + \cos\gamma)` und nach §. 72.:

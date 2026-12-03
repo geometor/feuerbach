@@ -1,0 +1,10 @@
+Folio 0034 — Editorial Notes (Erster Abschnitt, p. 14, §§. 17–18.)
+==================================================================
+
+- **Witness**: ``0034.png`` (printed header ``— 14 —``; centered printer's closing rule beneath ``§. 18.`` marks the end of *Erster Abschnitt*).
+- **Sections**: Completion of ``§. 17.`` and full concluding ``§. 18.`` (unit ``feuerbach_1822/abschnitt_1/sec_12``).
+- **Equations Verified on Scan**:
+  - ``§. 17.``: Recapitulation :math:`A^2 + B^2 + C^2 + A'^2 + B'^2 + C'^2 = 48R^2` (cross-referenced to ``§. 16.``), matching :math:`3 \cdot 16R^2 = 48R^2`.
+  - ``§. 18.``: Methodological reflection explaining why the circumradius notation :math:`\mathfrak{A}, \mathfrak{B}, \mathfrak{C}` was retained in ``§§. 12–14.`` for the halves of :math:`A, B, C, A', B', C'` (enabling pure algebraic derivation *durch reinen Calcul*), followed by the structural pivot to *Zweiter Abschnitt*: treating the excentral triangle :math:`S'S''S'''` as the reference triangle whose orthic (pedal) triangle is :math:`ABC` (citing ``§. 1.``).
+- **Orthography**: Preserved 1822 forms *Grösse* (double long-s ``ss``), *umbeschriebenen*, *daß*, *im §. 16.*, *Säze* (twice), *Vortheil*, *Werthe*, *blos*, *Calcul*, *Fußpunkte*, *veranlaßt*, *seyn*, *bemerkenswerthe*, *Raumgrössen*. Pre-1996 German line-break hyphenation ``entwik- / kelt`` rejoined as *entwickelt*.
+- **Continuity**: Continues ``jedes-`` from folio ``0033`` as ``mal von derselben Grösse ...``; cleanly closes *Erster Abschnitt* before *Zweiter Abschnitt* (``§. 19.``) opens at the top of folio ``0035`` (p. 15).

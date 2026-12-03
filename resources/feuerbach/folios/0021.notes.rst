@@ -1,0 +1,10 @@
+Folio 0021 — Editorial Notes (Erster Abschnitt, [p. 1], §. 1.)
+==============================================================
+
+- **Witness**: ``0021.png`` (unnumbered opening page ``[1]`` of *Erster Abschnitt*; pagination begins explicitly at ``2`` on ``0022.png``).
+- **Sections**: *Erster Abschnitt* heading and opening of ``§. 1.`` (``feuerbach_1822/abschnitt_1/sec_01``).
+- **Figure Reference**: ``Fig. 1.`` (*Tab. I, Fig. 1*) printed in the right margin beside line 2 of ``§. 1.``; recorded inline as ``(*Fig. 1.*)``.
+- **Orthography & Printing Anomaly**:
+  - Preserved 1822 forms *ausserhalb* (double long-s ``ſſ``), *Eine* (capitalized), *andern*, *Construktion*, and Sperrdruck emphasis on *innerhalb berührende*, *einbeschriebene*, and *ausserhalb berührende*.
+  - Paragraph 2, line 2 prints ``der Durchschnittspunkt des die Winkel ... halbierenden Geraden`` (compositor slip ``des`` for expected plural genitive ``der``); preserved verbatim.
+- **Continuity**: ``§. 1.`` continues on folio ``0022`` (p. 2).

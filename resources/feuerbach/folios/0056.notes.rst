@@ -1,0 +1,12 @@
+Folio 0056 — Diplomatic Notes (p. 36, §. 51. end – §. 53.)
+==========================================================
+
+- **Printed page**: 36 (centered header ``— 36 —``; no quire signature).
+- **Sections**: End of ``§. 51.`` (unit ``feuerbach_1822/abschnitt_3/sec_51``), complete ``§. 52.`` (``.. unit-break:: feuerbach_1822/abschnitt_3/sec_52``), and main derivation of ``§. 53.``. Structurally within *Vierter Abschnitt*.
+- **Figure citations**: None on page (continues Tab. I, Fig. 7).
+- **Equations verified on scan**:
+  - ``§. 52.``: :math:`r^2 + r'^2 + r''^2 + r'''^2 = 4R(2R - \rho)` and printed sum :math:`\overline{OS}^2 + \overline{OS'}^2 + \overline{OS''}^2 + \overline{OS'''}^2 = 4R(4R - \rho)`.
+  - ``§. 53.`` (circumcenter–orthocenter quadrance :math:`\overline{KO}^2 = R^2 - 4\rho R`): :math:`\overline{KO}^2 = (Ac - AP)^2 + (OP - Kc)^2.`, :math:`Ac - AP = \frac{a^2 - b^2}{2c},`, :math:`OP - Kc = \frac{(-a^2 + b^2 + c^2)(a^2 - b^2 + c^2) - c^2(a^2 + b^2 - c^2)}{8c\Delta}.`, :math:`\overline{KO}^2 = \frac{a^2 b^2 c^2 - (-a^2 + b^2 + c^2)(a^2 - b^2 + c^2)(a^2 + b^2 - c^2)}{16\Delta^2},`, :math:`\overline{KO}^2 = R^2 - 4\rho R`.
+- **1822 propagated sign error in ``§. 52.``**: Using the printed ``+ 2\rho R`` excenter equations from ``§. 51.``, the sum equals :math:`2\cdot 4R(2R - \rho) + 4\rho R = 4R(4R - \rho)`. Using the true excenter equations :math:`\overline{OS_i}^2 = 2r_i^2 - 2\rho R`, the sum is :math:`2\cdot 4R(2R - \rho) - 8\rho R = 16R(R - \rho)` (for an equilateral triangle with :math:`R = 1, \rho = \frac{1}{4}`, :math:`0 + 4 + 4 + 4 = 12 = 16R(R - \rho)` whereas :math:`4R(4R - \rho) = 15`). Preserved verbatim in ``0056.rst``.
+- **Orthography**: Authentic 1822 forms preserved (``so wie``, ``Addirt``, ``Werthe``, ``Überschuß``, ``Substituirt``, ``übergehn``, ``Durchschnittspunkts``, ``Mittelpunkte``).
+- **Cross-folio continuity**: Completes ``Halb-`` / ``messer`` from folio ``0055`` (p. 35); ends mid-sentence with ``des umbeschriebenen`` continuing on p. 37 / folio ``0057``.

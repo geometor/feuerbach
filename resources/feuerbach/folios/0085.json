@@ -1,0 +1,467 @@
+{
+  "folio": "0085",
+  "plate": "Tab. I",
+  "source_size": [
+    2310,
+    2823
+  ],
+  "white_point": 198,
+  "graphics": [
+    {
+      "id": "g0",
+      "type": "plate_sheet",
+      "kind": "plate_sheet",
+      "file": "0085.g0.png",
+      "svg_file": "",
+      "bbox": [
+        70,
+        140,
+        2060,
+        2460
+      ],
+      "white_point": 198,
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Tab. I — Kupfertafel I (Fig. 1–6), Feuerbach (Nürnberg, 1822)"
+    },
+    {
+      "id": "g1",
+      "type": "diagram",
+      "kind": "diagram",
+      "file": "0085.g1.png",
+      "svg_file": "0085.g1.svg",
+      "bbox": [
+        400,
+        190,
+        1445,
+        1140
+      ],
+      "white_point": 198,
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Fig. 1 — Inkreis S (Berührungsdreieck DEF), Ankreis S' (D'E'F') und äußeres Winkelhalbierendendreieck S'S''S'''",
+      "geometry": {
+        "viewBox": "0 0 1445 1140",
+        "overlap_pct": 98.65,
+        "points": {
+          "A": {
+            "x": 418.2,
+            "y": 835.27,
+            "label": "A"
+          },
+          "B": {
+            "x": 745.32,
+            "y": 835.6,
+            "label": "B"
+          },
+          "C": {
+            "x": 635.16,
+            "y": 386.72,
+            "label": "C"
+          },
+          "S": {
+            "x": 599.91,
+            "y": 721.44,
+            "label": "S"
+          },
+          "D": {
+            "x": 710.64,
+            "y": 694.27,
+            "label": "D"
+          },
+          "E": {
+            "x": 497.27,
+            "y": 671.8,
+            "label": "E"
+          },
+          "F": {
+            "x": 599.79,
+            "y": 835.45,
+            "label": "F"
+          },
+          "S'": {
+            "x": 1062.4,
+            "y": 431.72,
+            "label": "S'"
+          },
+          "S''": {
+            "x": 102.04,
+            "y": 330.57,
+            "label": "S''"
+          },
+          "S'''": {
+            "x": 563.49,
+            "y": 1067.2,
+            "label": "S'''"
+          },
+          "D'": {
+            "x": 669.84,
+            "y": 528.05,
+            "label": "D'"
+          },
+          "E'": {
+            "x": 698.53,
+            "y": 255.71,
+            "label": "E'"
+          },
+          "F'": {
+            "x": 1061.99,
+            "y": 835.92,
+            "label": "F'"
+          }
+        },
+        "circles": {
+          "( S D )": {
+            "center": "S",
+            "radius": 114.01
+          },
+          "( S' D' )": {
+            "center": "S'",
+            "radius": 404.2
+          }
+        }
+      }
+    },
+    {
+      "id": "g2",
+      "type": "diagram",
+      "kind": "diagram",
+      "file": "0085.g2.png",
+      "svg_file": "0085.g2.svg",
+      "bbox": [
+        95,
+        1335,
+        675,
+        525
+      ],
+      "white_point": 198,
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Fig. 2 — Höhen AM, BN, CP (Höhenschnittpunkt O) und Höhenfußpunktdreieck MNP mit Winkelhalbierungsbögen",
+      "geometry": {
+        "viewBox": "0 0 675 525",
+        "overlap_pct": 99.14,
+        "points": {
+          "A": {
+            "x": 86.87,
+            "y": 441.0,
+            "label": "A"
+          },
+          "B": {
+            "x": 596.62,
+            "y": 442.62,
+            "label": "B"
+          },
+          "C": {
+            "x": 415.7,
+            "y": 73.99,
+            "label": "C"
+          },
+          "M": {
+            "x": 497.03,
+            "y": 239.7,
+            "label": "M"
+          },
+          "N": {
+            "x": 313.05,
+            "y": 188.55,
+            "label": "N"
+          },
+          "P": {
+            "x": 414.53,
+            "y": 442.04,
+            "label": "P"
+          },
+          "O": {
+            "x": 415.05,
+            "y": 279.93,
+            "label": "O"
+          }
+        }
+      }
+    },
+    {
+      "id": "g3",
+      "type": "diagram",
+      "kind": "diagram",
+      "file": "0085.g3.png",
+      "svg_file": "0085.g3.svg",
+      "bbox": [
+        780,
+        1345,
+        645,
+        525
+      ],
+      "white_point": 198,
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Fig. 3 — Höhe CP und Lotfußpunkte G auf AC, H auf BC (Dreieck PGH)",
+      "geometry": {
+        "viewBox": "0 0 645 525",
+        "overlap_pct": 100.0,
+        "points": {
+          "A": {
+            "x": 80.78,
+            "y": 438.24,
+            "label": "A"
+          },
+          "B": {
+            "x": 567.71,
+            "y": 443.16,
+            "label": "B"
+          },
+          "C": {
+            "x": 379.01,
+            "y": 77.4,
+            "label": "C"
+          },
+          "P": {
+            "x": 375.33,
+            "y": 441.22,
+            "label": "P"
+          },
+          "G": {
+            "x": 198.86,
+            "y": 295.37,
+            "label": "G"
+          },
+          "H": {
+            "x": 526.48,
+            "y": 363.24,
+            "label": "H"
+          }
+        }
+      }
+    },
+    {
+      "id": "g4",
+      "type": "diagram",
+      "kind": "diagram",
+      "file": "0085.g4.png",
+      "svg_file": "0085.g4.svg",
+      "bbox": [
+        1430,
+        1350,
+        665,
+        525
+      ],
+      "white_point": 198,
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Fig. 4 — Höhen AM, BN, CP (O), Höhenfußpunktdreieck MNP und Lote Am, Bn, Cp auf NP, MP, MN",
+      "geometry": {
+        "viewBox": "0 0 665 525",
+        "overlap_pct": 98.84,
+        "points": {
+          "A": {
+            "x": 76.22,
+            "y": 432.18,
+            "label": "A"
+          },
+          "B": {
+            "x": 582.76,
+            "y": 433.04,
+            "label": "B"
+          },
+          "C": {
+            "x": 395.41,
+            "y": 69.76,
+            "label": "C"
+          },
+          "M": {
+            "x": 475.99,
+            "y": 226.01,
+            "label": "M"
+          },
+          "N": {
+            "x": 297.07,
+            "y": 181.42,
+            "label": "N"
+          },
+          "P": {
+            "x": 394.79,
+            "y": 432.72,
+            "label": "P"
+          },
+          "O": {
+            "x": 395.07,
+            "y": 267.74,
+            "label": "O"
+          },
+          "m": {
+            "x": 352.76,
+            "y": 324.64,
+            "label": "m"
+          },
+          "n": {
+            "x": 419.81,
+            "y": 369.03,
+            "label": "n"
+          },
+          "p": {
+            "x": 363.46,
+            "y": 197.97,
+            "label": "p"
+          }
+        }
+      }
+    },
+    {
+      "id": "g5",
+      "type": "diagram",
+      "kind": "diagram",
+      "file": "0085.g5.png",
+      "svg_file": "0085.g5.svg",
+      "bbox": [
+        290,
+        1910,
+        670,
+        505
+      ],
+      "white_point": 198,
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Fig. 5 — Höhenfußpunktdreieck MNP und punktsymmetrisches Parallelogrammdreieck M'N'P' (ONM'P, OMN'P, OMP'N)",
+      "geometry": {
+        "viewBox": "0 0 670 505",
+        "overlap_pct": 98.82,
+        "points": {
+          "A": {
+            "x": 97.46,
+            "y": 420.82,
+            "label": "A"
+          },
+          "B": {
+            "x": 595.38,
+            "y": 428.29,
+            "label": "B"
+          },
+          "C": {
+            "x": 422.93,
+            "y": 68.58,
+            "label": "C"
+          },
+          "M": {
+            "x": 499.41,
+            "y": 228.12,
+            "label": "M"
+          },
+          "N": {
+            "x": 323.06,
+            "y": 176.67,
+            "label": "N"
+          },
+          "P": {
+            "x": 417.57,
+            "y": 425.62,
+            "label": "P"
+          },
+          "O": {
+            "x": 419.97,
+            "y": 266.21,
+            "label": "O"
+          },
+          "M'": {
+            "x": 320.67,
+            "y": 336.08,
+            "label": "M'"
+          },
+          "N'": {
+            "x": 497.02,
+            "y": 387.53,
+            "label": "N'"
+          },
+          "P'": {
+            "x": 402.51,
+            "y": 138.58,
+            "label": "P'"
+          }
+        }
+      }
+    },
+    {
+      "id": "g6",
+      "type": "diagram",
+      "kind": "diagram",
+      "file": "0085.g6.png",
+      "svg_file": "0085.g6.svg",
+      "bbox": [
+        1025,
+        1900,
+        775,
+        650
+      ],
+      "white_point": 198,
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Fig. 6 — Umkreis um K mit Seitenmitten a, b, c, Umkreisradien KA, KB, KC, Apothemen Ka, Kb, Kc und Höhen AM, BN, CP (O)",
+      "geometry": {
+        "viewBox": "0 0 775 650",
+        "overlap_pct": 97.17,
+        "points": {
+          "A": {
+            "x": 190.96,
+            "y": 430.71,
+            "label": "A"
+          },
+          "B": {
+            "x": 718.7,
+            "y": 425.49,
+            "label": "B"
+          },
+          "C": {
+            "x": 520.75,
+            "y": 77.17,
+            "label": "C"
+          },
+          "M": {
+            "x": 592.11,
+            "y": 202.74,
+            "label": "M"
+          },
+          "N": {
+            "x": 439.11,
+            "y": 164.69,
+            "label": "N"
+          },
+          "P": {
+            "x": 524.21,
+            "y": 427.41,
+            "label": "P"
+          },
+          "O": {
+            "x": 522.38,
+            "y": 242.36,
+            "label": "O"
+          },
+          "K": {
+            "x": 454.01,
+            "y": 345.5,
+            "label": "K"
+          },
+          "a": {
+            "x": 619.73,
+            "y": 251.33,
+            "label": "a"
+          },
+          "b": {
+            "x": 355.86,
+            "y": 253.94,
+            "label": "b"
+          },
+          "c": {
+            "x": 454.83,
+            "y": 428.1,
+            "label": "c"
+          }
+        },
+        "circles": {
+          "( K A )": {
+            "center": "K",
+            "radius": 276.51
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Folio 0041 — Diplomatic Notes (p. 21, §. 30. cont. – §. 31.)
+============================================================
+
+- **Printed page**: 21 (centered header ``— 21 —``).
+- **Sections**: Continuation and end of ``§. 30.``, start of ``§. 31.`` (unit ``feuerbach_1822/abschnitt_2/sec_30``).
+- **Figure citations**: Marginal right citation ``Fig. 2.`` at line 2 of ``§. 31.``.
+- **Equations verified on scan**:
+  - ``§. 30.``: :math:`Am = \frac{2\Delta \cos \alpha}{a}`, :math:`Bn = \frac{2\Delta \cos \beta}{b}`, :math:`Cp = \frac{2\Delta \cos \gamma}{c}`; :math:`ab \cos \gamma + ac \cos \beta + bc \cos \alpha = \frac{1}{2}(a^2 + b^2 + c^2)`; :math:`a^2 + b^2 + c^2 = 4R(Am + Bn + Cp)`; :math:`Am + Bn + Cp = \rho + 2R`; :math:`Q = \frac{1}{2}(MN + MP + NP)`; and the four exradius relations of :math:`\triangle MNP` (:math:`\rho \cdot Am \cdot Bn \cdot Cp = \triangle \overline{MNP}^2`, :math:`Am \cdot Bn + Am \cdot Cp + Bn \cdot Cp = Q^2`, :math:`Am \cdot Bn \cdot Cp = \rho Q^2 = Q \cdot \triangle MNP`, :math:`\overline{Am}^2 + \overline{Bn}^2 + \overline{Cp}^2 = (\rho + 2R)^2 - 2Q^2`).
+  - ``§. 31.``: :math:`AP = b \cos \alpha`, :math:`BM = c \cos \beta`, :math:`CN = a \cos \gamma`, :math:`BP = a \cos \beta`, :math:`CM = b \cos \gamma`, :math:`AN = c \cos \alpha`, :math:`\cos \alpha \cos \beta \cos \gamma = \frac{\triangle MNP}{2\Delta} = \frac{\rho}{2R}`, and :math:`AP \cdot BM \cdot CN = AN \cdot BP \cdot CM = MN \cdot MP \cdot NP = 2R \cdot \triangle MNP = 2\rho\Delta`.
+- **Typography & orthography**: Preserves Feuerbach's section citation order ``§. 2. 5. 4. 7.``, ``in einander``, ``ausserhalb``, ``ergiebt``, ``Addirt``, ``Multiplicirt``, and vinculum squares :math:`\triangle \overline{MNP}^2`, :math:`\overline{Am}^2`, :math:`\overline{Bn}^2`, :math:`\overline{Cp}^2` (the vinculum above :math:`Cp` is faintly inked in the scan).
+- **Cross-folio continuity**: Ends with the unpunctuated display equation of ``§. 31.`` (prose explanation continues on p. 22 / folio ``0042``).

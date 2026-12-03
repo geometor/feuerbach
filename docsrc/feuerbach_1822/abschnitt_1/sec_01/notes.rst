@@ -1,44 +1,59 @@
 :layout: book
+:type: notes
 :canonical_id: § 1 (Notes)
 :breadcrumb_title: Notes
 :order: 1
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0021, 0022
+:page: 1–2
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
 .. _fb-01-notes:
 .. _fb-notes-s01:
 
-§ 1: § 1: The Four Tritangent Circles and the Excentral Orthocentric System — Notes
-===================================================================================
+§ 1. The Four Tritangent Circles — Scholarly & Symbolic Notes
+=============================================================
 
-.. rubric:: Historical, Philological & Symbolic Commentary
+.. rubric:: Witness Apparatus, Copperplate Fig. 1 Calibration & Exact Rational Benchmark (pp. 1–2)
 
-GEOMETOR Commentary & Symbolic Notes
-------------------------------------
+1. 1822 Print Slip & Feuerbach's *Berichtigungen* (p. 63)
+---------------------------------------------------------
 
-1. The Algebraic Sign-Flip Principle (§ 8, p. 6)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+On p. 1 (folio `0021`), paragraph 2, line 2 prints ``der Durchschnittspunkt des die Winkel ... halbierenden Geraden`` (singular genitive ``des`` instead of plural ``der``). Feuerbach explicitly corrected this in his closing *Berichtigungen* on p. 63 (folio `0083`, line 1): *"S. 1 Z. 11 v. U. statt: des lies: der"*.
 
-Already on page 6, :person:`Feuerbach <feuerbach>` explicitly articulates the algebraic transformation that governs his entire monograph: replacing :math:`+a` by :math:`-a` while holding :math:`+b, +c` and the positive magnitude of :math:`\Delta` fixed sends
+2. Calibration of Copperplate *Tab. I, Fig. 1* (`0085.g1.svg`)
+--------------------------------------------------------------
+
+Direct pixel-level Ink-to-Vector calibration of ``0085.g1.svg`` achieves **98.65% stroke-to-ink alignment** against the 1822 Nuremberg copperplate. The original engraver drew the complete incircle :math:`(S)` with its contact triangle :math:`\triangle DEF` (used later in §§ 8–10), the three concurrent bisectors :math:`AS'`, :math:`BS''`, :math:`CS'''`, the circumscribed excentral triangle :math:`\triangle S'S''S'''`, and the first excircle :math:`(S')` with its contact triangle :math:`\triangle D'E'F'` and radius :math:`S'D'`. Note that the inradii :math:`SD, SE, SF` are not engraved separately on the 1822 plate.
+
+3. Exact Rational Verification on the Heronian (15, 13, 14) Triangle
+--------------------------------------------------------------------
+
+For the canonical triangle :math:`A = (0, 0)`, :math:`B = (14, 0)`, :math:`C = (5, 12)` (:math:`a = 15`, :math:`b = 13`, :math:`c = 14`, :math:`\Delta = 84`, :math:`R = \frac{65}{8}`), the four tritangent centers form an exact rational orthocentric quadruple over :math:`\mathbb{Q}`:
 
 .. math::
 
-   r = \frac{2\Delta}{a+b+c} \longmapsto r' = \frac{2\Delta}{-a+b+c},
-   \qquad
-   R = \frac{abc}{4\Delta} \longmapsto \frac{(-a)bc}{4\Delta} = -R.
+   S = (6,\; 4), \qquad S' = (21,\; 14), \qquad S'' = \left(-7,\; \frac{21}{2}\right), \qquad S''' = (8,\; -12).
 
-Notice how carefully Feuerbach records ``+R zu -R`` on p. 6! In §§ 8, 11, 13, and 57 this rule works without flaw because :math:`R` appears linearly (or after :math:`\rho` has cancelled). In **§ 51** (p. 35), however, applying the same rule mechanically to :math:`\overline{OS}^2 = 2r^2 - 2\rho R` without tracking that :math:`\rho` *also* negates under :math:`a \mapsto -a` produces the celebrated sign slip analyzed in :ref:`Chapter III Notes <fb-03-notes>`.
+Direct vector inner products confirm :math:`(S' - A) \cdot (S''' - S'') = (21, 14) \cdot (15, -\tfrac{45}{2}) = 315 - 315 = 0`, verifying :math:`AS' \perp S''S'''`, :math:`BS'' \perp S'S'''`, and :math:`CS''' \perp S'S''` with zero floating-point approximation (implemented in :mod:`geometor.feuerbach.primitives`).
 
-2. Circumcircle of ABC as Nine-Point Circle of the Excentral Triangle
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
 
-In **§ 1** (p. 2) Feuerbach proves that :math:`\triangle ABC` is the :term:`orthic triangle <orthic-triangle>` of the excentral triangle :math:`\triangle S'S''S'''`, with :math:`S = X(1)` as its orthocenter. Combined with **§ 17** (:math:`SS'^2 + S''S'''^2 = (4R)^2`), this means that the circumcircle :math:`(ABC)` of radius :math:`R` is simultaneously the :term:`nine-point circle <nine-point-circle>` of :math:`\triangle S'S''S'''`, whose circumradius is :math:`R_{\text{ex}} = 2R`!
+Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
 
-3. Exact Benchmark Values on the Canonical (15, 13, 14) Triangle
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
 
-In :func:`~geometor.feuerbach.primitives.construct_fundamental_centers` and :func:`~geometor.feuerbach.tangency.construct_feuerbach_tangency`, with :math:`(a, b, c) = (15, 13, 14)`, :math:`\Delta = 84`, :math:`s = 21`, :math:`R = \frac{65}{8}`:
-
-* Centers: :math:`S = (6, 4)`, :math:`S' = J_a = (21, 14)`, :math:`S'' = J_b = (-7, \frac{21}{2})`, :math:`S''' = J_c = (8, -12)`.
-* Tritangent radii: :math:`r = 4`, :math:`r' = r_a = 14`, :math:`r'' = r_b = \frac{21}{2}`, :math:`r''' = r_c = 12`.
-* Verification of **§ 2**: :math:`rr'r''r''' = 4 \cdot 14 \cdot \frac{21}{2} \cdot 12 = 7056 = 84^2 = \Delta^2`.
-* Verification of **§ 5**: :math:`r' + r'' + r''' - r = 14 + \frac{21}{2} + 12 - 4 = \frac{65}{2} = 4 \cdot \frac{65}{8} = 4R`.
+   * - Folio
+     - 1822 p.
+     - Calibrated Assets
+     - Witness Notes & Archival Links
+   * - `0021 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0021.png>`__
+     - 1
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0021.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0021.notes.rst>`__)
+   * - `0022 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0022.png>`__
+     - 2
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0022.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0022.notes.rst>`__)

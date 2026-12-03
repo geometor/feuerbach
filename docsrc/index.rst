@@ -17,7 +17,7 @@ Books in This Collection
 
 .. card:: feuerbach_1822/index
    :layout: hero
-   :highlights: Section IV (Nine-Point Circle & § 57) <feuerbach_1822/abschnitt_4/index>, Synthetic Appendix <feuerbach_1822/anhang/index>, Symbolic Demos <demos/index>
+   :highlights: Section IV (Nine-Point Circle & § 57) <feuerbach_1822/abschnitt_4/index>, Synthetic Appendix <feuerbach_1822/anhang/index>, Original 1822 Copperplates (Tab. I–IV) <feuerbach_1822/tabulae/index>
 
 Key Features
 ------------

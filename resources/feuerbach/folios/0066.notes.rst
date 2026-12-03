@@ -1,0 +1,12 @@
+Folio 0066 — Editorial & Transcription Notes (p. 46)
+====================================================
+
+- **Printed page**: ``46`` (centered between rules ``— 46 —``).
+- **Sections**: Entirety of ``§. 67.``, ``§. 68.``, and ``§. 69.`` (unit ``feuerbach_1822/abschnitt_5/sec_63``).
+- **Key equations verified on scan**:
+  - ``§. 67.``: :math:`16\mathfrak{r}\mathfrak{r}'\mathfrak{r}''\mathfrak{r}''' = Q^4`, with :math:`Q = \frac{\triangle}{R} = \frac{1}{2}(MN + MP + NP)`.
+  - ``§. 68.``: :math:`\mathfrak{r} + \mathfrak{r}' + \mathfrak{r}'' + \mathfrak{r}''' = 2(2R - \rho)`.
+  - ``§. 69.``: :math:`d^2 + e^2 + f^2 = \frac{2r^2(r' + r'' + r''')}{R} = 4\mathfrak{r}(r' + r'' + r''') = 4r(\mathfrak{r} + 2r)`.
+- **1822 orthography & typographic notes**:
+  - Consistent visual and algebraic separation between Fraktur :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` and Roman :math:`r, r', r'', r'''` throughout all three paragraphs (including the mixed products :math:`4\mathfrak{r}r + 8r^2 = 4r(\mathfrak{r} + 2r)` in ``§. 69.``).
+  - Preserved 1822 spellings: ``Multiplicirt``, ``Werthe``, ``in einander``, ``Proportional-Quadrat``, ``Addirt``, ``ausserhalb``, ``daß``.

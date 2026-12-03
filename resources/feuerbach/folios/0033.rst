@@ -1,0 +1,42 @@
+:folio: 0033
+:page: 13
+:language: de
+:unit: feuerbach_1822/abschnitt_1/sec_12
+
+ten Rechteck aus der Summe der Durchmesser dieser Kreise in den Durchmesser des um das Dreieck beschriebenen Kreises.
+
+Wenn man die so eben gefundene Gleichung zu der ersten hinzuthut, so kommt:
+
+.. math::
+
+   A^2 + B^2 + C^2 + A'^2 + B'^2 + C'^2 = 48R^2
+
+und zieht man von dieser nach einander die 2te, 3te und 4te wieder ab, so gewinnt man noch folgende Relationen:
+
+.. math::
+
+   A'^2 + B^2 + C^2 &= 8R(4R - r') \\
+   A^2 + B'^2 + C^2 &= 8R(4R - r'') \\
+   A^2 + B^2 + C'^2 &= 8R(4R - r''')
+
+d\. h. Die Summe der Quadrate von den drei Abständen irgend zweier Mittelpunkte der ausserhalb berührenden Kreise von einander und vom Mittelpunkt des einbeschriebenen Kreises, ist gleich dem vierfachen Rechteck aus dem Durchmesser des umbeschriebenen in den Überschuß dieses doppelten Durchmessers über den Halbmesser des dritten ausserhalb berührenden Kreises.
+
+§. 17.
+------
+
+Aus §. 13. bekommt man folgende Relationen:
+
+.. math::
+
+   AS \cdot A &= BS \cdot B = CS \cdot C = 4rR \qquad (1) \\
+   AS' \cdot A &= BS' \cdot B' = CS' \cdot C' = 4r'R \qquad (2) \\
+   AS'' \cdot A' &= BS'' \cdot B = CS'' \cdot C' = 4r''R \qquad (3) \\
+   AS''' \cdot A' &= BS''' \cdot B' = CS''' \cdot C = 4r'''R \qquad (4)
+
+Nimmt man die ersten Seiten der drei lezten Relationen zusammen, so kommt, weil :math:`r' + r'' + r''' = r + 4R` und :math:`AS'' + AS''' = A'` ist, :math:`AS' \cdot A + A'^2 = 4rR + 16R^2`. Substituirt man hierin aus Relat. (1) :math:`4rR = AS \cdot A`, so kommt, weil :math:`AS' - AS = SS' = A`, :math:`A^2 + A'^2 = 16R^2`; welchen Werth man auf ähnlichem Wege für :math:`B^2 + B'^2` und :math:`C^2 + C'^2` findet, so daß:
+
+.. math::
+
+   A^2 + A'^2 = B^2 + B'^2 = C^2 + C'^2 = 16R^2
+
+d\. h. Die Mittelpunkte der vier Kreise, welche die drei Seiten eines Dreiecks berühren, liegen also, daß das Quadrat vom Abstande je zweier von einander, sammt dem Quadrat vom Abstande der beiden übrigen von einander, jedes-

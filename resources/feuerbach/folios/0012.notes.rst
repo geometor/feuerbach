@@ -1,0 +1,7 @@
+Folio 0012 — Editorial Notes (Vorrede, p. VIII)
+===============================================
+
+- **Witness**: ``0012.png`` (printed header ``— VIII —``).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Orthography**: Preserved 1822 forms *studiren*, *Hilfsmittel*, *benutzen* (contrast *benützen* on p. VI), *sey*, *frühern*, *deßwegen*, *Saame* (double ``a``), *Kalkuls*, *Leibnizens*, *Bernoulli's*.
+- **Continuity**: Completes ``philosophi-`` from folio ``0011`` (p. VII) and breaks mid-word ``glän-`` onto folio ``0013`` (p. IX).

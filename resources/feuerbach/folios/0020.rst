@@ -1,0 +1,10 @@
+:folio: 0020
+:page: XVI
+:language: de
+:unit: feuerbach_1822/vorrede
+
+und es läßt sich noch unendlich viel machen, das des Dankes der Zeitgenossen und der Nachkommen werth ist, ob es jetzt gleich nicht so leicht seyn kann, etwas sehr Wichtiges hervorzubringen, als es vor einem Jahrhundert war. Ich glaube dieses nicht besser belegen zu können, als wenn ich mich auf die nachstehende Abhandlung berufe. Das ebene Dreieck ist die einfachste geometrische Figur, und von dem ersten Ursprung der Geometrie bis auf die jetzigen Zeiten haben die Geometer sich bestrebt, seine Eigenschaften zu erforschen, ohne diese Quelle erschöpfen zu können, wie eben diese Abhandlung zeigt, welche eine ziemliche Reihe der merkwürdigsten und schönsten hiehergehörigen Sätze enthält. Da übrigens der Herr Verfasser mein mehrjähriger Zuhörer gewesen ist, so enthalte ich mich alles weiteren Lobes, und begnüge mich nur zu bemerken, daß die Art, wie er seinen Gegenstand behandelt hat, einen sehr systematischen Kopf beweise, und dabei noch zu erwähnen, daß er sich eben so gut an weit höhere Gegenstände hätte wagen können.
+
+Freiburg, den 16. März 1822.
+
+Buzengeiger.

@@ -1,0 +1,30 @@
+:folio: 0026
+:page: 6
+:language: de
+:unit: feuerbach_1822/abschnitt_1/sec_08
+
+Alsdann wird :math:`r` zu :math:`r'` und :math:`+R` zu :math:`-R`, hingegen :math:`\triangle` bleibt ungeändert und es wird demnach :math:`\triangle D'E'F' = -\frac{r'\triangle}{2R}`, wo indessen das Zeichen :math:`(-)` nicht in Betrachtung kommt, da wir hier nur nach dem absoluten Werth des Dreiecks fragen.
+
+Eben so ergeben sich die Ausdrücke für die beiden übrigen Dreiecke, welche die Berührungspunkte der Kreise von den Halbmessern :math:`r''`, :math:`r'''` bilden, wenn man in dem Werthe des Dreiecks :math:`DEF` für das erste :math:`-b` statt :math:`+b` und für das andere :math:`-c` statt :math:`+c` sezt; so daß man allgemein, wenn :math:`\delta`, :math:`\delta'`, :math:`\delta''`, :math:`\delta'''` die Inhalte derjenigen Dreiecke bedeuten, welche durch die Berührungspunkte der Kreise von den Halbmessern :math:`r`, :math:`r'`, :math:`r''`, :math:`r'''` bestimmt sind, erhalten wird:
+
+.. math::
+
+   \frac{\delta}{r} = \frac{\delta'}{r'} = \frac{\delta''}{r''} = \frac{\delta'''}{r'''} = \frac{\triangle}{2R}.
+
+Und es entsteht hieraus der Saz: In jedem Dreieck verhält sich dasjenige Dreieck, welches durch die Berührungspunkte irgend eines die drei Seiten desselben berührenden Kreises bestimmt wird, zum vorgegebenen wie sich verhält der Halbmesser eben dieses Kreises zum Durchmesser des um das gegebene Dreieck beschriebenen.
+
+§. 9.
+-----
+
+Addirt man die so eben gefundenen Werthe der Dreiecke :math:`\delta'`, :math:`\delta''`, :math:`\delta'''` zu einander, so kommt, weil wir in §. 5. :math:`r' + r'' + r''' = r + 4R` gefunden haben, :math:`\delta' + \delta'' + \delta''' = \frac{r\triangle}{2R} + 2\triangle` und da (§. 8.) :math:`\delta = \frac{r\triangle}{2R}`,
+
+.. math::
+
+   \delta' + \delta'' + \delta''' = \delta + 2\triangle.
+
+d\. h. Wenn man die Berührungspunkte eines jeden ausserhalb berührenden und auch des einbeschriebenen Kreises durch Gerade mit einander verbindet, so entstehen vier Dreiecke, von welchen die Inhalte der drei ersten zusammengenommen gleich sind dem Inhalte des lezten sammt dem Doppelten des vorgegebenen Dreiecks.
+
+§. 10.
+------
+
+Da die Gerade :math:`AS` sowohl die :math:`EF` als auch den Winkel :math:`CAB` halbiert, so ist :math:`\frac{1}{2}EF = r \cos \frac{1}{2}\alpha`; mithin:

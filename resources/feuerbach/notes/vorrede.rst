@@ -1,0 +1,29 @@
+.. _fb-00-notes:
+
+Preface — Scholarly & Philological Notes
+========================================
+
+.. rubric:: Witness Notes, Historical Context & 1822 Typographical Errata (pp. III–XVI)
+
+1. Authorship & Freiburg Intellectual Lineage
+---------------------------------------------
+
+:person:`Karl Heribert Ignaz Buzengeiger <buzengeiger>` (1771–1835), Professor of Mathematics at the University of Freiburg im Breisgau, had taught :person:`Karl Wilhelm Feuerbach <feuerbach>` during Feuerbach's university studies at Erlangen and Freiburg. Dated **16 March 1822**, the *Vorrede* frames Feuerbach's first book within a broader philosophical meditation on mathematical progress—anticipating both the pure synthetic revival of the 1820s (which Feuerbach explicitly answers in the *Sechster Abschnitt / Anhang*) and the rise of elliptic functions only five years later under Abel and Jacobi (1827).
+
+2. Mathematical & Historical References in the *Vorrede*
+--------------------------------------------------------
+
+- **Greek Analysis & Restorations (pp. III–V)**: Buzengeiger praises :person:`Euclid <euclid>`'s :ref:`Elements <euclid:heath-edition>` and :ref:`Data <euclid:euclid-data-codex>`, Robert Simson's 18th-century restorations of :person:`Euclid <euclid>`'s *Porisms* and :person:`Apollonius <apollonius>`'s *De Sectione Determinata* / *Loci Plani*, and Diophantus's *Arithmetica*.
+- **Lagrangean Calculus Formulation (pp. XII–XIII)**: Notice that Buzengeiger explains differentiation not through infinitesimals, but via the algebraic difference quotient :math:`\frac{f(x + w) - fx}{w}` and *abgeleitete Funktionen* (*fonctions dérivées*), reflecting Joseph-Louis Lagrange's *Théorie des fonctions analytiques* (1797).
+- **Elliptic Integrals & Combinatorial School (pp. XIV–XV)**: His skeptical appraisal of tables for elliptic arcs (citing Lexell and :person:`Euler <euler>`) predates Jacobi's inversion breakthrough by half a decade; his sharp critique of *"einen höchst widerlichen und untauglichen Zeichenwust"* (*"a most repulsive and useless clutter of notation"*) targets Carl Friedrich Hindenburg's German *Kombinatorische Schule* (c. 1790–1810).
+
+3. 1822 Print Variants & Compositorial Slips Verified on Scans
+--------------------------------------------------------------
+
+Visual inspection of the Bayerische Staatsbibliothek witness (`bsb10053455`, folios `0007`–`0020`) confirms four minor compositorial anomalies in the *Vorrede*, all silently resolved in the English translation and preserved/documented in the German folio apparatus:
+
+- **p. IV (folio `0008`, lines 12–13)**: Dittography across line break ``von einer ganz be= / besondern Natur`` (*besondern*).
+- **p. VII (folio `0011`, line 1)**: ``Prä- / cission`` spelled with double ``ss``; *Gewandheit* without ``t``.
+- **p. XII (folio `0016`, line 15)**: ``bestimmen.`` printed in place of parallel subjunctive ``bestimme.`` (matching ``habe`` two lines earlier).
+- **p. XIII (folio `0017`, line 6)**: Turned sort ``uud`` for ``und``.
+- **p. XIV (folio `0018`, line 4)**: Compositor slip ``ntan`` for ``man`` (*"Aber was kann man sich..."*).

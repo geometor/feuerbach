@@ -1,0 +1,12 @@
+Folio 0057 — Diplomatic Notes (p. 37, §. 53. end – §. 55.)
+==========================================================
+
+- **Printed page**: 37 (centered header ``— 37 —``; no quire signature).
+- **Sections**: End of ``§. 53.`` (unit ``feuerbach_1822/abschnitt_3/sec_52``), complete ``§. 54.`` (``.. unit-break:: feuerbach_1822/abschnitt_4/sec_54``), and ``§. 55.`` (continuing onto p. 38). Structurally still within *Vierter Abschnitt* (no new *Abschnitt* heading appears before ``§. 54.`` in the 1822 print).
+- **Figure citations**: None on page (continues Tab. I, Fig. 7).
+- **Equations verified on scan**:
+  - ``§. 54.``: :math:`\overline{OL}^2 = \frac{1}{4} R^2 - \rho R`, :math:`\overline{KO}^2 = R^2 - 4\rho R`, :math:`\overline{KO}^2 = 4\overline{OL}^2`, :math:`KO = 2OL`; obtuse case :math:`\overline{OL}^2 = \frac{1}{4} R^2 + \overset{(1)}{\rho} R`, :math:`\overline{KO}^2 = R^2 + 4\overset{(1)}{\rho} R`.
+  - ``§. 55.``: :math:`LJ = PH`, :math:`PH = \frac{-\overline{OL}^2 + \overline{OP}^2 + \overline{LP}^2}{2OP}`, :math:`LP = \frac{1}{2} R`, printed :math:`\overline{OL}^2 = \frac{1}{2} R^2 - \rho R`, :math:`OP \cdot Kc = \rho R`, :math:`\overline{LP}^2 - \overline{OL}^2 = OP \cdot Kc`, :math:`LJ = \frac{1}{2}(OP + Kc)`.
+- **1822 typographical misprint in ``§. 55.``**: Prints :math:`\overline{OL}^2 = \frac{1}{2} R^2 - \rho R` instead of :math:`\frac{1}{4} R^2 - \rho R` (from ``§. 54.`` immediately above; the subsequent deduction :math:`\overline{LP}^2 - \overline{OL}^2 = \frac{1}{4}R^2 - (\frac{1}{4}R^2 - \rho R) = \rho R = OP \cdot Kc` uses the correct :math:`\frac{1}{4}`). Preserved verbatim in ``0057.rst``.
+- **Orthography**: Authentic 1822 forms preserved (``so eben``, ``Werthen``, ``Resultat``, ``Mittelpunkt`` / ``Mittelpunkte``, ``Substituirt``, ``ergiebt``, ``ein und derselben``, ``erhellet``). Note Antiqua capital ``J`` in ``LJ`` and missing comma after ``PH = LJ``.
+- **Cross-folio continuity**: Completes the verbal theorem of ``§. 53.`` from folio ``0056`` (p. 36); ends mid-sentence with ``des umbeschriebenen Kreises, der`` continuing at the top of p. 38 / folio ``0058``.

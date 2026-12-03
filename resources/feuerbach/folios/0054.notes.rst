@@ -1,0 +1,12 @@
+Folio 0054 — Diplomatic Notes (p. 34, §. 49. end – §. 51.)
+==========================================================
+
+- **Printed page**: 34 (centered header ``— 34 —``; no quire signature).
+- **Sections**: End of ``§. 49.`` (unit ``feuerbach_1822/abschnitt_3/sec_49``), complete ``§. 50.`` (``.. unit-break:: feuerbach_1822/abschnitt_3/sec_50``), and opening sentence of ``§. 51.`` (``.. unit-break:: feuerbach_1822/abschnitt_3/sec_51``). Structurally within *Vierter Abschnitt*.
+- **Figure citations**: None on page (continues Tab. I, Fig. 7).
+- **Equations verified on scan**:
+  - ``§. 49.`` (excenter distances): :math:`\overline{KS'}^2 = R^2 + 2r'R`, :math:`\overline{KS''}^2 = R^2 + 2r''R`, :math:`\overline{KS'''}^2 = R^2 + 2r'''R.`, plus inline reference to :math:`\overline{KS}^2 = R^2 - 2rR`.
+  - ``§. 50.``: :math:`r' + r'' + r''' = r + 4R` and :math:`\overline{KS}^2 + \overline{KS'}^2 + \overline{KS''}^2 + \overline{KS'''}^2 = 12R^2`.
+- **Historical bibliography in ``§. 49.``**: Cites *L'huilier* (Annales, Nro. V.), *Euler* (*Solutio facilis problematum quorundam geometricorum difficillimorum*, Nov. Commentar. Petrop. T. XI. p. A. 1765. §. 18. VI.), and *Fuß* (*de quadrilateris, quibus circulus tam inscribere quam circumscribere licet*; Nov. Act. Petrop. T. X. Petrop. 1797. p. 103. §. 32.). Note Feuerbach's printed Latin wording ``circulus tam inscribere`` (preserved verbatim, as is repeated ``Petrop.``).
+- **Typography & orthography**: ``*L'huilier*``, ``*Euler*`` (twice), and ``*Fuß*`` are letter-spaced (Sperrdruck). Authentic 1822 spellings preserved (``Abstande``, ``Mittelpunkts``, ``Mittelpunkte``, ``ausserhalb``, ``sammt``, ``weitläufige``, ``Durchschnittspunkts``, ``Schwerpunkts``, ``Kalkul``, ``Addirt``, ``Werthe``, ``Quadrate``). Note comma after ``gleich ist,`` in ``§. 50.``.
+- **Cross-folio continuity**: Continues ``woher sich ergiebt:`` from folio ``0053`` (p. [33]); ends with ``so ist:`` introducing the formula for :math:`\overline{OS}^2` at the top of p. 35 / folio ``0055``.

@@ -1,0 +1,14 @@
+Folio 0038 — Diplomatic Notes (p. 18, §. 24.)
+=============================================
+
+- **Printed page**: 18 (centered header ``— 18 —``).
+- **Sections**: ``§. 24.`` (unit ``feuerbach_1822/abschnitt_2/sec_23``).
+- **Figure citations**: None on page (continues discussion of Tab. I, Fig. 2).
+- **Equations verified on scan**:
+  - Acute :math:`\triangle ABC`: :math:`\rho = \frac{4\Delta \cos \alpha \cos \beta \cos \gamma}{a \cos \alpha + b \cos \beta + c \cos \gamma}`, :math:`\overset{(1)}{\rho} = \frac{4\Delta \cos \alpha \cos \beta \cos \gamma}{-a \cos \alpha + b \cos \beta + c \cos \gamma}`.
+  - Obtuse at :math:`A`: :math:`\rho = -\frac{4\Delta \cos \alpha \cos \beta \cos \gamma}{-a \cos \alpha + b \cos \beta + c \cos \gamma}`, :math:`\overset{(1)}{\rho} = -\frac{4\Delta \cos \alpha \cos \beta \cos \gamma}{a \cos \alpha + b \cos \beta + c \cos \gamma}`.
+  - Canonical orthic inradius invariant: :math:`\rho = 2R \cos \alpha \cos \beta \cos \gamma = \frac{(-a^2 + b^2 + c^2)(a^2 - b^2 + c^2)(a^2 + b^2 - c^2)}{16abc\Delta}` (and :math:`\overset{(1)}{\rho} = -2R \cos \alpha \cos \beta \cos \gamma` when obtuse at :math:`A`).
+  - Obtuse transformation rule: replace :math:`\rho` by :math:`-\overset{(1)}{\rho}, -\overset{(2)}{\rho}, -\overset{(3)}{\rho}` according as :math:`A, B, C` is obtuse.
+  - Cyclic angle equality :math:`APN = BPM` via cyclic quadrilaterals :math:`ANOP`, :math:`BMOP`.
+- **Notation & orthography**: Feuerbach places parenthesized indices directly above :math:`\rho` (rendered faithfully via ``\overset{(1)}{\rho}``, ``\overset{(2)}{\rho}``, ``\overset{(3)}{\rho}``). Authentic 1822 spellings preserved: ``ausserhalb``, ``Werth``, ``Kalkul``, ``sammt``, ``ergiebt``. Notice absence of a comma between ``Perpendikel`` and ``für`` in paragraph 3.
+- **Cross-folio continuity**: Ends mid-sentence on ``statt`` (continues onto p. 19 / folio ``0039``).

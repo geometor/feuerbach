@@ -1,0 +1,52 @@
+:folio: 0024
+:page: 4
+:language: de
+:unit: feuerbach_1822/abschnitt_1/sec_03
+
+:math:`\frac{(-a+b+c)(a-b+c)(a+b-c)}{8\triangle} = r`, und wenn :math:`R` den Halbmesser des um das Dreieck :math:`ABC` beschriebenen Kreises vorstellt, bekanntlich :math:`R = \frac{abc}{4\triangle}`, woher man erhält:
+
+.. math::
+
+   r' + r'' + r''' = r + 4R
+
+d\. h. Die Summe der Halbmesser der drei ausserhalb berührenden Kreise ist gleich dem Halbmesser des einbeschriebenen sammt dem doppelten Durchmesser des umbeschriebenen Kreises.
+
+§. 6.
+-----
+
+Multiplicirt man jeden der Halbmesser :math:`r'`, :math:`r''`, :math:`r'''` durch :math:`r` und addirt die Produkte; so kommt, weil:
+
+.. math::
+
+   (-a+b+c)(a-b+c) + (-a+b+c)(a+b-c) + (a-b+c)(a+b-c) = 4(ab+ac+bc) - (a+b+c)^2,
+
+.. math::
+
+   r(r' + r'' + r''') = ab + ac + bc - \frac{1}{4}(a+b+c)^2.
+
+Nun ist aus §. 3. :math:`r'r'' + r'r''' + r''r''' = \frac{1}{4}(a+b+c)^2`.
+
+Addirt man demnach diese beiden Gleichungen, so ergiebt sich:
+
+.. math::
+
+   rr' + rr'' + rr''' + r'r'' + r'r''' + r''r''' = ab + ac + bc \qquad (1)
+
+d\. h. Die Summe der sechs Rechtecke aus je zweien Halbmessern der vier berührenden Kreise eines Dreiecks ist gleich der Summe der drei Rechtecke aus je zweien Seiten desselben.
+
+Zieht man hingegen die erste jener beiden Gleichungen von der zweiten ab, so wird:
+
+.. math::
+
+   r'r'' + r'r''' + r''r''' - r(r' + r'' + r''') = \frac{1}{2}(a^2 + b^2 + c^2) \qquad (2)
+
+d\. h. Die Summe der drei Rechtecke aus je zweien Halbmessern der drei ausserhalb berührenden Kreise, weniger dem Rechteck aus der Summe dieser Halbmesser in den Halbmesser des einbeschriebenen Kreises, ist gleich der halben Summe der Quadrate von den Seiten des Dreiecks.
+
+§. 7.
+-----
+
+Weil :math:`r'^2 + r''^2 + r'''^2 = (r' + r'' + r''')^2 - 2(r'r'' + r'r''' + r''r''')`, so wird nach §. 3. 5.:
+
+.. math::
+
+   r'^2 + r''^2 + r'''^2 = (r + 4R)^2 - \frac{1}{2}(a+b+c)^2

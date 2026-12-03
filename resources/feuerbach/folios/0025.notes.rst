@@ -1,0 +1,10 @@
+Folio 0025 — Editorial Notes (Erster Abschnitt, p. 5, §§. 7–8.)
+===============================================================
+
+- **Witness**: ``0025.png`` (printed header ``— 5 —``).
+- **Sections**: Completion of ``§. 7.`` (unit ``feuerbach_1822/abschnitt_1/sec_03``); mid-page ``.. unit-break:: feuerbach_1822/abschnitt_1/sec_08`` before opening of ``§. 8.``.
+- **Equations Verified on Scan**:
+  - ``§. 8.``: :math:`\triangle DEF = \triangle - \triangle AEF - \triangle BDF - \triangle CDE`, :math:`AE = AF = \frac{1}{2}(-a+b+c)`, :math:`\triangle AEF = \frac{1}{8}(-a+b+c)^2 \sin \alpha = \frac{(-a+b+c)^2\triangle}{4bc}` (and cyclic analogs for :math:`\triangle BDF`, :math:`\triangle CDE`).
+  - Polynomial identity: :math:`4abc - a(-a+b+c)^2 - b(a-b+c)^2 - c(a+b-c)^2 = (-a+b+c)(a-b+c)(a+b-c)`, yielding the contact-triangle area law :math:`\triangle DEF = \frac{r\triangle}{2R}`.
+- **Orthography**: Preserved 1822 forms *ausserhalb*, *umbeschriebenen*, *andern*, *Substituirt*, *nemliche*, *lezten*, *sezt*, *daß*, *läßt*. A faint paper speck above the comma after ``BC,`` in the opening line of ``§. 8.`` is non-textual.
+- **Continuity**: ``§. 8.`` continues onto folio ``0026`` (p. 6) with the sign-reversal derivation of :math:`\triangle D'E'F'`.

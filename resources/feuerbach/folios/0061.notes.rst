@@ -1,0 +1,13 @@
+Folio 0061 — Editorial & Transcription Notes (p. 41)
+====================================================
+
+- **Printed page**: ``41`` (centered between rules ``— 41 —``); quire signature ``6`` centered below the bottom line.
+- **Sections**: Closing conclusion of ``§. 60.`` (*Vierter Abschnitt*, unit ``feuerbach_1822/abschnitt_4/sec_58``), followed by a horizontal rule, the opening heading of *Fünfter Abschnitt*, and ``§. 61.`` (unit ``feuerbach_1822/abschnitt_5/sec_61``).
+- **Figure citations**: Right-margin reference ``Fig. 8.`` beside the opening line of ``§. 61.``.
+- **Key equations verified on scan**:
+  - :math:`9(\overline{GS}^2 + \overline{GS'}^2 + \overline{GS''}^2 + \overline{GS'''}^2) = 7(\overline{OS}^2 + \overline{OS'}^2 + \overline{OS''}^2 + \overline{OS'''}^2)` (closing relation of ``§. 60.``).
+  - :math:`\triangle def : \triangle MNP = \triangle MNP : \triangle` (acute case) and :math:`\triangle d'e'f' : \triangle MNP = \triangle MNP : \triangle` (obtuse-at-:math:`A` case, with superscripted :math:`\overset{(1)}{\rho}`).
+- **1822 orthography & printing anomalies**:
+  - Turned letter in ``§. 61.``, line 2: printed ``gefällteu`` (inverted ``n``), silently normalized to ``gefällten``.
+  - Preserved authentic 1822 spelling: ``seyen``, ``ausserhalb`` (Fraktur ``ſſ``), ``Fußpunkte``, ``daß``, and unhyphenated ``Proportional Dreieck``.
+  - Cross-folio hyphenated break preserved at foot of page: ``zwi-`` (continues on folio ``0062``, p. 42).

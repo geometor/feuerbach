@@ -1,0 +1,17 @@
+:folio: 0021
+:page: 1
+:language: de
+:unit: feuerbach_1822/abschnitt_1/sec_01
+
+Erster Abschnitt.
+=================
+
+Von den Mittelpunkten der Kreise, welche die drei Seiten eines Dreiecks berühren.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+§. 1.
+-----
+
+Bekanntlich sind für jedes beliebige Dreieck :math:`ABC` (*Fig. 1.*) vier unterschiedene, seine drei Seiten berührende Kreise möglich, von welchen nur einer innerhalb, die übrigen aber ausserhalb des Dreiecks liegen. Der erste *innerhalb berührende* oder *einbeschriebene* Kreis berührt alle drei Seiten des Dreiecks selbst und befindet sich in den Ebenen aller drei Winkel desselben zugleich. Jeder der drei letzten hingegen, das ist, jeder *ausserhalb berührende* Kreis berührt nur Eine der drei Seiten selbst und die Verlängerungen der beiden andern, und befindet sich in der Ebene desjenigen Winkels, welcher der von ihm selbst berührten Seite gegenüberliegt.
+
+Ferner wenn :math:`S` den Mittelpunkt des einbeschriebenen Kreises vorstellt, so ist gemäß bekannter Construktion :math:`S` zugleich der Durchschnittspunkt des die Winkel :math:`CAB`, :math:`ABC`, :math:`BCA` des Dreiecks :math:`ABC` halbierenden Geraden :math:`AS`, :math:`BS`, :math:`CS`. Und wenn :math:`S'`, :math:`S''`, :math:`S'''` der Ordnung nach die Mittelpunkte der ausserhalb berührenden in den Ebenen der Winkel :math:`CAB`, :math:`ABC`, :math:`BCA` befindlichen Kreise vorstellen, so ist :math:`S'` zugleich der Durchschnittspunkt der Geraden :math:`AS'`, :math:`BS'`, :math:`CS'`, deren erste den Winkel :math:`CAB`, die beiden übrigen aber die Nebenwinkel von :math:`ABC`, :math:`BCA` halbieren; ferner :math:`S''` zugleich der Durchschnittspunkt der Geraden :math:`AS''`, :math:`BS''`, :math:`CS''`, deren zweite den Winkel :math:`ABC`, die beiden übrigen aber die Nebenwinkel von :math:`CAB`, :math:`BCA` halbieren; und endlich auch :math:`S'''` der Durchschnittspunkt der Geraden :math:`AS'''`, :math:`BS'''`, :math:`CS'''`, deren dritte den Winkel :math:`BCA`, die beiden übrigen aber die Nebenwinkel von :math:`CAB`, :math:`ABC` halbieren.

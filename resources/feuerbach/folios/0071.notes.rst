@@ -1,0 +1,11 @@
+Folio 0071 — Editorial & Transcription Notes (p. 51)
+====================================================
+
+- **Printed page**: ``51`` (centered between rules ``— 51 —``).
+- **Sections**: Closing scholium of ``§. 78.``, entirety of ``§. 79.``, and opening of ``§. 80.`` (unit ``feuerbach_1822/abschnitt_5/sec_71``).
+- **Key equations verified on scan**:
+  - ``§. 79.``: Fraktur :math:`\mathfrak{R}', \mathfrak{R}'', \mathfrak{R}'''` (circumradii of :math:`\triangle NPO'`, :math:`\triangle MPO''`, :math:`\triangle MNO'''`), yielding :math:`\mathfrak{R}' = \frac{\rho'}{2\sin\frac{1}{2}\beta\sin\frac{1}{2}\gamma}` (and cyclic analogues) and :math:`\mathfrak{R}'\mathfrak{R}''\mathfrak{R}''' = \rho r R`.
+  - ``§. 80.``: Area-decomposition relations :math:`ap' + (b+c)\rho' = 2\triangle`, etc., and side-length formulas :math:`\rho' = \frac{(-a^2 + b^2 + c^2)\triangle}{bc(a+b+c)}`, :math:`\rho'' = \frac{(a^2 - b^2 + c^2)\triangle}{ac(a+b+c)}`, :math:`\rho''' = \frac{(a^2 + b^2 - c^2)\triangle}{ab(a+b+c)}`.
+- **1822 printing anomaly & manuscript correction**:
+  - In ``§. 80.``, second displayed equation, the 1822 edition misprints ``bp'' + (b + c)\rho'' = 2\triangle`` instead of ``bp'' + (a + c)\rho'' = 2\triangle``; a 19th-century reader crossed out ``b`` in ``(b + c)`` and wrote ``a`` above it in ink. Preserved verbatim as printed in the diplomatic text and documented here.
+  - Preserved 1822 spellings: ``gleichwie``, ``Grösse``, ``Aehnlichkeit``, ``ergiebt``, ``Multiplicirt``, ``Werthe``, ``in einander``, ``Parallelepiped``.

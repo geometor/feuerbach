@@ -1,0 +1,12 @@
+Folio 0077 — Editorial & Transcription Notes (p. 57)
+====================================================
+
+- **Printed page**: ``57`` (centered between rules ``— 57 —``; quire signature ``8`` printed at bottom).
+- **Sections**: Continuation and close of ``§. 89.``, followed by the entirety of ``§. 90.`` and the closing transitional sentence introducing the *Synthetischer Anhang* (closing Abschnitt V, unit ``feuerbach_1822/abschnitt_5/sec_71``).
+- **Figure citations**: Right-margin ``Fig. 5.`` beside lines 1–2 of ``§. 90.`` (Tab. II, Fig. 5, where the orthocenters :math:`M', N', P'` of the corner subtriangles :math:`ANP, BMP, CMN` were introduced in ``§. 41.``).
+- **Key geometric relations verified on scan**:
+  - ``§. 89.`` (cont.): Rotation of :math:`\triangle DEF` by :math:`180^\circ` around the circumcenter of :math:`\triangle mnp` (the midpoint of :math:`SJ`) carries :math:`\triangle DEF` onto the congruent antiparallel triangle :math:`\triangle O'O''O'''`.
+  - ``§. 90.``: Synthetic proof via parallelograms :math:`M'PON` and :math:`N'POM` that :math:`M'N = OP = MN'` with :math:`M'N \parallel MN' \perp AB`, hence :math:`MN = M'N'` and :math:`MN \parallel M'N'` (and similarly for :math:`MP, M'P'` and :math:`NP, N'P'`), proving :math:`\triangle M'N'P' \cong \triangle MNP` with parallel corresponding sides.
+- **1822 orthography & printing details**:
+  - Preserved contrasting 1822 spellings on the same page: ``sei`` (``§. 89.``, line 3) and ``seyn`` (final paragraph, line 22), as well as ``ergiebt`` and ``mit einander``.
+  - Faint recto-verso ink show-through from page 58 (decorative divider rule and opening of *Anhang*) is visible in the lower blank margin.

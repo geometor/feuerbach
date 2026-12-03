@@ -1,0 +1,11 @@
+Folio 0048 — Diplomatic Notes (p. 28, §. 41. – §. 42.)
+======================================================
+
+- **Printed page**: 28 (centered header ``— 28 —``; no quire signature).
+- **Sections**: Complete ``§. 41.`` and complete ``§. 42.`` (starts unit ``feuerbach_1822/abschnitt_2/sec_41`` at top of page).
+- **Figure citations**: ``Fig. 5.`` printed in the left margin opposite the opening lines of ``§. 41.`` (rendered as standalone ``*Fig. 5.*`` under the section heading).
+- **Equations verified on scan**:
+  - ``§. 41.``: :math:`AM' = AO \cos \alpha`, :math:`AO = 2R \cos \alpha`, :math:`AM' = 2R \cos \alpha^2`, :math:`BN' = 2R \cos \beta^2`, :math:`CP' = 2R \cos \gamma^2`, :math:`\cos \alpha^2 + \cos \beta^2 + \cos \gamma^2 = \frac{R - \rho}{R}`, and :math:`AM' + BN' + CP' = 2(R - \rho)`.
+  - ``§. 42.``: :math:`AM' \cdot BN' = 4R^2 \cos \alpha^2 \cos \beta^2`, :math:`OP = 2R \cos \alpha \cos \beta`, :math:`AM' \cdot BN' = \overline{OP}^2.`, :math:`AM' \cdot CP' = \overline{ON}^2`, :math:`BN' \cdot CP' = \overline{OM}^2`, and :math:`OM \cdot ON \cdot OP = AM' \cdot BN' \cdot CP'`.
+- **Orthography**: Authentic 1822 forms preserved (``Addirt``, ``Werthe``, ``eben so``, ``Eben so``, ``Abstands``, ``Multiplicirt``, ``in einander``, ``Gleichheiten``). Note primes on orthocenters :math:`M', N', P'` of triangles :math:`ANP, BMP, CMN`.
+- **Cross-folio continuity**: Begins cleanly with ``§. 41.`` at top of p. 28 and concludes ``§. 42.`` at bottom of p. 28, leading into ``§. 43.`` on p. 29 / folio ``0049``.

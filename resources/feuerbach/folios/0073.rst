@@ -1,0 +1,47 @@
+:folio: 0073
+:page: 53
+:language: de
+:unit: feuerbach_1822/abschnitt_5/sec_71
+
+.. math::
+
+   \begin{aligned}
+   \pi' &= \rho'' + \rho''' \\
+   \text{Eben so}\qquad \pi'' &= \rho' + \rho''' \\
+   \text{Und}\qquad \pi''' &= \rho' + \rho''
+   \end{aligned}
+
+d\. h. Der Abstand des Punkts :math:`J` von irgend einer Seite des Dreiecks :math:`ABC` ist gleich der Summe aus den Halbmessern derjenigen beiden Kreisen von den bisher betrachteten um :math:`O', O'', O'''` (Fig. 11.), welche eben jene Seite berühren.
+
+§. 83.
+------
+
+Addirt man in jeder der so eben gefundenen Gleichungen auf beiden Seiten den fehlenden Halbmesser der :math:`\rho', \rho'', \rho'''` so erhält man sogleich nach §. 72.:
+
+.. math::
+
+   \pi' + \rho' = \pi'' + \rho'' = \pi''' + \rho''' = \rho' + \rho'' + \rho''' = r + 2\mathfrak{r}
+
+d\. h. Die Abstände des Punkts :math:`J` von den Seiten des Dreiecks :math:`ABC` werden alle einander gleich, wenn man zu jedem den Halbmesser desjenigen der Kreise um :math:`O', O'', O'''` (Fig. 11.) hinzuthut, welcher die zugehörige Seite nicht berührt; und zwar gleich dem Halbmesser des in das Dreieck :math:`ABC` beschriebenen Kreises, sammt dem Durchmesser des in das Dreieck :math:`mnp` beschriebenen.
+
+§. 84.
+------
+
+Substituirt man die in §. 32. gefundenen Gleichungen in denen des §. 80., so ergiebt sich sogleich:
+
+.. math::
+
+   p' - \pi' = p'' - \pi'' = p''' - \pi''' = r
+
+d\. h. Jede der (§. 80.) beschriebenen Senkrechten :math:`p', p'', p'''` übertrifft diejenige der Senkrechten :math:`\pi', \pi'', \pi'''` (§. 82.), welche auf die nämliche Seite des Dreiecks :math:`ABC` gefällt ist, um den Halbmesser des in das Dreieck :math:`ABC` beschriebenen Kreises.
+
+§. 85.
+------
+
+*[Fig. 12.]*
+
+Wenn man die Mittelpunkte :math:`O', O'', O'''` der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise durch gerade Linien verbindet, und aus :math:`O', O''` auf :math:`AB` die Senkrechten :math:`O'e`, :math:`O''d` fällt, so ist:
+
+.. math::
+
+   \overline{O'O''} = (Pe + Pd)^2 + (\rho'' - \rho')^2.

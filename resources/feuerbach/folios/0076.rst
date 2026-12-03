@@ -1,0 +1,44 @@
+:folio: 0076
+:page: 56
+:language: de
+:unit: feuerbach_1822/abschnitt_5/sec_71
+
+§. 88.
+------
+
+*[Fig. 13.]*
+
+Wenn :math:`J` wie bisher der Durchschnittspunkt der Perpendikel :math:`Dm, En, Fp` im Dreieck :math:`DEF` ist, und :math:`O', O'', O'''` wieder die Mittelpunkte der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` (Fig. 11.) beschriebenen Kreise vorstellen, und man zieht die Gerade :math:`O'J`, so wie aus :math:`O', J` auf :math:`AB` die Senkrechten :math:`O'e, Jg`, so ist:
+
+.. math::
+
+   \overline{O'J}^2 = (Jg - O'e)^2 + (Fe - Fg)^2.
+
+Nun ist aber (§. 82.) :math:`Jg = \rho' + \rho''` und :math:`O'e = \rho'`, folglich:
+
+.. math::
+
+   Jg - O'e = \rho'' = r\cos\beta,
+
+und, weil die Verlängerung von :math:`O'e` die :math:`AC` in :math:`E` trifft (§. 86.), so ist :math:`Fe = EF\cos AFE = r\sin\alpha`. Ferner ist :math:`\overline{Fg}^2 = \overline{FJ}^2 - \overline{Jg}^2 = r^2\left(4\sin\frac{1}{2}\gamma^2 - (\cos\alpha + \cos\beta)^2\right)`, allein:
+
+.. math::
+
+   4\sin\frac{1}{2}\gamma^2 - (\cos\alpha + \cos\beta)^2 = (\sin\alpha - \sin\beta)^2,
+
+mithin :math:`Fg = r(\sin\alpha - \sin\beta)` und:
+
+.. math::
+
+   Fe - Fg = r\sin\beta.
+
+Substituirt man nun im Ausdruck für :math:`\overline{O'J}^2`, so kommt :math:`\overline{O'J}^2 = r^2(\sin\beta^2 + \cos\beta^2) = r^2` also :math:`O'J = r`, welchen nämlichen Werth man eben so für die Geraden :math:`O''J` und :math:`O'''J` finden wird, so daß also :math:`J` der Mittelpunkt des um das Dreieck :math:`O'O''O'''` beschriebenen Kreises ist. Man erhält demnach den Satz:
+
+Der Durchschnittspunkt der Perpendikel im Dreieck :math:`DEF` ist zugleich der Mittelpunkt des um das Dreieck :math:`O'O''O'''` beschriebenen Kreises.
+
+§. 89.
+------
+
+Weil :math:`J` der Durchschnittspunkt der Perpendikel im Dreieck :math:`DEF` ist und :math:`S` zugleich der Mittelpunkt des um dieses Dreieck beschriebenen Kreises, so liegt (§. 55.) der Mittelpunkt des um das Dreieck :math:`mnp` beschriebenen Kreises in der Mitte der Geraden :math:`SJ`. Da nun aber nach §. 88. der Punkt :math:`J` auch der Mittelpunkt des um das Dreieck :math:`O'O''O'''` beschriebenen Kreises ist, und nach §. 87. der Punkt :math:`S` zugleich der Durchschnittspunkt der Perpendikel in diesem Dreieck, so liegt der Mittelpunkt des Kreises durch die Fußpunkte der Perpendikel des Dreiecks :math:`O'O''O'''` ebenfalls in der Mitte der Geraden :math:`SJ` (§. 55.); und so erhellet der Satz:
+
+Der Mittelpunkt des Kreises, welcher durch die Fußpunkte der Perpendikel

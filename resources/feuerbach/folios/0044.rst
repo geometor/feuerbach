@@ -1,0 +1,43 @@
+:folio: 0044
+:page: 24
+:language: de
+:unit: feuerbach_1822/abschnitt_2/sec_30
+
+§. 35.
+------
+
+Es ist :math:`OM = BO \cdot \cos \gamma` und, da aus §. 32. :math:`BO = 2R \cos \beta`, so ist:
+
+.. math::
+
+   OM = 2R \cos \beta \cos \gamma; \quad \text{eben so } ON = 2R \cos \alpha \cos \gamma, \quad \text{und } OP = 2R \cos \alpha \cos \beta.
+
+Multiplicirt man diese Werthe der Ordnung nach in die von :math:`AO, BO, CO` (§. 32.), so kommt, weil :math:`\cos \alpha \cos \beta \cos \gamma = \frac{\rho}{2R}` (§. 24.)
+
+.. math::
+
+   AO \cdot OM = BO \cdot ON = CO \cdot OP = 2\rho R
+
+d. h. Der Durchschnittspunkt :math:`O` der drei Perpendikel des Dreiecks :math:`ABC` theilt jeden derselben in zwei solche Theile, daß das Rechteck aus ihnen gleich ist dem doppelten Rechteck aus den beiden Halbmessern des in das Dreieck :math:`MNP` und um das Dreieck :math:`ABC` beschriebenen Kreises.
+
+§. 36.
+------
+
+Multiplicirt man die Werthe der :math:`OM, ON, OP` so wie der :math:`AO, BO, CO` in einander, so kommt:
+
+.. math::
+
+   OM \cdot ON \cdot OP &= 2\rho^2 R \qquad (1) \\
+   AO \cdot BO \cdot CO &= 4\rho R^2 \qquad (2)
+
+d. h. 1.) Das senkrechte Parallelepiped aus den drei Abständen des Punkts :math:`O` von den Seiten des Dreiecks :math:`ABC` ist gleich dem senkrechten Parallelepiped, dessen Höhe der Durchmesser des umbeschriebenen Kreises ist, und dessen Grundfläche das Quadrat vom Halbmesser des in das Dreieck :math:`MNP` beschriebenen.
+
+2.) Das senkrechte Parallelepiped aus den drei Abständen des Punkts :math:`O` von den Winkelpunkten des Dreiecks :math:`ABC` ist gleich dem senkrechten Parallelepiped, dessen Grundfläche das Quadrat vom Durchmesser des umbeschriebenen Kreises ist, und dessen Höhe der Halbmesser des in das Dreieck :math:`MNP` beschriebenen.
+
+Zugleich ergiebt sich das Verhältniß dieser beiden Parallelepipeden:
+
+.. math::
+
+   OM \cdot ON \cdot OP : AO \cdot BO \cdot CO = \rho : 2R = \triangle MNP : 2\Delta.
+
+Da ferner aus §. 4. 24. :math:`\overset{(1)}{\rho} \overset{(2)}{\rho} \overset{(3)}{\rho} = \frac{1}{2}(MN + MP + NP) \triangle MNP` und aus §. 21. :math:`AM \cdot BN \cdot CP = (MN + MP + NP)\Delta`, so folgt auch: :math:`\overset{(1)}{\rho} \overset{(2)}{\rho} \overset{(3)}{\rho} : AM \cdot BN \cdot CP = \triangle MNP : 2\Delta`, also:

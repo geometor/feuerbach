@@ -1,0 +1,13 @@
+Folio 0076 — Editorial & Transcription Notes (p. 56)
+====================================================
+
+- **Printed page**: ``56`` (centered between rules ``— 56 —``).
+- **Sections**: Complete ``§. 88.`` and opening of ``§. 89.`` (continuing unit ``feuerbach_1822/abschnitt_5/sec_71``; the final sentence of ``§. 89.`` breaks across to p. 57 / folio ``0077``).
+- **Figure citations**: Left-margin ``Fig. 13.`` beside line 1 of ``§. 88.`` (Tab. III, Fig. 13); inline ``(Fig. 11.)`` in ``§. 88.``.
+- **Key equations verified on scan**:
+  - ``§. 88.``: :math:`\overline{O'J}^2 = (Jg - O'e)^2 + (Fe - Fg)^2`, :math:`Jg = \rho' + \rho''`, :math:`O'e = \rho'`, :math:`Jg - O'e = \rho'' = r\cos\beta`, :math:`Fe = EF\cos AFE = r\sin\alpha`, :math:`\overline{Fg}^2 = \overline{FJ}^2 - \overline{Jg}^2 = r^2\left(4\sin\frac{1}{2}\gamma^2 - (\cos\alpha + \cos\beta)^2\right)`, :math:`4\sin\frac{1}{2}\gamma^2 - (\cos\alpha + \cos\beta)^2 = (\sin\alpha - \sin\beta)^2`, :math:`Fg = r(\sin\alpha - \sin\beta)`, :math:`Fe - Fg = r\sin\beta`, and :math:`\overline{O'J}^2 = r^2(\sin\beta^2 + \cos\beta^2) = r^2`, giving :math:`O'J = O''J = O'''J = r` (so :math:`J` is the circumcenter of :math:`\triangle O'O''O'''`).
+  - ``§. 89.``: Synthesizes ``§. 55.``, ``§. 87.``, and ``§. 88.`` to prove that the nine-point centers of :math:`\triangle DEF` (i.e., circumcenter of :math:`\triangle mnp`) and :math:`\triangle O'O''O'''` coincide at the midpoint of :math:`SJ`.
+- **1822 printing details**:
+  - Minor ink fleck above ``E`` in ``die AC in E trifft`` and slight pooling on the exponent ``2`` of ``r^2`` in :math:`\overline{Fg}^2 = \dots = r^2(\dots)`.
+  - No comma is printed between :math:`= r^2` and ``also`` (``= r^2 also O'J = r,``); preserved verbatim.
+  - Preserved 1822 notation :math:`\sin\frac{1}{2}\gamma^2`, :math:`\sin\beta^2 + \cos\beta^2`, and spellings ``Substituirt``, ``Werth``, ``erhellet``.

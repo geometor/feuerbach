@@ -2,6 +2,14 @@
 Changelog
 =========
 
+0.2.0
+-----
+*2026-12-03*
+
+- **Archival 1822 Primary-Source Folio Edition (96 Scans, 82 Content Folios)**: Ingested all 96 scans (``0001``–``0096``) of the Nürnberg first edition from Bayerische Staatsbibliothek München (``bsb10053455``) and audited every content page via multimodal vision into full diplomatic 1822 German ``<NNNN>.rst`` + philological ``<NNNN>.notes.rst``—restoring the authentic 6-*Abschnitt* print structure (*Dritter Abschnitt* ``§§ 45–48``, *Vierter Abschnitt* ``§§ 49–60``, *Fünfter Abschnitt* through ``§ 90``, *Sechster Abschnitt / Anhang* ``1.–9. Satz``) plus all 12 printed authorial *Berichtigungen* (``0083``).
+- **Calibrated Original Copperplates (`Tab. I–IV`, `Fig. 1–17`) & Inverted Plates**: Calibrated all 17 original 1822 engraved diagrams as interactive 5-layer ``.euclid-graphic`` vector SVGs (``0085.g1..g6``, ``0087.g1``, ``0089.g1..g6``, ``0091.g1..g4``) wired to 1,316 live ``:g:`` bindings and 214 validated ``euclid:`` InterSphinx links across the complete unabridged GEOMETOR semantic English translation, plus all 4 inverted full copperplate sheets (``0085/0087/0089/0091.g0.png``) in the new ``tabulae`` unit.
+- **Deterministic Source-First Codex & Collection Assembly**: Added ``src/geometor/feuerbach/assemble.py``, ``resources/feuerbach/structure_map.json`` (7 declarative ``.. collection::`` containers and 28 units), GitHub folio provenance tables on every ``notes.rst``, live ``docsrc/sources/_stats.rst.inc`` metrics, and ``tests/test_assemble.py``.
+
 0.1.5
 -----
 *2026-12-01*

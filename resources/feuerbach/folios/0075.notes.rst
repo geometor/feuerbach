@@ -1,0 +1,14 @@
+Folio 0075 — Editorial & Transcription Notes (p. 55)
+====================================================
+
+- **Printed page**: ``55`` (centered between rules ``— 55 —``).
+- **Sections**: Continuation and close of ``§. 86.``, followed by the entirety of ``§. 87.`` (continuing Abschnitt V, unit ``feuerbach_1822/abschnitt_5/sec_71``).
+- **Figure citations**: ``(Fig. 9.)`` cited twice in ``§. 87.`` (Tab. III, Fig. 9).
+- **Key equations verified on scan**:
+  - ``§. 87.``: :math:`\overline{O'S}^2 = (SF - O'e)^2 + (AF - Ae)^2`, :math:`SF - O'e = r(1 - \cos\alpha)`, :math:`AF - Ae = \frac{1}{2}(-a + b + c)(1 - \cos\alpha)`, :math:`1 - \cos\alpha = \frac{(a - b + c)(a + b - c)}{2bc}`, :math:`\overline{O'S}^2 = \frac{(-a + b + c)(a - b + c)^2(a + b - c)^2}{4bc(a + b + c)} = 4r^2\sin\frac{1}{2}\alpha^2`.
+  - Distances from incenter :math:`S` to orthic-subtriangle incenters: :math:`O'S = 2r\sin\frac{1}{2}\alpha`, :math:`O''S = 2r\sin\frac{1}{2}\beta`, :math:`O'''S = 2r\sin\frac{1}{2}\gamma`, matching :math:`DJ`, :math:`EJ`, :math:`FJ` (where :math:`J` is the orthocenter of contact triangle :math:`DEF`, angles :math:`90 - \frac{1}{2}\alpha`, :math:`90 - \frac{1}{2}\beta`, :math:`90 - \frac{1}{2}\gamma` printed without degree symbols).
+- **1822 printing anomalies & manuscript annotations**:
+  - End of paragraph 2 (close of ``§. 86.``) prints a colon ``sind:`` instead of a period; preserved verbatim.
+  - In ``§. 87.``, line 6, the superscript on ``r`` in :math:`4r^2\sin\frac{1}{2}\alpha^2` is printed with a battered/mispicked glyph resembling an oldstyle ``5`` (or damaged ``3``/``2``); mathematically :math:`4r^2` is exact (since :math:`r^2 = \frac{(-a+b+c)(a-b+c)(a+b-c)}{4(a+b+c)}` and :math:`\sin^2\frac{\alpha}{2} = \frac{(a-b+c)(a+b-c)}{4bc}`), so transcribed as ``4r^2`` and documented here.
+  - To the right of the three displayed equations :math:`O'S`, :math:`O''S`, :math:`O'''S`, a 19th-century reader penciled handwritten Greek letters :math:`\alpha`, :math:`\beta`, :math:`\gamma` in the margin.
+  - Preserved 1822 notation :math:`\sin\frac{1}{2}\alpha^2` and spellings ``ergiebt``, ``Substituirt``, ``erhellet``, ``mit einander``.
