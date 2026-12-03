@@ -1,0 +1,29 @@
+:folio: 0047
+:page: 27
+:language: de
+:unit: feuerbach_1822/abschnitt_2/sec_30
+
+.. math::
+
+   \cos \alpha^2 \cos \beta^2 + \cos \alpha^2 \cos \gamma^2 + \cos \beta^2 \cos \gamma^2 = \frac{\Delta^2 - \rho R^2 (4R - \rho)}{4R^4}.
+
+Stellt man nun die Summe :math:`\overline{OM}^2 + \overline{ON}^2 + \overline{OP}^2` durch die in §. 35. gegebenen Werthe dieser Linien dar, und substituirt alsdann den so eben entwickelten Ausdruck, so ergiebt sich, weil (§. 20.) :math:`\Delta = QR` ist;
+
+.. math::
+
+   \overline{OM}^2 + \overline{ON}^2 + \overline{OP}^2 = Q^2 - \rho(4R - \rho)
+
+und, da auch :math:`Q = \frac{1}{2}(MN + MP + NP)`, so entsteht hieraus der Satz:
+
+In jedem spitzwinkligen Dreieck :math:`ABC` ist die Summe der Quadrate von den Abständen des Punkts :math:`O` von seinen Seiten, gleich dem Quadrat vom halben Umfang des Dreiecks :math:`MNP`, weniger dem Rechteck aus dem Überschuß des doppelten Durchmessers des um das Dreieck :math:`ABC` beschriebenen Kreises über den Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises, in den letzten Halbmesser.
+
+§. 40.
+------
+
+Weil :math:`AB \cdot AO \cdot BO = 4cR^2 \cos \alpha \cos \beta` und :math:`\triangle ABO = cR \cos \alpha \cos \beta`, so folgt, daß der Halbmesser des um das Dreieck :math:`ABO` beschriebenen Kreises :math:`= \frac{AB \cdot AO \cdot BO}{4 \triangle ABO} = R`, welchen Werth man eben so für jeden Halbmesser der um die Dreiecke :math:`ACO, BCO` beschriebenen Kreise findet; woher man den Satz erhält:
+
+Die drei Winkelpunkte eines jeden Dreiecks sammt dem Durchschnittspunkt seiner Perpendikel sind vier solche Punkte, daß die Kreise durch je drei derselben alle von gleicher Grösse sind.
+
+Da wir aus §. 1. wissen, daß, wenn für ein beliebiges Dreieck :math:`MNP` die Punkte :math:`A, B, C` der Ordnung nach die Mittelpunkte der ausserhalb berührenden in den Ebenen der Winkel :math:`NMP, MNP, NPM` befindlichen Kreise sind, und :math:`O` der Mittelpunkt des innerhalb berührenden, die Geraden :math:`AM, BN, CP` sich im Punkt :math:`O` schneiden, und daß die Punkte :math:`M, N, P` zugleich die Fußpunkte der Perpendikel im Dreieck :math:`ABC` sind; so wird man leicht erkennen, daß durch den so eben bewiesenen Satz zugleich auch dieser dargethan ist:
+
+In jedem Dreieck haben die Mittelpunkte seiner vier berührenden Kreise eine solche Lage zu einander, daß die Kreise durch je drei derselben alle von gleicher Grösse sind.

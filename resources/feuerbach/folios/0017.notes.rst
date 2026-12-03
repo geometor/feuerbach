@@ -1,0 +1,8 @@
+Folio 0017 — Editorial Notes (Vorrede, p. XIII)
+===============================================
+
+- **Witness**: ``0017.png`` (printed header ``— XIII —``).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Printing Anomaly**: Line 6 prints ``uud`` (turned ``n`` sort) for ``und``; silently emended to ``und`` in the reading text and logged here.
+- **Orthography**: Preserved 1822 forms *sahe*, *höhern*, *sey*, *genöthigt*, *rechtwinklichte*, *Wegen diesen vielen*, *frühern*, *hieher*, and lowercase *schöne, wichtige und scharfsinnige*.
+- **Continuity**: Completes the long historical paragraph from folios ``0013``–``0016`` (pp. IX–XII); a new paragraph starts at the top of folio ``0018`` (p. XIV).

@@ -1,0 +1,7 @@
+Folio 0019 — Editorial Notes (Vorrede, p. XV)
+=============================================
+
+- **Witness**: ``0019.png`` (printed header ``— XV —``).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Orthography**: Preserved 1822 forms *gibt* (contrast *giebt* on p. III), *Aehnliches*, *dunkeln*, *hieher*, *Integralien*, *dieselbe* (line 10, singular as printed), *Hilfsmittel*, *Wenigen*, *jemehr* (one word), *Niemand*.
+- **Continuity**: Completes ``schwie-`` from folio ``0018`` (p. XIV) and breaks mid-sentence (*unerschöpflich,*) onto folio ``0020`` (p. XVI).

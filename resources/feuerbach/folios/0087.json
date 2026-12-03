@@ -1,0 +1,163 @@
+{
+  "folio": "0087",
+  "plate": "Tab. II",
+  "source_size": [
+    2385,
+    2829
+  ],
+  "white_point": 198,
+  "graphics": [
+    {
+      "id": "g0",
+      "type": "plate_sheet",
+      "kind": "plate_sheet",
+      "file": "0087.g0.png",
+      "svg_file": "",
+      "bbox": [
+        0,
+        160,
+        2100,
+        2480
+      ],
+      "white_point": 198,
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Tab. II — Kupfertafel II (Fig. 7: Der Feuerbachsche Neunpunktekreis), Feuerbach (Nürnberg, 1822)"
+    },
+    {
+      "id": "g1",
+      "type": "diagram",
+      "kind": "diagram",
+      "file": "0087.g1.png",
+      "svg_file": "0087.g1.svg",
+      "bbox": [
+        0,
+        260,
+        2000,
+        2320
+      ],
+      "white_point": 198,
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Fig. 7 — Der Feuerbachsche Neunpunktekreis (L) durch P, M, N, c, berührend den Inkreis (S) von innen und die drei Ankreise (S', S'', S''') von außen (§ 57)",
+      "geometry": {
+        "viewBox": "0 0 2000 2320",
+        "overlap_pct": 97.95,
+        "points": {
+          "A": {
+            "x": 456.97,
+            "y": 1307.9,
+            "label": "A"
+          },
+          "B": {
+            "x": 1321.43,
+            "y": 1321.48,
+            "label": "B"
+          },
+          "C": {
+            "x": 720.4,
+            "y": 857.89,
+            "label": "C"
+          },
+          "M": {
+            "x": 772.86,
+            "y": 898.36,
+            "label": "M"
+          },
+          "N": {
+            "x": 671.68,
+            "y": 941.12,
+            "label": "N"
+          },
+          "P": {
+            "x": 713.27,
+            "y": 1311.93,
+            "label": "P"
+          },
+          "O": {
+            "x": 718.66,
+            "y": 968.63,
+            "label": "O"
+          },
+          "L": {
+            "x": 804.37,
+            "y": 1113.97,
+            "label": "L"
+          },
+          "G": {
+            "x": 832.93,
+            "y": 1162.42,
+            "label": "G"
+          },
+          "K": {
+            "x": 890.07,
+            "y": 1259.32,
+            "label": "K"
+          },
+          "S": {
+            "x": 773.29,
+            "y": 1129.82,
+            "label": "S"
+          },
+          "H": {
+            "x": 716.4,
+            "y": 1112.59,
+            "label": "H"
+          },
+          "F": {
+            "x": 770.41,
+            "y": 1312.82,
+            "label": "F"
+          },
+          "J": {
+            "x": 801.23,
+            "y": 1313.31,
+            "label": "J"
+          },
+          "c": {
+            "x": 889.2,
+            "y": 1314.69,
+            "label": "c"
+          },
+          "S'": {
+            "x": 1539.2,
+            "y": 698.64,
+            "label": "S'"
+          },
+          "S''": {
+            "x": 254.63,
+            "y": 948.48,
+            "label": "S''"
+          },
+          "S'''": {
+            "x": 993.16,
+            "y": 2260.34,
+            "label": "S'''"
+          }
+        },
+        "circles": {
+          "( L P )": {
+            "center": "L",
+            "radius": 217.91
+          },
+          "( S F )": {
+            "center": "S",
+            "radius": 183.02
+          },
+          "( S' )": {
+            "center": "S'",
+            "radius": 626.18
+          },
+          "( S'' )": {
+            "center": "S''",
+            "radius": 356.2
+          },
+          "( S''' )": {
+            "center": "S'''",
+            "radius": 943.9
+          }
+        }
+      }
+    }
+  ]
+}

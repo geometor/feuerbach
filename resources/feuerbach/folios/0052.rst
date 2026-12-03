@@ -1,0 +1,37 @@
+:folio: 0052
+:page: 32
+:language: de
+:unit: feuerbach_1822/abschnitt_3/sec_45
+
+tes des umbeschriebenen Kreises von irgend einer Seite desselben in den Durchmesser des Kreises, welcher durch die Endpunkte dieser Seite und den genannten Mittelpunkt geht, jedesmal gleich dem Quadrate vom Halbmesser jenes umbeschriebenen Kreises.
+
+Setzt man in diesen Gleichheiten statt :math:`Ka, Kb, Kc` die gleichgeltenden Werthe :math:`\frac{1}{2} AO, \frac{1}{2} BO, \frac{1}{2} CO`, so hat man auch:
+
+.. math::
+
+   R' \cdot AO = R'' \cdot BO = R''' \cdot CO = R^2
+
+d. h. In jedem Dreieck ist das Rechteck aus dem Abstande des Durchschnittspunkts seiner Perpendikel von irgend einem seiner Winkelpunkte in den Halbmesser des Kreises, welcher durch die beiden andern Winkelpunkte und den Mittelpunkt des umbeschriebenen Kreises geht, gleich dem Quadrate vom Halbmesser dieses umbeschriebenen.
+
+§. 48.
+------
+
+Addirt man diese Halbmesser :math:`R', R'', R'''`, so erhält man, weil :math:`\cos \alpha \cos \beta \cos \gamma = \frac{\rho}{2R}` und (§. 38.) :math:`\cos \alpha \cos \beta + \cos \alpha \cos \gamma + \cos \beta \cos \gamma = \frac{r^2 + R(\rho + 2r)}{2R^2}`:
+
+.. math::
+
+   2\rho (R' + R'' + R''') = r^2 + R(\rho + 2r)
+
+welchen nämlichen Werth wir oben §. 38. für :math:`R(OM + ON + OP)` gefunden haben, so daß also:
+
+.. math::
+
+   R' + R'' + R''' : OM + ON + OP = R : 2\rho
+
+d. h. In jedem spitzwinkligen Dreieck verhält sich die Summe der Halbmesser derjenigen drei Kreise, welche durch je zwei Winkelpunkte und den Mittelpunkt des umbeschriebenen Kreises gehen, zur Summe der Abstände des Durchschnittspunkts seiner Perpendikel von seinen Seiten, wie sich verhält der Halbmesser jenes umbeschriebenen Kreises zum Durchmesser desjenigen Kreises, welcher in das durch die Fußpunkte jener Perpendikel bestimmte Dreieck beschrieben ist.
+
+Für ein z. B. bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` ist
+
+.. math::
+
+   R'' + R''' - R' : OM - ON - OP = R : 2\overset{(1)}{\rho}.

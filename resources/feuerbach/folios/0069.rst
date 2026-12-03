@@ -1,0 +1,39 @@
+:folio: 0069
+:page: 49
+:language: de
+:unit: feuerbach_1822/abschnitt_5/sec_71
+
+d\. h. Die Summe aus den drei Abständen des Durchschnittspunkts der Perpendikel im Dreieck :math:`ABC` von den Seiten desselben, ist gleich der Summe aus den Halbmessern der in die Dreiecke :math:`ABC`, :math:`MNP`, :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise.
+
+Für ein bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` ist :math:`OM - ON - OP = r - \overset{(1)}{\rho} - \rho' + \rho'' + \rho'''`.
+
+§. 74.
+------
+
+Erhebt man die Werthe der :math:`\rho', \rho'', \rho'''` ins Quadrat, und addirt, so kommt, weil (§. 23. 24.) :math:`\cos\alpha^2 + \cos\beta^2 + \cos\gamma^2 = \frac{R - \rho}{R}`:
+
+.. math::
+
+   \rho'^2 + \rho''^2 + \rho'''^2 = 2\mathfrak{r}(R - \rho)
+
+d\. h. Die Summe der Quadrate von den Halbmessern der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise, ist gleich dem Rechteck aus dem Durchmesser des in das Dreieck :math:`mnp` (Fig. 9.) beschriebenen Kreises in den Unterschied der Halbmesser des um das Dreieck :math:`ABC` und in das Dreieck :math:`MNP` beschriebenen Kreises.
+
+§. 75.
+------
+
+Weil :math:`2(\rho'\rho'' + \rho'\rho''' + \rho''\rho''') = (\rho' + \rho'' + \rho''')^2 - \rho'^2 - \rho''^2 - \rho'''^2`, so ergiebt sich aus §. 72. 74.:
+
+.. math::
+
+   \rho'\rho'' + \rho'\rho''' + \rho''\rho''' = 2\mathfrak{r}^2 + \mathfrak{r}(\rho + 2r)
+
+d\. h. Die Summe der drei Rechtecke aus je zweien Halbmessern der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise, ist gleich dem doppelten Quadrat vom Halbmesser des in das Dreieck :math:`mnp` (Fig. 9.) beschriebenen Kreises, sammt dem Rechteck aus diesem Halbmesser in den Halbmesser des in das Dreieck :math:`MNP` plus dem Durchmesser des in das Dreieck :math:`ABC` beschriebenen Kreises.
+
+§. 76.
+------
+
+Multiplicirt man die Werthe der :math:`\rho', \rho'', \rho'''` in einander, so kommt, weil :math:`\cos\alpha \cos\beta \cos\gamma = \frac{\rho}{2R}`:
+
+.. math::
+
+   \rho'\rho''\rho''' = \mathfrak{r}\rho r

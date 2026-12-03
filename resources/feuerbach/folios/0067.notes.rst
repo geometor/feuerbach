@@ -1,0 +1,12 @@
+Folio 0067 — Editorial & Transcription Notes (p. 47)
+====================================================
+
+- **Printed page**: ``47`` (centered between rules ``— 47 —``).
+- **Sections**: Continuation and close of ``§. 69.``, followed by the entirety of ``§. 70.`` (final folio of unit ``feuerbach_1822/abschnitt_5/sec_63``).
+- **Key equations verified on scan**:
+  - ``§. 69.`` (cont.): three relations for the squared sides of :math:`\delta', \delta'', \delta'''` in terms of :math:`4\mathfrak{r}', 4\mathfrak{r}'', 4\mathfrak{r}'''`.
+  - ``§. 70.``: :math:`def = 8r^3\cos\frac{1}{2}\alpha\cos\frac{1}{2}\beta\cos\frac{1}{2}\gamma`, :math:`\cos\frac{1}{2}\alpha\cos\frac{1}{2}\beta\cos\frac{1}{2}\gamma = \frac{\triangle}{4rR}`, :math:`def = 4\mathfrak{r}\triangle`, and :math:`d'e'f' = 4\mathfrak{r}'\triangle`, :math:`d''e''f'' = 4\mathfrak{r}''\triangle`, :math:`d'''e'''f''' = 4\mathfrak{r}'''\triangle`.
+- **1822 printing anomaly & orthography**:
+  - In the third equation at top of page, the 1822 print sets ``f''^2`` (two primes) instead of ``f'''^2`` (three primes) in :math:`d'''^2 + e'''^2 + f''^2 = 4\mathfrak{r}'''(r' + r'' - r)`; preserved verbatim in the diplomatic text and flagged here.
+  - Consistent Fraktur :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` vs. Roman :math:`r, r', r'', r'''` preserved throughout.
+  - Preserved 1822 spellings: ``ausserhalb``, ``andern``, ``Multiplicirt``, ``Werthe``, ``in einander``, ``Cosinus``, ``Parallelepiped``.

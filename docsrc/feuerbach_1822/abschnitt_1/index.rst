@@ -1,23 +1,25 @@
 :layout: book
-:canonical_id: Section I
-:breadcrumb_title: Section I
 :order: 2
-:title: First Section: On the Centers of the Four Tritangent Circles (§§ 1–18)
-:excerpt: Incenter S and excenters S', S'', S''' as an orthocentric system, L'Huilier's theorem rr'r''r''' = Δ², symmetric exradius laws, contact triangle areas, and the six mutual center-chord identities (§§ 1–18).
-:card_image: _static/constructions/feuerbach_tangency.svg
+:breadcrumb_title: Section I (§§ 1–18)
+:title: Section I: Tritangent Circles, Radii & Contact Triangles (§§ 1–18)
+:tracks: English: index | Summary: summary
+:folios: 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034
+:page: 1–14
+:excerpt: Foundational notation for the incircle and three excircles, the sign-negation symmetry law, symmetric identities among the four tritangent radii, contact triangles, and excentral distances (§§ 1–18, pp. 1–14, Tab. I Fig. 1).
+:card_image: sec_01/0085.g1.svg
+:media_style: vector
 
-.. _fb-01:
-.. _fb-01-container:
+.. _feuerbach-abschnitt-1:
 
-First Section: On the Centers of the Four Tritangent Circles (§§ 1–18)
-======================================================================
+Section I: Tritangent Circles, Radii & Contact Triangles (§§ 1–18)
+==================================================================
 
-.. rubric:: Karl Wilhelm Feuerbach — *Properties of Several Remarkable Points of the Rectilinear Triangle* (1822, pp. 1–14, Fig. 1)
-
-Section I establishes the metric foundations of the four tritangent circles (one incircle, three excircles). Feuerbach discovers that triangle ABC is the orthic (pedal) triangle of the excentral triangle S'S''S''', with incenter S as its orthocenter (§ 1). He proves L'Huilier's theorem rr'r''r''' = Delta^2 (§ 2), establishes elementary symmetric polynomial identities among the exradii (§§ 3–7), proves that contact triangle areas scale linearly with the tritangent radii (§§ 8–11), and deduces the metric laws governing the orthocentric quadrangle (S, S', S'', S''') with opposite distance-square sums equal to (4R)^2 = 16R^2 (§§ 12–18).
-
-Sections
---------
+.. rubric:: *Erster Abschnitt* (pp. 1–14, §§ 1–18, Tab. I Fig. 1)
 
 .. collection::
    :sort: order
+
+.. toctree::
+   :hidden:
+
+   summary

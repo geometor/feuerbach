@@ -1,0 +1,12 @@
+Folio 0050 — Diplomatic Notes (p. [30], Dritter Abschnitt: §. 45. – §. 46.)
+===========================================================================
+
+- **Printed page**: [30] (unnumbered chapter-opening page with full-width horizontal rule at top; no quire signature).
+- **Sections**: Opens *Dritter Abschnitt* (``Vom Mittelpunkte des Kreises, welcher um ein Dreieck beschrieben ist.``) with complete ``§. 45.`` and start of ``§. 46.``. Assigned to existing unit ``feuerbach_1822/abschnitt_2/sec_41`` per the current unit map, though structurally the 1822 print begins *Dritter Abschnitt* at ``§. 45.`` on p. [30] rather than at ``§. 49.``.
+- **Figure citations**: ``Fig. 6.`` printed in the left margin beside the decorated initial ``W`` of ``§. 45.`` (rendered as standalone ``*Fig. 6.*`` under the section heading).
+- **Equations verified on scan**:
+  - ``§. 45.``: :math:`Kc = AK \cdot \cos AKc`, :math:`Kc = R \cos \gamma`, :math:`Kb = R \cos \beta`, :math:`Ka = R \cos \alpha`; :math:`AO = 2Ka`, :math:`BO = 2Kb`, :math:`CO = 2Kc`.
+  - ``§. 46.``: Numbered relations ``(1)``–``(5)`` (with leader dots to the equation numbers): (1) :math:`Ka + Kb + Kc = r + R`; (2) braced triple :math:`a^2 + 4\overline{Ka}^2 = 4R^2`, :math:`b^2 + 4\overline{Kb}^2 = 4R^2`, :math:`c^2 + 4\overline{Kc}^2 = 4R^2`; (3) :math:`\overline{Ka}^2 + \overline{Kb}^2 + \overline{Kc}^2 = R^2 - \rho R`; (4) :math:`OM \cdot Ka = ON \cdot Kb = OP \cdot Kc = \rho R`; (5) :math:`Ka \cdot Kb \cdot Kc = \frac{1}{2}\rho R^2`.
+- **1822 misprint & manuscript annotation in ``§. 46.``**: The print reads ``§. 32. 33. 34. 45. 36. (2)`` where ``45.`` is a typographical misprint for ``35.`` (corresponding to relation (4), which substitutes into ``§. 35.``). A contemporary hand in the scanned copy has struck through the ``4`` with a vertical ink line and written ``3`` directly above it. Preserved verbatim as ``45.`` in ``0050.rst``.
+- **Orthography**: Authentic 1822 forms preserved (``Mittelpunkte``, ``Werthe``, ``Dreiecke``, ``ergiebt``, ``Mittelpunkts``, ``Durchschnittspunkts``, ``Winkelpunkte``, ``Substituirt``).
+- **Cross-folio continuity**: Continues with further numbered relations of ``§. 46.`` on p. 31 / folio ``0051``.

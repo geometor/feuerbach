@@ -1,0 +1,128 @@
+{
+  "folio": "0089",
+  "image": "0089.png",
+  "plate": "Tab. III",
+  "width": 2253,
+  "height": 2499,
+  "graphics": [
+    {
+      "id": "g0",
+      "file": "0089.g0.png",
+      "svg_file": "",
+      "bbox": [
+        50,
+        90,
+        2080,
+        2240
+      ],
+      "white_point": 199,
+      "type": "plate_sheet",
+      "kind": "plate_sheet",
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Tab. III (Fig. 8–13) — Kupfertafel III aus Feuerbach (1822)"
+    },
+    {
+      "id": "g1",
+      "file": "0089.g1.png",
+      "svg_file": "0089.g1.svg",
+      "bbox": [
+        80,
+        125,
+        990,
+        765
+      ],
+      "white_point": 199,
+      "type": "diagram",
+      "kind": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 8 — Dreieck ABC, Fußpunktdreieck MNP, Inkreis def und Ankreisbogen d'e'f' (§§ 61–62)"
+    },
+    {
+      "id": "g2",
+      "file": "0089.g2.png",
+      "svg_file": "0089.g2.svg",
+      "bbox": [
+        1120,
+        135,
+        910,
+        580
+      ],
+      "white_point": 199,
+      "type": "diagram",
+      "kind": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 9 — Berührungsdreieck DEF des Inkreises mit Höhenschnittpunkt J und Fußpunktdreieck mnp (§§ 63–65)"
+    },
+    {
+      "id": "g3",
+      "file": "0089.g3.png",
+      "svg_file": "0089.g3.svg",
+      "bbox": [
+        185,
+        700,
+        1155,
+        880
+      ],
+      "white_point": 199,
+      "type": "diagram",
+      "kind": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 10 — Berührungsdreieck D'E'F' des Ankreises mit Fußpunktdreieck m'n'p' (§§ 63–64)"
+    },
+    {
+      "id": "g4",
+      "file": "0089.g4.png",
+      "svg_file": "0089.g4.svg",
+      "bbox": [
+        1145,
+        950,
+        910,
+        585
+      ],
+      "white_point": 198,
+      "type": "diagram",
+      "kind": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 11 — Eckdreiecke ANP, BMP, CMN mit Inkreisen O', O'', O''' (§§ 71–73)"
+    },
+    {
+      "id": "g5",
+      "file": "0089.g5.png",
+      "svg_file": "0089.g5.svg",
+      "bbox": [
+        185,
+        1640,
+        935,
+        615
+      ],
+      "white_point": 198,
+      "type": "diagram",
+      "kind": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 12 — Inkreis S mit Berührungsdreieck DEF und Eckdreieck-Inkreismittelpunkten O', O'', O''' (§§ 74–86)"
+    },
+    {
+      "id": "g6",
+      "file": "0089.g6.png",
+      "svg_file": "0089.g6.svg",
+      "bbox": [
+        1120,
+        1645,
+        960,
+        610
+      ],
+      "white_point": 198,
+      "type": "diagram",
+      "kind": "diagram",
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 13 — Kongruente Dreiecke DEF und O'O''O''' mit Höhenschnittpunkten J und S (§ 87)"
+    }
+  ]
+}

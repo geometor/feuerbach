@@ -1,0 +1,15 @@
+Folio 0035 — Diplomatic Notes (p. 15, Zweiter Abschnitt, §. 19.)
+================================================================
+
+- **Printed page**: 15 (unnumbered opening page of *Zweiter Abschnitt*, headed by a horizontal rule).
+- **Sections**: *Zweiter Abschnitt* opening and start of ``§. 19.`` (unit ``feuerbach_1822/abschnitt_2/sec_19``).
+- **Figure citations**: Marginal right citation ``Fig. 2.`` opposite line 2 of ``§. 19.`` (Tab. I, Fig. 2: orthic triangle :math:`MNP` and orthocenter :math:`O`).
+- **Equations verified on scan**:
+  - :math:`AP = b \cos \alpha`, :math:`AN = c \cos \alpha`, :math:`\overline{NP}^2 = (b^2 + c^2 - 2bc \cos \alpha) \cos \alpha^2 = a^2 \cos \alpha^2`.
+  - Note 1822 exponent placement :math:`\cos \alpha^2` (meaning :math:`(\cos \alpha)^2`) and vinculum square notation :math:`\overline{NP}^2`, both preserved diplomatically.
+  - :math:`NP = a \cos \alpha`, :math:`MP = b \cos \beta`, :math:`MN = c \cos \gamma`.
+  - Side-length forms: :math:`MN = \frac{c(a^2 + b^2 - c^2)}{2ab}`, :math:`MP = \frac{b(a^2 - b^2 + c^2)}{2ac}`, :math:`NP = \frac{a(-a^2 + b^2 + c^2)}{2bc}`.
+  - Heron identity :math:`a^2(-a^2 + b^2 + c^2) + b^2(a^2 - b^2 + c^2) + c^2(a^2 + b^2 - c^2) = 16\Delta^2`.
+  - Orthic perimeter :math:`MN + MP + NP = \frac{8\Delta^2}{abc} = \frac{2\Delta}{R}` (with :math:`\frac{abc}{4\Delta} = R`).
+- **Orthography & apparatus**: Long-s normalized (``ſ`` → ``s``); authentic 1822 forms retained (``seyn``, ``Verhältniß``, ``Addirt``, ``Werthe``, ``dieß``). Footnote ``*)`` cites Giovanni Fagnano, *Problemata quaedam ad methodum max. et min. spectantia*, *Acta Erud.*, June 1775.
+- **Cross-folio continuity**: Ends cleanly with a period after the display equation ``MN + MP + NP = 2\Delta/R.``.

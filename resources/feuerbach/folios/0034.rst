@@ -1,0 +1,15 @@
+:folio: 0034
+:page: 14
+:language: de
+:unit: feuerbach_1822/abschnitt_1/sec_12
+
+mal von derselben Grösse ist; und zwar gleich dem vierfachen Quadrate vom Durchmesser des umbeschriebenen Kreises.
+
+Hieraus folgt unmittelbar, daß :math:`A^2 + B^2 + C^2 + A'^2 + B'^2 + C'^2 = 48R^2`, welche Relation schon im §. 16. vorgekommen ist.
+
+§. 18.
+------
+
+Man wird leicht einsehen, aus welchem Grunde wir in §. 12. 13. 14. die besondere Bezeichnung der Geraden :math:`A`, :math:`B`, :math:`C`, :math:`A'`, :math:`B'`, :math:`C'` noch beibehalten haben. Ohne diese wären die daselbst aufgeführten Säze schwerlich gefunden worden, und wir haben zugleich den Vortheil erlangt, die Werthe dieser Linien nicht unmittelbar aus der Figur durch geometrische Betrachtung ableiten zu müssen; wodurch sonach alle Säze von §. 12. an blos aus den Werthen der :math:`\mathfrak{A}`, :math:`\mathfrak{B}`, :math:`\mathfrak{C}` durch reinen Calcul entwickelt werden konnten.
+
+Indem wir übrigens hier diese Reihe Untersuchungen abbrechen, mache ich auf eine in §. 1. gemachte Bemerkung aufmerksam, nach welcher die Winkelpunkte des Dreiecks :math:`ABC` zugleich die Fußpunkte der Perpendikel im Dreieck :math:`S'S''S'''` sind. Diese Bemerkung veranlaßt uns, nun das Dreieck :math:`S'S''S'''` als Elementardreieck anzunehmen, und die übrigen Stücke der Figur aus diesem herzuleiten. Wir werden hierdurch im Stande seyn, fernere bemerkenswerthe Eigenschaften dieses Systems von Raumgrössen weit einfacher und zierlicher zu gewinnen, als es hier geschehen könnte.

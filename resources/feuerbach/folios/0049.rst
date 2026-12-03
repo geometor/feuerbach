@@ -1,0 +1,26 @@
+:folio: 0049
+:page: 29
+:language: de
+:unit: feuerbach_1822/abschnitt_2/sec_41
+
+§. 43.
+------
+
+Da wir in §. 34. gefunden haben, daß :math:`\overline{AO}^2 + \overline{BO}^2 + \overline{CO}^2 = 4R(R - \rho)`, so kommt in Verbindung mit §. 41.:
+
+.. math::
+
+   \overline{AO}^2 + \overline{BO}^2 + \overline{CO}^2 = 2R(AM' + BN' + CP')
+
+d. h. Die Summe der Quadrate von den Abständen des Punktes :math:`O` von den Winkelpunkten :math:`A, B, C` des Dreiecks :math:`ABC`, ist gleich dem Rechteck aus der Summe der Abstände dieser Winkelpunkte von den Durchschnittspunkten der Perpendikel in den Dreiecken :math:`ANP, BMP, CMN`, in den Durchmesser des um das Dreieck :math:`ABC` beschriebenen Kreises.
+
+§. 44.
+------
+
+Es ist :math:`\overline{AM'}^2 + \overline{BN'}^2 + \overline{CP'}^2 = (AM' + BN' + CP')^2 - 2(AM' \cdot BN' + AM' \cdot CP' + BN' \cdot CP')`, allein aus §. 42. 39. hat man :math:`AM' \cdot BN' + AM' \cdot CP' + BN' \cdot CP' = Q^2 - \rho(4R - \rho)` und aus §. 41. :math:`AM' + BN' + CP' = 2(R - \rho)`, folglich:
+
+.. math::
+
+   \overline{AM'}^2 + \overline{BN'}^2 + \overline{CP'}^2 = 4R^2 + 2(\rho^2 + Q^2)
+
+d. h. Die Summe der Quadrate von den Abständen der Punkte :math:`M', N', P'` von den Winkelpunkten :math:`A, B, C` des Dreiecks :math:`ABC`, ist gleich dem Quadrat vom Durchmesser des um dasselbe beschriebenen Kreises, sammt dem doppelten Quadrat vom Halbmesser des in das Dreieck :math:`MNP` beschriebenen, sammt dem halben Quadrat vom Umfange dieses Dreiecks.

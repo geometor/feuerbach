@@ -16,5 +16,4 @@ docsrc/modules/api/
 docs/
 *.pdf
 resources/**/scans/
-resources/**/*.png
 docsrc/_static/social/*.png.sha

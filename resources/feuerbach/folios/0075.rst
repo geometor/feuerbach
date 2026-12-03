@@ -1,0 +1,33 @@
+:folio: 0075
+:page: 55
+:language: de
+:unit: feuerbach_1822/abschnitt_5/sec_71
+
+Auf gleiche Weise wird bewiesen, daß, wenn :math:`F` der dritte Berührungspunkt des in das Dreieck :math:`ABC` beschriebenen Kreises, :math:`DF` mit :math:`O'O'''` und :math:`EF` mit :math:`O''O'''` parallel gehen; so daß also die kongruenten Dreiecke :math:`DEF` und :math:`O'O''O'''` also liegen, daß ihre den gleichen Winkeln gegenüberliegenden Seiten mit einander parallel gehen.
+
+Aus dem Beweise dieses Satzes ergiebt sich auch, daß die Mittelpunkte der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise zugleich die Durchschnittspunkte der Perpendikel in den Dreiecken :math:`AEF`, :math:`BDF`, :math:`CDE` sind:
+
+§. 87.
+------
+
+Wenn :math:`S` der Mittelpunkt des in das Dreieck :math:`ABC` beschriebenen Kreises ist, und man zieht die Geraden :math:`SF`, :math:`SO'`, :math:`SO''`, :math:`SO'''`, so ist:
+
+.. math::
+
+   \overline{O'S}^2 = (SF - O'e)^2 + (AF - Ae)^2.
+
+Allein (§. 72.) :math:`SF - O'e = r(1 - \cos\alpha)` und :math:`AF - Ae = \frac{1}{2}(-a + b + c)(1 - \cos\alpha)`.
+
+Substituirt man nun, nachdem man :math:`1 - \cos\alpha = \frac{(a - b + c)(a + b - c)}{2bc}` gesetzt hat, so erhält man endlich: :math:`\overline{O'S}^2 = \frac{(-a + b + c)(a - b + c)^2(a + b - c)^2}{4bc(a + b + c)} = 4r^2\sin\frac{1}{2}\alpha^2`, folglich:
+
+.. math::
+
+   \begin{aligned}
+   O'S &= 2r\sin\frac{1}{2}\alpha. \\
+   \text{Eben so kommt}\qquad O''S &= 2r\sin\frac{1}{2}\beta \\
+   \text{und}\qquad O'''S &= 2r\sin\frac{1}{2}\gamma.
+   \end{aligned}
+
+Nun ist aber (Fig. 9.), weil der Winkel :math:`FDE = 90 - \frac{1}{2}\alpha`, :math:`DEF = 90 - \frac{1}{2}\beta`, :math:`EFD = 90 - \frac{1}{2}\gamma`, nach §. 32. auch :math:`DJ = 2r\sin\frac{1}{2}\alpha`, :math:`EJ = 2r\sin\frac{1}{2}\beta`, :math:`FJ = 2r\sin\frac{1}{2}\gamma`, also :math:`O'S = DJ`, :math:`O''S = EJ`, :math:`O'''S = FJ`; woraus erhellet, daß, wenn man das Dreieck :math:`DEF` (Fig. 9.) also auf das Dreieck :math:`O'O''O'''` legt, daß beide einander decken, (§. 85.) der Punkt :math:`J` des ersten in den Punkt :math:`S` des zweiten fallen wird. Da nun :math:`J` (§. 63.) der Durchschnittspunkt der Perpendikel im Dreieck :math:`DEF`, so ist auch :math:`S` der Durchschnittspunkt der Perpendikel im Dreieck :math:`O'O''O'''` und es ergiebt sich der Satz:
+
+Der Mittelpunkt des in das Dreieck :math:`ABC` beschriebenen Kreises ist zugleich der Durchschnittspunkt der Perpendikel im Dreieck :math:`O'O''O'''`.

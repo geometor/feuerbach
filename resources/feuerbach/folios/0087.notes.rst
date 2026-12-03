@@ -1,0 +1,21 @@
+Folio 0087 — Editorial & Calibration Notes (*Tab. II.*, Fig. 7)
+================================================================
+
+Physical Witness & Archival Plate Sheet
+---------------------------------------
+
+- **Source scan**: ``0087.png`` (``2385 × 2829`` px, 8-bit grayscale, median paper luminance ``194``, ``white_point = 198``).
+- **Plate title**: Second copperplate folding sheet engraved *Tab. II.* at upper right, dedicated wholly to *Fig. 7.* — Karl Wilhelm Feuerbach's masterplate illustrating the Nine-Point Circle (:math:`\S 57`) internally tangent to the incircle and externally tangent to all three excircles.
+- **Archival crop & inversion**: ``0087.g0.png`` (``bbox: [0, 160, 2100, 2480]``) trims away the two metal binder clips at the extreme upper-right and lower-right margins while retaining the entire engraved plate, the *Tab. II.* inscription, and all three excircle arcs. Registered with ``type: "plate_sheet"``, ``kind: "plate_sheet"``, ``publish_png: true``, ``invert_png: true``.
+
+Ink-to-Vector Calibration of Feuerbach's Masterplate (``0087.g1.svg``)
+----------------------------------------------------------------------
+
+- **Canvas & alignment**: ``2000 × 2320`` px (``bbox: [0, 260, 2000, 2320]``), **``97.95%``** stroke-to-ink alignment across ``72,598`` rendered geometric stroke pixels verified at 1:1 scale against the archival scan.
+- **Exact Euclidean base triangle**: :math:`A=(456.97, 1307.90)`, :math:`B=(1321.43, 1321.48)`, :math:`C=(720.40, 857.89)`. Every derived point, circle, radius, tangency, and projection is computed purely from Euclidean geometry of :math:`\triangle ABC`, guaranteeing exact tangency of the Nine-Point Circle :math:`(L, R/2)` to the incircle :math:`(S, r)` and to all three excircles :math:`(S', r_a)`, :math:`(S'', r_b)`, :math:`(S''', r_c)`.
+- **Complete engraved construction inventory verified at 4× zoom**:
+  1. **Base & excentral triangles**: :math:`\triangle ABC` with extended tangent sidelines :math:`[AB]`, :math:`[AC]`, :math:`[BC]`, and external angle bisector triangle :math:`\triangle S'S''S'''` passing through :math:`A, B, C`.
+  2. **Altitudes & median**: :math:`AM`, :math:`BN`, :math:`CP` concurrent at orthocenter :math:`O = X(4)`; median :math:`Cc` from :math:`C` through centroid :math:`G = X(2)` to side midpoint :math:`c` of :math:`AB`.
+  3. **Euler Line & Feuerbach § 57 Stewart triangle**: Euler line :math:`O - L - G - K` connecting orthocenter :math:`O`, nine-point center :math:`L = X(5) = \operatorname{mid}(OK)`, centroid :math:`G`, and circumcenter :math:`K = X(3)`; together with all four segments from incenter :math:`S = X(1)` — :math:`OS`, :math:`SL`, :math:`SG`, :math:`SK` — supporting Feuerbach's § 57 derivation of :math:`LS^2 = \frac{1}{2}(OS^2 + KS^2) - \frac{1}{4}OK^2 = \left(\frac{1}{2}R - r\right)^2`.
+  4. **Orthogonal projections & nine-point radius**: Vertical perpendiculars :math:`SF \perp AB` (inradius), :math:`LJ \perp AB`, :math:`Kc \perp AB`, horizontal perpendicular :math:`LH \perp CP`, and nine-point radius :math:`LP`.
+  5. **Five circles**: Full Nine-Point Circle :math:`(L, LP)` through :math:`P, c, M, N`, full incircle :math:`(S, SF)`, and open engraved arcs of all three excircles :math:`(S')` (:math:`75^\circ \to 304^\circ`), :math:`(S'')` (:math:`-126^\circ \to 134^\circ`), and :math:`(S''')` (:math:`-164^\circ \to -22^\circ`).

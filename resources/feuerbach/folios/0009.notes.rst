@@ -1,0 +1,7 @@
+Folio 0009 — Editorial Notes (Vorrede, p. V)
+============================================
+
+- **Witness**: ``0009.png`` (printed header ``— V —``).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Orthography**: Preserved 1822 forms *Urtheil*, *sey*, *neuern*, *seyn*, *bisherigen*, *studirt*, *blos*, *mehrentheils*, *andern*, *höhere*, *studiren*. Note absence of comma between *Darstellung* and *deren* on line 13, faithful to the print.
+- **Continuity**: Lines 1–10 close the first paragraph from p. IV; a new indented paragraph opens at *Aus dem bisherigen...* and breaks mid-sentence (*und ihre*) onto folio ``0010`` (p. VI).

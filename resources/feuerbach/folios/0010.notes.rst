@@ -1,0 +1,7 @@
+Folio 0010 — Editorial Notes (Vorrede, p. VI)
+=============================================
+
+- **Witness**: ``0010.png`` (printed header ``— VI —``).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Orthography**: Preserved 1822 forms *benützen*, *grosser* (printed with double long-s ``groſſer``, contrasting with *größten* on line 12), *studiren*, *nöthig*, *seyn*.
+- **Continuity**: Continues the paragraph from folio ``0009`` (p. V) and ends mid-word with trailing hyphen ``Prä-`` continuing as ``cission`` onto folio ``0011`` (p. VII).

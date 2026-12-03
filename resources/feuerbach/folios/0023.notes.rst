@@ -1,0 +1,11 @@
+Folio 0023 — Editorial Notes (Erster Abschnitt, p. 3, §§. 3–5.)
+===============================================================
+
+- **Witness**: ``0023.png`` (printed header ``— 3 —``).
+- **Sections**: ``§. 3.``, ``§. 4.``, and opening of ``§. 5.`` (unit ``feuerbach_1822/abschnitt_1/sec_03``).
+- **Equations Verified on Scan**:
+  - ``§. 3.``: :math:`r'r'' + r'r''' + r''r''' = \frac{4\triangle^2(a+b+c)}{(-a+b+c)(a-b+c)(a+b-c)} = \frac{1}{4}(a+b+c)^2`.
+  - ``§. 4.``: :math:`r'r''r''' = r(r'r'' + r'r''' + r''r''') = \frac{1}{2}(a+b+c)\triangle`.
+  - ``§. 5.``: :math:`(a+b+c)\bigl[(-a+b+c)(a-b+c) + (-a+b+c)(a+b-c) + (a-b+c)(a+b-c)\bigr] = (-a+b+c)(a-b+c)(a+b-c) + 8abc`, yielding :math:`r' + r'' + r''' = \frac{(-a+b+c)(a-b+c)(a+b-c) + 8abc}{8\triangle}`.
+- **Orthography**: Preserved 1822 forms *Multiplicirt*, *addirt*, *Substituirt*, *ausserhalb*, *Parallelepiped*.
+- **Continuity**: ``§. 5.`` breaks mid-sentence (*Nun ist aber*) onto folio ``0024`` (p. 4).

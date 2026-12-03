@@ -1,0 +1,12 @@
+Folio 0065 — Editorial & Transcription Notes (p. 45)
+====================================================
+
+- **Printed page**: ``45`` (centered between rules ``— 45 —``).
+- **Sections**: Entirety of ``§. 66.`` (unit ``feuerbach_1822/abschnitt_5/sec_63``).
+- **Figure citations**: Inline ``(Fig. 10.)`` in paragraph 4.
+- **Key equations & typographic distinction verified on scan**:
+  - Critical Fraktur vs. Roman distinction: Feuerbach uses **Fraktur** :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` for the radii of the circles touching the orthic triangles :math:`\mu, \mu', \mu'', \mu'''` (centered at the orthocenters of :math:`\delta, \delta', \delta'', \delta'''`), distinct from **Roman** :math:`r, r', r'', r'''` (the four tritangent radii of :math:`\triangle ABC`).
+  - :math:`\mu : \delta = \mathfrak{r} : r` (and primed analogues), :math:`\mu : \delta = r : 2R`, yielding :math:`r^2 = 2\mathfrak{r}R`, :math:`r'^2 = 2\mathfrak{r}'R`, :math:`r''^2 = 2\mathfrak{r}''R`, :math:`r'''^2 = 2\mathfrak{r}'''R`, i.e., :math:`\mathfrak{r} = \frac{r^2}{2R}`, etc.
+- **1822 orthography & ink notes**:
+  - Faint ink spots on the final two lines (``vergleiche``, ``Halbmessers``) remain fully legible from letterforms and context.
+  - Preserved 1822 spellings: ``Hülfe``, ``ergiebt``, ``erhellet``, ``Werthe``, ``ausserhalb``, ``seyn``, ``daß``.

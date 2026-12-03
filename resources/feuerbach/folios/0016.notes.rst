@@ -1,0 +1,11 @@
+Folio 0016 — Editorial Notes (Vorrede, p. XII)
+==============================================
+
+- **Witness**: ``0016.png`` (printed header ``— XII —``).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Equations & Notation Verified**:
+  - Difference quotient discussion: :math:`fx`, :math:`x`, :math:`w`, :math:`f(x + w)`, :math:`f(x + w) - fx`, :math:`\frac{f(x + w) - fx}{w}`, and primitive/arc-length functions :math:`Fx`, :math:`\varphi x`.
+- **Orthography & Printing Anomaly**:
+  - Preserved 1822 forms *Ueberschuß*, *theilbar*, *sey*, *blos*, *sichern*, *differentiiren*, *seyn*.
+  - Line 15 prints ``bestimmen.`` (plural/infinitive slip for expected subjunctive ``bestimme.`` parallel to ``habe`` on line 13); preserved diplomatically.
+- **Continuity**: Continues from folio ``0015`` (p. XI) and breaks mid-sentence (*bestimmt seyn*) onto folio ``0017`` (p. XIII).

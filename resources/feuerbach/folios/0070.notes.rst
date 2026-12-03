@@ -1,0 +1,12 @@
+Folio 0070 — Editorial & Transcription Notes (p. 50)
+====================================================
+
+- **Printed page**: ``50`` (centered between rules ``— 50 —``).
+- **Sections**: Conclusion of ``§. 76.``, followed by the entirety of ``§. 77.`` and ``§. 78.`` (unit ``feuerbach_1822/abschnitt_5/sec_71``).
+- **Figure citations**: Inline ``(Fig. 9.)`` in ``§. 76.`` (set between commas: ``mnp, (Fig. 9.), MNP``) and in ``§. 77.``.
+- **Key equations verified on scan**:
+  - ``§. 77.``: :math:`\triangle' = \frac{1}{4}r^2\sqrt{P}`, :math:`\triangle'' = R^2\sqrt{P}`, and :math:`\triangle' : \triangle'' = \mathfrak{r} : 2R`.
+  - ``§. 78.``: :math:`AO' = \frac{\rho'}{\sin\frac{1}{2}\alpha}`, :math:`BO'' = \frac{\rho''}{\sin\frac{1}{2}\beta}`, :math:`CO''' = \frac{\rho'''}{\sin\frac{1}{2}\gamma}`, yielding :math:`AO' \cdot BO'' \cdot CO''' = 4\mathfrak{r}\rho R = 2\rho r^2`.
+- **1822 orthography & typographic notes**:
+  - Fraktur :math:`\mathfrak{r}` vs. Roman :math:`r` consistently verified both visually and algebraically across ``§. 77.`` and ``§. 78.``.
+  - Preserved 1822 punctuation and spellings (``Parallelepiped``, ``Produkt``).

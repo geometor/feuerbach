@@ -1,0 +1,11 @@
+Folio 0045 — Diplomatic Notes (p. 25, §. 36. end – §. 37.)
+==========================================================
+
+- **Printed page**: 25 (centered header ``— 25 —``; quire signature ``4`` centered at bottom).
+- **Sections**: End of ``§. 36.`` and start of ``§. 37.`` (unit ``feuerbach_1822/abschnitt_2/sec_30``).
+- **Figure citations**: None on page (continues Tab. I, Fig. 2).
+- **Equations verified on scan**:
+  - ``§. 36.``: :math:`OM \cdot ON \cdot OP : AO \cdot BO \cdot CO = \overset{(1)}{\rho} \overset{(2)}{\rho} \overset{(3)}{\rho} : AM \cdot BN \cdot CP`; cross-references to ``§. 26.``, ``§. 11.``, ``§. 12.``, ``§§. 33. 34.``, ``§§. 17. 16.``.
+  - ``§. 37.``: Numbered equations (1) :math:`AO \cdot BO + AO \cdot CO + BO \cdot CO = 2R(OM + ON + OP)` and (2) :math:`OM \cdot ON + OM \cdot OP + ON \cdot OP = \rho(AO + BO + CO)` (with leader dots to ``(1)``, ``(2)``).
+- **Orthography**: Authentic 1822 forms preserved (``zu einander``, ``ausserhalb``, ``Hülfe``, ``Übereinstimmung``, ``zusammen addirt``, ``Produkte``, ``ergiebt``). Note uppercase ``1.) Die Summe`` vs lowercase ``2.) die Summe``.
+- **Cross-folio continuity**: Ends with ``in folgende:`` introducing the obtuse-triangle equations at the top of p. 26 / folio ``0046``.

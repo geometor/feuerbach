@@ -1,0 +1,10 @@
+Folio 0030 — Editorial Notes (Erster Abschnitt, p. 10, §§. 13–14.)
+==================================================================
+
+- **Witness**: ``0030.png`` (printed header ``— 10 —``).
+- **Sections**: Completion of ``§. 13.`` and opening of ``§. 14.`` (unit ``feuerbach_1822/abschnitt_1/sec_12``).
+- **Equations Verified on Scan**:
+  - ``§. 13.``: :math:`\mathfrak{A}^2 + \mathfrak{B}^2 + \mathfrak{C}^2 = \frac{r^2(\sin \frac{1}{2}\alpha^2 + \sin \frac{1}{2}\beta^2 + \sin \frac{1}{2}\gamma^2)}{4 \sin \frac{1}{2}\alpha^2 \sin \frac{1}{2}\beta^2 \sin \frac{1}{2}\gamma^2}`, :math:`\sin \frac{1}{2}\alpha^2 + \sin \frac{1}{2}\beta^2 + \sin \frac{1}{2}\gamma^2 = 1 - \frac{r}{2R}`, yielding :math:`\mathfrak{A}^2 + \mathfrak{B}^2 + \mathfrak{C}^2 = 2R(2R - r)` and excenter analogs :math:`\mathfrak{A}'^2 + \mathfrak{B}'^2 + \mathfrak{C}'^2 = 2R(2R + r')`, etc. (1822 exponent notation :math:`\sin \frac{1}{2}\alpha^2 \equiv \sin^2 \frac{1}{2}\alpha` preserved diplomatically).
+  - ``§. 14.``: :math:`AS \cdot \mathfrak{A} = BS \cdot \mathfrak{B} = CS \cdot \mathfrak{C} = \frac{r^2}{2 \sin \frac{1}{2}\alpha \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma} = 2rR`.
+- **Orthography & Print Quirks**: Preserved 1822 forms *im obigem Ausdruck* (original double-dative inflection for *im obigen*), *substituirt*, *gehn*, *umbeschriebenen*, *Überschuß*, *ausserhalbberührenden* (closed compound in second theorem statement vs. *ausserhalb berührenden* at the end of the same paragraph), *Multiplicirt*.
+- **Continuity**: ``§. 14.`` continues onto folio ``0031`` (p. 11).

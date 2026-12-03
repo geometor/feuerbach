@@ -1,0 +1,50 @@
+:folio: 0029
+:page: 9
+:language: de
+:unit: feuerbach_1822/abschnitt_1/sec_08
+
+dessen Grundfläche das Quadrat vom Durchmesser dieses Kreises ist und dessen Höhe der Halbmesser des umbeschriebenen.
+
+.. unit-break:: feuerbach_1822/abschnitt_1/sec_12
+
+§. 12.
+------
+
+Wenn man um die Dreiecke
+
+.. math::
+
+   BCS, ACS, ABS; \quad BCS', ACS', ABS'; \quad BCS'', ACS'', ABS''; \quad BCS''', ACS''', ABS'''
+
+Kreise beschreibt, und die Halbmesser derselben der Ordnung nach durch folgende Buchstaben vorstellt:
+
+.. math::
+
+   \mathfrak{A}, \mathfrak{B}, \mathfrak{C}; \quad \mathfrak{A}', \mathfrak{B}', \mathfrak{C}'; \quad \mathfrak{A}'', \mathfrak{B}'', \mathfrak{C}''; \quad \mathfrak{A}''', \mathfrak{B}''', \mathfrak{C}''';
+
+so ist :math:`\mathfrak{A} = \frac{BC \cdot BS \cdot CS}{4\triangle BCS}`; und wenn man die Werthe von :math:`BS`, :math:`CS` substituirt, so kommt, weil :math:`\triangle BCS = \frac{1}{2}ar`:
+
+.. math::
+
+   \mathfrak{A} = \frac{r}{2 \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma}; \quad \text{eben so } \mathfrak{B} = \frac{r}{2 \sin \frac{1}{2}\alpha \sin \frac{1}{2}\gamma}, \quad \text{und } \mathfrak{C} = \frac{r}{2 \sin \frac{1}{2}\alpha \sin \frac{1}{2}\beta}.
+
+Multiplicirt man diese drei Werthe in einander, so kommt, weil (§. 10.) :math:`\sin \frac{1}{2}\alpha \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma = \frac{r}{4R}` ist,
+
+.. math::
+
+   \mathfrak{A}\mathfrak{B}\mathfrak{C} = 2rR^2;
+
+und, wenn man in diesem Ausdruck nach und nach :math:`a`, :math:`b`, :math:`c` negativ sezt,
+
+.. math::
+
+   \mathfrak{A}'\mathfrak{B}'\mathfrak{C}' &= 2r'R^2 \\
+   \mathfrak{A}''\mathfrak{B}''\mathfrak{C}'' &= 2r''R^2 \\
+   \mathfrak{A}'''\mathfrak{B}'''\mathfrak{C}''' &= 2r'''R^2
+
+d\. h. In jedem Dreieck ist das senkrechte Parallelepiped aus den Halbmessern derjenigen drei Kreise, welche durch den Mittelpunkt irgend eines seiner berührenden Kreise und je zweien seiner Winkelpunkte gehen, gleich dem senkrechten Parallelepiped, dessen Höhe der Durchmesser dieses lezten Kreises ist, und dessen Grundfläche das Quadrat vom Halbmesser des umbeschriebenen.
+
+§. 13.
+------
+
+Erhebt man die Werthe der :math:`\mathfrak{A}`, :math:`\mathfrak{B}`, :math:`\mathfrak{C}` ins Quadrat und addirt sie, so kommt

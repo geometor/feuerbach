@@ -1,0 +1,12 @@
+Folio 0064 — Editorial & Transcription Notes (p. 44)
+====================================================
+
+- **Printed page**: ``44`` (centered between rules ``— 44 —``).
+- **Sections**: Closing two lines of ``§. 63.``, followed by the entirety of ``§. 64.`` and ``§. 65.`` (unit ``feuerbach_1822/abschnitt_5/sec_63``).
+- **Cross-folio continuity**: Opens mid-sentence continuing the Sperrdruck conclusion of ``§. 63.`` from folio ``0063`` (p. 43); ``§. 65.`` closes cleanly at the foot of the page.
+- **Key equations verified on scan**:
+  - ``§. 64.``: :math:`\mu + \mu' + \mu'' + \mu''' + \triangle MNP = 2\triangle` (acute) and :math:`\mu + \mu' + \mu'' + \mu''' - \triangle MNP = 2\triangle` (obtuse).
+  - ``§. 65.``: :math:`mn = r\sin\gamma`, :math:`mp = r\sin\beta`, :math:`np = r\sin\alpha`; :math:`mn + mp + np = \frac{1}{2}(MN + MP + NP)` (acute) and :math:`\frac{1}{2}(MN + MP - NP)` (obtuse at :math:`A`).
+- **1822 printing anomaly & manuscript correction**:
+  - In ``§. 65.``, paragraph 2, the printed 1822 edition misprints :math:`\sin\alpha + \sin\beta + \sin\gamma = \frac{r\triangle}{R}` instead of :math:`\frac{\triangle}{rR}` (cf. p. 42, ``§. 62.``). A 19th-century reader crossed out the numerator ``r`` in ink and inserted a handwritten ``r`` before ``R`` in the denominator. The diplomatic transcription preserves the printed ``\frac{r\triangle}{R}`` verbatim.
+  - Preserved 1822 spellings: ``gehn``, ``ergiebt``, ``zusammen genommen``, ``Addirt``, ``Werthe``, ``daß``.

@@ -1,0 +1,14 @@
+Folio 0042 — Diplomatic Notes (p. 22, §. 31. cont. – §. 32.)
+============================================================
+
+- **Printed page**: 22 (centered header ``— 22 —``).
+- **Sections**: Continuation and end of ``§. 31.``, start of ``§. 32.`` (unit ``feuerbach_1822/abschnitt_2/sec_30``).
+- **Figure citations**: None on page (continues Tab. I, Fig. 2).
+- **Equations verified on scan**:
+  - ``§. 31.``: :math:`AP \cdot BM \cdot CN = AN \cdot BP \cdot CM`; :math:`APN = ACB`.
+  - ``§. 32.``: :math:`AOP = ABC`, :math:`AO = \frac{AP}{\sin \beta}`, :math:`AP = b \cos \alpha`, :math:`\sin \beta = \frac{b}{2R}`; :math:`AO = 2R \cos \alpha`, :math:`BO = 2R \cos \beta`, :math:`CO = 2R \cos \gamma`; :math:`AO + BO + CO = 2R(\cos \alpha + \cos \beta + \cos \gamma)`; :math:`a(-a^2 + b^2 + c^2) + b(a^2 - b^2 + c^2) + c(a^2 + b^2 - c^2) = (-a + b + c)(a - b + c)(a + b - c) + 2abc`; Carnot's identity :math:`\cos \alpha + \cos \beta + \cos \gamma = \frac{r + R}{R}`; and :math:`AO + BO + CO = 2(r + R)`.
+- **1822 misprints & bibliography**:
+  - **Compositor transposition**: Line 1 prints ``h. d.`` instead of ``d. h.``; preserved verbatim in ``0042.rst``.
+  - Historical citations in ``§. 31.``: Johann Bernoulli (*Op. Tom. IV. pag. 33.*), Lazare Carnot (*Bossut's Cours de mathematiques An. IX.—1800, pag. 401 u. f.*), translated by *Schellig* (Dresden, 1802) — note printed spelling ``Schellig``, ``mathematiques`` (without acute accent), and ``Teutsche``.
+  - Authentic 1822 spellings preserved: ``Producte``, ``sämmtlich``, ``erhellet``.
+- **Cross-folio continuity**: Ends cleanly with the unpunctuated display equation ``AO + BO + CO = 2(r + R)`` (verbal theorem statement follows on p. 23 / folio ``0043``).

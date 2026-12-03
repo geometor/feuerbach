@@ -1,0 +1,52 @@
+:folio: 0031
+:page: 11
+:language: de
+:unit: feuerbach_1822/abschnitt_1/sec_12
+
+Sezt man hierin nach und nach :math:`a`, :math:`b`, :math:`c` negativ und betrachtet bloß die absoluten Werthe dieser Resultate so erhält man noch:
+
+.. math::
+
+   AS' \cdot \mathfrak{A}' &= BS' \cdot \mathfrak{B}' = CS' \cdot \mathfrak{C}' = 2r'R \\
+   AS'' \cdot \mathfrak{A}'' &= BS'' \cdot \mathfrak{B}'' = CS'' \cdot \mathfrak{C}'' = 2r''R \\
+   AS''' \cdot \mathfrak{A}''' &= BS''' \cdot \mathfrak{B}''' = CS''' \cdot \mathfrak{C}''' = 2r'''R
+
+d\. h. In jedem Dreieck ist das Rechteck aus dem Abstande des Mittelpunktes jedes seine drei Seiten berührenden Kreises von irgend einem Winkelpunkte desselben in den Halbmesser desjenigen Kreises, welcher durch die beiden übrigen Winkelpunkte und jenen Mittelpunkt geht, gleich dem doppelten Rechteck aus den Halbmessern des umbeschriebenen und jenes berührenden Kreises.
+
+§. 15.
+------
+
+Da man leicht erkennen wird, daß sich um die Vierecke :math:`BCSS'`, :math:`ACSS''`, :math:`ABSS'''`, so wie um :math:`BCS''S'''`, :math:`ACS'S'''`, :math:`ABS'S''` Kreise beschreiben lassen, so folgt:
+
+.. math::
+
+   \begin{array}{lll}
+   \mathfrak{A} = \mathfrak{A}' = \frac{1}{2}SS' & \mathfrak{B} = \mathfrak{B}'' = \frac{1}{2}SS'' & \mathfrak{C} = \mathfrak{C}''' = \frac{1}{2}SS''' \\
+   \mathfrak{A}'' = \mathfrak{A}''' = \frac{1}{2}S''S''' & \mathfrak{B}' = \mathfrak{B}''' = \frac{1}{2}S'S''' & \mathfrak{C}' = \mathfrak{C}'' = \frac{1}{2}S'S''
+   \end{array}
+
+Man seze nun wieder zur bequemern Übersicht des folgenden Calculs:
+
+.. math::
+
+   \begin{array}{lll}
+   SS' = A & SS'' = B & SS''' = C \\
+   S''S''' = A' & S'S''' = B' & S'S'' = C'
+   \end{array}
+
+so hat man aus §. 12. diese vier Gleichungen:
+
+.. math::
+
+   ABC &= 16rR^2 \qquad (1) \\
+   AB'C' &= 16r'R^2 \qquad (2) \\
+   A'BC' &= 16r''R^2 \qquad (3) \\
+   A'B'C &= 16r'''R^2 \qquad (4)
+
+Multiplicirt man die drei lezten Gleichungen in einander und dividirt die so entstandene durch die erste; so kommt, weil (§. 2.) :math:`r'r''r''' = \frac{\triangle^2}{r}`, :math:`A'B'C' = \frac{16\triangle R^2}{r}`; und, da :math:`\frac{\triangle}{r} = \frac{1}{2}(a + b + c)`:
+
+.. math::
+
+   A'B'C' = 8(a + b + c)R^2
+
+Man dividire nun diese Gleichung nach und nach durch die 2te, 3te und 4te der

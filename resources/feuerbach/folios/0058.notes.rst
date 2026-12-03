@@ -1,0 +1,11 @@
+Folio 0058 — Diplomatic Notes (p. 38, §. 55. end – §. 57., Feuerbach's Theorem)
+===============================================================================
+
+- **Printed page**: 38 (centered header ``— 38 —``; no quire signature).
+- **Sections**: End of ``§. 55.``, complete ``§. 56.`` (nine-point circle passes through side midpoints), and complete ``§. 57.`` (**Feuerbach's Nine-Point Circle Tangency Theorem**, concluding unit ``feuerbach_1822/abschnitt_4/sec_54``). Structurally still within *Vierter Abschnitt*.
+- **Figure citations**: None on page (continues Tab. I, Fig. 7).
+- **Equations verified on scan**:
+  - ``§. 56.``: :math:`Lc = LP = \frac{1}{2} R`.
+  - ``§. 57.`` (Feuerbach's Theorem): :math:`2\overline{LS}^2 + 2\overline{OL}^2 = \overline{KS}^2 + \overline{OS}^2`, :math:`\overline{LS}^2 = \frac{1}{4} R^2 - rR + r^2 = \left(\frac{1}{2} R - r\right)^2`, :math:`LS = \frac{1}{2} R - r,`, :math:`LS' = \frac{1}{2} R + r'`, :math:`LS'' = \frac{1}{2} R + r''`, :math:`LS''' = \frac{1}{2} R + r'''`. Note that Feuerbach derives the excircle tangencies directly by sign-negation of :math:`a, b, c` in :math:`LS = \frac{1}{2} R - r` (bypassing the erroneous ``+ 2\rho R`` excenter equations of ``§. 51.``), so his proof of ``§. 57.`` is completely exact.
+- **Orthography**: Authentic 1822 forms preserved (``ein und derselben``, ``letzter`` and ``setzt`` [Fraktur ``tz`` ligature], ``statt findet``, ``Substituirt``, ``Werthe``, ``ergiebt``, ``ausserhalb`` [twice]). Note Antiqua capital ``J`` in ``Punkt J``, comma after :math:`LS = \frac{1}{2} R - r,` followed by capital ``Und``.
+- **Cross-folio continuity**: Completes the verbal theorem of ``§. 55.`` from folio ``0057`` (p. 37) and concludes ``§. 57.`` at bottom of p. 38, leading into ``§. 58.`` on p. 39 / folio ``0059``.

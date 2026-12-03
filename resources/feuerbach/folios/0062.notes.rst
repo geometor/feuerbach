@@ -1,0 +1,13 @@
+Folio 0062 — Editorial & Transcription Notes (p. 42)
+====================================================
+
+- **Printed page**: ``42`` (centered between rules ``— 42 —``).
+- **Sections**: Continuation and close of ``§. 61.``, followed by the entirety of ``§. 62.`` (unit ``feuerbach_1822/abschnitt_5/sec_61``).
+- **Cross-folio continuity**: Opens with ``schen`` completing the hyphenated ``zwi-`` from folio ``0061`` (p. 41); ``§. 62.`` ends cleanly at the bottom of the page.
+- **Key equations verified on scan**:
+  - :math:`de = 2\rho \cos \frac{1}{2}NPM`, :math:`NPM = 180 - 2\gamma`, yielding :math:`de = 2\rho \sin \gamma`, :math:`df = 2\rho \sin \beta`, :math:`ef = 2\rho \sin \alpha`.
+  - :math:`\sin \alpha + \sin \beta + \sin \gamma = \frac{\triangle}{rR}` and :math:`MN + MP + NP = \frac{2\triangle}{R}`.
+  - :math:`de + df + ef : MN + MP + NP = \rho : r`.
+- **1822 orthography & printing notes**:
+  - Preserved Sperrdruck passage in ``§. 61.`` ("daß die Dreiecke ABC, def ... parallel gehn;") as diplomatic prose, keeping 1822 ``gehn``, ``Proportional-Dreieck`` (hyphenated here, unlike p. 41), ``Addirt``, ``Werthe``, and ``ausserhalb``.
+  - ``§. 61.``, line 10 prints ``Gerade AP sowohl senkrecht auf CP, als d'e'`` verbatim (noting that geometrically :math:`CP` is an altitude perpendicular to :math:`AB`, hence :math:`AP`).

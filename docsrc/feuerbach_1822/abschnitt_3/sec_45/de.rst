@@ -1,0 +1,121 @@
+:layout: book
+:type: de
+:language: de
+:canonical_id: §§ 45–48
+:breadcrumb_title: §§ 45–48
+:order: 1
+:folios: 0050, 0051, 0052
+:page: 30–32
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
+
+Dritter Abschnitt — §§. 45–48. Vom Mittelpunkte des umbeschriebenen Kreises
+===========================================================================
+
+.. rst-class:: german-source
+
+Dritter Abschnitt.
+------------------
+
+**Vom Mittelpunkte des Kreises, welcher um ein Dreieck beschrieben ist.**
+
+§. 45.
+------
+
+*Fig. 6.*
+
+Wenn :math:`K` der Mittelpunkt des um das beliebige Dreieck :math:`ABC` beschriebenen Kreises ist, und man fällt aus demselben auf die Seiten :math:`BC, AC, AB` die Senkrechten :math:`Ka, Kb, Kc`, so ist, wenn man :math:`AK` zieht, :math:`Kc = AK \cdot \cos AKc`; und, weil :math:`AK = R` und der Winkel :math:`AKc = ACB`, so wird:
+
+.. math::
+
+   Kc = R \cos \gamma; \quad \text{eben so } Kb = R \cos \beta, \quad \text{und } Ka = R \cos \alpha.
+
+Vergleicht man diese Werthe mit den in §. 32. gefundenen der Geraden :math:`AO, BO, CO`, wo :math:`O` wie bisher der Durchschnittspunkt der Perpendikel :math:`AM, BN, CP` im Dreiecke :math:`ABC`, so ergiebt sich sogleich:
+
+.. math::
+
+   AO &= 2Ka \\
+   BO &= 2Kb \\
+   CO &= 2Kc
+
+d. h. In jedem Dreieck ist der Abstand des Mittelpunkts des umbeschriebenen Kreises von irgend einer Seite desselben halb so groß, als der Abstand des Durchschnittspunkts seiner Perpendikel von dem dieser Seite gegenüberliegenden Winkelpunkte.
+
+§. 46.
+------
+
+Substituirt man demnach in §. 32. 33. 34. 45. 36. (2) statt der Geraden :math:`AO, BO, CO` jene doppelten Senkrechten :math:`Ka, Kb, Kc`, so erhält man folgende Relationen:
+
+.. math::
+
+   Ka + Kb + Kc &= r + R \qquad (1) \\
+   \left.\begin{aligned}
+   a^2 + 4\overline{Ka}^2 &= 4R^2 \\
+   b^2 + 4\overline{Kb}^2 &= 4R^2 \\
+   c^2 + 4\overline{Kc}^2 &= 4R^2
+   \end{aligned}\right\} &\qquad (2) \\
+   \overline{Ka}^2 + \overline{Kb}^2 + \overline{Kc}^2 &= R^2 - \rho R \qquad (3) \\
+   OM \cdot Ka = ON \cdot Kb = OP \cdot Kc &= \rho R \qquad (4) \\
+   Ka \cdot Kb \cdot Kc &= \frac{1}{2}\rho R^2 \qquad (5)
+
+d. h. Den drei Abständen des Mittelpunkts des um das Dreieck :math:`ABC` beschriebenen Kreises von den Seiten dieses Dreiecks kommen folgende Eigenschaften zu:
+
+1.) Ihre Summe ist gleich der Summe der Halbmesser vom ein- und umbeschrieben Kreise.
+
+2.) Das Quadrat jeder Seite eines Dreiecks sammt dem vierfachen Quadrat ihres Abstands vom Mittelpunkt des umbeschriebenen Kreises, ist gleich dem Quadrat vom Durchmesser dieses Kreises.
+
+3.) Die Summe ihrer Quadrate ist gleich dem Quadrat vom Halbmesser des umbeschriebenen Kreises, weniger dem Rechteck aus diesem Halbmesser in den Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises.
+
+4.) Das Rechteck aus irgend einem dieser Abstände in den Abstand der nämlichen Seite vom Durchschnittspunkt der Perpendikel im Dreieck :math:`ABC`, ist gleich dem Rechteck aus den Halbmessern des in das Dreieck :math:`MNP` und um das Dreieck :math:`ABC` beschriebenen Kreises.
+
+5.) Das senkrechte Parallelepiped aus ihnen ist halb so groß als das senkrechte Parallelepiped, dessen Grundfläche das Quadrat vom Halbmesser des umbeschriebenen Kreises ist, und dessen Höhe der Halbmesser des in das Dreieck :math:`MNP` beschriebenen.
+
+Die erste dieser Relationen, so wie der Satz im vorigen §., findet sich schon in *Carnot's* Geometrie der Stellung.
+
+§. 47.
+------
+
+Bezeichnet man die Halbmesser der um die Dreiecke :math:`BCK, ACK, ABK` beschriebenen Kreise der Ordnung nach durch :math:`R', R'', R'''`, so ist :math:`R' = \frac{aR^2}{4 \triangle BCK}` und, weil :math:`\triangle BCK = \frac{1}{2} aR \cos \alpha`, so kommt:
+
+.. math::
+
+   R' = \frac{R}{2\cos \alpha}; \quad \text{eben so } R'' = \frac{R}{2\cos \beta}, \quad \text{und } R''' = \frac{R}{2\cos \gamma}.
+
+Multiplicirt man diese Werthe in die von :math:`Ka, Kb, Kc`, so wird:
+
+.. math::
+
+   2R' \cdot Ka = 2R'' \cdot Kb = 2R''' \cdot Kc = R^2
+
+d. h. In jedem Dreieck ist das Rechteck aus dem Abstand des Mittelpunk-
+
+tes des umbeschriebenen Kreises von irgend einer Seite desselben in den Durchmesser des Kreises, welcher durch die Endpunkte dieser Seite und den genannten Mittelpunkt geht, jedesmal gleich dem Quadrate vom Halbmesser jenes umbeschriebenen Kreises.
+
+Setzt man in diesen Gleichheiten statt :math:`Ka, Kb, Kc` die gleichgeltenden Werthe :math:`\frac{1}{2} AO, \frac{1}{2} BO, \frac{1}{2} CO`, so hat man auch:
+
+.. math::
+
+   R' \cdot AO = R'' \cdot BO = R''' \cdot CO = R^2
+
+d. h. In jedem Dreieck ist das Rechteck aus dem Abstande des Durchschnittspunkts seiner Perpendikel von irgend einem seiner Winkelpunkte in den Halbmesser des Kreises, welcher durch die beiden andern Winkelpunkte und den Mittelpunkt des umbeschriebenen Kreises geht, gleich dem Quadrate vom Halbmesser dieses umbeschriebenen.
+
+§. 48.
+------
+
+Addirt man diese Halbmesser :math:`R', R'', R'''`, so erhält man, weil :math:`\cos \alpha \cos \beta \cos \gamma = \frac{\rho}{2R}` und (§. 38.) :math:`\cos \alpha \cos \beta + \cos \alpha \cos \gamma + \cos \beta \cos \gamma = \frac{r^2 + R(\rho + 2r)}{2R^2}`:
+
+.. math::
+
+   2\rho (R' + R'' + R''') = r^2 + R(\rho + 2r)
+
+welchen nämlichen Werth wir oben §. 38. für :math:`R(OM + ON + OP)` gefunden haben, so daß also:
+
+.. math::
+
+   R' + R'' + R''' : OM + ON + OP = R : 2\rho
+
+d. h. In jedem spitzwinkligen Dreieck verhält sich die Summe der Halbmesser derjenigen drei Kreise, welche durch je zwei Winkelpunkte und den Mittelpunkt des umbeschriebenen Kreises gehen, zur Summe der Abstände des Durchschnittspunkts seiner Perpendikel von seinen Seiten, wie sich verhält der Halbmesser jenes umbeschriebenen Kreises zum Durchmesser desjenigen Kreises, welcher in das durch die Fußpunkte jener Perpendikel bestimmte Dreieck beschrieben ist.
+
+Für ein z. B. bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` ist
+
+.. math::
+
+   R'' + R''' - R' : OM - ON - OP = R : 2\overset{(1)}{\rho}.

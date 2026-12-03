@@ -1,0 +1,15 @@
+Folio 0082 — Editorial & Transcription Notes (p. 62)
+====================================================
+
+- **Printed page**: ``62`` (centered between rules ``— 62 —``; closing treatise page with centered decorative rule and bottom library stamp *Bayerische Staatsbibliothek München*).
+- **Sections & Unit Break**:
+  - Top: conclusion of ``8. Satz.`` (unit ``feuerbach_1822/anhang/anhang_08``).
+  - Mid-page ``.. unit-break:: feuerbach_1822/anhang/anhang_09`` before complete ``9. Satz.`` (closing the *Synthetischer Anhang* and the 1822 treatise).
+- **Figure citations**: Left-margin ``Fig. 17.`` beside line 2 of ``9. Satz.`` (Tab. IV, Fig. 17).
+- **Key synthetic proofs & Euclid citations verified on scan**:
+  - ``8. Satz.`` (cont.): applies Euclid ``VI. 2.`` (:math:`GH \parallel JK`) and ``VI. 4.`` (:math:`PG : GH = PJ : JK`) with :math:`PJ = 2PG` to conclude :math:`GH = \frac{1}{2}(MN + MP + NP)`.
+  - ``9. Satz.`` (closing synthetic proof of the Nine-Point Circle, cf. ``§. 26.`` & ``§. 55.``): constructs :math:`OK`, :math:`CK`, :math:`KD \perp AB`, midpoint :math:`L` of :math:`OK`, transversal :math:`DL` meeting altitude :math:`CP` at :math:`J` (Euler point); uses Euclid ``I. 15.``, ``I. 29.``, ``I. 26.`` (:math:`OJ = KD`, :math:`JL = DL`), ``1ten Satz`` (:math:`KD = \frac{1}{2}CO = OJ = CJ`), ``I. 33.`` (:math:`JD = CK`, hence :math:`DL = \frac{1}{2}CK`), ``VI. 2.`` (:math:`PE = DE`), and ``I. 4.`` (:math:`LD = LP = \frac{1}{2}CK`), yielding :math:`LM = LN = LP = \frac{1}{2}R` centered at :math:`L = \operatorname{mid}(OK)`.
+- **1822 printing anomalies & manuscript annotations**:
+  - Line 2 (``8. Satz.``): the 1822 print accidentally inserts an extraneous digit ``2`` right after ``PJ`` (printing ``PJ2 = 2 PG``); a 19th-century reader struck out the stray ``2`` with a vertical ink stroke. Emended to :math:`PJ = 2PG` in ``0082.rst`` and logged here.
+  - Line 14 (``9. Satz.``): mechanical turned sort ``nnd`` (inverted ``u``) for ``und`` after :math:`\frac{1}{2}CO`; silently normalized to ``und`` in ``0082.rst`` and logged here.
+  - Preserved 1822 forms ``halbiert``, ``Mittelpunkts``, ``Durchschnittspunkte``, ``den Perpendikel`` (masculine), ``1ten Satz``, ``mit einander``, ``Eben so``, and missing commas before ``folglich`` (``JD = CK folglich``) and ``so`` (``LD = \frac{1}{2}CK so``).

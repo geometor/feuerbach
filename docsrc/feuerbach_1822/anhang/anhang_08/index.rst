@@ -2,27 +2,35 @@
 :canonical_id: 8. Satz
 :breadcrumb_title: 8. Satz
 :order: 5
-:folio: 8. Satz
-:tracks: English: index | German: de | Summary: summary | Notes: notes
-:excerpt: 8th Proposition (8. Satz): Synthetic Schwarz-reflection proof that the join GH of pedal feet dropped from altitude foot P equals the semiperimeter of ΔMNP.
+:folios: 0081, 0082
+:page: 61–62
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
+:excerpt: 8th Proposition (8. Satz): Pure Euclidean reflection unfolding proving that the pedal segment GH from altitude foot P equals half the perimeter of orthic triangle MNP (pp. 61–62).
+:card_image: 0091.g3.svg
+:media_style: vector
 
 .. _fb-en-anhang-8:
 
-.. folio:: 8. Satz
-   :page: 61–62
+8th Proposition (8. Satz): Reflection Unfolding of the Orthic Perimeter GH = ½(MN + MP + NP)
+============================================================================================
 
-8th Proposition (8. Satz): Pedal Segment GH Equals Semiperimeter of ΔMNP
-========================================================================
+.. rubric:: Karl Wilhelm Feuerbach — *Synthetic Appendix, 8th Proposition* (1822, pp. 61–62, Tab. IV, Fig. 16)
 
-**Enunciation.** *When from any altitude foot* :math:`P` *in side* :math:`AB` *of an acute-angled triangle* :math:`ABC` *one drops upon the other two sides* :math:`AC, BC` *the perpendiculars* :math:`PG, PH` (*Fig. 16*), *the straight line* :math:`GH` *joining the feet of these perpendiculars equals the semiperimeter of the orthic triangle* :math:`MNP`.
+.. picture:: 0091.g3.svg
+   :alt: Tab. IV, Fig. 16 — Synthetic Appendix 8th Proposition: triangle ABC, orthic triangle MNP, perpendiculars PG and PH prolonged to J and K on line MN, and segment GH parallel to JK
+   :caption: **Tab. IV, Fig. 16 (8th Proposition):** Acute triangle :g:`ABC <0091.g3:< A B C >>` with :term:`orthic triangle <orthic-triangle>` :g:`MNP <0091.g3:< M N P >>`, perpendiculars :g:`PG <0091.g3:/ P G />` and :g:`PH <0091.g3:/ P H />` prolonged to reflections :g:`J <0091.g3:J>` and :g:`K <0091.g3:K>` on prolonged :g:`MN <0091.g3:/ J K />`, forming triangle :g:`PJK <0091.g3:< P J K >>` with midline :g:`GH <0091.g3:/ G H />` :math:`= \frac{1}{2}JK = \frac{1}{2}(MN + MP + NP)`.
 
-**Proof.** Produce :math:`PG, PH` until they meet the prolongation of :math:`MN` at :math:`J` and :math:`K`. Because :just:`[III. 22] <III.22>` a circle can be circumscribed about quadrilateral :math:`CNOM`, we have :just:`[III. 21] <III.21>` :math:`\angle CMN = \angle CON`; likewise :math:`\angle BMP = \angle BOP`; consequently :just:`[I. 15] <I.15>` :math:`\angle CMN = \angle BMP` and hence also :math:`\angle BMK = \angle BMP`. Now :math:`PH \perp BC`, whence :just:`[I. 26] <I.26>` :math:`MP = MK` and :math:`PH = HK`. In just the same way it is proved that :math:`NP = NJ` and :math:`PG = GJ`.
+.. enunciation::
 
-Since therefore :math:`G, H` are the midpoints of :math:`PJ, PK`, :just:`[VI. 2] <VI.2>` :math:`GH \parallel JK`, whence :just:`[VI. 4] <VI.4>` :math:`PG : GH = PJ : JK`. Now :math:`PJ = 2\,PG`, so also :math:`JK = 2\,GH`; and because :math:`JK = MN + MK + NJ = MN + MP + NP`, we have:
+   If from any foot :g:`P <0091.g3:P>` of the perpendiculars in the acute-angled triangle :g:`ABC <0091.g3:< A B C >>` (*Fig. 16*) in side :g:`AB <0091.g3:/ A B />` one drops upon the other two sides :g:`AC <0091.g3:/ C A />`, :g:`BC <0091.g3:/ B C />` the perpendiculars :g:`PG <0091.g3:/ P G />`, :g:`PH <0091.g3:/ P H />`, then the straight line :g:`GH <0091.g3:/ G H />` joining the feet of these perpendiculars is equal to half the perimeter of triangle :g:`MNP <0091.g3:< M N P >>`, which the feet of those perpendiculars of triangle :g:`ABC <0091.g3:< A B C >>` form.
+
+Prolong :g:`PG <0091.g3:/ P G />` and :g:`PH <0091.g3:/ P H />` until they intersect the prolongation of :g:`MN <0091.g3:/ M N />` at :g:`J <0091.g3:J>` and :g:`K <0091.g3:K>`. Because a circle can be circumscribed about the quadrilateral :math:`CNOM` :just:`[III. 22] <euclid:iii.22>`, we have :math:`C\hat{M}N = C\hat{O}N` :just:`[III. 21] <euclid:iii.21>`; likewise :math:`B\hat{M}P = B\hat{O}P`. Consequently :math:`C\hat{M}N = B\hat{M}P` :just:`[I. 15] <euclid:i.15>`, and therefore also :math:`B\hat{M}K = B\hat{M}P`. Now, however, :g:`PH <0091.g3:/ P H />` is perpendicular to :g:`BC <0091.g3:/ B C />`, so :math:`MP = MK` and :math:`PH = HK` :just:`[I. 26] <euclid:i.26>`. In the very same way it is proved that :math:`NP = NJ` and :math:`PG = GJ`.
+
+Since therefore :g:`G <0091.g3:G>`, :g:`H <0091.g3:H>` are the midpoints of :g:`PJ <0091.g3:/ P J />`, :g:`PK <0091.g3:/ P K />`, :g:`GH <0091.g3:/ G H />` runs parallel to :g:`JK <0091.g3:/ J K />` :just:`[VI. 2] <euclid:vi.2>`, and thus :math:`PG : GH = PJ : JK` :just:`[VI. 4] <euclid:vi.4>`. Now, however, :math:`PJ = 2PG`, thus also :math:`JK = 2GH`; and consequently, because :math:`JK = MN + MP + NP`, we have:
 
 .. math::
 
-   GH = \frac{1}{2}(MN + MP + NP). \qquad \text{Q.E.D.}
+   GH = \frac{1}{2}(MN + MP + NP).
 
 .. toctree::
    :hidden:

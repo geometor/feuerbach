@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-folio="0089" data-graphic="g2" data-graphic-id="0089.g2" viewBox="0 0 910 580" width="910" height="580" role="img" aria-label="Tab. III, Fig. 9 — Triangle ABC, incircle contact triangle DEF, orthocenter J, and orthic triangle mnp (§§ 63–65)">
+  <title>Tab. III, Fig. 9 — Triangle ABC, incircle contact triangle DEF, orthocenter J, and orthic triangle mnp (§§ 63–65)</title>
+  <style><![CDATA[
+    :root {
+      --geom-fg: #18181b;
+      --geom-bg: transparent;
+      --geom-muted: #52525b;
+      --geom-point-stroke: #ffffff;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+      --geom-coincide: #0891b2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #d6cfc5;
+        --geom-muted: #a19a90;
+        --geom-point-stroke: #1e1e20;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+        --geom-coincide: #38bdf8;
+      }
+    }
+    .geom-overlay, #layer-highlights > *, [data-layer="highlights"] > * {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .geom-polygon {
+      fill: var(--geom-fg);
+      fill-opacity: 0.035;
+      stroke: none;
+    }
+    .geom-polygon-secondary {
+      fill: var(--geom-accent);
+      fill-opacity: 0.055;
+      stroke: none;
+    }
+    .geom-segment {
+      fill: none;
+      stroke: var(--geom-fg);
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .geom-derived {
+      fill: none;
+      stroke: var(--geom-fg);
+      stroke-width: 1.55;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .geom-construction {
+      fill: none;
+      stroke: var(--geom-fg);
+      stroke-width: 1.25;
+      stroke-opacity: 0.85;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .geom-circle, .geom-arc {
+      fill: none;
+      stroke: var(--geom-fg);
+      stroke-width: 1.65;
+      stroke-linecap: round;
+    }
+    .geom-overlay {
+      fill: none;
+      stroke: var(--geom-accent);
+      stroke-width: 3.0;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    polygon.geom-overlay {
+      fill: var(--geom-accent);
+      fill-opacity: 0.18;
+      stroke: var(--geom-accent);
+      stroke-width: 2.2;
+    }
+    .geom-point {
+      fill: var(--geom-fg);
+      stroke: var(--geom-point-stroke);
+      stroke-width: 1.2;
+    }
+    .geom-label {
+      font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+      font-style: italic;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+  ]]></style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 -4.5 L 0 4.5" stroke="var(--geom-assert, #5ec27e)" stroke-width="1.8" fill="none"/>
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M -2 -4.5 L -2 4.5 M 2 -4.5 L 2 4.5" stroke="var(--geom-assert, #5ec27e)" stroke-width="1.8" fill="none"/>
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M -3.5 -4.5 L -3.5 4.5 M 0 -4.5 L 0 4.5 M 3.5 -4.5 L 3.5 4.5" stroke="var(--geom-assert, #5ec27e)" stroke-width="1.8" fill="none"/>
+    </marker>
+  </defs>
+  <g id="layer-graphics" data-layer="graphics">
+    <polygon class="polygon geom-polygon" data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" points="103.00,518.50 833.50,512.00 339.50,66.00" fill="#18181b" fill-opacity="0.035" stroke="none"/>
+    <polygon class="polygon geom-polygon-secondary" data-id="&lt; D E F &gt;" data-ref="&lt; D E F &gt;" points="505.87,216.21 235.99,264.05 391.42,515.93" fill="#c88a1e" fill-opacity="0.055" stroke="none"/>
+    <polygon class="polygon geom-polygon" data-id="&lt; m n p &gt;" data-ref="&lt; m n p &gt;" points="289.03,350.01 455.58,347.91 343.39,245.01" fill="#18181b" fill-opacity="0.035" stroke="none"/>
+  </g>
+  <g id="layer-highlights" data-layer="highlights" style="pointer-events: none;">
+    <polygon class="polygon geom-overlay" data-id="&lt; A B C &gt;" data-ref="&lt; A B C &gt;" points="103.00,518.50 833.50,512.00 339.50,66.00" fill="#c88a1e" fill-opacity="0.18" stroke="#c88a1e" stroke-width="2.2" opacity="0"/>
+    <polygon class="polygon geom-overlay" data-id="&lt; D E F &gt;" data-ref="&lt; D E F &gt;" points="505.87,216.21 235.99,264.05 391.42,515.93" fill="#c88a1e" fill-opacity="0.18" stroke="#c88a1e" stroke-width="2.2" opacity="0"/>
+    <polygon class="polygon geom-overlay" data-id="&lt; m n p &gt;" data-ref="&lt; m n p &gt;" points="289.03,350.01 455.58,347.91 343.39,245.01" fill="#c88a1e" fill-opacity="0.18" stroke="#c88a1e" stroke-width="2.2" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ A B /" data-ref="/ A B /" d="M 103.00 518.50 L 468.25 515.25 L 833.50 512.00" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ B C /" data-ref="/ B C /" d="M 833.50 512.00 L 586.50 289.00 L 339.50 66.00" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ C A /" data-ref="/ C A /" d="M 339.50 66.00 L 221.25 292.25 L 103.00 518.50" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ D E /" data-ref="/ D E /" d="M 505.87 216.21 L 370.93 240.13 L 235.99 264.05" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ E F /" data-ref="/ E F /" d="M 235.99 264.05 L 313.71 389.99 L 391.42 515.93" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ F D /" data-ref="/ F D /" d="M 391.42 515.93 L 448.64 366.07 L 505.87 216.21" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ D m /" data-ref="/ D m /" d="M 505.87 216.21 L 397.45 283.11 L 289.03 350.01" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ E n /" data-ref="/ E n /" d="M 235.99 264.05 L 345.78 305.98 L 455.58 347.91" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ F p /" data-ref="/ F p /" d="M 391.42 515.93 L 367.40 380.47 L 343.39 245.01" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ m n /" data-ref="/ m n /" d="M 289.03 350.01 L 372.30 348.96 L 455.58 347.91" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ n p /" data-ref="/ n p /" d="M 455.58 347.91 L 399.49 296.46 L 343.39 245.01" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ p m /" data-ref="/ p m /" d="M 343.39 245.01 L 316.21 297.51 L 289.03 350.01" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ J jA /" data-ref="/ J jA /" d="M 354.80 309.43 L 411.90 246.18 L 469.01 182.93" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ J jB /" data-ref="/ J jB /" d="M 354.80 309.43 L 298.82 280.17 L 242.85 250.91" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ J jC /" data-ref="/ J jC /" d="M 354.80 309.43 L 355.72 412.84 L 356.64 516.24" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <circle class="circle geom-overlay" data-id="( D E F )" data-ref="( D E F )" data-aliases="( S F )|( S D )|( S E )" cx="390.82" cy="344.57" r="173.17" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ D J /" data-ref="/ D J /" d="M 505.87 216.21 L 430.34 262.82 L 354.80 309.43" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ E J /" data-ref="/ E J /" d="M 235.99 264.05 L 295.39 286.74 L 354.80 309.43" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ F J /" data-ref="/ F J /" d="M 391.42 515.93 L 373.11 412.68 L 354.80 309.43" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ J m /" data-ref="/ J m /" d="M 354.80 309.43 L 321.91 329.72 L 289.03 350.01" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ J n /" data-ref="/ J n /" d="M 354.80 309.43 L 405.19 328.67 L 455.58 347.91" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ J p /" data-ref="/ J p /" d="M 354.80 309.43 L 349.10 277.22 L 343.39 245.01" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ A F /" data-ref="/ A F /" d="M 103.00 518.50 L 247.21 517.21 L 391.42 515.93" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+    <path class="segment geom-overlay" data-id="/ B F /" data-ref="/ B F /" d="M 833.50 512.00 L 612.46 513.96 L 391.42 515.93" fill="none" stroke="#c88a1e" stroke-width="3.0" opacity="0"/>
+  </g>
+  <g id="layer-elements" data-layer="elements">
+    <path class="segment geom-segment" data-id="/ A B /" data-ref="/ A B /" d="M 103.00 518.50 L 468.25 515.25 L 833.50 512.00" fill="none" stroke="#18181b" stroke-width="1.9" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-segment" data-id="/ B C /" data-ref="/ B C /" d="M 833.50 512.00 L 586.50 289.00 L 339.50 66.00" fill="none" stroke="#18181b" stroke-width="1.9" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-segment" data-id="/ C A /" data-ref="/ C A /" d="M 339.50 66.00 L 221.25 292.25 L 103.00 518.50" fill="none" stroke="#18181b" stroke-width="1.9" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-derived" data-id="/ D E /" data-ref="/ D E /" d="M 505.87 216.21 L 370.93 240.13 L 235.99 264.05" fill="none" stroke="#18181b" stroke-width="1.55" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-derived" data-id="/ E F /" data-ref="/ E F /" d="M 235.99 264.05 L 313.71 389.99 L 391.42 515.93" fill="none" stroke="#18181b" stroke-width="1.55" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-derived" data-id="/ F D /" data-ref="/ F D /" d="M 391.42 515.93 L 448.64 366.07 L 505.87 216.21" fill="none" stroke="#18181b" stroke-width="1.55" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-construction" data-id="/ D m /" data-ref="/ D m /" d="M 505.87 216.21 L 397.45 283.11 L 289.03 350.01" fill="none" stroke="#18181b" stroke-width="1.25" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-construction" data-id="/ E n /" data-ref="/ E n /" d="M 235.99 264.05 L 345.78 305.98 L 455.58 347.91" fill="none" stroke="#18181b" stroke-width="1.25" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-construction" data-id="/ F p /" data-ref="/ F p /" d="M 391.42 515.93 L 367.40 380.47 L 343.39 245.01" fill="none" stroke="#18181b" stroke-width="1.25" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-derived" data-id="/ m n /" data-ref="/ m n /" d="M 289.03 350.01 L 372.30 348.96 L 455.58 347.91" fill="none" stroke="#18181b" stroke-width="1.55" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-derived" data-id="/ n p /" data-ref="/ n p /" d="M 455.58 347.91 L 399.49 296.46 L 343.39 245.01" fill="none" stroke="#18181b" stroke-width="1.55" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-derived" data-id="/ p m /" data-ref="/ p m /" d="M 343.39 245.01 L 316.21 297.51 L 289.03 350.01" fill="none" stroke="#18181b" stroke-width="1.55" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-construction" data-id="/ J jA /" data-ref="/ J jA /" d="M 354.80 309.43 L 411.90 246.18 L 469.01 182.93" fill="none" stroke="#18181b" stroke-width="1.25" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-construction" data-id="/ J jB /" data-ref="/ J jB /" d="M 354.80 309.43 L 298.82 280.17 L 242.85 250.91" fill="none" stroke="#18181b" stroke-width="1.25" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="segment geom-construction" data-id="/ J jC /" data-ref="/ J jC /" d="M 354.80 309.43 L 355.72 412.84 L 356.64 516.24" fill="none" stroke="#18181b" stroke-width="1.25" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="circle geom-circle" data-id="( D E F )" data-ref="( D E F )" data-aliases="( S F )|( S D )|( S E )" cx="390.82" cy="344.57" r="173.17" fill="none" stroke="#18181b" stroke-width="1.65" stroke-opacity="1"/>
+  </g>
+  <g id="layer-points" data-layer="points">
+    <circle class="point geom-point" data-id="A" data-ref="A" cx="103.00" cy="518.50" r="3.20" fill="#18181b" stroke="#ffffff" stroke-width="1.2"/>
+    <circle class="point geom-point" data-id="B" data-ref="B" cx="833.50" cy="512.00" r="3.20" fill="#18181b" stroke="#ffffff" stroke-width="1.2"/>
+    <circle class="point geom-point" data-id="C" data-ref="C" cx="339.50" cy="66.00" r="3.20" fill="#18181b" stroke="#ffffff" stroke-width="1.2"/>
+    <circle class="point geom-point" data-id="D" data-ref="D" cx="505.87" cy="216.21" r="3.00" fill="#18181b" stroke="#ffffff" stroke-width="1.2"/>
+    <circle class="point geom-point" data-id="E" data-ref="E" cx="235.99" cy="264.05" r="3.00" fill="#18181b" stroke="#ffffff" stroke-width="1.2"/>
+    <circle class="point geom-point" data-id="F" data-ref="F" cx="391.42" cy="515.93" r="3.00" fill="#18181b" stroke="#ffffff" stroke-width="1.2"/>
+    <circle class="point geom-point" data-id="J" data-ref="J" cx="354.80" cy="309.43" r="3.00" fill="#18181b" stroke="#ffffff" stroke-width="1.2"/>
+    <circle class="point geom-point" data-id="m" data-ref="m" cx="289.03" cy="350.01" r="2.60" fill="#18181b" stroke="#ffffff" stroke-width="1.2"/>
+    <circle class="point geom-point" data-id="n" data-ref="n" cx="455.58" cy="347.91" r="2.60" fill="#18181b" stroke="#ffffff" stroke-width="1.2"/>
+    <circle class="point geom-point" data-id="p" data-ref="p" cx="343.39" cy="245.01" r="2.60" fill="#18181b" stroke="#ffffff" stroke-width="1.2"/>
+  </g>
+  <g id="layer-labels" data-layer="labels">
+    <text class="label geom-label" data-id="A" data-ref="A" data-point-id="A" x="79.00" y="534.50" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#18181b">A</text>
+    <text class="label geom-label" data-id="B" data-ref="B" data-point-id="B" x="847.50" y="530.00" text-anchor="start" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#18181b">B</text>
+    <text class="label geom-label" data-id="C" data-ref="C" data-point-id="C" x="339.50" y="52.00" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#18181b">C</text>
+    <text class="label geom-label" data-id="D" data-ref="D" data-point-id="D" x="521.87" y="220.21" text-anchor="start" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">D</text>
+    <text class="label geom-label" data-id="E" data-ref="E" data-point-id="E" x="213.99" y="270.05" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">E</text>
+    <text class="label geom-label" data-id="F" data-ref="F" data-point-id="F" x="389.42" y="547.93" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">F</text>
+    <text class="label geom-label" data-id="J" data-ref="J" data-point-id="J" x="370.80" y="321.43" text-anchor="start" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#18181b">J</text>
+    <text class="label geom-label" data-id="m" data-ref="m" data-point-id="m" x="275.03" y="368.01" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#18181b">m</text>
+    <text class="label geom-label" data-id="n" data-ref="n" data-point-id="n" x="469.58" y="361.91" text-anchor="start" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#18181b">n</text>
+    <text class="label geom-label" data-id="p" data-ref="p" data-point-id="p" x="345.39" y="229.01" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#18181b">p</text>
+  </g>
+</svg>

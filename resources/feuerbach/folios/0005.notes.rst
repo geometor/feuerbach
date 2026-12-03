@@ -1,0 +1,10 @@
+Folio 0005 — Editorial Notes (Title Page, [p. I])
+=================================================
+
+- **Witness**: ``0005.png`` (BSB ``bsb10053455``), unnumbered title page ``[I]`` (verso ``0006.png`` is blank ``[II]``).
+- **Unit**: ``title-de``.
+- **Orthography & Typography**:
+  - Fraktur throughout; long-s (*ſ*) modernized to ``s``.
+  - Title prints *Dreiecks* (with ``i``, whereas portions of the main text also alternate with *Dreyecks*), *analytisch=trigonometrische* (Fraktur double-hyphen rendered as ``-``), *Doktor*, *großherz. badischen Universität*, and *Bei Riegel und Wießner.*.
+  - Two horizontal rules separate the author block, Buzengeiger's preface credit, and the Nürnberg imprint.
+- **Manuscript Marginalia**: Faint pencil library shelfmark ``W. / 242. 43.`` (or ``242. 73.``) below the imprint; excluded from the printed transcription.

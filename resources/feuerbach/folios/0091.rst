@@ -1,0 +1,51 @@
+:folio: 0091
+:page: Tab. IV
+:section: plates
+:title: Tab. IV (Fig. 14–17)
+:language: de
+:unit: feuerbach_1822/tabulae
+:type: plate
+
+Tab. IV.
+========
+
+.. picture:: 0091.g0.png
+   :alt: Kupfertafel Tab. IV (Fig. 14–17) aus Feuerbach (1822)
+   :caption: Tab. IV. (Fig. 14–17) — Kupfertafel IV zum *Synthetischen Anhang*, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks* (Nürnberg, 1822).
+   :class: archival-plate
+
+Fig. 14.
+--------
+
+.. picture:: 0091.g1.svg
+   :alt: Fig. 14 — Synthetischer Anhang, 1.–3. Satz: Dreieck ABC mit D, E, F, O, K
+   :caption: Fig. 14. (*Synthetischer Anhang*, 1.–3. Satz.) Dreieck :math:`ABC` mit Umkreismittelpunkt :math:`K`, Höhenschnittpunkt :math:`O`, Seitenmitten :math:`D, E` und Schnittpunkt :math:`F` (:math:`CO = 2\,KD`).
+
+Im Dreieck :g:`ABC <0091.g1:< A B C >>` sind :g:`D <0091.g1:D>` und :g:`E <0091.g1:E>` die Mitten der Seiten :g:`AB <0091.g1:/ A B />` und :g:`BC <0091.g1:/ B C />`, :g:`K <0091.g1:K>` der Mittelpunkt des umbeschriebenen Kreises mit den Senkrechten :g:`KD <0091.g1:/ K D />` und :g:`KE <0091.g1:/ K E />`, :g:`O <0091.g1:O>` der Durchschnittspunkt der Perpendikel mit :g:`CO <0091.g1:/ C O />`, und :g:`F <0091.g1:F>` der Schnittpunkt der verlängerten Geraden :g:`AO <0091.g1:/ A F />` und :g:`DE <0091.g1:/ D F />`.
+
+Fig. 15.
+--------
+
+.. picture:: 0091.g2.svg
+   :alt: Fig. 15 — Synthetischer Anhang, 6.–7. Satz: Dreieck ABC im Umkreis mit M, N, P, O, J, K, D, G
+   :caption: Fig. 15. (*Synthetischer Anhang*, 6.–7. Satz.) Dreieck :math:`ABC` im Umkreis :math:`K` mit Fußpunktdreieck :math:`MNP`, Höhenschnittpunkt :math:`O`, Lot :math:`OJ`, Durchmesser :math:`AG`, Sehne :math:`BG`, Lot :math:`KD` und Seitenhalbierender :math:`CD`.
+
+Im um das Dreieck :g:`ABC <0091.g2:< A B C >>` beschriebenen Kreise :g:`ABC <0091.g2:( K A )>` mit Mittelpunkt :g:`K <0091.g2:K>` ist :g:`AG <0091.g2:/ A G />` der Durchmesser durch :g:`A <0091.g2:A>` und :g:`K <0091.g2:K>`, :g:`BG <0091.g2:/ B G />` die Senkrechte auf :g:`AB <0091.g2:/ A B />`, :g:`KD <0091.g2:/ K D />` die Senkrechte auf die Mitte :g:`D <0091.g2:D>` von :g:`AB <0091.g2:/ A B />` samt der Mittellinie :g:`CD <0091.g2:/ C D />`. Die Höhen :g:`AM <0091.g2:/ A M />`, :g:`BN <0091.g2:/ B N />`, :g:`CP <0091.g2:/ C P />` schneiden sich in :g:`O <0091.g2:O>`, bestimmen das Fußpunktdreieck :g:`MNP <0091.g2:< M N P >>`, und :g:`OJ <0091.g2:/ O J />` steht senkrecht auf :g:`MP <0091.g2:/ P M />`.
+
+Fig. 16.
+--------
+
+.. picture:: 0091.g3.svg
+   :alt: Fig. 16 — Synthetischer Anhang, 8. Satz: Dreieck ABC, Fußpunktdreieck MNP und Punkte G, H, J, K
+   :caption: Fig. 16. (*Synthetischer Anhang*, 8. Satz.) Dreieck :math:`ABC`, Fußpunktdreieck :math:`MNP`, Lote :math:`PG, PH` und Schnittpunkte :math:`J, K` auf der Verlängerung von :math:`MN` (:math:`GH = \tfrac{1}{2}(MN + MP + NP)`).
+
+Im spitzwinkligen Dreieck :g:`ABC <0091.g3:< A B C >>` mit den Höhen :g:`AM <0091.g3:/ A M />`, :g:`BN <0091.g3:/ B N />`, :g:`CP <0091.g3:/ C P />` und dem Fußpunktdreieck :g:`MNP <0091.g3:< M N P >>` werden aus dem Fußpunkte :g:`P <0091.g3:P>` auf :g:`AC <0091.g3:/ C A />` und :g:`BC <0091.g3:/ B C />` die Senkrechten :g:`PG <0091.g3:/ P G />` und :g:`PH <0091.g3:/ P H />` gefällt und bis zu den Schnittpunkten :g:`J <0091.g3:J>` und :g:`K <0091.g3:K>` mit der verlängerten :g:`MN <0091.g3:/ J K />` geführt; die Verbindungsstrecke :g:`GH <0091.g3:/ G H />` geht mit :g:`JK <0091.g3:/ J K />` parallel.
+
+Fig. 17.
+--------
+
+.. picture:: 0091.g4.svg
+   :alt: Fig. 17 — Synthetischer Anhang, 9. Satz: Dreieck ABC im Umkreis mit M, N, P, O, J, L, K, E, D
+   :caption: Fig. 17. (*Synthetischer Anhang*, 9. Satz.) Synthetischer Beweis des Neunpunktekreises: :math:`L` halbiert :math:`OK`, mit :math:`LP = \tfrac{1}{2}CK`.
+
+Im um das Dreieck :g:`ABC <0091.g4:< A B C >>` beschriebenen Kreise :g:`ABC <0091.g4:( K A )>` mit Mittelpunkt :g:`K <0091.g4:K>`, Höhen :g:`AM <0091.g4:/ A M />`, :g:`BN <0091.g4:/ B N />`, :g:`CP <0091.g4:/ C P />`, Höhenschnittpunkt :g:`O <0091.g4:O>` und Fußpunktdreieck :g:`MNP <0091.g4:< M N P >>` verbindet :g:`OK <0091.g4:/ O K />` die beiden Mittelpunkte mit Halbierungspunkt :g:`L <0091.g4:L>`. Die Gerade :g:`DL <0091.g4:/ J D />` durch die Seitenmitte :g:`D <0091.g4:D>` (mit :g:`KD <0091.g4:/ K D />` und :g:`CK <0091.g4:/ C K />`) schneidet :g:`CP <0091.g4:/ C P />` in :g:`J <0091.g4:J>`, und das Lot :g:`LE <0091.g4:/ L E />` auf :g:`AB <0091.g4:/ A B />` halbiert :g:`PD <0091.g4:/ P D />`, sodass :g:`LP <0091.g4:/ L P />` gleich :math:`\frac{1}{2}CK` ist.

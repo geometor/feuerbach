@@ -1,0 +1,8 @@
+Folio 0018 — Editorial Notes (Vorrede, p. XIV)
+==============================================
+
+- **Witness**: ``0018.png`` (printed header ``— XIV —``).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Printing Anomaly**: Line 4 prints ``ntan`` (compositor slip for ``man`` in *Aber was kann man sich...*); emended to ``man`` in the reading text and documented here.
+- **Orthography**: Preserved 1822 forms *aufgezählten* (lowercase), *Aehnliches*, *hinzu zu fügen*, *statt finden*, *Circular-*, *Integralformen* (line 15) alongside *Integralformeln* (line 16).
+- **Continuity**: Opens a new paragraph at top of page and breaks mid-word ``schwie-`` onto folio ``0019`` (p. XV).

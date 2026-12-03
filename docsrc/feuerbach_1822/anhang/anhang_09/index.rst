@@ -2,40 +2,45 @@
 :canonical_id: 9. Satz
 :breadcrumb_title: 9. Satz
 :order: 6
-:folio: 9. Satz
-:tracks: English: index | German: de | Summary: summary | Notes: notes
-:excerpt: 9th Proposition (9. Satz): Pure Euclidean demonstration that the nine-point circle centered at midpoint L of OK has radius R/2 and passes through all nine remarkable points.
+:folios: 0082
+:page: 62
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
+:excerpt: 9th Proposition (9. Satz): Feuerbach's closing pure Euclidean proof of the Nine-Point Circle, proving that midpoint L of OK is the circumcenter of orthic triangle MNP with radius R/2 (p. 62).
+:card_image: 0091.g4.svg
+:media_style: vector
 
 .. _fb-en-anhang-9:
-
-.. folio:: 9. Satz
-   :page: 62
 
 9th Proposition (9. Satz): Pure Euclidean Proof of the Nine-Point Circle
 ========================================================================
 
-.. picture:: /_static/constructions/nine_point_circle.svg
-   :alt: Synthetic Euclidean construction of the nine-point center L = mid(OK) with LM = LN = LP = LD = R/2 (9. Satz)
+.. rubric:: Karl Wilhelm Feuerbach — *Synthetic Appendix, 9th Proposition* (1822, p. 62, Tab. IV, Fig. 17)
 
-**Enunciation.** *The radius of the circle circumscribed about triangle* :math:`MNP`, *which the feet of the altitudes form in triangle* :math:`ABC`, *is half as great as the radius of the circle circumscribed about triangle* :math:`ABC`; *and the locus* :math:`L` *of the center of the former circle bisects the distance of the center* :math:`K` *of the latter circle from the intersection point* :math:`O` *of those altitudes* (*Fig. 17*).
+.. picture:: 0091.g4.svg
+   :alt: Tab. IV, Fig. 17 — Synthetic Appendix 9th Proposition: Pure Euclidean proof of the Nine-Point Circle centered at midpoint L of OK with radius LP = LD = LJ = ½CK = ½R
+   :caption: **Tab. IV, Fig. 17 (9th Proposition):** Triangle :g:`ABC <0091.g4:< A B C >>` in circumcircle :g:`(K) <0091.g4:( K A )>` with :term:`orthic triangle <orthic-triangle>` :g:`MNP <0091.g4:< M N P >>`, Euler segment :g:`OK <0091.g4:/ O K />` bisected at nine-point center :g:`L <0091.g4:L>`, transversal :g:`DLJ <0091.g4:/ J D />` from side midpoint :g:`D <0091.g4:D>` to Euler midpoint :g:`J <0091.g4:J>`, perpendicular :g:`LE <0091.g4:/ L E />`, and isosceles triangle :g:`LPD <0091.g4:< L P D >>` establishing :math:`LP = LD = LJ = \frac{1}{2}CK`.
 
-**Proof.** Draw from :math:`K` [:g:`X_3 <0038.g1:X3>`] to :math:`O` [:g:`X_4 <0038.g1:X4>`] and :math:`C` the straight lines :math:`OK, CK`, and upon :math:`AB` drop the perpendicular :math:`KD` [to the side midpoint :g:`D <0038.g1:M3>`]. Furthermore pass through :math:`D` and the midpoint :math:`L` [:g:`X_5 <0038.g1:X5>`] of the straight line :math:`OK` the line :math:`DL`, which prolonged meets the altitude :math:`CP` at :math:`J` [the Euler midpoint :g:`J <0038.g1:E3>`].
+.. enunciation::
 
-Because :math:`LO = LK`, and furthermore :just:`[I. 15] <I.15>` :math:`\angle OLJ = \angle KLD` and—since :math:`OJ \parallel KD`—:just:`[I. 29] <I.29>` :math:`\angle LOJ = \angle LKD`, it follows :just:`[I. 26] <I.26>` that :math:`OJ = KD` and :math:`JL = DL`. Now since by the 1st Proposition :math:`KD = \frac{1}{2}CO`, we also have :math:`OJ = \frac{1}{2}CO` [so :math:`J` is the Euler midpoint of :math:`CO`!] and therefore :math:`CJ = KD`; and because :math:`CJ \parallel KD`, we have :just:`[I. 33] <I.33>` :math:`JD = CK`, consequently:
+   The radius of the circle circumscribed about triangle :g:`MNP <0091.g4:< M N P >>`, which the feet of the perpendiculars in triangle :g:`ABC <0091.g4:< A B C >>` form, is half as great as the radius of the circle circumscribed about triangle :g:`ABC <0091.g4:< A B C >>`; and the locus :g:`L <0091.g4:L>` of the center of the former circle bisects the distance of the center :g:`K <0091.g4:K>` of the latter circle from the point of intersection :g:`O <0091.g4:O>` of those perpendiculars (*Fig. 17*).
+
+From :g:`K <0091.g4:K>` draw to :g:`O <0091.g4:O>`, :g:`C <0091.g4:C>` the straight lines :g:`OK <0091.g4:/ O K />`, :g:`CK <0091.g4:/ C K />` and upon :g:`AB <0091.g4:/ A B />` the perpendicular :g:`KD <0091.g4:/ K D />`. Further, pass through :g:`D <0091.g4:D>` and the midpoint :g:`L <0091.g4:L>` of the straight line :g:`OK <0091.g4:/ O K />` the line :g:`DL <0091.g4:/ D L />`, which prolonged intersects the perpendicular :g:`CP <0091.g4:/ C P />` at :g:`J <0091.g4:J>`.
+
+Because :g:`LO <0091.g4:/ O L />` :math:`=` :g:`LK <0091.g4:/ K L />`, further :math:`O\hat{L}J = K\hat{L}D` :just:`[I. 15] <euclid:i.15>`, and—since :g:`OJ <0091.g4:/ O J />` runs parallel to :g:`KD <0091.g4:/ K D />`—:math:`L\hat{O}J = L\hat{K}D` :just:`[I. 29] <euclid:i.29>`, it follows :just:`[I. 26] <euclid:i.26>` that :math:`OJ = KD` and :math:`JL = DL`. Because now by the 1st Proposition :math:`KD = \frac{1}{2}CO`, we also have :math:`OJ = \frac{1}{2}CO` and thus :math:`CJ = KD`; and because :g:`CJ <0091.g4:/ C J />` runs parallel to :g:`KD <0091.g4:/ K D />`, we have :math:`JD = CK` :just:`[I. 33] <euclid:i.33>`, consequently:
 
 .. math::
 
    DL = \frac{1}{2}CK.
 
-Drop furthermore from :math:`L` upon :math:`AB` the perpendicular :math:`LE` and draw :math:`LP` [to the altitude foot :g:`P <0038.g1:H3>`]; because the straight lines :math:`OP, LE, KD` all run parallel to one another, :just:`[VI. 2] <VI.2>` :math:`OL : KL = PE : DE`, and since :math:`OL = KL`, we also have :math:`PE = DE`; hence :just:`[I. 4] <I.4>` :math:`LD = LP`. Since now :math:`LD = \frac{1}{2}CK`, we also have :math:`LP = \frac{1}{2}CK`.
+Draw further from :g:`L <0091.g4:L>` upon :g:`AB <0091.g4:/ A B />` the perpendicular :g:`LE <0091.g4:/ L E />` and to :g:`P <0091.g4:P>` the straight line :g:`LP <0091.g4:/ L P />`; then, because the straight lines :g:`OP <0091.g4:/ O P />`, :g:`LE <0091.g4:/ L E />`, :g:`KD <0091.g4:/ K D />` all run parallel to one another, :math:`OL : KL = PE : DE` :just:`[VI. 2] <euclid:vi.2>`, and since :math:`OL = KL`, we also have :math:`PE = DE`; hence :math:`LD = LP` :just:`[I. 4] <euclid:i.4>`. Since now :math:`LD = \frac{1}{2}CK`, we also have :math:`LP = \frac{1}{2}CK`.
 
-In the very same manner it is proved that :math:`LN = \frac{1}{2}BK` and :math:`LM = \frac{1}{2}AK`; consequently, because :math:`AK = BK = CK` [:math:`= R`], we have also:
+In the very same manner it is proved that :math:`LN = \frac{1}{2}BK` and :math:`LM = \frac{1}{2}AK`; consequently, because :math:`AK = BK = CK`, we also have:
 
 .. math::
 
-   LM = LN = LP \left[= LD = LJ = \frac{1}{2}R\right],
+   LM = LN = LP,
 
-and :math:`L`, that is, the midpoint of :math:`OK`, is the center of the circle circumscribed about triangle :math:`MNP`. **Q.E.D.**
+and :g:`L <0091.g4:L>`, that is, the midpoint of :g:`OK <0091.g4:/ O K />`, is the center of the circle circumscribed about triangle :g:`MNP <0091.g4:< M N P >>`.
 
 .. toctree::
    :hidden:

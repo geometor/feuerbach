@@ -1,0 +1,47 @@
+:folio: 0068
+:page: 48
+:language: de
+:unit: feuerbach_1822/abschnitt_5/sec_71
+
+§. 71.
+------
+
+*[Fig. 8. 9.]*
+
+Aus §. 58. folgt sogleich :math:`OM + ON + OP = \rho + 2r + \frac{r^2}{R}` und also, weil (§. 66.) :math:`\mathfrak{r} = \frac{r^2}{2R}`:
+
+.. math::
+
+   OM + ON + OP = \rho + 2(r + \mathfrak{r})
+
+d\. h. Die Summe aus den drei Abständen des Durchschnittspunkts der Perpendikel im Dreieck :math:`ABC` von den Seiten desselben, ist gleich dem Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises, sammt den Durchmessern der in die Dreiecke :math:`mnp` und :math:`ABC` beschriebenen Kreise.
+
+Ist das Dreieck :math:`ABC` stumpfwinklig z. B. bei :math:`A`, so wird :math:`OM - ON - OP = 2(r + \mathfrak{r}) - \overset{(1)}{\rho}`.
+
+§. 72.
+------
+
+*[Fig. 11]*
+
+Wenn wie bisher :math:`M, N, P` die Fußpunkte der Perpendikel im Dreieck :math:`ABC` vorstellen, und man beschreibt in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` Kreise, deren Halbmesser wir der Ordnung nach durch die Buchstaben :math:`\rho', \rho'', \rho'''` bezeichnen wollen, so ist :math:`\rho' = \frac{2\triangle ANP}{AN + AP + NP}`, folglich, weil (§. 23.) :math:`\triangle ANP = \triangle \cos\alpha^2` und (§. 19.) :math:`AN + AP + NP = (a + b + c)\cos\alpha`:
+
+:math:`\rho' = r\cos\alpha`; eben so :math:`\rho'' = r\cos\beta`, und :math:`\rho''' = r\cos\gamma`.
+
+Nimmt man diese Werthe zusammen, so kommt, weil (§. 32.) :math:`\cos\alpha + \cos\beta + \cos\gamma = \frac{r + R}{R}` und (§. 66.) :math:`r^2 = 2\mathfrak{r}R`:
+
+.. math::
+
+   \rho' + \rho'' + \rho''' = r + 2\mathfrak{r}
+
+d\. h. Die Summe der Halbmesser der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise ist gleich dem Halbmesser des in das Dreieck :math:`ABC` beschriebenen, sammt dem Durchmesser des in das Dreieck :math:`mnp` (Fig. 9.) beschriebenen Kreises.
+
+Wenn das Dreieck :math:`ABC` stumpfwinklig z. B. bei :math:`A`, so ist :math:`\rho'' + \rho''' - \rho' = r + 2\mathfrak{r}`.
+
+§. 73.
+------
+
+Substituirt man den Werth von :math:`r + 2\mathfrak{r} = \rho' + \rho'' + \rho'''` in der §. 71. gefundenen Relation, so ergiebt sich auch:
+
+.. math::
+
+   OM + ON + OP = r + \rho + \rho' + \rho'' + \rho'''

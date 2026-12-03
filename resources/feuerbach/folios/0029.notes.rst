@@ -1,0 +1,11 @@
+Folio 0029 — Editorial Notes (Erster Abschnitt, p. 9, §§. 11–13.)
+=================================================================
+
+- **Witness**: ``0029.png`` (printed header ``— 9 —``; printer's gathering signature ``2`` at bottom margin, omitted from body).
+- **Sections**: Completion of ``§. 11.`` (unit ``feuerbach_1822/abschnitt_1/sec_08``); mid-page ``.. unit-break:: feuerbach_1822/abschnitt_1/sec_12`` before full ``§. 12.`` and opening of ``§. 13.``.
+- **Equations Verified on Scan**:
+  - ``§. 12.``: Circumradii :math:`\mathfrak{A}, \mathfrak{B}, \mathfrak{C}` of :math:`\triangle BCS, \triangle ACS, \triangle ABS` (and excenter analogs) rendered with Fraktur ``\mathfrak{A}, \mathfrak{B}, \mathfrak{C}``: :math:`\mathfrak{A} = \frac{BC \cdot BS \cdot CS}{4\triangle BCS} = \frac{r}{2 \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma}` (and cyclic).
+  - Product law: :math:`\mathfrak{A}\mathfrak{B}\mathfrak{C} = 2rR^2`, and excenter analogs :math:`\mathfrak{A}'\mathfrak{B}'\mathfrak{C}' = 2r'R^2`, :math:`\mathfrak{A}''\mathfrak{B}''\mathfrak{C}'' = 2r''R^2`, :math:`\mathfrak{A}'''\mathfrak{B}'''\mathfrak{C}''' = 2r'''R^2`.
+- **Historical Misprint / Cross-Reference Slip**: In ``§. 12.``, Feuerbach cites ``(§. 10.)`` for :math:`\sin \frac{1}{2}\alpha \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma = \frac{r}{4R}`, which was actually derived in ``§. 11.`` (p. 8). Preserved verbatim as ``(§. 10.)``.
+- **Orthography**: Preserved 1822 forms *umbeschriebenen*, *substituirt*, *Multiplicirt*, *sezt*, *Parallelepiped*, *lezten*, *addirt*.
+- **Continuity**: ``§. 13.`` breaks after ``so kommt`` onto folio ``0030`` (p. 10).

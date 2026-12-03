@@ -1,0 +1,30 @@
+Philological & Calibration Notes — Folio 0091 (Tab. IV, Fig. 14–17)
+====================================================================
+
+Witness Provenance
+------------------
+
+* **Source witness**: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks* (Nürnberg: Riegel und Wießner, 1822), folding copperplate **Tab. IV** (`Fig. 14`–`Fig. 17`), illustrating the *Synthetischer Anhang* (`1.–9. Satz`, pp. 56–62).
+* **Digital facsimile**: Bayerische Staatsbibliothek München (MDZ `bsb10053455`), rendered at 300 DPI (`0091.png`, `2002 × 2386 px`, grayscale).
+* **Physical condition**: Flat, uncreased plate area with crisp engraved copperplate strokes and slightly darker aged paper ground (`white_point: 168–170`).
+
+Crop Manifest & Plate Sheet Handling
+------------------------------------
+
+* ``0091.g0.png`` (`bbox: [10, 270, 1740, 1640]`, `white_point: 169`): Full cropped copperplate sheet **Tab. IV**, marked `kind: "plate_sheet"`, `publish_png: true`, `invert_png: true` so `publish assemble` preserves and inverts the archival plate cleanly.
+* ``0091.g1.png``–``0091.g4.png``: Individual archival figure crops (`kind: "diagram"`, `publish_png: false`), each paired with a calibrated 5-layer `.euclid-graphic` mathematical vector SVG (`0091.g1.svg`–`0091.g4.svg`).
+
+Ink-to-Vector Calibration & Geometric Findings
+----------------------------------------------
+
+Every vector graphic was constructed from exact Euclidean straight lines and circles calibrated directly against the 300-DPI copperplate ink (zero raster/Hough tracing) and verified via 1:1 Inkscape visual overlays:
+
+1. **Fig. 14** (``0091.g1.svg``, `795 × 745`, overlap `96.4%` @ 3 px / `98.1%` @ 4 px): Illustrates *Anhang, 1.–3. Satz* (:math:`CO = 2\,KD`). On the 1822 copperplate, the engraver placed `D` slightly left of the exact midpoint of `AB` (`AD ≈ 272 px`, `DB ≈ 290 px`); fitting `D` on `AB` and `E` on `BC` while enforcing exact perpendicularity (`CO ⊥ AB`, `KD ⊥ AB`, `AO ⊥ BC`, `KE ⊥ BC`) and exact collinearity (`A–O–F`, `D–E–F`) reproduces every burin stroke cleanly.
+2. **Fig. 15** (``0091.g2.svg``, `860 × 625`, overlap `99.8%` @ 3 px / `99.9%` @ 4 px): Pure 6-DOF Euclidean construction from fitted vertices `A, B, C` alone. Captures all elements of *6. Satz* (:math:`CO \cdot OP = 2R\rho`, with orthic inradius `OJ ⊥ MP`, circumdiameter `AG`, chord `BG ⊥ AB`, and `KD ⊥ AB`) and *7. Satz* (median `CD`).
+3. **Fig. 16** (``0091.g3.svg``, `810 × 500`, overlap `99.5%` @ 3 px / `99.9%` @ 4 px): Illustrates *8. Satz* (:math:`GH = \tfrac{1}{2}(MN + MP + NP)`). Preserves exact concurrence of `AM, BN, CP`, exact collinearity of `J–N–M–K`, `P–G–J`, and `P–H–K`, and segment `GH` parallel to `JK`.
+4. **Fig. 17** (``0091.g4.svg``, `785 × 615`, overlap `99.8%` @ 3 px / `99.9%` @ 4 px): Pure 6-DOF Euclidean construction from fitted vertices `A, B, C` alone. Captures Feuerbach's closing synthetic proof of the Nine-Point Circle (*9. Satz*): circumcircle `(K, A)`, orthic triangle `MNP`, Euler segment `OK` bisected at `L`, circumradius `CK`, midpoint perpendicular `KD`, collinear transversal `D–L–J` meeting `CP` at `J = mid(CO)`, perpendicular `LE` bisecting `PD`, and nine-point radius `LP = ½CK`.
+
+Interactive ``#layer-highlights`` Coverage
+------------------------------------------
+
+In addition to all primary segments, polygons, and circles in ``#layer-elements``, collinear proof sub-segments cited explicitly in Feuerbach's *Synthetischer Anhang* (such as `CO`, `OP`, `OL`, `KL`, `JL`, `DL`, `CJ`, `OJ`, `PE`, `DE`, `PG`, `GJ`, `PH`, `HK`, `NJ`, `MK`, `AO`, `DE`, `AD`, `PD`) are registered in ``#layer-highlights`` so interactive `:g:` and `:eq:` prose references highlight every individual segment cleanly without double-stroking the base drawing.

@@ -1,0 +1,42 @@
+:folio: 0032
+:page: 12
+:language: de
+:unit: feuerbach_1822/abschnitt_1/sec_12
+
+aus §. 12. abgeleiteten, so entspringen drei neue Gleichungen, nämlich zwischen :math:`A`, :math:`A'` und :math:`B`, :math:`B'` und :math:`C`, :math:`C'`, aus welchen man die :math:`A`, :math:`B`, :math:`C` durch :math:`A'`, :math:`B'`, :math:`C'` suche.
+
+Substituirt man nun die durch :math:`A'`, :math:`B'`, :math:`C'` ausgedrückten Werthe der :math:`A`, :math:`B`, :math:`C` nach einander in der 1ten :math:`ABC = 16rR^2`, so ergeben sich nach gehöriger Bearbeitung noch folgende drei Gleichungen:
+
+.. math::
+
+   A'BC &= 8(-a+b+c)R^2 \\
+   AB'C &= 8(a-b+c)R^2 \\
+   ABC' &= 8(a+b-c)R^2
+
+Wenn man diese addirt, so kommt, da wir auch :math:`A'B'C' = 8(a+b+c)R^2` gefunden haben:
+
+.. math::
+
+   A'B'C' = A'BC + AB'C + ABC' = 8(a+b+c)R^2
+
+d\. h. Die drei Mittelpunkte der ausserhalb berührenden Kreise haben eine solche Lage zum Mittelpunkt des einbeschriebenen, daß das senkrechte Parallelepiped aus ihren Abständen von einander selbst, gleich ist der Summe der drei senkrechten Parallelepipeden aus den Abständen je zweier derselben von einander und vom Mittelpunkte des einbeschriebenen; und zwar gleich dem senkrechten Parallelepiped, dessen Grundfläche das Quadrat vom Durchmesser des umbeschriebenen Kreises ist, und dessen Höhe der doppelte Umfang des Dreiecks.
+
+§. 16.
+------
+
+Aus §. 13. hat man mit Hülfe der lezten eingeführten Bezeichnung diese vier Relationen:
+
+.. math::
+
+   A^2 + B^2 + C^2 &= 8R(2R - r) \qquad (1) \\
+   A^2 + B'^2 + C'^2 &= 8R(2R + r') \qquad (2) \\
+   A'^2 + B^2 + C'^2 &= 8R(2R + r'') \qquad (3) \\
+   A'^2 + B'^2 + C^2 &= 8R(2R + r''') \qquad (4)
+
+Addirt man die drei lezten zusammen und zieht von dieser Summe die erste ab, so wird:
+
+.. math::
+
+   A'^2 + B'^2 + C'^2 = 8R(4R + r) = 8R(r' + r'' + r''')
+
+d\. h. Die Mittelpunkte der drei ausserhalb berührenden Kreise liegen also, daß die Summe der Quadrate ihrer Abstände von einander, gleich ist dem doppel-

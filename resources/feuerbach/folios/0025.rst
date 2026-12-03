@@ -1,0 +1,37 @@
+:folio: 0025
+:page: 5
+:language: de
+:unit: feuerbach_1822/abschnitt_1/sec_03
+
+d\. h. Die Summe der Quadrate von den Halbmessern der drei ausserhalb berührenden Kreise ist gleich dem Quadrat von der Summe aus dem Halbmesser des einbeschriebenen Kreises und dem doppelten Durchmesser des umbeschriebenen, weniger dem halben Quadrat vom Umfange des Dreiecks.
+
+Wir werden unten §. 28. noch einen andern Ausdruck für die Summe der Quadrate dieser Halbmesser erhalten.
+
+.. unit-break:: feuerbach_1822/abschnitt_1/sec_08
+
+§. 8.
+-----
+
+Wenn :math:`D`, :math:`E`, :math:`F` die Berührungspunkte des in das Dreieck :math:`ABC` beschriebenen Kreises mit den Seiten :math:`BC`, :math:`AC`, :math:`AB` desselben sind, so ist:
+
+.. math::
+
+   \triangle DEF = \triangle - \triangle AEF - \triangle BDF - \triangle CDE.
+
+Nun ist, nach einer bekannten Eigenschaft des Kreises :math:`AE = AF = \frac{1}{2}(-a+b+c)`, also wenn wir durch die Buchstaben :math:`\alpha`, :math:`\beta`, :math:`\gamma` der Ordnung nach die den Seiten :math:`a`, :math:`b`, :math:`c` gegenüberliegenden Winkel des Dreiecks :math:`ABC` bezeichnen, :math:`\triangle AEF = \frac{1}{8}(-a+b+c)^2 \sin \alpha`, und weil :math:`\sin \alpha = \frac{2\triangle}{bc}`, so ist auch:
+
+.. math::
+
+   \triangle AEF = \frac{(-a+b+c)^2\triangle}{4bc}; \quad \text{eben so } \triangle BDF = \frac{(a-b+c)^2\triangle}{4ac}, \quad \text{und } \triangle CDE = \frac{(a+b-c)^2\triangle}{4ab}.
+
+Substituirt man diese Werthe im Ausdruck von :math:`\triangle DEF`, so kommt, da
+
+.. math::
+
+   4abc - a(-a+b+c)^2 - b(a-b+c)^2 - c(a+b-c)^2 = (-a+b+c)(a-b+c)(a+b-c),
+
+.. math::
+
+   \triangle DEF = \frac{r\triangle}{2R}.
+
+Da das Dreieck :math:`D'E'F'`, welches die Berührungspunkte :math:`D'`, :math:`E'`, :math:`F'` des ausserhalb berührenden in der Ebene des Winkels :math:`CAB` befindlichen Kreises mit den Seiten :math:`BC`, :math:`AC`, :math:`AB` des Dreiecks :math:`ABC` bilden, ganz auf die nemliche Weise durch den Halbmesser :math:`r' = \frac{2\triangle}{-a+b+c}` bestimmt wird, wie das eben betrachtete Dreieck :math:`DEF` durch den Halbmesser :math:`r = \frac{2\triangle}{a+b+c}`, und man jenen Halbmesser aus diesem erhält, wenn man in dem Ausdruck des lezten :math:`a` negativ sezt; so wird man leicht erkennen, daß sich der Werth des Dreiecks :math:`D'E'F'` sogleich aus dem gefundenen des Dreiecks :math:`DEF` ableiten läßt, wenn man im lezten :math:`-a` statt :math:`+a` sezt.

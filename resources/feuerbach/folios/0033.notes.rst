@@ -1,0 +1,12 @@
+Folio 0033 — Editorial Notes (Erster Abschnitt, p. 13, §§. 16–17.)
+==================================================================
+
+- **Witness**: ``0033.png`` (printed header ``— 13 —``).
+- **Sections**: Completion of ``§. 16.`` and opening of ``§. 17.`` (unit ``feuerbach_1822/abschnitt_1/sec_12``).
+- **Equations Verified on Scan**:
+  - ``§. 16.``: Total squared distance sum among all four tritangent centers :math:`A^2 + B^2 + C^2 + A'^2 + B'^2 + C'^2 = 48R^2`, and subtracted triples :math:`A'^2 + B^2 + C^2 = 8R(4R - r')`, :math:`A^2 + B'^2 + C^2 = 8R(4R - r'')`, :math:`A^2 + B^2 + C'^2 = 8R(4R - r''')`.
+  - ``§. 17.``: Numbered relations ``(1)``–``(4)`` (from ``§. 14.`` and ``§. 15.``, with leader dots on the scan): :math:`AS \cdot A = BS \cdot B = CS \cdot C = 4rR`, :math:`AS' \cdot A = BS' \cdot B' = CS' \cdot C' = 4r'R`, :math:`AS'' \cdot A' = BS'' \cdot B = CS'' \cdot C' = 4r''R`, :math:`AS''' \cdot A' = BS''' \cdot B' = CS''' \cdot C = 4r'''R`.
+  - Opposite-edge orthocentric quadrance invariant: :math:`A^2 + A'^2 = B^2 + B'^2 = C^2 + C'^2 = 16R^2`.
+- **Historical Misprint / Cross-Reference Slip**: The opening of ``§. 17.`` reads ``Aus §. 13. bekommt man folgende Relationen:``, whereas the underlying product equations (:math:`AS \cdot \mathfrak{A} = 2rR`, etc.) were actually derived in ``§. 14.`` (pp. 10–11). Preserved verbatim as ``§. 13.``.
+- **Orthography**: Preserved 1822 forms *so eben*, *hinzuthut*, *2te, 3te und 4te*, *ausserhalb*, *umbeschriebenen*, *Überschuß*, *lezten*, *Substituirt*, *hierin*, *Relat. (1)*, *Werth*, *daß*, *sammt*.
+- **Continuity**: Continues ``doppel-`` from folio ``0032`` as ``ten Rechteck ...``; ``§. 17.`` breaks mid-word with a trailing hyphen (``jedes-``) onto folio ``0034`` (p. 14).

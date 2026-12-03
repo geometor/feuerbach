@@ -1,0 +1,12 @@
+Folio 0032 — Editorial Notes (Erster Abschnitt, p. 12, §§. 15–16.)
+==================================================================
+
+- **Witness**: ``0032.png`` (printed header ``— 12 —``).
+- **Sections**: Completion of ``§. 15.`` and opening of ``§. 16.`` (unit ``feuerbach_1822/abschnitt_1/sec_12``).
+- **Equations Verified on Scan**:
+  - ``§. 15.``: :math:`A'BC = 8(-a+b+c)R^2`, :math:`AB'C = 8(a-b+c)R^2`, :math:`ABC' = 8(a+b-c)R^2`, summing to :math:`A'B'C' = A'BC + AB'C + ABC' = 8(a+b+c)R^2`.
+  - ``§. 16.``: Numbered equations ``(1)``–``(4)`` from ``§. 13.`` (scaling by :math:`4` since :math:`A = 2\mathfrak{A}`, etc.): :math:`A^2 + B^2 + C^2 = 8R(2R - r)`, :math:`A^2 + B'^2 + C'^2 = 8R(2R + r')`, :math:`A'^2 + B^2 + C'^2 = 8R(2R + r'')`, :math:`A'^2 + B'^2 + C^2 = 8R(2R + r''')` (with leader dots on the scan).
+  - Combining :math:`\frac{1}{2}[(2)+(3)+(4)-(1)]` with ``§. 5.`` (:math:`r' + r'' + r''' = r + 4R`) gives :math:`A'^2 + B'^2 + C'^2 = 8R(4R + r) = 8R(r' + r'' + r''')`.
+- **Print Note**: Weakly inked digits ``8`` (in ``§. 15.`` lines 2–3), ``2`` (in ``§. 16.`` eq. (2)), and ``4`` (in :math:`8R(4R + r)`) are faintly visible on the scan and verified mathematically.
+- **Orthography**: Preserved 1822 forms *nämlich*, *Substituirt*, *1ten*, *addirt*, *ausserhalb*, *daß*, *Parallelepiped*, *Parallelepipeden*, *umbeschriebenen*, *Hülfe*, *lezten*.
+- **Continuity**: ``§. 16.`` breaks mid-word with a trailing hyphen (``doppel-``) onto folio ``0033`` (p. 13).

@@ -1,0 +1,21 @@
+:folio: 0077
+:page: 57
+:language: de
+:unit: feuerbach_1822/abschnitt_5/sec_71
+
+im Dreieck :math:`DEF` geht, ist zugleich der Mittelpunkt des Kreises, welcher durch die Fußpunkte der Perpendikel im Dreieck :math:`O'O''O'''` geht.
+
+Man kann sich demnach vorstellen, das Dreieck :math:`O'O''O'''` sei entstanden, indem sich das Dreieck :math:`DEF` in der Ebene des Dreiecks :math:`ABC` um den Mittelpunkt des um das Dreieck :math:`mnp` beschriebenen Kreises herumbewegt hat, bis es in die Lage gekommen, in welcher jede seiner Seiten mit ihrer ursprünglichen Richtung parallel geht.
+
+§. 90.
+------
+
+*[Fig. 5.]*
+
+Wenn :math:`M', N', P'` wie in §. 41. die Durchschnittspunkte der Perpendikel in den Dreiecken :math:`ANP`, :math:`BMP`, :math:`CMN` sind, so ergiebt sich durch einfache geometrische Betrachtung der Satz:
+
+Wenn man diese Durchschnittspunkte :math:`M', N', P'` durch gerade Linien verbindet, so entspringt das nämliche Dreieck, welches die Fußpunkte :math:`M, N, P` der Perpendikel im Dreieck :math:`ABC` bestimmen, und zwar in solcher Lage, daß die den gleichen Winkeln gegenüberliegenden Seiten dieser beiden Dreiecke mit einander parallel gehen.
+
+Denn man verbinde die Winkelpunkte der Dreiecke :math:`M'N'P'`, :math:`MNP` durch gerade Linien, so sind die Verlängerungen der :math:`M'N`, :math:`M'P` senkrecht auf den Seiten :math:`AB`, :math:`AC`, und weil auch :math:`OP`, :math:`ON` senkrecht auf :math:`AB`, :math:`AC` sind, so folgt :math:`M'N = OP`. Aus ähnlichem Grunde ist :math:`MN' = OP`, folglich :math:`M'N = MN'`, und weil diese Linien mit einander parallel gehen, so ist :math:`MN = M'N'` und auch :math:`MN` parallel mit :math:`M'N'`; was eben so von den Seiten :math:`MP`, :math:`M'P'` und :math:`NP`, :math:`N'P'` bewiesen wird.
+
+Da überhaupt auch mehrere der bisher auf analytischem Wege gefundenen Sätze einfache geometrische Beweise zulassen, so wird es nicht uninteressant seyn, einige derselben hier aufzuführen.

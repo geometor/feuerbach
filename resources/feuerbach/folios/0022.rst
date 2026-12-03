@@ -1,0 +1,38 @@
+:folio: 0022
+:page: 2
+:language: de
+:unit: feuerbach_1822/abschnitt_1/sec_01
+
+Da also jede der Geraden :math:`AS`, :math:`AS'` den Winkel :math:`CAB` halbiert, so liegen die drei Punkte :math:`A`, :math:`S`, :math:`S'` in einer geraden Linie, was eben so von den Punkten :math:`B`, :math:`S`, :math:`S''`, und :math:`C`, :math:`S`, :math:`S'''` gilt; so daß die Geraden :math:`AS'`, :math:`BS''`, :math:`CS'''` einander im Mittelpunkte :math:`S` des einbeschriebenen Kreises durchschneiden. Und weil die Geraden :math:`AS''`, :math:`AS'''` die beiden Nebenwinkel von :math:`CAB` halbieren, so liegen auch die Punkte :math:`A`, :math:`S''`, :math:`S'''` in einer geraden Linie, was eben so von den Punkten :math:`B`, :math:`S'`, :math:`S'''` und :math:`C`, :math:`S'`, :math:`S''` gilt; so daß das Dreieck :math:`S'S''S'''` um das Dreieck :math:`ABC` beschrieben ist. Da übrigens noch die Winkel :math:`BAS''' = CAS''` und :math:`BAS = CAS`, so ist die Gerade :math:`AS'` senkrecht auf :math:`S''S'''` und eben so auch :math:`BS''` auf :math:`S'S'''` und :math:`CS'''` auf :math:`S'S''` senkrecht; so daß die Winkelpunkte :math:`A`, :math:`B`, :math:`C` des Dreiecks :math:`ABC` zugleich die Fußpunkte derjenigen Senkrechten sind, welche im Dreieck :math:`S'S''S'''` aus den Winkelpunkten :math:`S'`, :math:`S''`, :math:`S'''` auf die gegenüberliegenden Seiten gefällt sind.
+
+.. unit-break:: feuerbach_1822/abschnitt_1/sec_02
+
+§. 2.
+-----
+
+Man bezeichne die Halbmesser der Kreise um die Mittelpunkte :math:`S`, :math:`S'`, :math:`S''`, :math:`S'''` der Ordnung nach durch die Buchstaben :math:`r`, :math:`r'`, :math:`r''`, :math:`r'''` so sind bekanntlich die Werthe derselben:
+
+.. math::
+
+   r = \frac{2\triangle}{a+b+c}, \quad
+   r' = \frac{2\triangle}{-a+b+c}, \quad
+   r'' = \frac{2\triangle}{a-b+c}, \quad
+   r''' = \frac{2\triangle}{a+b-c}
+
+wo nach der gewöhnlichen Bezeichnungsart :math:`a`, :math:`b`, :math:`c` der Ordnung nach die Seiten :math:`BC`, :math:`AC`, :math:`BA` und :math:`\triangle` den Inhalt des Dreiecks :math:`ABC` bedeuten.
+
+Multiplicirt man nun diese Ausdrücke der vier Halbmesser in einander, so wird
+
+.. math::
+
+   r r' r'' r''' = \frac{16\triangle^4}{(a+b+c)(-a+b+c)(a-b+c)(a+b-c)},
+
+und weil :math:`(a+b+c)(-a+b+c)(a-b+c)(a+b-c) = 16\triangle^2`:
+
+.. math::
+
+   r r' r'' r''' = \triangle^2
+
+d. h. In jedem Dreieck sind die Halbmesser der vier seine drei Seiten berührenden Kreise von der Beschaffenheit, daß zwischen dem Rechteck aus je zweien derselben und dem Rechteck aus den beiden übrigen das vorgegebene Dreieck selbst das mittlere geometrische Proportional Dreieck ist.
+
+Dieser Satz ist von L'huilier. Er beweist ihn in den Annales des Mathematiques par Gergonne et Lavernede. Nov. 1810. N. V.

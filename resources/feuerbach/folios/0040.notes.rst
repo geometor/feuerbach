@@ -1,0 +1,11 @@
+Folio 0040 — Diplomatic Notes (p. 20, §. 27. end – §. 30. start)
+================================================================
+
+- **Printed page**: 20 (centered header ``— 20 —``).
+- **Sections**: Concluding remark of ``§. 27.``, complete ``§. 28.`` and ``§. 29.`` (unit ``feuerbach_1822/abschnitt_2/sec_23``); mid-page ``.. unit-break:: feuerbach_1822/abschnitt_2/sec_30`` before ``§. 30.``.
+- **Figure citations**: Marginal left citation ``Fig. 4.`` at line 1 of ``§. 30.`` (Tab. I, Fig. 4: perpendiculars :math:`Am, Bn, Cp` onto orthic triangle sides).
+- **Equations verified on scan**:
+  - ``§. 28.``: :math:`2(ab + ac + bc) - a^2 - b^2 - c^2 = 4r(r + 4R)`, :math:`a^2 + b^2 + c^2 = 4R(\rho + 2R)`, :math:`(a + b + c)^2 = 4r(r + 4R) + 8R(\rho + 2R)`, :math:`r'^2 + r''^2 + r'''^2 = (r + 4R)^2 - \frac{1}{2}(a + b + c)^2 = 8R^2 - r^2 - 4\rho R`, and :math:`r^2 + r'^2 + r''^2 + r'''^2 = 4R(2R - \rho) = 8R^2 - 4\rho R`.
+  - ``§. 29.``: :math:`a^2 + b^2 + c^2 + r^2 + r'^2 + r''^2 + r'''^2 = 16R^2` (note: Feuerbach's wording ``vierfachen Quadrat vom Durchmesser`` means :math:`4 \cdot (2R)^2 = 16R^2`).
+- **Orthography**: Authentic 1822 forms preserved (``Hülfe``, ``Multiplicirt``, ``hinzuthut``, ``Werth``, ``substituire``, ``ergiebt``, ``Addirt``, ``so eben``, ``umbeschriebenen``).
+- **Cross-folio continuity**: Ends mid-sentence on ``Bn,`` (continues onto p. 21 / folio ``0041``).

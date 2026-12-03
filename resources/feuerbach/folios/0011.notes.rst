@@ -1,0 +1,10 @@
+Folio 0011 — Editorial Notes (Vorrede, p. VII)
+==============================================
+
+- **Witness**: ``0011.png`` (printed header ``— VII —``).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Orthography & Typography**:
+  - Line 1 prints ``cission`` completing ``Prä-`` from p. VI (*Präcission*, with double ``ss``).
+  - Preserved 1822 forms: *frühern*, *Gewandheit* (without ``t``), *Urtheile*, *urtheilen*, *Cylinder*, *Kurve*, *Axe*, *Cavalerius*, *Gegentheil*.
+  - Latin phrases *Nova stereometria doliorum etc.* and *Methodus indivisibilium* are set in Roman Antiqua within the Fraktur text.
+- **Continuity**: Completes the paragraph from p. VI; a new paragraph opens on line 24 and breaks mid-word ``philosophi-`` onto folio ``0012`` (p. VIII).

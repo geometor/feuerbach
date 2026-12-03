@@ -1,0 +1,11 @@
+Folio 0044 — Diplomatic Notes (p. 24, §. 35. – §. 36.)
+=======================================================
+
+- **Printed page**: 24 (centered header ``— 24 —``).
+- **Sections**: Complete ``§. 35.`` and start of ``§. 36.`` (unit ``feuerbach_1822/abschnitt_2/sec_30``).
+- **Figure citations**: None on page (continues Tab. I, Fig. 2).
+- **Equations verified on scan**:
+  - ``§. 35.``: :math:`OM = 2R \cos \beta \cos \gamma`, :math:`ON = 2R \cos \alpha \cos \gamma`, :math:`OP = 2R \cos \alpha \cos \beta`, and power-of-orthocenter product :math:`AO \cdot OM = BO \cdot ON = CO \cdot OP = 2\rho R`.
+  - ``§. 36.``: Numbered equations (1) :math:`OM \cdot ON \cdot OP = 2\rho^2 R` and (2) :math:`AO \cdot BO \cdot CO = 4\rho R^2` (printed with leader dots to right-aligned ``(1)``, ``(2)``); ratio :math:`OM \cdot ON \cdot OP : AO \cdot BO \cdot CO = \rho : 2R = \triangle MNP : 2\Delta`; and :math:`\overset{(1)}{\rho}\overset{(2)}{\rho}\overset{(3)}{\rho} = \frac{1}{2}(MN + MP + NP)\triangle MNP`, :math:`AM \cdot BN \cdot CP = (MN + MP + NP)\Delta`, :math:`\overset{(1)}{\rho}\overset{(2)}{\rho}\overset{(3)}{\rho} : AM \cdot BN \cdot CP = \triangle MNP : 2\Delta`.
+- **Orthography**: Authentic 1822 forms preserved (``Multiplicirt``, ``Werthe``, ``theilt``, ``Theile``, ``in einander``, ``ergiebt``, ``Verhältniß``).
+- **Cross-folio continuity**: Ends with ``also:`` introducing the continuation equation at the top of p. 25 / folio ``0045``.

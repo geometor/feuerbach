@@ -1,0 +1,49 @@
+:folio: 0053
+:page: 33
+:language: de
+:signature: 5
+:unit: feuerbach_1822/abschnitt_4/sec_49
+
+Vierter Abschnitt.
+==================
+
+**Bestimmung der gegenseitigen Lage der vornehmsten bisher betrachteten Punkte.**
+
+§. 49.
+------
+
+*Fig. 7.*
+
+Wenn :math:`K` und :math:`S` die Mittelpunkte der um und in das Dreieck :math:`ABC` beschriebenen Kreise sind, und man fällt aus denselben auf die Seite :math:`AB` die Senkrechten :math:`Kc, SF`, so ist:
+
+.. math::
+
+   \overline{KS}^2 = (Ac - AF)^2 + (SF - Kc)^2.
+
+Nun ist aber :math:`Ac = \frac{1}{2} c` und :math:`AF = \frac{1}{2}(-a + b + c)`, folglich:
+
+.. math::
+
+   Ac - AF = \frac{1}{2}(a - b);
+
+ferner weil (§. 2.) :math:`SF = \frac{2\Delta}{a + b + c}` und (§. 45.) :math:`Kc = \frac{c(a^2 + b^2 - c^2)}{8\Delta}`, so ist:
+
+.. math::
+
+   SF - Kc = \frac{(-a + b + c)(a - b + c)(a + b - c) - c(a^2 + b^2 - c^2)}{8\Delta}.
+
+Substituirt man nun in obigem Ausdruck für :math:`\overline{KS}^2`, so erhält man nach gehöriger Entwicklung:
+
+.. math::
+
+   \overline{KS}^2 = \frac{a^2 b^2 c^2 - abc(-a + b + c)(a - b + c)(a + b - c)}{16\Delta^2};
+
+woraus sich durch die bekannten Werthe der Kreishalbmesser :math:`r` und :math:`R` ergiebt:
+
+.. math::
+
+   \overline{KS}^2 = R^2 - 2rR
+
+d. h. In jedem Dreieck ist das Quadrat vom Abstande der beiden Mittelpunkte des ein- und umbeschriebenen Kreises von einander, gleich dem Quadrat vom Halbmesser des umbeschriebenen Kreises, weniger dem doppelten Rechteck aus diesem Halbmesser in den Halbmesser des einbeschriebenen.
+
+Wenn ferner eben so wie in §. 1. :math:`S', S'', S'''` die Mittelpunkte der ausserhalb berührenden Kreise des Dreiecks :math:`ABC` sind, so wird man die Abstände derselben vom Punkte :math:`K` erhalten, wenn man in dem so eben gefundenen Ausdruck nach und nach :math:`a, b, c` negativ setzt; woher sich ergiebt:

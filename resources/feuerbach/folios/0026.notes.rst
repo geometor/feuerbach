@@ -1,0 +1,11 @@
+Folio 0026 — Editorial Notes (Erster Abschnitt, p. 6, §§. 8–10.)
+================================================================
+
+- **Witness**: ``0026.png`` (printed header ``— 6 —``).
+- **Sections**: Completion of ``§. 8.``, full ``§. 9.``, and opening of ``§. 10.`` (unit ``feuerbach_1822/abschnitt_1/sec_08``).
+- **Equations Verified on Scan**:
+  - ``§. 8.``: :math:`\triangle D'E'F' = -\frac{r'\triangle}{2R}` (sign :math:`(-)` discarded for absolute area), and unified contact-triangle proportionality :math:`\frac{\delta}{r} = \frac{\delta'}{r'} = \frac{\delta''}{r''} = \frac{\delta'''}{r'''} = \frac{\triangle}{2R}`.
+  - ``§. 9.``: :math:`\delta' + \delta'' + \delta''' = \frac{r\triangle}{2R} + 2\triangle = \delta + 2\triangle`.
+  - ``§. 10.``: :math:`\frac{1}{2}EF = r \cos \frac{1}{2}\alpha`.
+- **Orthography**: Preserved 1822 forms *Werth*, *sezt*, *daß*, *Saz*, *Addirt*, *so eben*, *ausserhalb*, *lezten*, *sammt*, *halbiert*.
+- **Continuity**: ``§. 10.`` breaks after ``mithin:`` onto folio ``0027`` (p. 7).

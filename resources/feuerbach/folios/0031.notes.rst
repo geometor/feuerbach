@@ -1,0 +1,13 @@
+Folio 0031 — Editorial Notes (Erster Abschnitt, p. 11, §§. 14–15.)
+==================================================================
+
+- **Witness**: ``0031.png`` (printed header ``— 11 —``).
+- **Sections**: Completion of ``§. 14.`` and opening of ``§. 15.`` (unit ``feuerbach_1822/abschnitt_1/sec_12``).
+- **Equations Verified on Scan**:
+  - ``§. 14.``: Excenter product identities :math:`AS' \cdot \mathfrak{A}' = BS' \cdot \mathfrak{B}' = CS' \cdot \mathfrak{C}' = 2r'R` (and double/triple-primed analogs).
+  - ``§. 15.``: Cyclic-quadrilateral diameter identities :math:`\mathfrak{A} = \mathfrak{A}' = \frac{1}{2}SS'`, :math:`\mathfrak{B} = \mathfrak{B}'' = \frac{1}{2}SS''`, :math:`\mathfrak{C} = \mathfrak{C}''' = \frac{1}{2}SS'''`, :math:`\mathfrak{A}'' = \mathfrak{A}''' = \frac{1}{2}S''S'''`, :math:`\mathfrak{B}' = \mathfrak{B}''' = \frac{1}{2}S'S'''`, :math:`\mathfrak{C}' = \mathfrak{C}'' = \frac{1}{2}S'S''`.
+  - Distance notation :math:`A = SS'`, :math:`B = SS''`, :math:`C = SS'''`, :math:`A' = S''S'''`, :math:`B' = S'S'''`, :math:`C' = S'S''`.
+  - Numbered equations ``(1)``–``(4)``: :math:`ABC = 16rR^2`, :math:`AB'C' = 16r'R^2`, :math:`A'BC' = 16r''R^2`, :math:`A'B'C = 16r'''R^2` (with leader dots on the scan).
+  - Forming :math:`(2)(3)(4)/(1)` yields :math:`(A'B'C')^2 = \frac{16^2 \triangle^2 R^4}{r^2}`; taking the implicit positive square root gives Feuerbach's :math:`A'B'C' = \frac{16\triangle R^2}{r} = 8(a + b + c)R^2`.
+- **Orthography**: Preserved 1822 forms *Sezt*, *hierin*, *bloß*, *umbeschriebenen*, *daß*, *seze*, *bequemern*, *Übersicht*, *Calculs*, *Multiplicirt*, *lezten*, *dividirt*, *dividire*, *2te, 3te und 4te*.
+- **Continuity**: ``§. 15.`` breaks mid-sentence (*2te, 3te und 4te der*) onto folio ``0032`` (p. 12).

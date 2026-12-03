@@ -1,0 +1,9 @@
+Folio 0007 — Editorial Notes (Vorrede, [p. III])
+================================================
+
+- **Witness**: ``0007.png`` (unnumbered opening page ``[III]`` of Karl Buzengeiger's *Vorrede*; pagination begins explicitly at ``IV`` on ``0008.png``).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Orthography & Typography**:
+  - Top horizontal rule, letterspaced heading ``Vorrede.`` with short rule underneath, and ornate initial ``D`` opening the first paragraph.
+  - Preserved 1822 forms: *anderemal*, *seyn*, *giebt*, *ältern*, *neuern*, *andern*.
+- **Continuity**: Paragraph continues seamlessly onto folio ``0008`` (p. IV) without a paragraph break.

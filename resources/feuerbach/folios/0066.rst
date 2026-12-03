@@ -1,0 +1,41 @@
+:folio: 0066
+:page: 46
+:language: de
+:unit: feuerbach_1822/abschnitt_5/sec_63
+
+§. 67.
+------
+
+Multiplicirt man die Werthe dieser vier Halbmesser :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` in einander, so kommt, weil (§. 2.) :math:`r r' r'' r''' = \triangle^2` und (§. 20.) :math:`\frac{\triangle}{R} = Q`:
+
+.. math::
+
+   16\mathfrak{r}\mathfrak{r}'\mathfrak{r}''\mathfrak{r}''' = Q^4
+
+d\. h. weil auch :math:`Q = \frac{1}{2}(MN + MP + NP)`:
+
+Die vier oben §. 66. beschriebenen Durchmesser :math:`2\mathfrak{r}, 2\mathfrak{r}', 2\mathfrak{r}'', 2\mathfrak{r}'''` sind von der Beschaffenheit, daß zwischen dem Rechteck aus je zweien derselben und dem Rechteck aus den beiden übrigen das Quadrat vom halben Umfang des Dreiecks :math:`MNP` das mittlere geometrische Proportional-Quadrat ist.
+
+§. 68.
+------
+
+Addirt man die Werthe der vier Halbmesser :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` so kommt nach §. 28.:
+
+.. math::
+
+   \mathfrak{r} + \mathfrak{r}' + \mathfrak{r}'' + \mathfrak{r}''' = 2(2R - \rho)
+
+d\. h. Die Summe der vier §. 66. beschriebenen Halbmesser :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` ist gleich dem doppelten Durchmesser des um das Dreieck :math:`ABC` beschriebenen Kreises, weniger dem Durchmesser des in das Dreieck :math:`MNP` beschriebenen.
+
+§. 69.
+------
+
+Wenn :math:`d, e, f` die Seiten des Dreiecks :math:`DEF` bezeichnen, so hat man aus §. 10. :math:`d^2 + e^2 + f^2 = \frac{2r^2(r' + r'' + r''')}{R}` und also weil (§. 66.) :math:`\mathfrak{r} = \frac{r^2}{2R}`:
+
+.. math::
+
+   d^2 + e^2 + f^2 = 4\mathfrak{r}(r' + r'' + r''')
+
+d\. h. Die Summe der Quadrate von den Seiten des Dreiecks :math:`DEF` ist gleich dem Rechteck aus dem Durchmesser des in das Dreieck :math:`mnp` beschriebenen Kreises in die Summe der Durchmesser von den drei ausserhalb berührenden Kreisen des Dreiecks :math:`ABC`.
+
+Weil übrigens :math:`r' + r'' + r''' = r + 4R` und :math:`4\mathfrak{r}(r + 4R) = 4\mathfrak{r}r + 8r^2`, so kommt auch :math:`d^2 + e^2 + f^2 = 4r(\mathfrak{r} + 2r)`, welches vollkommen mit dem §. 27. erwiesenen Satz übereinstimmt, indem :math:`r` zugleich der Halbmesser des um das Dreieck :math:`DEF` beschriebenen Kreises ist.

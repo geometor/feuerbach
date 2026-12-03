@@ -1,0 +1,68 @@
+:folio: 0085
+:page: Tab. I
+:section: plates
+:title: Tab. I (Fig. 1–6)
+:language: de
+:unit: feuerbach_1822/tabulae
+
+Tab. I
+======
+
+.. picture:: 0085.g0.png
+   :alt: Kupfertafel I (Tab. I, Fig. 1–6) aus Karl Wilhelm Feuerbach (1822)
+   :caption: Kupfertafel I (*Tab. I*, Fig. 1–6) — vollständiges Faksimile der Originaltafel (Nürnberg, 1822).
+   :class: archival-plate
+
+Fig. 1.
+-------
+
+.. picture:: 0085.g1.svg
+   :alt: Fig. 1 — Dreieck ABC mit Inkreis S, Berührungsdreieck DEF, Ankreis S', Berührungsdreieck D'E'F' und Ankreiszentren-Dreieck S'S''S'''
+   :caption: *Fig. 1.* — Dreieck :g:`ABC <0085.g1:< A B C >>` mit Inkreis :g:`(S) <0085.g1:( S D )>`, Berührungsdreieck :g:`DEF <0085.g1:< D E F >>`, Ankreis :g:`(S') <0085.g1:( S' D' )>` mit Berührungsdreieck :g:`D'E'F' <0085.g1:< D' E' F' >>` und dem äußeren Winkelhalbierendendreieck :g:`S'S''S''' <0085.g1:< S' S'' S''' >>`.
+
+*Tab. I, Fig. 1*: :g:`A <0085.g1:A>`, :g:`B <0085.g1:B>`, :g:`C <0085.g1:C>`; Inkreismittelpunkt :g:`S <0085.g1:S>`, Berührungspunkte :g:`D <0085.g1:D>`, :g:`E <0085.g1:E>`, :g:`F <0085.g1:F>`; Ankreismittelpunkte :g:`S' <0085.g1:S'>`, :g:`S'' <0085.g1:S''>`, :g:`S''' <0085.g1:S'''>`; Berührungspunkte des ersten Ankreises :g:`D' <0085.g1:D'>`, :g:`E' <0085.g1:E'>`, :g:`F' <0085.g1:F'>` mit Halbmesser :g:`S'D' <0085.g1:/ S' D' />`.
+
+Fig. 2.
+-------
+
+.. picture:: 0085.g2.svg
+   :alt: Fig. 2 — Dreieck ABC mit Höhen AM, BN, CP, Höhenschnittpunkt O und Höhenfußpunktdreieck MNP
+   :caption: *Fig. 2.* — Dreieck :g:`ABC <0085.g2:< A B C >>` mit den Höhen :g:`AM <0085.g2:/ A M />`, :g:`BN <0085.g2:/ B N />`, :g:`CP <0085.g2:/ C P />`, ihrem Schnittpunkte :g:`O <0085.g2:O>` und dem Höhenfußpunktdreieck :g:`MNP <0085.g2:< M N P >>`.
+
+*Tab. I, Fig. 2*: :g:`A <0085.g2:A>`, :g:`B <0085.g2:B>`, :g:`C <0085.g2:C>`, :g:`M <0085.g2:M>`, :g:`N <0085.g2:N>`, :g:`P <0085.g2:P>`, :g:`O <0085.g2:O>`; gleiche Außenwinkel :g:`∠ANP <0085.g2:< A N P )>`, :g:`∠CNM <0085.g2:< C N M )>`, :g:`∠CMN <0085.g2:< C M N )>`, :g:`∠BMP <0085.g2:< B M P )>`, :g:`∠APN <0085.g2:< A P N )>`, :g:`∠BPM <0085.g2:< B P M )>`.
+
+Fig. 3.
+-------
+
+.. picture:: 0085.g3.svg
+   :alt: Fig. 3 — Dreieck ABC mit Höhe CP und den Lotfußpunkten G auf AC und H auf BC
+   :caption: *Fig. 3.* — Dreieck :g:`ABC <0085.g3:< A B C >>` mit Höhe :g:`CP <0085.g3:/ C P />` und den Loten :g:`PG <0085.g3:/ P G />`, :g:`PH <0085.g3:/ P H />` samt Sehne :g:`GH <0085.g3:/ G H />`.
+
+*Tab. I, Fig. 3*: :g:`A <0085.g3:A>`, :g:`B <0085.g3:B>`, :g:`C <0085.g3:C>`, :g:`P <0085.g3:P>`, :g:`G <0085.g3:G>`, :g:`H <0085.g3:H>`.
+
+Fig. 4.
+-------
+
+.. picture:: 0085.g4.svg
+   :alt: Fig. 4 — Dreieck ABC mit Höhen AM, BN, CP, Höhenfußpunktdreieck MNP und Loten Am, Bn, Cp
+   :caption: *Fig. 4.* — Dreieck :g:`ABC <0085.g4:< A B C >>` mit Höhen :g:`AM <0085.g4:/ A M />`, :g:`BN <0085.g4:/ B N />`, :g:`CP <0085.g4:/ C P />`, Höhenschnittpunkt :g:`O <0085.g4:O>`, Dreieck :g:`MNP <0085.g4:< M N P >>` und Loten :g:`Am <0085.g4:/ A m />`, :g:`Bn <0085.g4:/ B n />`, :g:`Cp <0085.g4:/ C p />`.
+
+*Tab. I, Fig. 4*: :g:`A <0085.g4:A>`, :g:`B <0085.g4:B>`, :g:`C <0085.g4:C>`, :g:`M <0085.g4:M>`, :g:`N <0085.g4:N>`, :g:`P <0085.g4:P>`, :g:`O <0085.g4:O>`, :g:`m <0085.g4:m>`, :g:`n <0085.g4:n>`, :g:`p <0085.g4:p>`.
+
+Fig. 5.
+-------
+
+.. picture:: 0085.g5.svg
+   :alt: Fig. 5 — Dreieck ABC mit Höhenfußpunktdreieck MNP und Parallelogramm-Dreieck M'N'P'
+   :caption: *Fig. 5.* — Dreieck :g:`ABC <0085.g5:< A B C >>` mit Höhen :g:`AM <0085.g5:/ A M />`, :g:`BN <0085.g5:/ B N />`, :g:`CP <0085.g5:/ C P />`, Höhenschnittpunkt :g:`O <0085.g5:O>`, Dreieck :g:`MNP <0085.g5:< M N P >>` und dem punktsymmetrischen Dreieck :g:`M'N'P' <0085.g5:< M' N' P' >>`.
+
+*Tab. I, Fig. 5*: :g:`A <0085.g5:A>`, :g:`B <0085.g5:B>`, :g:`C <0085.g5:C>`, :g:`M <0085.g5:M>`, :g:`N <0085.g5:N>`, :g:`P <0085.g5:P>`, :g:`O <0085.g5:O>`, :g:`M' <0085.g5:M'>`, :g:`N' <0085.g5:N'>`, :g:`P' <0085.g5:P'>`.
+
+Fig. 6.
+-------
+
+.. picture:: 0085.g6.svg
+   :alt: Fig. 6 — Dreieck ABC im Umkreis um K mit Seitenmitten a, b, c und Höhen AM, BN, CP
+   :caption: *Fig. 6.* — Dreieck :g:`ABC <0085.g6:< A B C >>` im Umkreis :g:`(K) <0085.g6:( K A )>` mit Seitenmitten :g:`a <0085.g6:a>`, :g:`b <0085.g6:b>`, :g:`c <0085.g6:c>`, Halbmessern :g:`KA <0085.g6:/ K A />`, :g:`KB <0085.g6:/ K B />`, :g:`KC <0085.g6:/ K C />`, Loten :g:`Ka <0085.g6:/ K a />`, :g:`Kb <0085.g6:/ K b />`, :g:`Kc <0085.g6:/ K c />` und Höhen :g:`AM <0085.g6:/ A M />`, :g:`BN <0085.g6:/ B N />`, :g:`CP <0085.g6:/ C P />`.
+
+*Tab. I, Fig. 6*: :g:`A <0085.g6:A>`, :g:`B <0085.g6:B>`, :g:`C <0085.g6:C>`, :g:`K <0085.g6:K>`, :g:`O <0085.g6:O>`, :g:`M <0085.g6:M>`, :g:`N <0085.g6:N>`, :g:`P <0085.g6:P>`, :g:`a <0085.g6:a>`, :g:`b <0085.g6:b>`, :g:`c <0085.g6:c>`.

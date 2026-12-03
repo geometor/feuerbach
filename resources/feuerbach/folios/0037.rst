@@ -1,0 +1,46 @@
+:folio: 0037
+:page: 17
+:language: de
+:signature: 3
+:unit: feuerbach_1822/abschnitt_2/sec_19
+
+aus irgend einem Winkelpunkt dieses Dreiecks auf die Seiten des Dreiecks :math:`ABC` gefällt sind.
+
+§. 21.
+------
+
+Weil :math:`AM = \frac{2\Delta}{a}`, :math:`BN = \frac{2\Delta}{b}`, :math:`CP = \frac{2\Delta}{c}`, so ist :math:`AM \cdot BN \cdot CP = \frac{8\Delta^3}{abc}` (*Fig. 2.*); und, da aus §. 19. :math:`MN + MP + NP = \frac{8\Delta^2}{abc}`, so kommt:
+
+.. math::
+
+   AM \cdot BN \cdot CP = (MN + MP + NP)\Delta
+
+d. h. Das senkrechte Parallelepiped aus den drei Perpendikeln eines Dreiecks ist gleich dem senkrechten Prisma, dessen Grundfläche das Dreieck selbst ist, und dessen Höhe der Umfang desjenigen Dreiecks, welches die Fußpunkte jener Perpendikel bestimmen.
+
+§. 22.
+------
+
+Wenn :math:`r` wie bisher den Halbmesser des in das Dreieck :math:`ABC` beschriebenen Kreises vorstellt, so ist :math:`2\Delta = r(a + b + c)`; also aus §. 19. :math:`MN + MP + NP = \frac{r(a + b + c)}{R}` oder:
+
+.. math::
+
+   MN + MP + NP : a + b + c = r : R
+
+d. h. Die Umfange der Dreiecke :math:`MNP` und :math:`ABC` verhalten sich respektive wie die Halbmesser der in und um das Dreieck :math:`ABC` beschriebenen Kreise.
+
+.. unit-break:: feuerbach_1822/abschnitt_2/sec_23
+
+§. 23.
+------
+
+Weil :math:`AN = c \cos \alpha`, :math:`AP = b \cos \alpha` und :math:`\frac{1}{2}bc \sin \alpha = \Delta`, so kommt: :math:`\triangle ANP = \Delta \cos \alpha^2`; eben so :math:`\triangle BMP = \Delta \cos \beta^2`, und :math:`\triangle CMN = \Delta \cos \gamma^2`; folglich :math:`\triangle MNP = \Delta (1 - \cos \alpha^2 - \cos \beta^2 - \cos \gamma^2)`; allein weil :math:`\cos \gamma^2 = (\cos \alpha \cos \beta - \sin \alpha \sin \beta)^2` und :math:`\sin \alpha^2 \sin \beta^2 = 1 - \cos \alpha^2 - \cos \beta^2 + \cos \alpha^2 \cos \beta^2`, so ist:
+
+.. math::
+
+   \cos \alpha^2 + \cos \beta^2 + \cos \gamma^2 = 1 - 2 \cos \alpha \cos \beta \cos \gamma,
+
+also:
+
+.. math::
+
+   \triangle MNP = 2\Delta \cos \alpha \cos \beta \cos \gamma = \frac{(-a^2 + b^2 + c^2)(a^2 - b^2 + c^2)(a^2 + b^2 - c^2)}{4 a^2 b^2 c^2} \Delta.

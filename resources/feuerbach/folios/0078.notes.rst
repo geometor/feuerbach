@@ -1,0 +1,13 @@
+Folio 0078 — Editorial & Transcription Notes ([p. 58])
+======================================================
+
+- **Printed page**: Unnumbered section opener ``[58]`` (full-width decorative horizontal rule at top, followed by ``Sechster Abschnitt.`` in Sperrdruck and subtitle ``Anhang von geometrischen Beweisen einiger bisher gefundenen Sätze.``).
+- **Sections**: Opening of *Sechster Abschnitt* (*Synthetischer Anhang*), complete ``1. Satz.`` and opening of ``2. Satz.`` (unit ``feuerbach_1822/anhang/anhang_01``; proof of ``2. Satz.`` continues onto p. 59 / folio ``0079``).
+- **Figure citations**: Left-margin ``Fig. 14.`` beside ``1. Satz.`` (Tab. IV, Fig. 14); left-margin ``Fig. 15.`` beside ``2. Satz.`` (Tab. IV, Fig. 15).
+- **Key synthetic proofs & Euclid citations verified on scan**:
+  - ``1. Satz.`` (:math:`AO = 2KE`): cites Euclid ``III. 3.``, ``VI. 2.``, ``VI. 4.``, ``I. 29.``, and ``VI. 4.`` again; uses circumflex angle notation :math:`O\hat{A}B < C\hat{A}B`, :math:`< E\hat{D}B`, :math:`C\hat{A}O = \hat{F} = D\hat{E}K`, :math:`A\hat{C}O = K\hat{D}E`, establishing :math:`\triangle CAO \sim \triangle KDE` and :math:`AC : AO = DE : KE`.
+  - ``2. Satz.`` (:math:`\overline{CO}^2 + \overline{AB}^2 = \overline{AG}^2`): cites Euclid ``III. 31.`` (:math:`A\hat{B}G = R`, where :math:`R` denotes a right angle) and ``I. 47.`` (:math:`\overline{AB}^2 + \overline{BG}^2 = \overline{AG}^2`).
+- **1822 typography & orthography**:
+  - Decorative drop-cap ``W`` opens ``1. Satz.``.
+  - Preserved 1822 forms ``das doppelte``, ``halbiert``, ``mit einander``, ``sammt``, ``Quadrate``, and missing commas before ``also`` (``O\hat{A}B < C\hat{A}B also auch < E\hat{D}B``) and ``so`` (``Da nun AC = 2DE so ist auch AO = 2KE.``).
+  - Faint fiber speck between ``Anhang`` and ``von`` verified at high zoom to be paper grain, not a period.

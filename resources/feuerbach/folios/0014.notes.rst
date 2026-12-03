@@ -1,0 +1,8 @@
+Folio 0014 — Editorial Notes (Vorrede, p. X)
+============================================
+
+- **Witness**: ``0014.png`` (printed header ``— X —``).
+- **Unit**: ``feuerbach_1822/vorrede``.
+- **Orthography & Typography**:
+  - Preserved 1822 forms *andern*, *giengen*, *Coss* (printed in Antiqua ``Coſs``), *Algebra* (Antiqua), *Werth*, *Deßwegen*, *nothwendig*, and the printed comma in *über Algebra, angeführt*.
+- **Continuity**: Completes ``zwi-`` from folio ``0013`` (p. IX) and breaks mid-sentence (*daß mit*) onto folio ``0015`` (p. XI).

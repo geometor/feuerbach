@@ -1,0 +1,41 @@
+:folio: 0067
+:page: 47
+:language: de
+:unit: feuerbach_1822/abschnitt_5/sec_63
+
+Für die Seiten der Dreiecke :math:`\delta', \delta'', \delta'''` erhält man aus §. 10. noch folgende Relationen:
+
+.. math::
+
+   \begin{aligned}
+   d'^2 + e'^2 + f'^2 &= 4\mathfrak{r}'(r'' + r''' - r) \\
+   d''^2 + e''^2 + f''^2 &= 4\mathfrak{r}''(r' + r''' - r) \\
+   d'''^2 + e'''^2 + f''^2 &= 4\mathfrak{r}'''(r' + r'' - r)
+   \end{aligned}
+
+d\. h. In jedem Dreieck ist die Summe der Quadrate von den Seiten desjenigen Dreiecks, welches die Berührungspunkte irgend eines seiner ausserhalb berührenden Kreise bilden, gleich dem Rechteck aus dem Durchmesser des zugehörigen der Kreise von den Halbmessern :math:`\mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` (§. 66.) in die Summe der Durchmesser von den beiden andern ausserhalb berührenden Kreisen, weniger dem Durchmesser des innerhalb berührenden.
+
+§. 70.
+------
+
+Multiplicirt man in §. 10. die Werthe der Seiten :math:`d, e, f` in einander, so kommt :math:`def = 8r^3 \cos\frac{1}{2}\alpha \cos\frac{1}{2}\beta \cos\frac{1}{2}\gamma` und, drückt man diese Cosinus durch die Seiten des Dreiecks :math:`ABC` aus, so entsteht, weil alsdann:
+
+.. math::
+
+   \cos\frac{1}{2}\alpha \cos\frac{1}{2}\beta \cos\frac{1}{2}\gamma = \frac{\triangle}{4rR},
+
+und :math:`\mathfrak{r} = \frac{r^2}{2R}` (§. 66.):
+
+.. math::
+
+   def = 4\mathfrak{r}\triangle
+
+d\. h. Das senkrechte Parallelepiped aus den Seiten des Dreiecks :math:`DEF` ist gleich dem senkrechten Prisma, dessen Grundfläche das Dreieck :math:`ABC` und dessen Höhe der doppelte Durchmesser des in das Dreieck :math:`mnp` beschriebenen Kreises.
+
+Setzt man in diesem Ausdruck nach und nach :math:`a, b, c` negativ, so erhält man für die Seiten der Dreiecke :math:`\delta', \delta'', \delta'''`:
+
+.. math::
+
+   d'e'f' = 4\mathfrak{r}'\triangle, \quad d''e''f'' = 4\mathfrak{r}''\triangle, \quad d'''e'''f''' = 4\mathfrak{r}'''\triangle
+
+d\. h. In jedem Dreieck ist das senkrechte Parallelepiped aus den Seiten desjenigen Dreiecks, welches die Berührungspunkte irgend eines seiner ausserhalb berührenden Kreise bilden, gleich dem senkrechten Prisma, dessen Höhe der doppelte Durchmesser des zugehörigen der Kreise von den Halbmessern :math:`\mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` (§. 66.) und dessen Grundfläche das vorgegebene Dreieck selbst ist.

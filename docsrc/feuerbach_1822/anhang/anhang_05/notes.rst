@@ -1,32 +1,47 @@
 :layout: book
+:type: notes
 :canonical_id: 5. Satz (Notes)
 :breadcrumb_title: Notes
 :order: 2
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0080
+:page: 60
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
 .. _fb-notes-anhang-05:
 
-5th Proposition (5. Satz): Ratio of the Orthic Area to ΔABC — Notes
-===================================================================
+Critical & Symbolic Notes — Synthetic Appendix, 5th Proposition
+===============================================================
 
-.. rubric:: Historical, Philological & Symbolic Commentary
+.. rubric:: Logical Place in the Synthetic Chain & Exact Verification (Folio 0080, p. 60)
 
-GEOMETOR Commentary & Symbolic Notes
-------------------------------------
+1. Synthetic Replacement of § 25
+--------------------------------
 
-1. Did Feuerbach Already Construct the Euler Midpoints in 1822?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In **§ 25** (Section II), :person:`Feuerbach <feuerbach>` proved :math:`\triangle MNP / \triangle = 2\cos\alpha\cos\beta\cos\gamma = \rho / R` using cosine products. Here in **5. Satz** (p. 60, top of folio ``0080``), he eliminates trigonometry completely: **3. Satz** supplies :math:`R \cdot \operatorname{perim}(MNP) = 2\triangle`, **4. Satz** converts this into :math:`r \cdot \operatorname{perim}(ABC) = R \cdot \operatorname{perim}(MNP)` (:ref:`Euclid VI.16 <euclid:vi.16>`), and substituting into the ratio of the two doubled areas cancels :math:`\operatorname{perim}(MNP)` at once.
 
-A widespread claim in mathematical history asserts that :person:`Feuerbach <feuerbach>` noticed only *six* points on the nine-point circle (the three altitude feet and three side midpoints) and that the three Euler midpoints were only added later by Olry Terquem (1842).
+2. Exact Rational Verification on the Canonical (15, 13, 14) Triangle
+---------------------------------------------------------------------
 
-**Inspection of page 62 (`9. Satz`) refutes that claim!**
+With :math:`\triangle ABC = 84`, :math:`R = \frac{65}{8}`, :math:`\rho = \frac{99}{52}`, and :math:`\triangle MNP = \frac{16632}{845}`:
 
-Feuerbach's synthetic construction explicitly draws line :math:`DL` from side midpoint :math:`D = \operatorname{mid}(AB)` through :math:`L = \operatorname{mid}(OK)` to meet altitude :math:`CP` at :math:`J`. By congruent triangles :math:`\triangle OLJ \cong \triangle KLD` :just:`[I. 26] <I.26>`:
+.. math::
 
-* :math:`OJ = KD = \frac{1}{2}CO` — **so** :math:`J` **is literally the Euler midpoint** :g:`E_3 <0038.g1:E3>` bisecting :math:`CO`!
-* :math:`JL = DL = \frac{1}{2}CK = \frac{1}{2}R` — **so** :math:`J` lies at distance :math:`\frac{1}{2}R` from :math:`L`, diametrically opposite :math:`D`!
+   \frac{\triangle MNP}{\triangle ABC} = \frac{16632 / 845}{84} = \frac{198}{845} = \frac{99 / 52}{65 / 8} = \frac{\rho}{R}.
 
-2. Reflection Unfolding in 8. Satz (Schwarz Anticipation)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
 
-In `8. Satz` (pp. 61–62), dropping perpendiculars :math:`PG, PH` from an altitude foot :math:`P` onto the other two sides and prolonging them to :math:`J, K` unfolds the perimeter of :math:`\triangle MNP` into a single straight line :math:`JK = 2\,GH`. This reflection construction directly anticipated H. A. Schwarz's famous 1890 reflection solution of :person:`Fagnano <fagnano>`'s problem!
+Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1822 p.
+     - Calibrated Assets
+     - Witness Notes & Archival Links
+   * - `0080 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0080.png>`__
+     - 60
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0080.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0080.notes.rst>`__)

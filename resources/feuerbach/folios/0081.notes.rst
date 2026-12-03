@@ -1,0 +1,15 @@
+Folio 0081 — Editorial & Transcription Notes (p. 61)
+====================================================
+
+- **Printed page**: ``61`` (centered between rules ``— 61 —``).
+- **Sections & Unit Break**:
+  - Top: complete ``7. Satz.`` (unit ``feuerbach_1822/anhang/anhang_07``, illustrating ``Tab. IV, Fig. 15``).
+  - Mid-page ``.. unit-break:: feuerbach_1822/anhang/anhang_08`` before ``8. Satz.`` (proof concludes on p. 62 / folio ``0082``).
+- **Figure citations**: Right-margin ``Fig. 16.`` beside line 1 of ``8. Satz.`` (Tab. IV, Fig. 16).
+- **Key synthetic proofs & Euclid citations verified on scan**:
+  - ``7. Satz.`` (synthetic proof of ``§. 28.`` / :math:`a^2 + b^2 + c^2 = 8R^2 + 4\rho R`): applies Euclid ``II. 5.`` (:math:`AP \cdot BP + \overline{PD}^2 = \frac{1}{4}\overline{AB}^2`), ``VI. 4``, ``VI. 16.``, ``II. 3``, ``I. 47 und II. 4.``, the Apollonius median theorem ("Folgesatz aus II. 12.": :math:`\overline{AC}^2 + \overline{BC}^2 = \frac{1}{2}\overline{AB}^2 + 2\overline{CD}^2`), ``2ten Satz`` (:math:`\overline{AB}^2 + \overline{CO}^2 = 4R^2`), and ``6ten Satz`` (:math:`CO \cdot OP = 2\rho R`), yielding :math:`\overline{AB}^2 + \overline{AC}^2 + \overline{BC}^2 = 8R^2 + 4\rho R`.
+  - ``8. Satz.`` (synthetic proof of ``§. 20.`` / :math:`GH = \frac{1}{2}(MN + MP + NP)`): reflects :math:`P` across :math:`BC` to :math:`K` and across :math:`AC` to :math:`J` on line :math:`MN` using cyclic quadrilateral :math:`CNOM` (``III. 22.``, ``III. 21``), vertical angles (``I. 15.``), and right-triangle congruence (``I. 26.``), yielding :math:`MP = MK`, :math:`PH = HK`, :math:`NP = NJ`, and :math:`PG = GJ`.
+- **1822 printing & inking anomalies**:
+  - Several Euclid references omit trailing periods: ``(VI. 4)``, ``(II. 3)``, ``(I. 47 und II. 4.)``, and ``(III. 21)``; preserved verbatim.
+  - Light/uninked metal-type strokes verified at high zoom: missing/uninked dot in :math:`2CO \cdot OP` (line 13), faint vinculum over :math:`\overline{BC}^2` (line 14), very faintly inked ``+`` and vincula at the right end of line 16 (:math:`\overline{AB}^2 + \overline{CO}^2`), and uninked/faint circumflexes in :math:`C\hat{M}N` (line 26) and :math:`B\hat{M}P`, :math:`B\hat{M}K` (line 27).
+  - Preserved 1822 forms ``sammt``, ``halbiert``, ``hinzuthut``, ``2ten Satz``, ``6ten Satz``, ``andern``, and ``eben so`` / ``Eben so``.

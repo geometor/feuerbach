@@ -1,0 +1,14 @@
+Folio 0072 — Editorial & Transcription Notes (p. 52)
+====================================================
+
+- **Printed page**: ``52`` (centered between rules ``— 52 —``).
+- **Sections**: Continuation and close of ``§. 80.``, entirety of ``§. 81.``, and opening of ``§. 82.`` (unit ``feuerbach_1822/abschnitt_5/sec_71``).
+- **Figure citations**: Inline ``(Fig. 9.)`` in ``§. 81.``; left-margin ``Fig. 9.`` beside the opening of ``§. 82.``.
+- **Key equations verified on scan**:
+  - ``§. 80.`` (cont.): :math:`p' = \rho'' + \rho''' + r`, :math:`p'' = \rho' + \rho''' + r`, :math:`p''' = \rho' + \rho'' + r`.
+  - ``§. 81.``: :math:`p' + \rho' = p'' + \rho'' = p''' + \rho''' = r + \rho' + \rho'' + \rho''' = 2(r + \mathfrak{r})` (Roman :math:`r`, Fraktur :math:`\mathfrak{r}`).
+  - ``§. 82.``: :math:`\pi' = DJ\sin JDC = 2r\sin\frac{1}{2}\alpha\cos\frac{1}{2}(\beta - \gamma) = r(\cos\beta + \cos\gamma)`.
+- **1822 printing anomalies & marginalia**:
+  - In ``§. 80.``, line 4 prints ``die Halbmesser \rho', \rho'', r`` (whereas the immediately following formula for :math:`p'` uses :math:`\rho'', \rho''', r`); preserved verbatim.
+  - In ``§. 82.``, line 3 prints ``der Ordnung durch`` (omitting ``nach``); a 19th-century reader inserted ``nach`` in ink above the line. Printed wording preserved verbatim.
+  - Preserved 1822 spellings: ``Substituirt``, ``Werthe``, ``andern``, ``Addirt``, ``so eben``, ``hinzuthut``.

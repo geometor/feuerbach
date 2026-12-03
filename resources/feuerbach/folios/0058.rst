@@ -1,0 +1,34 @@
+:folio: 0058
+:page: 38
+:language: de
+:unit: feuerbach_1822/abschnitt_4/sec_54
+
+Durchschnittspunkt seiner Perpendikel und der Mittelpunkt des Kreises durch die Fußpunkte derselben in ein und derselben geraden Linie, deren Mitte zugleich letzter Punkt ist.
+
+§. 56.
+------
+
+Weil also der Punkt :math:`L` in der Mitte der Geraden :math:`KO` liegt, so ist auch der Punkt :math:`J` die Mitte der Geraden :math:`Pc`, und, da hieraus :math:`Lc = LP = \frac{1}{2} R` folgt, und eben dieses auf gleiche Weise für die Seiten :math:`AC, BC` statt findet, so entsteht der Satz:
+
+In jedem Dreieck trifft der Kreis, welcher durch die Fußpunkte seiner Perpendikel geht, zugleich die Seiten desselben in ihren Mitten.
+
+§. 57.
+------
+
+Wenn man die Gerade :math:`LS` zieht, so ist bekanntlich im Dreieck :math:`KOS`, weil :math:`L` die Mitte von :math:`KO` ist, :math:`2\overline{LS}^2 + 2\overline{OL}^2 = \overline{KS}^2 + \overline{OS}^2`. Substituirt man hierin die aus §. 54. 49. 51. bekannten Werthe der Quadrate von :math:`OL, KS, OS`, so kommt :math:`\overline{LS}^2 = \frac{1}{4} R^2 - rR + r^2 = \left(\frac{1}{2} R - r\right)^2` oder:
+
+.. math::
+
+   LS = \frac{1}{2} R - r,
+
+Und wenn man hierin nach und nach :math:`a, b, c` negativ setzt:
+
+.. math::
+
+   LS' &= \frac{1}{2} R + r' \\
+   LS'' &= \frac{1}{2} R + r'' \\
+   LS''' &= \frac{1}{2} R + r'''
+
+Da nun (§. 26.) :math:`\frac{1}{2} R` der Halbmesser des um das Dreieck :math:`MNP` beschriebenen Kreises selbst ist, so ergiebt sich hieraus nach einer bekannten Eigenschaft der Kreise, welche einander berühren, folgender Satz:
+
+Der Kreis, welcher durch die Fußpunkte der Perpendikel eines Dreiecks geht, berührt alle vier die drei Seiten desselben berührenden Kreise, und zwar den innerhalb berührenden innerhalb, jeden der ausserhalb berührenden aber ausserhalb.

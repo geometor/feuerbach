@@ -1,0 +1,23 @@
+:folio: 0087
+:page: Tab. II
+:section: plates
+:title: Tab. II (Fig. 7 — Der Feuerbachsche Neunpunktekreis)
+:language: de
+:unit: feuerbach_1822/tabulae
+
+Tab. II.
+========
+
+.. picture:: 0087.g0.png
+   :alt: Kupfertafel II (Tab. II, Fig. 7 — Feuerbachs Neunpunktekreis) aus Karl Wilhelm Feuerbach (1822)
+   :caption: Kupfertafel II (*Tab. II.*, Fig. 7) — vollständiges Faksimile der Originaltafel mit dem Neunpunktekreis und den vier Berührungskreisen (Nürnberg, 1822).
+   :class: archival-plate
+
+Fig. 7.
+-------
+
+.. picture:: 0087.g1.svg
+   :alt: Fig. 7 — Feuerbachs Satz: Der Neunpunktekreis um L durch P, M, N, c berührt den Inkreis um S von innen und die drei Ankreise um S', S'', S''' von außen
+   :caption: *Fig. 7.* — Der Feuerbachsche Neunpunktekreis :g:`(L) <0087.g1:( L P )>` durch :g:`P <0087.g1:P>`, :g:`M <0087.g1:M>`, :g:`N <0087.g1:N>`, :g:`c <0087.g1:c>`, berührend den Inkreis :g:`(S) <0087.g1:( S F )>` von innen sowie die drei Ankreise :g:`(S') <0087.g1:( S' )>`, :g:`(S'') <0087.g1:( S'' )>`, :g:`(S''') <0087.g1:( S''' )>` von außen (§ 57).
+
+*Tab. II., Fig. 7*: Dreieck :g:`ABC <0087.g1:< A B C >>` mit den verlängerten Seiten :g:`AB <0087.g1:[ A B ]>`, :g:`BC <0087.g1:[ B C ]>`, :g:`CA <0087.g1:[ A C ]>` und dem Ankreiszentren-Dreieck :g:`S'S''S''' <0087.g1:< S' S'' S''' >>`; Höhen :g:`AM <0087.g1:/ A M />`, :g:`BN <0087.g1:/ B N />`, :g:`CP <0087.g1:/ C P />` mit Höhenschnittpunkt :g:`O <0087.g1:O>`; Seitenhalbierende :g:`Cc <0087.g1:/ C c />` durch den Schwerpunkt :g:`G <0087.g1:G>`; Eulersche Gerade :g:`OLGK <0087.g1:/ O K />` durch Höhenschnittpunkt :g:`O <0087.g1:O>`, Mittelpunkt des Neunpunktekreises :g:`L <0087.g1:L>`, Schwerpunkt :g:`G <0087.g1:G>` und Umkreismittelpunkt :g:`K <0087.g1:K>`; Verbindungsstrecken vom Inkreismittelpunkt :g:`S <0087.g1:S>` zu :g:`OS <0087.g1:/ O S />`, :g:`SL <0087.g1:/ S L />`, :g:`SG <0087.g1:/ S G />`, :g:`SK <0087.g1:/ S K />`; Lote :g:`SF <0087.g1:/ S F />`, :g:`LJ <0087.g1:/ L J />`, :g:`Kc <0087.g1:/ K c />` auf :g:`AB <0087.g1:/ A B />`, Lot :g:`LH <0087.g1:/ L H />` auf :g:`CP <0087.g1:/ C P />` und Halbmesser :g:`LP <0087.g1:/ L P />`.

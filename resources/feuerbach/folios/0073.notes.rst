@@ -1,0 +1,15 @@
+Folio 0073 — Editorial & Transcription Notes (p. 53)
+====================================================
+
+- **Printed page**: ``53`` (centered between rules ``— 53 —``).
+- **Sections**: Continuation and close of ``§. 82.``, entirety of ``§. 83.`` and ``§. 84.``, and opening of ``§. 85.`` (unit ``feuerbach_1822/abschnitt_5/sec_71``).
+- **Figure citations**: Inline ``(Fig. 11.)`` in ``§. 82.`` and ``§. 83.``; right-margin ``Fig. 12.`` beside ``§. 85.``.
+- **Key equations verified on scan**:
+  - ``§. 82.`` (cont.): :math:`\pi' = \rho'' + \rho'''`, :math:`\pi'' = \rho' + \rho'''`, :math:`\pi''' = \rho' + \rho''`.
+  - ``§. 83.``: :math:`\pi' + \rho' = \pi'' + \rho'' = \pi''' + \rho''' = \rho' + \rho'' + \rho''' = r + 2\mathfrak{r}`.
+  - ``§. 84.``: :math:`p' - \pi' = p'' - \pi'' = p''' - \pi''' = r`.
+  - ``§. 85.``: :math:`\overline{O'O''} = (Pe + Pd)^2 + (\rho'' - \rho')^2.` (printed without exponent ``2`` on the LHS).
+- **1822 printing anomalies & orthography**:
+  - ``§. 84.``, line 1 prints ``§. 32.`` (misprint for ``§. 82.``, which is cited correctly two lines below); preserved verbatim in diplomatic text.
+  - ``§. 85.``, bottom displayed equation drops the exponent ``2`` on the LHS (printing a short vinculum bar over ``O'`` without superscript ``2``, where :math:`\overline{O'O''}^2` is required); preserved verbatim as :math:`\overline{O'O''}` and logged here.
+  - Preserved 1822 inflections and spellings: ``derjenigen beiden Kreisen``, ``Addirt``, ``so eben``, ``hinzuthut``, ``sammt``, ``Substituirt``, ``ergiebt``.

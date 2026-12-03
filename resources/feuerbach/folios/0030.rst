@@ -1,0 +1,37 @@
+:folio: 0030
+:page: 10
+:language: de
+:unit: feuerbach_1822/abschnitt_1/sec_12
+
+:math:`\mathfrak{A}^2 + \mathfrak{B}^2 + \mathfrak{C}^2 = \frac{r^2(\sin \frac{1}{2}\alpha^2 + \sin \frac{1}{2}\beta^2 + \sin \frac{1}{2}\gamma^2)}{4 \sin \frac{1}{2}\alpha^2 \sin \frac{1}{2}\beta^2 \sin \frac{1}{2}\gamma^2}`. Da wir nun in §. 10. schon gefunden haben, daß :math:`\cos \frac{1}{2}\alpha^2 + \cos \frac{1}{2}\beta^2 + \cos \frac{1}{2}\gamma^2 = 2 + \frac{r}{2R}`, so ist:
+
+.. math::
+
+   \sin \frac{1}{2}\alpha^2 + \sin \frac{1}{2}\beta^2 + \sin \frac{1}{2}\gamma^2 = 1 - \frac{r}{2R},
+
+und also, wenn man auch :math:`\sin \frac{1}{2}\alpha \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma = \frac{r}{4R}` im obigem Ausdruck substituirt:
+
+.. math::
+
+   \mathfrak{A}^2 + \mathfrak{B}^2 + \mathfrak{C}^2 = 2R(2R - r)
+
+d\. h. In jedem Dreieck ist die Summe der Quadrate von den Halbmessern derjenigen drei Kreise, welche durch den Mittelpunkt des einbeschriebenen und je zwei Winkelpunkte desselben gehn, gleich dem Rechteck aus dem Durchmesser des umbeschriebenen Kreises in den Überschuß dieses Durchmessers über den Halbmesser jenes einbeschriebenen.
+
+Verwandelt man in diesem Ausdruck nach und nach :math:`+a`, :math:`+b`, :math:`+c` in :math:`-a`, :math:`-b`, :math:`-c` so kommt auch:
+
+.. math::
+
+   \mathfrak{A}'^2 + \mathfrak{B}'^2 + \mathfrak{C}'^2 &= 2R(2R + r') \\
+   \mathfrak{A}''^2 + \mathfrak{B}''^2 + \mathfrak{C}''^2 &= 2R(2R + r'') \\
+   \mathfrak{A}'''^2 + \mathfrak{B}'''^2 + \mathfrak{C}'''^2 &= 2R(2R + r''')
+
+d\. h. In jedem Dreieck ist die Summe der Quadrate von den Halbmessern derjenigen drei Kreise, welche durch den Mittelpunkt irgend eines ausserhalbberührenden und je zwei Winkelpunkte desselben gehn, gleich dem Rechteck aus dem Durchmesser des umbeschriebenen Kreises in die Summe dieses Durchmessers und des Halbmessers jenes ausserhalb berührenden.
+
+§. 14.
+------
+
+Multiplicirt man die in §. 11. angegebenen Werthe von :math:`AS`, :math:`BS`, :math:`CS` der Ordnung nach in die von :math:`\mathfrak{A}`, :math:`\mathfrak{B}`, :math:`\mathfrak{C}`, so ist :math:`AS \cdot \mathfrak{A} = BS \cdot \mathfrak{B} = CS \cdot \mathfrak{C} = \frac{r^2}{2 \sin \frac{1}{2}\alpha \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma}`, und also, weil :math:`\sin \frac{1}{2}\alpha \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma = \frac{r}{4R}`,
+
+.. math::
+
+   AS \cdot \mathfrak{A} = BS \cdot \mathfrak{B} = CS \cdot \mathfrak{C} = 2rR

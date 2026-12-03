@@ -1,0 +1,12 @@
+Folio 0024 — Editorial Notes (Erster Abschnitt, p. 4, §§. 5–7.)
+===============================================================
+
+- **Witness**: ``0024.png`` (printed header ``— 4 —``).
+- **Sections**: Completion of ``§. 5.``, full ``§. 6.``, and opening of ``§. 7.`` (unit ``feuerbach_1822/abschnitt_1/sec_03``).
+- **Equations Verified on Scan**:
+  - ``§. 5.``: :math:`\frac{(-a+b+c)(a-b+c)(a+b-c)}{8\triangle} = r`, :math:`R = \frac{abc}{4\triangle}`, yielding :math:`r' + r'' + r''' = r + 4R`.
+  - ``§. 6.``: :math:`(-a+b+c)(a-b+c) + (-a+b+c)(a+b-c) + (a-b+c)(a+b-c) = 4(ab+ac+bc) - (a+b+c)^2`, :math:`r(r' + r'' + r''') = ab + ac + bc - \frac{1}{4}(a+b+c)^2`, numbered equation ``(1)`` :math:`rr' + rr'' + rr''' + r'r'' + r'r''' + r''r''' = ab + ac + bc`, and numbered equation ``(2)`` :math:`r'r'' + r'r''' + r''r''' - r(r' + r'' + r''') = \frac{1}{2}(a^2 + b^2 + c^2)` (with leader dots to ``(1)``, ``(2)`` on the scan).
+  - ``§. 7.``: :math:`r'^2 + r''^2 + r'''^2 = (r + 4R)^2 - \frac{1}{2}(a+b+c)^2`.
+- **Print / Correction Note**: In the bottom display equation of ``§. 7.``, the denominator of :math:`\frac{1}{2}` shows a press/hand correction over ``4`` (mathematically :math:`2 \cdot \frac{1}{4} = \frac{1}{2}`, corroborated by Feuerbach's prose on p. 5: *weniger dem halben Quadrat vom Umfange des Dreiecks*).
+- **Orthography**: Preserved 1822 forms *ausserhalb*, *sammt*, *umbeschriebenen*, *Multiplicirt*, *addirt*, *ergiebt*.
+- **Continuity**: Continues ``§. 5.`` seamlessly from ``0023`` (*Nun ist aber*); ``§. 7.`` continues onto folio ``0025`` (p. 5).

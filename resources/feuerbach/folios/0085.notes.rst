@@ -1,0 +1,27 @@
+Folio 0085 — Editorial & Calibration Notes (*Tab. I*, Fig. 1–6)
+===============================================================
+
+Physical Witness & Archival Plate Sheet
+---------------------------------------
+
+- **Source scan**: ``0085.png`` (``2310 × 2823`` px, 8-bit grayscale, median paper luminance ``194``, ``white_point = 198``).
+- **Plate title**: Engraved copperplate folding sheet titled *Tab. I* at upper right (``Fig: 1.`` through ``Fig: 6.``). A horizontal fold crease traverses the lower tier across ``Fig. 5`` and ``Fig. 6``; metal binder clips visible at the extreme right paper margin of the raw scan are cleanly excluded from ``0085.g0.png`` (``bbox: [70, 140, 2060, 2460]``).
+- **Archival plate publication**: ``0085.g0.png`` is registered with ``type: "plate_sheet"``, ``kind: "plate_sheet"``, ``publish_png: true``, ``invert_png: true`` so the entire original 1822 copperplate renders as an inverted dark-plate facsimile alongside the six interactive calibrated vector SVGs (``0085.g1.svg`` – ``0085.g6.svg``, ``publish_png: false``).
+
+Ink-to-Vector Calibration & Geometric Findings
+----------------------------------------------
+
+Every vector figure was calibrated by high-pass local-background ink extraction followed by Nelder-Mead simplex refinement of the exact Euclidean base triangle :math:`\triangle ABC` directly against all engraved lines and circles on the cropped scan, then rasterized at 1:1 scale for visual overlay inspection and pixel-overlap measurement:
+
+- **``0085.g1.svg`` (Fig. 1, ``1445 × 1140``, ``98.65%`` stroke-to-ink alignment)**:
+  Base triangle :math:`A=(418.20, 835.27)`, :math:`B=(745.32, 835.60)`, :math:`C=(635.16, 386.72)`. Captures the complete incircle :math:`(S)` with contact triangle :math:`\triangle DEF`, the three internal bisectors :math:`AS'`, :math:`BS''`, :math:`CS'''` concurrent at :math:`S`, the excentral triangle :math:`\triangle S'S''S'''` formed by the three external angle bisectors through :math:`A, B, C`, the first excircle :math:`(S')` rendered across its exact engraved arc span (:math:`34^\circ \to 322^\circ`), its contact triangle :math:`\triangle D'E'F'`, and its radius :math:`S'D'`. Note that individual inradii :math:`SD, SE, SF` are not engraved separately on the 1822 plate (only the three bisectors pass through :math:`S`).
+- **``0085.g2.svg`` (Fig. 2, ``675 × 525``, ``99.14%`` stroke-to-ink alignment)**:
+  Base triangle :math:`A=(86.87, 441.00)`, :math:`B=(596.62, 442.62)`, :math:`C=(415.70, 73.99)` with altitudes :math:`AM, BN, CP` meeting at :math:`O` and orthic triangle :math:`\triangle MNP`. The archival witness preserves faint 19th-century graphite reader arcs marking the six equal exterior orthic angles (:math:`\angle ANP = \angle CNM`, :math:`\angle CMN = \angle BMP`, :math:`\angle APN = \angle BPM`) alongside looping pencil annotations along :math:`OM, ON, OP`; these six exterior angle-equality arcs are rendered cleanly in ``#layer-elements`` (paired with interactive interior bisected angle wedges in ``#layer-highlights``).
+- **``0085.g3.svg`` (Fig. 3, ``645 × 525``, ``100.00%`` stroke-to-ink alignment)**:
+  Base triangle :math:`A=(80.78, 438.24)`, :math:`B=(567.71, 443.16)`, :math:`C=(379.01, 77.40)` with altitude :math:`CP` and exact perpendicular feet :math:`G` (foot of :math:`P` onto :math:`AC`, :math:`PG \perp AC`) and :math:`H` (foot of :math:`P` onto :math:`BC`, :math:`PH \perp BC`), forming :math:`\triangle PGH`.
+- **``0085.g4.svg`` (Fig. 4, ``665 × 525``, ``98.84%`` stroke-to-ink alignment)**:
+  Base triangle :math:`A=(76.22, 432.18)`, :math:`B=(582.76, 433.04)`, :math:`C=(395.41, 69.76)` with altitudes :math:`AM, BN, CP` at :math:`O` and orthic triangle :math:`\triangle MNP`. Direct pixel calibration confirms that :math:`m, n, p` are the exact feet of the perpendiculars dropped from the vertices :math:`A, B, C` onto the opposite sides of the orthic triangle (:math:`Am \perp NP`, :math:`Bn \perp MP`, :math:`Cp \perp MN`).
+- **``0085.g5.svg`` (Fig. 5, ``670 × 505``, ``98.82%`` stroke-to-ink alignment)**:
+  Base triangle :math:`A=(97.46, 420.82)`, :math:`B=(595.38, 428.29)`, :math:`C=(422.93, 68.58)` with altitudes :math:`AM, BN, CP` at :math:`O` and orthic triangle :math:`\triangle MNP`. High-resolution pixel verification establishes that :math:`M', N', P'` on the 1822 plate are **not** the Euler midpoints of :math:`OA, OB, OC`, but rather the vertices completing the three altitude-parallel parallelograms :math:`ONM'P`, :math:`OMN'P`, and :math:`OMP'N` (:math:`M' = N + P - O`, :math:`N' = M + P - O`, :math:`P' = M + N - O`), generating the centrally symmetric hexagon :math:`NP'MN'PM'` and the congruent point-reflected orthic triangle :math:`\triangle M'N'P'`.
+- **``0085.g6.svg`` (Fig. 6, ``775 × 650``, ``97.17%`` stroke-to-ink alignment)**:
+  Base triangle :math:`A=(190.96, 430.71)`, :math:`B=(718.70, 425.49)`, :math:`C=(520.75, 77.17)` inscribed in circumcircle :math:`(K, A)` with side midpoints :math:`a, b, c`, circumradii :math:`KA, KB, KC`, perpendicular apothems :math:`Ka, Kb, Kc`, altitudes :math:`AM, BN, CP` meeting at :math:`O`, and orthic triangle :math:`\triangle MNP`.

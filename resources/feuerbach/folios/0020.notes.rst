@@ -1,0 +1,9 @@
+Folio 0020 — Editorial Notes (Vorrede, p. XVI)
+==============================================
+
+- **Witness**: ``0020.png`` (printed header ``— XVI —``).
+- **Unit**: ``feuerbach_1822/vorrede`` (final folio of Buzengeiger's *Vorrede*).
+- **Orthography & Typography**:
+  - Preserved 1822 forms *werth*, *seyn*, *Dreieck*, *hiehergehörigen*.
+  - Closing dateline ``Freiburg, den 16. März 1822.`` and letterspaced right-aligned signature ``Buzengeiger.``.
+- **Continuity**: Completes the final sentence from folio ``0019`` (p. XV) and closes the *Vorrede*.

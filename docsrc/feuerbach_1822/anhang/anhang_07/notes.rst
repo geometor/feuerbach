@@ -1,32 +1,59 @@
 :layout: book
+:type: notes
 :canonical_id: 7. Satz (Notes)
 :breadcrumb_title: Notes
 :order: 4
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0081
+:page: 61
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
 .. _fb-notes-anhang-07:
 
-7th Proposition (7. Satz): Sum of Squared Sides AB² + AC² + BC² = 8R² + 4ρR — Notes
-===================================================================================
+Critical & Symbolic Notes — Synthetic Appendix, 7th Proposition
+===============================================================
 
-.. rubric:: Historical, Philological & Symbolic Commentary
+.. rubric:: Geometric Algebra of Book II, Euler's Distance Law & Exact Verification (Folio 0081, Tab. IV Fig. 15)
 
-GEOMETOR Commentary & Symbolic Notes
-------------------------------------
+1. Book II Geometric Algebra & Connection to Euler's :math:`OK^2` Formula
+-------------------------------------------------------------------------
 
-1. Did Feuerbach Already Construct the Euler Midpoints in 1822?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+**7. Satz** (p. 61, folio ``0081``) showcases the full machinery of :person:`Euclid <euclid>`'s :ref:`Book II <euclid:book-ii>` geometric algebra (:ref:`II.3 <euclid:ii.3>`, :ref:`II.4 <euclid:ii.4>`, :ref:`II.5 <euclid:ii.5>`, and the median identity of :person:`Apollonius <apollonius>` cited by :person:`Feuerbach <feuerbach>` as a *"bekannten Folgesatz aus II. 12."*—linking :ref:`Euclid II.12 <euclid:ii.12>` and :ref:`II.13 <euclid:ii.13>`). Notice also the direct link to :person:`Euler <euler>`'s orthocenter-circumcenter :term:`quadrance <quadrance>` formula (**§ 53**; :cite:`Euler E325 § 18 <euler_1765>`):
 
-A widespread claim in mathematical history asserts that :person:`Feuerbach <feuerbach>` noticed only *six* points on the nine-point circle (the three altitude feet and three side midpoints) and that the three Euler midpoints were only added later by Olry Terquem (1842).
+.. math::
 
-**Inspection of page 62 (`9. Satz`) refutes that claim!**
+   OK^2 = 9R^2 - (a^2 + b^2 + c^2) = 9R^2 - (8R^2 + 4\rho R) = R^2 - 4\rho R,
 
-Feuerbach's synthetic construction explicitly draws line :math:`DL` from side midpoint :math:`D = \operatorname{mid}(AB)` through :math:`L = \operatorname{mid}(OK)` to meet altitude :math:`CP` at :math:`J`. By congruent triangles :math:`\triangle OLJ \cong \triangle KLD` :just:`[I. 26] <I.26>`:
+so **7. Satz** provides the synthetic bridge straight to the Euler-line quadrance law!
 
-* :math:`OJ = KD = \frac{1}{2}CO` — **so** :math:`J` **is literally the Euler midpoint** :g:`E_3 <0038.g1:E3>` bisecting :math:`CO`!
-* :math:`JL = DL = \frac{1}{2}CK = \frac{1}{2}R` — **so** :math:`J` lies at distance :math:`\frac{1}{2}R` from :math:`L`, diametrically opposite :math:`D`!
+2. Exact Rational Verification on the Canonical (15, 13, 14) Triangle
+---------------------------------------------------------------------
 
-2. Reflection Unfolding in 8. Satz (Schwarz Anticipation)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+For :math:`(a, b, c) = (15, 13, 14)` (:math:`R = \frac{65}{8}`, :math:`\rho = \frac{99}{52}`):
 
-In `8. Satz` (pp. 61–62), dropping perpendiculars :math:`PG, PH` from an altitude foot :math:`P` onto the other two sides and prolonging them to :math:`J, K` unfolds the perimeter of :math:`\triangle MNP` into a single straight line :math:`JK = 2\,GH`. This reflection construction directly anticipated H. A. Schwarz's famous 1890 reflection solution of :person:`Fagnano <fagnano>`'s problem!
+.. math::
+
+   a^2 + b^2 + c^2 = 225 + 169 + 196 = 590, \qquad
+   8R^2 + 4\rho R = 8 \cdot \frac{4225}{64} + 4 \cdot \frac{99}{52} \cdot \frac{65}{8} = \frac{4225}{8} + \frac{495}{8} = \frac{4720}{8} = 590.
+
+3. 1822 Witness Details
+-----------------------
+
+Folio ``0081`` omits trailing periods inside ``(VI. 4)`` and ``(II. 3)`` and shows faint inking on the multiplication dot in :math:`2CO \cdot OP` and the vincula at the end of line 16; every symbol was verified at high zoom in ``0081.notes.rst``.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1822 p.
+     - Calibrated Assets
+     - Witness Notes & Archival Links
+   * - `0081 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0081.png>`__
+     - 61
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0081.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0081.notes.rst>`__)

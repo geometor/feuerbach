@@ -1,0 +1,13 @@
+Folio 0036 — Diplomatic Notes (p. 16, §. 19. cont. – §. 20.)
+============================================================
+
+- **Printed page**: 16 (centered header ``— 16 —``).
+- **Sections**: Continuation and end of ``§. 19.``; opening of ``§. 20.`` (unit ``feuerbach_1822/abschnitt_2/sec_19``).
+- **Figure citations**: Marginal left citation ``Fig. 3.`` opposite line 2 of ``§. 20.`` (Tab. I, Fig. 3: altitude :math:`CP` and perpendiculars :math:`PG \perp AC`, :math:`PH \perp BC`, chord :math:`GH = Q`).
+- **Equations verified on scan**:
+  - ``§. 19.``: :math:`R(MN + MP + NP) = 2\Delta`; obtuse-angle sign remark :math:`MN + MP - NP = \frac{2\Delta}{R}` (for obtuse angle at :math:`A`).
+  - ``§. 20.``: :math:`GPH = 180 - \gamma`, :math:`GHP = 90 - \alpha` (printed without degree symbols), :math:`Q = PG \frac{\sin \gamma}{\cos \alpha}`, :math:`CP = \frac{2\Delta}{c}`, :math:`PG = \frac{2\Delta}{c} \cos \alpha`, :math:`\sin \gamma = \frac{c}{2R}`, :math:`Q = \frac{\Delta}{R}`, :math:`QR = \Delta`, and :math:`MN + MP + NP = 2Q`.
+- **1822 misprints / witness peculiarities**:
+  - **Compositor dittography**: Lines 3–4 print ``doppelten In= / halt Inhalt des letzten Dreiecks.``. A 19th-century reader penciled parentheses ``(Inhalt)`` around the duplicated second ``Inhalt`` in the BSB witness; preserved verbatim in ``0036.rst``.
+  - Authentic 1822 spellings preserved: ``andern``, ``Werthe``, ``Construktion``, ``Grösse``, ``ergiebt``, ``mit einander``.
+- **Cross-folio continuity**: Ends mid-sentence on ``die`` (continues onto p. 17 / folio ``0037``).

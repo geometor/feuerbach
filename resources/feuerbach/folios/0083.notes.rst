@@ -1,0 +1,19 @@
+Folio 0083 — Editorial & Transcription Notes ([p. 63], Berichtigungen)
+======================================================================
+
+- **Printed page**: Unnumbered final text recto ``[63]`` immediately following p. 62 (``0082``), titled ``Berichtigungen.`` in Sperrdruck and closed by a centered horizontal rule.
+- **Unit**: ``feuerbach_1822/berichtigungen`` (12 printed errata entries covering pp. 1–52 of the 1822 treatise; abbreviations ``S.`` = *Seite*, ``Z.`` = *Zeile*, ``v. O.`` = *von Oben*, ``v. U.`` = *von Unten*, ``st.`` = *statt*, ``l.`` = *lies*).
+- **Complete inventory of the 12 printed errata entries**:
+  1. ``S. 1 Z. 11 v. U.`` (folio ``0021``, ``§. 1.``): ``statt: des lies: der`` (corrects *Durchschnittspunkt des ... Geraden*).
+  2. ``S. 5 Z. 11 v. O.`` (folio ``0025``): ``lies das Komma vor des nach Kreises`` (*des* and *Kreises* in Sperrdruck).
+  3. ``S. 8 Z. 9 v. U.`` (folio ``0028``): ``st. hierinn l. hierin``.
+  4. ``S. 16 Z. 4 v. O.`` (folio ``0036``, ``§. 20.``): ``lies nicht: Inhalt`` (deletes dittography *Inhalt Inhalt*).
+  5. ``S. 16 Z. 11 v. O:`` (folio ``0036``): ``st. aus l. auf`` (1822 Fraktur prints long-s ``auſ`` vs. ``auf``—a classic Fraktur ``ſ``/``f`` sort confusion; modernized to ``aus`` per diplomatic long-s rule; printed colon after ``O:`` preserved verbatim).
+  6. ``S. 40 Z. 7 v. O.`` (folio ``0060``): ``st.`` :math:`\cos .\, SKO` ``l.`` :math:`\cos SKO` (removes stray period between ``cos`` and ``SKO``).
+  7. ``S. 40 Z. 7 v. U.`` (folio ``0060``): ``st. Qnadrate l, Quadrate`` (corrects turned ``u`` sort ``Qnadrate``; printed comma ``l,`` preserved verbatim).
+  8. ``S. 43 Z. 9 v. O.`` (folio ``0063``, ``§. 63.``): ``st.`` :math:`DEF` ``l.`` :math:`\triangle DEF`.
+  9. ``S. 43 Z. 5 v. U.`` (folio ``0063``, ``§. 63.``): ``nach ist lies: der`` (*ist* and *der* in Sperrdruck; minor ink dot below-right of ``43``).
+  10. ``S. 45 Z. 6 v. O.`` (folio ``0065``): ``nach jedem der Buchstaben`` :math:`r, r', r''` ``lies ein Komma``.
+  11. ``S. 51 Z. 5 v. U.`` (folio ``0071``): ``st.`` :math:`(b + c)` ``l.`` :math:`(a + c)`.
+  12. ``S. 52 Z. 5 v. U.`` (folio ``0072``): ``vor durch lies; nach`` (*durch* and *nach* in Sperrdruck; printed semicolon ``lies;`` preserved verbatim).
+- **Editorial cross-check**: All 12 errata correspond to pages 1–52 (before the final quire 8, pp. 57–63), leaving later mechanical slips on pp. 54–62 (such as ``§. 36.`` for ``§. 86.`` on p. 54, ``\frac{1}{4}`` for ``\frac{1}{2}`` on p. 54, ``PJ2`` on p. 62, and turned sorts on pp. 59 and 62) unrecorded in the 1822 errata list.

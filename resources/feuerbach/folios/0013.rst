@@ -1,0 +1,9 @@
+:folio: 0013
+:page: IX
+:language: de
+:unit: feuerbach_1822/vorrede
+:signature: b
+
+zend seyn, als das, was jenes, in der Geschichte der Mathematik so berühmte, Zeitalter hervorgebracht hat. —
+
+Um sich einigermassen vorstellen zu können, was man von dieser Wissenschaft noch erwarten dürfte, muß man die verschiedenen Epochen, die sie gehabt hat, und was durch sie hervorgebracht worden ist, in Erwägung ziehen. Nach dem Vortrefflichen, was Euklides, Aristäus und Apollonius in der Geometrie geliefert hatten, zog zuerst Archimedes durch die Methoden, die er anwandte, krumme Linien zu quadriren, und von krummen Flächen begrenzte Körper, sowohl ihren körperlichen Inhalt als auch ihre Oberflächen zu bestimmen, eine neue Epoche herbei. Sehr merkwürdig ist hierbei noch, daß er die ersten Begriffe von der Summirung unendlicher Reihen gab, und solche benutzte. Die Griechen selber machten keine weitere Anwendung mehr von diesen Ideen, dieses war, wie schon erwähnt worden, einem Mathematiker eines viel spätern Zeitalters vorbehalten. Aber einen Hauptgedanken von ganz anderer Art, durch den auf eine neue und besondere Weise das Feld der Mathematik erweitert wurde, sind wir den Griechen noch schuldig, nämlich den, die Kreisbogen mit den ihnen zugehörigen Sehnen zu vergleichen, und für diese Vergleichung Tafeln aufzustellen. Sie sahen, daß hierdurch die Aufgaben, wo aus drei gegebenen Stücken eines Dreiecks dasselbe bestimmt werden soll, statt durch Konstruktion, durch Rechnung gelöst werden können. Kurz es bildete sich dadurch nicht allein die ebene, sondern auch die sphärische Trigonometrie; und es entsprang für die Geodäsie der wichtige Vortheil, daß alle die Irrthümer, die aus den Fehlern beim Zeichnen entspringen, nun beseitigt wurden. Späterhin wurde man dadurch auf die Begriffe der Sinuse, Kosinuse, Tangenten u. s. w. und der unzähligen wichtigen Relationen zwi-

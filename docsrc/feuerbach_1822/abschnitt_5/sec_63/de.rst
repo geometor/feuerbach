@@ -1,39 +1,168 @@
 :layout: book
-:canonical_id: §§ 63–65
-:breadcrumb_title: §§ 63–65
+:type: de
+:language: de
+:canonical_id: §§ 63–70
+:breadcrumb_title: §§ 63–70
 :order: 2
-:folio: §§. 63–65.
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0063, 0064, 0065, 0066, 0067
+:page: 43–47
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-.. _fb-de-s63:
+§§. 63–70. Fußpunktsdreiecke der Berührungspunkte und ähnliche Kreise
+=====================================================================
 
-.. folio:: §§. 63–65.
-   :page: 43–44
+.. rst-class:: german-source
 
-§§. 63–65. Die Fußpunktdreiecke μ, μ', μ'', μ''' in den vier Berührungsdreiecken
-================================================================================
+§. 63.
+------
 
-* **§. 63. (S. 43–44)** Bezeichnet man gleichwie in §. 8. durch :math:`\delta, \delta', \delta'', \delta'''` die Inhalte derjenigen Dreiecke, welche durch die Berührungspunkte der Kreise von den Halbmessern :math:`r, r', r'', r'''` bestimmt werden; ferner durch :math:`\mu, \mu', \mu'', \mu'''` die Inhalte derjenigen Dreiecke, welche die Fußpunkte der Perpendikel in den Dreiecken :math:`\delta, \delta', \delta'', \delta'''` bilden (*Fig. 9–10*), so ergeben sich folgende Proportionen:
+*[Fig. 9.]*
 
-  .. math::
+Es seyen im Dreieck :math:`ABC`, :math:`D, E, F` die Berührungspunkte des einbeschriebenen Kreises, und :math:`m, n, p` die Fußpunkte der Senkrechten, welche im Dreieck :math:`DEF` aus seinen Winkelpunkten :math:`D, E, F` auf die gegenüberliegenden Seiten gefällt sind, und sich im Punkte :math:`J` schneiden sollen.
 
-     \mu : \delta = \delta : \Delta, \qquad
-     \mu' : \delta' = \delta' : \Delta, \qquad
-     \mu'' : \delta'' = \delta'' : \Delta, \qquad
-     \mu''' : \delta''' = \delta''' : \Delta,
+Weil nun der Winkel :math:`FDE = 90 - \frac{1}{2}\alpha`, :math:`DEF = 90 - \frac{1}{2}\beta`, :math:`EFD = 90 - \frac{1}{2}\gamma`, so erhält man (§. 25.) :math:`\triangle mnp = 2\triangle DEF \cdot \sin\frac{1}{2}\alpha \sin\frac{1}{2}\beta \sin\frac{1}{2}\gamma`; allein :math:`\sin\frac{1}{2}\alpha \sin\frac{1}{2}\beta \sin\frac{1}{2}\gamma = \frac{r}{4R}` und (§. 8.) :math:`\frac{\triangle DEF}{\triangle} = \frac{r}{2R}`, folglich:
 
-  wobei die Dreiecke :math:`\mu, \mu', \mu'', \mu''', ABC` alle einander ähnlich also liegen, daß ihre den gleichen Winkeln gegenüberliegenden Seiten mit einander parallel gehn.
+.. math::
 
-* **§. 64. (S. 44)** Wegen :math:`\mu + \mu' + \mu'' + \mu''' = \frac{\Delta}{4R^2}(r^2 + r'^2 + r''^2 + r'''^2)` und (§. 28.) :math:`r^2 + r'^2 + r''^2 + r'''^2 = 4R(2R - \rho)` folgt für das spitzwinklige Dreieck:
+   \triangle mnp : \triangle DEF = \triangle DEF : \triangle
 
-  .. math::
+Bezeichnet man demnach gleichwie in §. 8. durch :math:`\delta, \delta', \delta'', \delta'''` die Inhalte derjenigen Dreiecke, welche durch die Berührungspunkte der Kreise von den Halbmessern :math:`r, r', r'', r'''` bestimmt werden; ferner durch :math:`\mu, \mu', \mu'', \mu'''` die Inhalte derjenigen Dreiecke, welche die Fußpunkte der Perpendikel in den Dreiecken :math:`\delta, \delta', \delta'', \delta'''` bilden; so ergeben sich, nachdem man in dem Werthe des Dreiecks :math:`mnp` nach und nach :math:`a, b, c` negativ gesetzt hat, folgende Proportionen:
 
-     \mu + \mu' + \mu'' + \mu''' + \triangle MNP = 2\Delta
+.. math::
 
-  (und für das stumpfwinklige :math:`\mu + \mu' + \mu'' + \mu''' - \triangle MNP = 2\Delta`).
+   \mu : \delta = \delta : \triangle, \quad \mu' : \delta' = \delta' : \triangle, \quad \mu'' : \delta'' = \delta'' : \triangle, \quad \mu''' : \delta''' = \delta''' : \triangle
 
-* **§. 65. (S. 44)** Da :math:`mn = r\sin\gamma`, :math:`mp = r\sin\beta`, :math:`np = r\sin\alpha` und :math:`\sin\alpha + \sin\beta + \sin\gamma = \frac{\Delta}{rR}`, so folgt mit (§. 19.) :math:`MN + MP + NP = \frac{2\Delta}{R}`:
+d\. h. In jedem Dreieck ist dasjenige Dreieck, welches die Berührungspunkte irgend eines seiner vier berührenden Kreise bilden, zugleich das mittlere geometrische Proportionaldreieck zwischen jenem und demjenigen, welches die Fußpunkte der Perpendikel in diesem bestimmen.
 
-  .. math::
+Da übrigens die Seite :math:`AC` den einbeschriebenen Kreis in :math:`E` berührt, so ist der Winkel :math:`AEF = FDE`, und weil :math:`FDE = Emp` so geht :math:`AC` mit :math:`mp` parallel, und eben so :math:`AB`, :math:`BC` parallel mit :math:`mn`, :math:`np`. — Ferner seyen (Fig. 10.) :math:`m', n', p'` die Fußpunkte der Perpendikel :math:`D'm'`, :math:`E'n'`, :math:`F'p'` im Dreieck :math:`D'E'F'`, welches die Berührungspunkte des Kreises vom Halbmesser :math:`r'` bilden. Da also die verlängerte :math:`AC` diesen ausserhalb berührenden Kreis in :math:`E'` berührt, so ist Winkel :math:`AE'F' = p'D'F'`, und weil :math:`p'D'F' = p'm'F'` so geht :math:`AC` mit :math:`m'p'` parallel, und eben so :math:`AB` parallel mit :math:`m'n'`. Und weil der Winkel :math:`m'n'D' = m'E'D'` und :math:`F'E'D' = BF'D' = \frac{1}{2}ABC`, so folgt, daß der Winkel :math:`m'n'p' = ABC` und also auch :math:`BC` parallel mit :math:`n'p'` geht.
 
-     mn + mp + np = \frac{1}{2}(MN + MP + NP).
+Aus dieser Betrachtung ergiebt sich demnach, daß die Dreiecke :math:`\mu, \mu', \mu''`, :math:`\mu'''`, :math:`ABC` alle einander ähnlich also liegen, daß ihre den gleichen Winkeln gegenüberliegenden Seiten mit einander parallel gehn.
+
+§. 64.
+------
+
+Aus den im vorigen §. gefundenen Proportionen ergiebt sich sogleich (§. 8.) :math:`\mu + \mu' + \mu'' + \mu''' = \frac{\triangle}{4R^2} (r^2 + r'^2 + r''^2 + r'''^2)`. Nun ist aber (§. 28.) :math:`r^2 + r'^2 + r''^2 + r'''^2 = 4R(2R - \rho)` und (§. 25.) :math:`\frac{\rho\triangle}{R} = \triangle MNP`, folglich:
+
+.. math::
+
+   \mu + \mu' + \mu'' + \mu''' + \triangle MNP = 2\triangle
+
+d\. h. Wenn man in einem spitzwinkligen Dreieck die Fußpunkte seiner Perpendikel durch Gerade verbindet, eben so auch die Fußpunkte der Perpendikel in denjenigen Dreiecken, welche die Berührungspunkte seiner vier berührenden Kreise bilden, so entstehen fünf Dreiecke, deren Inhalte zusammen genommen dem doppelten Inhalte des vorgegebenen Dreiecks gleich sind.
+
+Ist das vorgegebene Dreieck stumpfwinklig, so wird das Dreieck :math:`MNP` in dieser Summe negativ, so daß alsdann :math:`\mu + \mu' + \mu'' + \mu''' - \triangle MNP = 2\triangle`.
+
+§. 65.
+------
+
+Es ist (§. 19.) :math:`mn = DE\sin\frac{1}{2}\gamma`, und weil :math:`DE = 2r\cos\frac{1}{2}\gamma`, und :math:`\sin\gamma = 2\sin\frac{1}{2}\gamma \cos\frac{1}{2}\gamma`, so wird:
+
+:math:`mn = r\sin\gamma`; eben so :math:`mp = r\sin\beta`, und :math:`np = r\sin\alpha`.
+
+Addirt man diese Werthe, so kommt, da :math:`\sin\alpha + \sin\beta + \sin\gamma = \frac{r\triangle}{R}` und (§. 19.) :math:`MN + MP + NP = \frac{2\triangle}{R}`;
+
+.. math::
+
+   mn + mp + np = \frac{1}{2}(MN + MP + NP)
+
+d\. h. Der Umfang des Dreiecks, welches die Fußpunkte der Perpendikel im Dreieck :math:`DEF` bilden, ist halb so groß, als der Umfang des Dreiecks, welches die Fußpunkte der Perpendikel im Dreieck :math:`ABC` bilden.
+
+Für ein z. B. bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` wird die Seite :math:`NP` im Umfange des Dreiecks :math:`MNP` negativ, so daß alsdann :math:`mn + mp + np = \frac{1}{2}(MN + MP - NP)`.
+
+§. 66.
+------
+
+Bezeichnet man die Halbmesser derjenigen Kreise, welche die drei Seiten der Dreiecke :math:`\mu, \mu', \mu'', \mu'''` berühren, und deren Mittelpunkte jedesmal in die Durchschnittspunkte der Perpendikel in den Dreiecken :math:`\delta, \delta', \delta'', \delta'''` fallen, der Ordnung nach durch :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''`, so hat man aus §. 25.:
+
+.. math::
+
+   \mu : \delta = \mathfrak{r} : r, \quad \mu' : \delta' = \mathfrak{r}' : r', \quad \mu'' : \delta'' = \mathfrak{r}'' : r'', \quad \mu''' : \delta''' = \mathfrak{r}''' : r'''.
+
+Aus §. 63. erhält man aber mit Hülfe von §. 8.:
+
+.. math::
+
+   \mu : \delta = r : 2R, \quad \mu' : \delta' = r' : 2R, \quad \mu'' : \delta'' = r'' : 2R, \quad \mu''' : \delta''' = r''' : 2R;
+
+woher sich ergiebt:
+
+.. math::
+
+   r^2 = 2\mathfrak{r}R, \quad r'^2 = 2\mathfrak{r}'R, \quad r''^2 = 2\mathfrak{r}''R, \quad r'''^2 = 2\mathfrak{r}'''R.
+
+d\. h. Wenn man in dem Dreieck, welches die Berührungspunkte irgend eines berührenden Kreises des beliebigen Dreiecks :math:`ABC` bilden, die Fußpunkte seiner Perpendikel durch Gerade verbindet; so ist derjenige berührende Kreis dieses so entstandenen Dreiecks, dessen Mittelpunkt im Durchschnittspunkt jener Perpendikel liegt, von der Beschaffenheit, daß das Rechteck aus seinem Durchmesser in den Halbmesser des um das Dreieck :math:`ABC` beschriebenen Kreises, gleich ist dem Quadrate vom Halbmesser jenes berührenden Kreises dieses Dreiecks.
+
+Da übrigens in jedem Falle das Dreieck :math:`\delta` spitzwinklig ist, jedes der Dreiecke :math:`\delta', \delta'', \delta'''` hingegen stumpfwinklig bleibt, was sehr leicht erhellet, wenn man die Winkel der Dreiecke :math:`\delta, \delta', \delta'', \delta'''` aus den Winkeln des Dreiecks :math:`ABC` bestimmt; so folgt offenbar, daß die Werthe jener Halbmesser :math:`\mathfrak{r} = \frac{r^2}{2R}`, :math:`\mathfrak{r}' = \frac{r'^2}{2R}`, :math:`\mathfrak{r}'' = \frac{r''^2}{2R}`, :math:`\mathfrak{r}''' = \frac{r'''^2}{2R}` keiner Veränderung unterworfen sind, wenn das Dreieck :math:`ABC` stumpfwinklig wird, und daß jedesmal der Kreis vom Halbmesser :math:`\mathfrak{r}` ein innerhalb berührender, hingegen jeder Kreis von den Halbmessern :math:`\mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` ein ausserhalb berührender seyn wird. So ist z. B. :math:`\mathfrak{r}'` (Fig. 10.) der Halbmesser desjenigen die drei Seiten des Dreiecks :math:`m'n'p'` ausserhalb berührenden Kreises, welcher die dem Winkel :math:`p'm'n' = \alpha` gegenüberliegende Seite :math:`n'p'` selbst berührt. Man vergleiche hierüber die Betrachtung des Halbmessers :math:`\rho` in §. 24.
+
+§. 67.
+------
+
+Multiplicirt man die Werthe dieser vier Halbmesser :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` in einander, so kommt, weil (§. 2.) :math:`r r' r'' r''' = \triangle^2` und (§. 20.) :math:`\frac{\triangle}{R} = Q`:
+
+.. math::
+
+   16\mathfrak{r}\mathfrak{r}'\mathfrak{r}''\mathfrak{r}''' = Q^4
+
+d\. h. weil auch :math:`Q = \frac{1}{2}(MN + MP + NP)`:
+
+Die vier oben §. 66. beschriebenen Durchmesser :math:`2\mathfrak{r}, 2\mathfrak{r}', 2\mathfrak{r}'', 2\mathfrak{r}'''` sind von der Beschaffenheit, daß zwischen dem Rechteck aus je zweien derselben und dem Rechteck aus den beiden übrigen das Quadrat vom halben Umfang des Dreiecks :math:`MNP` das mittlere geometrische Proportional-Quadrat ist.
+
+§. 68.
+------
+
+Addirt man die Werthe der vier Halbmesser :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` so kommt nach §. 28.:
+
+.. math::
+
+   \mathfrak{r} + \mathfrak{r}' + \mathfrak{r}'' + \mathfrak{r}''' = 2(2R - \rho)
+
+d\. h. Die Summe der vier §. 66. beschriebenen Halbmesser :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` ist gleich dem doppelten Durchmesser des um das Dreieck :math:`ABC` beschriebenen Kreises, weniger dem Durchmesser des in das Dreieck :math:`MNP` beschriebenen.
+
+§. 69.
+------
+
+Wenn :math:`d, e, f` die Seiten des Dreiecks :math:`DEF` bezeichnen, so hat man aus §. 10. :math:`d^2 + e^2 + f^2 = \frac{2r^2(r' + r'' + r''')}{R}` und also weil (§. 66.) :math:`\mathfrak{r} = \frac{r^2}{2R}`:
+
+.. math::
+
+   d^2 + e^2 + f^2 = 4\mathfrak{r}(r' + r'' + r''')
+
+d\. h. Die Summe der Quadrate von den Seiten des Dreiecks :math:`DEF` ist gleich dem Rechteck aus dem Durchmesser des in das Dreieck :math:`mnp` beschriebenen Kreises in die Summe der Durchmesser von den drei ausserhalb berührenden Kreisen des Dreiecks :math:`ABC`.
+
+Weil übrigens :math:`r' + r'' + r''' = r + 4R` und :math:`4\mathfrak{r}(r + 4R) = 4\mathfrak{r}r + 8r^2`, so kommt auch :math:`d^2 + e^2 + f^2 = 4r(\mathfrak{r} + 2r)`, welches vollkommen mit dem §. 27. erwiesenen Satz übereinstimmt, indem :math:`r` zugleich der Halbmesser des um das Dreieck :math:`DEF` beschriebenen Kreises ist.
+
+Für die Seiten der Dreiecke :math:`\delta', \delta'', \delta'''` erhält man aus §. 10. noch folgende Relationen:
+
+.. math::
+
+   \begin{aligned}
+   d'^2 + e'^2 + f'^2 &= 4\mathfrak{r}'(r'' + r''' - r) \\
+   d''^2 + e''^2 + f''^2 &= 4\mathfrak{r}''(r' + r''' - r) \\
+   d'''^2 + e'''^2 + f''^2 &= 4\mathfrak{r}'''(r' + r'' - r)
+   \end{aligned}
+
+d\. h. In jedem Dreieck ist die Summe der Quadrate von den Seiten desjenigen Dreiecks, welches die Berührungspunkte irgend eines seiner ausserhalb berührenden Kreise bilden, gleich dem Rechteck aus dem Durchmesser des zugehörigen der Kreise von den Halbmessern :math:`\mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` (§. 66.) in die Summe der Durchmesser von den beiden andern ausserhalb berührenden Kreisen, weniger dem Durchmesser des innerhalb berührenden.
+
+§. 70.
+------
+
+Multiplicirt man in §. 10. die Werthe der Seiten :math:`d, e, f` in einander, so kommt :math:`def = 8r^3 \cos\frac{1}{2}\alpha \cos\frac{1}{2}\beta \cos\frac{1}{2}\gamma` und, drückt man diese Cosinus durch die Seiten des Dreiecks :math:`ABC` aus, so entsteht, weil alsdann:
+
+.. math::
+
+   \cos\frac{1}{2}\alpha \cos\frac{1}{2}\beta \cos\frac{1}{2}\gamma = \frac{\triangle}{4rR},
+
+und :math:`\mathfrak{r} = \frac{r^2}{2R}` (§. 66.):
+
+.. math::
+
+   def = 4\mathfrak{r}\triangle
+
+d\. h. Das senkrechte Parallelepiped aus den Seiten des Dreiecks :math:`DEF` ist gleich dem senkrechten Prisma, dessen Grundfläche das Dreieck :math:`ABC` und dessen Höhe der doppelte Durchmesser des in das Dreieck :math:`mnp` beschriebenen Kreises.
+
+Setzt man in diesem Ausdruck nach und nach :math:`a, b, c` negativ, so erhält man für die Seiten der Dreiecke :math:`\delta', \delta'', \delta'''`:
+
+.. math::
+
+   d'e'f' = 4\mathfrak{r}'\triangle, \quad d''e''f'' = 4\mathfrak{r}''\triangle, \quad d'''e'''f''' = 4\mathfrak{r}'''\triangle
+
+d\. h. In jedem Dreieck ist das senkrechte Parallelepiped aus den Seiten desjenigen Dreiecks, welches die Berührungspunkte irgend eines seiner ausserhalb berührenden Kreise bilden, gleich dem senkrechten Prisma, dessen Höhe der doppelte Durchmesser des zugehörigen der Kreise von den Halbmessern :math:`\mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` (§. 66.) und dessen Grundfläche das vorgegebene Dreieck selbst ist.

@@ -1,0 +1,36 @@
+:folio: 0064
+:page: 44
+:language: de
+:unit: feuerbach_1822/abschnitt_5/sec_63
+
+:math:`\mu'''`, :math:`ABC` alle einander ähnlich also liegen, daß ihre den gleichen Winkeln gegenüberliegenden Seiten mit einander parallel gehn.
+
+§. 64.
+------
+
+Aus den im vorigen §. gefundenen Proportionen ergiebt sich sogleich (§. 8.) :math:`\mu + \mu' + \mu'' + \mu''' = \frac{\triangle}{4R^2} (r^2 + r'^2 + r''^2 + r'''^2)`. Nun ist aber (§. 28.) :math:`r^2 + r'^2 + r''^2 + r'''^2 = 4R(2R - \rho)` und (§. 25.) :math:`\frac{\rho\triangle}{R} = \triangle MNP`, folglich:
+
+.. math::
+
+   \mu + \mu' + \mu'' + \mu''' + \triangle MNP = 2\triangle
+
+d\. h. Wenn man in einem spitzwinkligen Dreieck die Fußpunkte seiner Perpendikel durch Gerade verbindet, eben so auch die Fußpunkte der Perpendikel in denjenigen Dreiecken, welche die Berührungspunkte seiner vier berührenden Kreise bilden, so entstehen fünf Dreiecke, deren Inhalte zusammen genommen dem doppelten Inhalte des vorgegebenen Dreiecks gleich sind.
+
+Ist das vorgegebene Dreieck stumpfwinklig, so wird das Dreieck :math:`MNP` in dieser Summe negativ, so daß alsdann :math:`\mu + \mu' + \mu'' + \mu''' - \triangle MNP = 2\triangle`.
+
+§. 65.
+------
+
+Es ist (§. 19.) :math:`mn = DE\sin\frac{1}{2}\gamma`, und weil :math:`DE = 2r\cos\frac{1}{2}\gamma`, und :math:`\sin\gamma = 2\sin\frac{1}{2}\gamma \cos\frac{1}{2}\gamma`, so wird:
+
+:math:`mn = r\sin\gamma`; eben so :math:`mp = r\sin\beta`, und :math:`np = r\sin\alpha`.
+
+Addirt man diese Werthe, so kommt, da :math:`\sin\alpha + \sin\beta + \sin\gamma = \frac{r\triangle}{R}` und (§. 19.) :math:`MN + MP + NP = \frac{2\triangle}{R}`;
+
+.. math::
+
+   mn + mp + np = \frac{1}{2}(MN + MP + NP)
+
+d\. h. Der Umfang des Dreiecks, welches die Fußpunkte der Perpendikel im Dreieck :math:`DEF` bilden, ist halb so groß, als der Umfang des Dreiecks, welches die Fußpunkte der Perpendikel im Dreieck :math:`ABC` bilden.
+
+Für ein z. B. bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` wird die Seite :math:`NP` im Umfange des Dreiecks :math:`MNP` negativ, so daß alsdann :math:`mn + mp + np = \frac{1}{2}(MN + MP - NP)`.

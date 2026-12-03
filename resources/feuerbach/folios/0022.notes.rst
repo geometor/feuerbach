@@ -1,0 +1,12 @@
+Folio 0022 — Editorial Notes (Erster Abschnitt, p. 2, §§. 1–2.)
+===============================================================
+
+- **Witness**: ``0022.png`` (printed header ``— 2 —``).
+- **Sections & Unit Break**:
+  - Top: conclusion of ``§. 1.`` (``feuerbach_1822/abschnitt_1/sec_01``) establishing collinearity of :math:`(A,S,S')`, :math:`(A,S'',S''')`, and orthogonality :math:`AS' \perp S''S'''`, etc.
+  - Mid-page ``.. unit-break:: feuerbach_1822/abschnitt_1/sec_02`` before ``§. 2.`` (complete on this folio).
+- **Equations Verified on Scan**:
+  - :math:`r = \frac{2\triangle}{a+b+c}`, :math:`r' = \frac{2\triangle}{-a+b+c}`, :math:`r'' = \frac{2\triangle}{a-b+c}`, :math:`r''' = \frac{2\triangle}{a+b-c}` with sides :math:`a=BC`, :math:`b=AC`, :math:`c=BA`.
+  - Heron product identity :math:`(a+b+c)(-a+b+c)(a-b+c)(a+b-c) = 16\triangle^2`.
+  - L'Huilier's theorem: :math:`r r' r'' r''' = \triangle^2`.
+- **Bibliographic Citation**: Preserved verbatim 1822 print: *Dieser Satz ist von L'huilier. Er beweist ihn in den Annales des Mathematiques par Gergonne et Lavernede. Nov. 1810. N. V.* (printed *des* rather than *de*, without accents, and ``Proportional Dreieck`` without hyphen).

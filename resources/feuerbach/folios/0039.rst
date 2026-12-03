@@ -1,0 +1,43 @@
+:folio: 0039
+:page: 19
+:language: de
+:unit: feuerbach_1822/abschnitt_2/sec_23
+
+findet. Für das stumpfwinklige Dreieck kann man sich der nämlichen Figur bedienen, wenn man nur den Buchstaben :math:`O` mit einem der Winkelpunkte :math:`A, B, C` vertauscht.
+
+Nach diesem allgemeinen Gesichtspunkt stellt demnach :math:`\rho` oder :math:`\overset{(1)}{\rho}, \overset{(2)}{\rho}, \overset{(3)}{\rho}`, je nachdem das Dreieck :math:`ABC` spitzwinklig oder bei :math:`A, B, C` stumpfwinklig ist, jedesmal den Halbmesser desjenigen die drei Seiten des Dreiecks :math:`MNP` berührenden Kreises vor, dessen Mittelpunkt in dem Durchschnittspunkte :math:`O` der Perpendikel des Dreiecks :math:`ABC` liegt.
+
+§. 25.
+------
+
+Da also :math:`\rho = 2R \cos \alpha \cos \beta \cos \gamma` und aus §. 23. :math:`\triangle MNP = 2\Delta \cos \alpha \cos \beta \cos \gamma`, so folgt:
+
+.. math::
+
+   \triangle MNP : \Delta = \rho : R
+
+d. h. Der Inhalt des Dreiecks :math:`MNP` verhält sich zum Inhalt des Dreiecks :math:`ABC` wie der Halbmesser des in das erste zum Halbmesser des um das zweite Dreieck beschriebenen Kreises.
+
+§. 26.
+------
+
+Der Halbmesser des um das Dreieck :math:`MNP` beschriebenen Kreises ist gleich :math:`\frac{MN \cdot MP \cdot NP}{4 \triangle MNP} = \frac{abc \cos \alpha \cos \beta \cos \gamma}{8\Delta \cos \alpha \cos \beta \cos \gamma} = \frac{1}{2} R`,
+
+d. h. gleich der Hälfte vom Halbmesser des um das Dreieck :math:`ABC` beschriebenen Kreises.
+
+§. 27.
+------
+
+Weil :math:`\rho = 2R \cos \alpha \cos \beta \cos \gamma` (§. 24.) so ist :math:`\rho + 2R = 2R(1 + \cos \alpha \cos \beta \cos \gamma)`. Man stelle nun die Cosinus durch die Seiten dar, so kommt, da:
+
+.. math::
+
+   16\Delta^2 (a^2 + b^2 + c^2) = 8a^2 b^2 c^2 + (-a^2 + b^2 + c^2)(a^2 - b^2 + c^2)(a^2 + b^2 - c^2),
+
+:math:`\rho + 2R = \frac{a^2 + b^2 + c^2}{4R}`, folglich:
+
+.. math::
+
+   a^2 + b^2 + c^2 = 4R(\rho + 2R) = 4\rho R + 8R^2
+
+d. h. Die Summe der Quadrate von den Seiten des Dreiecks :math:`ABC` ist gleich dem Rechteck aus den Durchmessern des in das Dreieck :math:`MNP` und um das Dreieck :math:`ABC` beschriebenen Kreises, sammt dem doppelten Quadrat vom letzten Durchmesser.

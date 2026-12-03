@@ -1,0 +1,15 @@
+Folio 0080 — Editorial & Transcription Notes (p. 60)
+====================================================
+
+- **Printed page**: ``60`` (centered between rules ``— 60 —``).
+- **Sections & Unit Break**:
+  - Top: complete ``5. Satz.`` (unit ``feuerbach_1822/anhang/anhang_05``).
+  - Mid-page ``.. unit-break:: feuerbach_1822/anhang/anhang_06`` before complete ``6. Satz.`` (illustrating ``Tab. IV, Fig. 15``).
+- **Key synthetic proofs & Euclid citations verified on scan**:
+  - ``5. Satz.`` (synthetic proof of ``§. 25.``): uses :math:`2\triangle MNP = \rho(MN + MP + NP)`, :math:`2\triangle ABC = r(AB + AC + BC)`, and ``4. Satz.`` (Euclid ``VI. 16.``) to obtain :math:`\triangle MNP : \triangle ABC = \rho : R`.
+  - ``6. Satz.`` (synthetic proof of ``§. 37.``, :math:`CO \cdot OP = 2R\rho`): proves :math:`O` is the incenter of :math:`\triangle MNP` via cyclic quadrilaterals :math:`ANOP`, :math:`BMOP` (Euclid ``III. 22.``, ``III. 21.``, ``I. 15.``, ``IV. 4.``) with inradius :math:`OJ \perp MP`; then uses circumdiameter :math:`AG` (``III. 31``, ``III. 21.``), similar right triangles :math:`\triangle ABG \sim \triangle OPJ` (``VI. 4.``), :math:`BG = 2KD = CO` (``VI. 4.``, ``III. 3.``, ``1ten Satz``), and ``VI. 16.`` to conclude :math:`\text{Rectg}\; AG \cdot OJ = \text{Rectg}\; CO \cdot OP`.
+- **1822 printing details**:
+  - Line 23 prints ``(III. 31)`` without a period after ``31``; preserved verbatim.
+  - Line 24 prints a faint circumflex above ``P`` in :math:`M\hat{P}O` (verified at high zoom).
+  - Line 29 prints ``Rectg`` without trailing period in both occurrences (``Rectg AG . OJ = Rectg CO . OP.``); preserved verbatim.
+  - Preserved 1822 forms ``theilt``, ``jeden derselben`` (masculine *der Perpendikel*), ``1ten Satz``, and ``Eben so``.
