@@ -1,43 +1,54 @@
 :layout: book
+:type: notes
 :canonical_id: § 2 (Notes)
 :breadcrumb_title: Notes
 :order: 2
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0022
+:page: 2
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
 .. _fb-notes-s02:
 
-§ 2: § 2: Expressions of the Four Radii and L'Huilier's Theorem — Notes
-=======================================================================
+§ 2. L'Huilier's Product Law — Scholarly & Symbolic Notes
+=========================================================
 
-.. rubric:: Historical, Philological & Symbolic Commentary
+.. rubric:: Bibliographic Provenance, Geometric Mean Formulation & Rational Check (p. 2)
 
-GEOMETOR Commentary & Symbolic Notes
-------------------------------------
+1. L'Huilier's 1810 Citation
+----------------------------
 
-1. The Algebraic Sign-Flip Principle (§ 8, p. 6)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Feuerbach cites :person:`Simon Antoine Jean L'Huilier <lhuilier>`, *"Analogies entre les triangles plans et sphériques, et propriétés des cercles inscrits et ex-inscrits"*, published in Joseph Diez Gergonne and J. E. Thomas-Lavernède's :cite:`*Annales de mathématiques pures et appliquées* <lhuilier_1810>`, Tom. I, No. V (November 1810), pp. 149–159. Notice the minor French-spelling liberties in the 1822 German print (*"Annales des Mathematiques par Gergonne et Lavernede"*, without accents and with ``des`` for ``de``), preserved diplomatically on the German track.
 
-Already on page 6, :person:`Feuerbach <feuerbach>` explicitly articulates the algebraic transformation that governs his entire monograph: replacing :math:`+a` by :math:`-a` while holding :math:`+b, +c` and the positive magnitude of :math:`\Delta` fixed sends
+2. Classical Geometric-Mean Terminology
+---------------------------------------
+
+Feuerbach writes *"das mittlere geometrische Proportional Dreieck"* — translating :math:`r r' r'' r''' = \triangle^2` directly into the Euclidean proportion of areas :math:`(r \cdot r') : \triangle = \triangle : (r'' \cdot r''')` (compare :ref:`Euclid VI.17 <euclid:vi.17>` for rectangles in proportion). Throughout the treatise, Feuerbach systematically translates every algebraic equation of degree 2 into *Rechtecke* (rectangles) and every equation of degree 3 into *senkrechte Parallelepipeden / Prismen* (right parallelepipeds / prisms), maintaining dimensional homogeneity in the spirit of classical Greek geometry.
+
+3. Exact Rational Verification on (15, 13, 14)
+----------------------------------------------
+
+For :math:`(a, b, c) = (15, 13, 14)` and :math:`\triangle = 84`, the four tritangent radii are
 
 .. math::
 
-   r = \frac{2\Delta}{a+b+c} \longmapsto r' = \frac{2\Delta}{-a+b+c},
-   \qquad
-   R = \frac{abc}{4\Delta} \longmapsto \frac{(-a)bc}{4\Delta} = -R.
+   r = 4, \qquad r' = 14, \qquad r'' = \frac{21}{2}, \qquad r''' = 12,
 
-Notice how carefully Feuerbach records ``+R zu -R`` on p. 6! In §§ 8, 11, 13, and 57 this rule works without flaw because :math:`R` appears linearly (or after :math:`\rho` has cancelled). In **§ 51** (p. 35), however, applying the same rule mechanically to :math:`\overline{OS}^2 = 2r^2 - 2\rho R` without tracking that :math:`\rho` *also* negates under :math:`a \mapsto -a` produces the celebrated sign slip analyzed in :ref:`Chapter III Notes <fb-03-notes>`.
+whose product is :math:`4 \cdot 14 \cdot \frac{21}{2} \cdot 12 = 7056 = 84^2 = \triangle^2`.
 
-2. Circumcircle of ABC as Nine-Point Circle of the Excentral Triangle
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
 
-In **§ 1** (p. 2) Feuerbach proves that :math:`\triangle ABC` is the :term:`orthic triangle <orthic-triangle>` of the excentral triangle :math:`\triangle S'S''S'''`, with :math:`S = X(1)` as its orthocenter. Combined with **§ 17** (:math:`SS'^2 + S''S'''^2 = (4R)^2`), this means that the circumcircle :math:`(ABC)` of radius :math:`R` is simultaneously the :term:`nine-point circle <nine-point-circle>` of :math:`\triangle S'S''S'''`, whose circumradius is :math:`R_{\text{ex}} = 2R`!
+Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
 
-3. Exact Benchmark Values on the Canonical (15, 13, 14) Triangle
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
 
-In :func:`~geometor.feuerbach.primitives.construct_fundamental_centers` and :func:`~geometor.feuerbach.tangency.construct_feuerbach_tangency`, with :math:`(a, b, c) = (15, 13, 14)`, :math:`\Delta = 84`, :math:`s = 21`, :math:`R = \frac{65}{8}`:
-
-* Centers: :math:`S = (6, 4)`, :math:`S' = J_a = (21, 14)`, :math:`S'' = J_b = (-7, \frac{21}{2})`, :math:`S''' = J_c = (8, -12)`.
-* Tritangent radii: :math:`r = 4`, :math:`r' = r_a = 14`, :math:`r'' = r_b = \frac{21}{2}`, :math:`r''' = r_c = 12`.
-* Verification of **§ 2**: :math:`rr'r''r''' = 4 \cdot 14 \cdot \frac{21}{2} \cdot 12 = 7056 = 84^2 = \Delta^2`.
-* Verification of **§ 5**: :math:`r' + r'' + r''' - r = 14 + \frac{21}{2} + 12 - 4 = \frac{65}{2} = 4 \cdot \frac{65}{8} = 4R`.
+   * - Folio
+     - 1822 p.
+     - Calibrated Assets
+     - Witness Notes & Archival Links
+   * - `0022 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0022.png>`__
+     - 2
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0022.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0022.notes.rst>`__)

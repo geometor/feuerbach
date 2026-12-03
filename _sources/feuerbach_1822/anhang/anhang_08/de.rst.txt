@@ -1,20 +1,25 @@
 :layout: book
+:type: de
+:language: de
 :canonical_id: 8. Satz
 :breadcrumb_title: 8. Satz
 :order: 5
-:folio: 8.–9. Satz.
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0081, 0082
+:page: 61–62
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-.. _fb-de-anhang-8:
+8. Satz. Synthetischer Beweis der Fußpunktsdreiecks-Eigenschaft
+===============================================================
 
-8. Satz: Strecke GH gleich dem halben Umfang des Dreiecks MNP
-=============================================================
+.. rst-class:: german-source
 
-*Wenn man aus irgend einem Fußpunkte* :math:`P` *der Perpendikel im spitzwinkligen Dreieck* :math:`ABC` *in der Seite* :math:`AB` *auf die beiden andern Seiten* :math:`AC, BC` *die Senkrechten* :math:`PG, PH` *fällt* (*Fig. 16*); *so ist die gerade Linie* :math:`GH`, *welche die Fußpunkte dieser Senkrechten verbindet, gleich dem halben Umfang des Dreiecks* :math:`MNP`, *welches die Fußpunkte jener Perpendikel des Dreiecks* :math:`ABC` *bilden.*
+8. Satz.
+--------
 
-Man verlängere die :math:`PG, PH`, bis sie die Verlängerung von :math:`MN` in :math:`J` und :math:`K` schneiden. Da :just:`(III. 22.) <III.22>` um das Viereck :math:`CNOM` ein Kreis beschrieben werden kann, so ist :just:`(III. 21.) <III.21>` :math:`\widehat{CMN} = \widehat{CON}`; eben so ist :math:`\widehat{BMP} = \widehat{BOP}`; folglich :just:`(I. 15.) <I.15>` :math:`\widehat{CMN} = \widehat{BMP}` und also auch :math:`\widehat{BMK} = \widehat{BMP}`. Nun ist aber :math:`PH` senkrecht auf :math:`BC`, also :just:`(I. 26.) <I.26>` :math:`MP = MK` und :math:`PH = HK`. Eben so wird bewiesen, daß :math:`NP = NJ` und :math:`PG = GJ`.
+*[Fig. 16.]*
 
-.. folio:: 8.–9. Satz.
-   :page: 62
+Wenn man aus irgend einem Fußpunkte :math:`P` der Perpendikel im spitzwinkligen Dreieck :math:`ABC` in der Seite :math:`AB` auf die beiden andern Seiten :math:`AC`, :math:`BC` die Senkrechten :math:`PG`, :math:`PH` fällt; so ist die gerade Linie :math:`GH`, welche die Fußpunkte dieser Senkrechten verbindet, gleich dem halben Umfang des Dreiecks :math:`MNP`, welches die Fußpunkte jener Perpendikel des Dreiecks :math:`ABC` bilden.
 
-Da also :math:`G, H` die Mitten von :math:`PJ, PK` sind, so geht :just:`(VI. 2.) <VI.2>` :math:`GH` mit :math:`JK` parallel, also ist :just:`(VI. 4.) <VI.4>` :math:`PG : GH = PJ : JK`. Nun ist aber :math:`PJ = 2\,PG`, also auch :math:`JK = 2\,GH` und folglich weil :math:`JK = MN + MP + NP`, so ist :math:`GH = \frac{1}{2}(MN + MP + NP)`.
+Man verlängere die :math:`PG`, :math:`PH`, bis sie die Verlängerung von :math:`MN` in :math:`J` und :math:`K` schneiden. Da (III. 22.) um das Viereck :math:`CNOM` ein Kreis beschrieben werden kann, so ist (III. 21) :math:`C\hat{M}N = C\hat{O}N`; eben so ist :math:`B\hat{M}P = B\hat{O}P`; folglich (I. 15.) :math:`C\hat{M}N = B\hat{M}P` und also auch :math:`B\hat{M}K = B\hat{M}P`. Nun ist aber :math:`PH` senkrecht auf :math:`BC`, also (I. 26.) :math:`MP = MK` und :math:`PH = HK`. Eben so wird bewiesen, daß :math:`NP = NJ` und :math:`PG = GJ`.
+
+Da also :math:`G, H` die Mitten von :math:`PJ, PK` sind, so geht (VI. 2.) :math:`GH` mit :math:`JK` parallel, also ist (VI. 4.) :math:`PG : GH = PJ : JK`. Nun ist aber :math:`PJ = 2PG`, also auch :math:`JK = 2GH` und folglich weil :math:`JK = MN + MP + NP`, so ist :math:`GH = \frac{1}{2}(MN + MP + NP)`.

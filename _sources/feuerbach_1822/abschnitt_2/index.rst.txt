@@ -1,23 +1,25 @@
 :layout: book
-:canonical_id: Section II
-:breadcrumb_title: Section II
 :order: 3
-:title: Second Section: The Orthocenter, Orthic Triangle & Inradius ρ (§§ 19–48)
-:excerpt: Orthocenter O as incenter of Fagnano's minimal-perimeter orthic triangle MNP, the signed orthic inradius ρ = 2R cos α cos β cos γ, orthic circumradius R/2, and corner sub-circles (§§ 19–48).
-:card_image: _static/constructions/nine_point_circle.svg
+:breadcrumb_title: Section II (§§ 19–44)
+:title: Section II: The Orthocenter & Orthic Triangle (§§ 19–44)
+:tracks: English: index | Summary: summary
+:folios: 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0049
+:page: 15–29
+:excerpt: Complete trigonometric and metric theory of the orthocenter O, orthic triangle MNP, orthic inradius ρ = 2R cos α cos β cos γ, sub-triangles, and corner reflections M', N', P' (§§ 19–44, pp. 15–29, Tab. I Figs. 2–5).
+:card_image: sec_19/0085.g2.svg
+:media_style: vector
 
-.. _fb-02:
-.. _fb-02-container:
+.. _feuerbach-abschnitt-2:
 
-Second Section: The Orthocenter, Orthic Triangle & Inradius ρ (§§ 19–48)
-========================================================================
+Section II: The Orthocenter & Orthic Triangle (§§ 19–44)
+========================================================
 
-.. rubric:: Karl Wilhelm Feuerbach — *Properties of Several Remarkable Points of the Rectilinear Triangle* (1822, pp. 15–32, Fig. 2–5)
-
-Section II investigates the orthocenter O = X(4) and Fagnano's minimal-perimeter orthic triangle MNP (§ 19). Feuerbach introduces the signed orthic inradius rho = 2R cos alpha cos beta cos gamma as a fundamental third radius invariant (§ 24), discovers that the circumradius of MNP is R/2 (the nine-point radius, § 26), expresses the side-square sum as 8R^2 + 4rho R (§ 27), and proves that the orthocentric sub-triangles BCO, ACO, ABO all share circumradius R (§ 33) and constant power 2rho R (§ 35).
-
-Sections
---------
+.. rubric:: *Zweiter Abschnitt* (pp. 15–29, §§ 19–44, Tab. I Figs. 2–5)
 
 .. collection::
    :sort: order
+
+.. toctree::
+   :hidden:
+
+   summary

@@ -1,33 +1,64 @@
 :layout: book
+:type: notes
 :canonical_id: 9. Satz (Notes)
 :breadcrumb_title: Notes
 :order: 6
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0082
+:page: 62
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
 .. _fb-05-notes:
 .. _fb-notes-anhang-09:
 
-9th Proposition (9. Satz): Pure Euclidean Proof of the Nine-Point Circle — Notes
-================================================================================
+Critical & Symbolic Notes — Synthetic Appendix, 9th Proposition
+===============================================================
 
-.. rubric:: Historical, Philological & Symbolic Commentary
+.. rubric:: All Nine Points, Historical Priority & Exact Symbolic Verification (Folio 0082, Tab. IV Fig. 17)
 
-GEOMETOR Commentary & Symbolic Notes
-------------------------------------
+1. All Nine Concyclic Points Revealed in a Single Synthetic Proof
+-----------------------------------------------------------------
 
-1. Did Feuerbach Already Construct the Euler Midpoints in 1822?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Although the enunciation of **9. Satz** (p. 62, folio ``0082``) names only the circumcircle of the :term:`orthic triangle <orthic-triangle>` :math:`\triangle MNP` and its center :math:`L = \operatorname{mid}(OK)`, :person:`Feuerbach <feuerbach>`'s proof constructively exhibits **all three triads** of the :term:`Nine-Point Circle <nine-point-circle>`:
 
-A widespread claim in mathematical history asserts that :person:`Feuerbach <feuerbach>` noticed only *six* points on the nine-point circle (the three altitude feet and three side midpoints) and that the three Euler midpoints were only added later by Olry Terquem (1842).
+1. The three **side midpoints** (represented by :math:`D = \operatorname{mid}(AB)`, proven at distance :math:`DL = \frac{1}{2}CK = \frac{1}{2}R`).
+2. The three **Euler midpoints** between vertices and orthocenter (represented by :math:`J = \operatorname{mid}(CO)`, proven diametrally opposite :math:`D` with :math:`JL = DL = \frac{1}{2}R` and :math:`JD = CK = R`).
+3. The three **altitude feet** (:math:`P` via :math:`LP = LD = \frac{1}{2}R`, and cyclically :math:`M, N`).
 
-**Inspection of page 62 (`9. Satz`) refutes that claim!**
+Historically, this circle had been discovered independently in 1820–1821 by :person:`Charles Julien Brianchon <brianchon>` and :person:`Jean-Victor Poncelet <poncelet>` (:cite:`Brianchon & Poncelet 1821 <brianchon_poncelet_1821>`), was rediscovered and enriched with the fourfold tangency theorem (**§ 57**) by :person:`Feuerbach <feuerbach>` in 1822, and received its enduring name (*cercle des neuf points*) twenty years later from :person:`Olry Terquem <terquem>` (:cite:`Terquem 1842 <terquem_1842>`). For modern synthetic treatments of both this proof and synthetic proofs of Feuerbach's tangency theorem itself, see :person:`Nathan Altshiller-Court <altshiller-court>` (:cite:`College Geometry, Ch. IV–V <altshiller_court_1952>`).
 
-Feuerbach's synthetic construction explicitly draws line :math:`DL` from side midpoint :math:`D = \operatorname{mid}(AB)` through :math:`L = \operatorname{mid}(OK)` to meet altitude :math:`CP` at :math:`J`. By congruent triangles :math:`\triangle OLJ \cong \triangle KLD` :just:`[I. 26] <I.26>`:
+2. Exact Rational Verification on the Canonical (15, 13, 14) Triangle
+---------------------------------------------------------------------
 
-* :math:`OJ = KD = \frac{1}{2}CO` — **so** :math:`J` **is literally the Euler midpoint** :g:`E_3 <0038.g1:E3>` bisecting :math:`CO`!
-* :math:`JL = DL = \frac{1}{2}CK = \frac{1}{2}R` — **so** :math:`J` lies at distance :math:`\frac{1}{2}R` from :math:`L`, diametrically opposite :math:`D`!
+In ``geometor.feuerbach.tangency.construct_nine_point_circle``, for :math:`A = (0, 0)`, :math:`B = (14, 0)`, :math:`C = (5, 12)` (:math:`R = \frac{65}{8}`):
 
-2. Reflection Unfolding in 8. Satz (Schwarz Anticipation)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* :math:`O = X(4) = (5, \frac{15}{4})`, :math:`K = X(3) = (7, \frac{33}{8})`, so :math:`L = X(5) = \operatorname{mid}(OK) = (6, \frac{63}{16})`.
+* Side midpoint :math:`D = (7, 0)`, Euler midpoint :math:`J = \operatorname{mid}(CO) = (5, \frac{63}{8})`, altitude foot :math:`P = (5, 0)`, and midpoint foot :math:`E = (6, 0)` (confirming :math:`PE = DE = 1`).
+* Exact :term:`quadrance <quadrance>` from :math:`L` to every one of the nine points:
 
-In `8. Satz` (pp. 61–62), dropping perpendiculars :math:`PG, PH` from an altitude foot :math:`P` onto the other two sides and prolonging them to :math:`J, K` unfolds the perimeter of :math:`\triangle MNP` into a single straight line :math:`JK = 2\,GH`. This reflection construction directly anticipated H. A. Schwarz's famous 1890 reflection solution of :person:`Fagnano <fagnano>`'s problem!
+  .. math::
+
+     Q(L, P) = Q(L, D) = Q(L, J) = Q(L, M) = Q(L, N) = \frac{4225}{256} = \left(\frac{65}{16}\right)^2 = \left(\frac{R}{2}\right)^2.
+
+3. 1822 Witness & Plate Calibration Notes
+-----------------------------------------
+
+* **Folio 0082 (p. 62)**: Line 14 prints a turned ``u`` sort ``nnd`` for ``und`` after :math:`\frac{1}{2}CO` (silently normalized in ``0082.rst`` and logged in ``0082.notes.rst``). Below the closing line sits a centered decorative rule and the ink library stamp *Bayerische Staatsbibliothek München*.
+* **Plate calibration (``0091.g4.svg``)**: Pure 6-DOF Euclidean construction calibrated against **Tab. IV, Fig. 17** at ``99.9%`` stroke-to-ink overlap.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - 1822 p.
+     - Calibrated Assets
+     - Witness Notes & Archival Links
+   * - `0082 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0082.png>`__
+     - 62
+     - —
+     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0082.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0082.notes.rst>`__)

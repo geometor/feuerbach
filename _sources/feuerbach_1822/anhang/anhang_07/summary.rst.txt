@@ -1,22 +1,23 @@
 :layout: book
+:type: summary
 :canonical_id: 7. Satz (Summary)
 :breadcrumb_title: Summary
 :order: 4
-:tracks: English: index | German: de | Summary: summary | Notes: notes
+:folios: 0081
+:page: 61
+:tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
 .. _fb-summary-anhang-07:
 
-7th Proposition (7. Satz): Sum of Squared Sides AB² + AC² + BC² = 8R² + 4ρR — Summary
-=====================================================================================
+Summary — Synthetic Appendix, 7th Proposition (7. Satz)
+=======================================================
 
-.. rubric:: Mathematical Overview — *7. Satz: Summe der Seitenquadrate AB² + AC² + BC² = 8R² + 4ρR*
+.. rubric:: Mathematical Overview — *7. Satz: Summe der Seitenquadrate a² + b² + c² = 8R² + 4ρR* (p. 61, Tab. IV Fig. 15)
 
-Section Overview
-----------------
+The **7th Proposition (*7. Satz*)** gives a pure Euclidean Book II + Book VI proof of the squared-sides identity (**§ 28**):
 
-* **7th Proposition (7. Satz) — Side Squares Sum**:
-  *The sum of the squares on the sides of an acute triangle equals twice the square on the circumdiameter plus the rectangle of circumdiameter and orthic diameter:*
+.. math::
 
-  .. math::
+   AB^2 + AC^2 + BC^2 = 8R^2 + 4\rho R = 2(2R)^2 + (2R)(2\rho).
 
-     \overline{AB}^2 + \overline{AC}^2 + \overline{BC}^2 = 8R^2 + 4\rho R.
+Combining :ref:`Euclid II.5 <euclid:ii.5>` on the bisected base :math:`AB`, similar right triangles (:ref:`VI.4 <euclid:vi.4>`, :ref:`VI.16 <euclid:vi.16>`), :ref:`II.3 <euclid:ii.3>`, :ref:`I.47 <euclid:i.47>`, :ref:`II.4 <euclid:ii.4>`, and Apollonius's median law (corollary of :ref:`II.12 <euclid:ii.12>` / :ref:`II.13 <euclid:ii.13>`), Feuerbach reduces :math:`AB^2 + AC^2 + BC^2` directly to :math:`2(AB^2 + CO^2) + 2CO \cdot OP`, where the **2nd Proposition** supplies :math:`4R^2` and the **6th Proposition** supplies :math:`2\rho R`.
