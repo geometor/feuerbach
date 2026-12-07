@@ -9,10 +9,10 @@
 
 .. _fb-notes-anhang-05:
 
-Critical & Symbolic Notes — Synthetic Appendix, 5th Proposition
-===============================================================
+Proposition 5 — Notes
+=====================
 
-.. rubric:: Logical Place in the Synthetic Chain & Exact Verification (Folio 0080, p. 60)
+.. rubric:: Orthic Area Ratio — Logical Place in the Synthetic Chain & Exact Verification (Folio 0080, p. 60)
 
 1. Synthetic Replacement of § 25
 --------------------------------
@@ -28,20 +28,6 @@ With :math:`\triangle ABC = 84`, :math:`R = \frac{65}{8}`, :math:`\rho = \frac{9
 
    \frac{\triangle MNP}{\triangle ABC} = \frac{16632 / 845}{84} = \frac{198}{845} = \frac{99 / 52}{65 / 8} = \frac{\rho}{R}.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0080 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0080.png>`__
-     - 60
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0080.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0080.notes.rst>`__)
+   **Archival Provenance:** Folio ``0080`` (p. 60) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/anhang/anhang_05>`_.

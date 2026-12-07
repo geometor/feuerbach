@@ -1,9 +1,9 @@
 .. _fb-notes-s02:
 
-§ 2. L'Huilier's Product Law — Scholarly & Symbolic Notes
-=========================================================
+§ 2 — Notes
+===========
 
-.. rubric:: Bibliographic Provenance, Geometric Mean Formulation & Rational Check (p. 2)
+.. rubric:: L'Huilier's Product Law & Sign Symmetry — Bibliographic Provenance, Geometric Mean Formulation & Rational Check (p. 2)
 
 1. L'Huilier's 1810 Citation
 ----------------------------

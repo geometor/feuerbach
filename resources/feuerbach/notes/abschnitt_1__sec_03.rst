@@ -1,9 +1,9 @@
 .. _fb-notes-s03:
 
-§§ 3–7. Symmetric Polynomial Laws — Scholarly & Symbolic Notes
-==============================================================
+§§ 3–7 — Notes
+==============
 
-.. rubric:: 1822 Witness Errata, Euler Symmetric-Polynomial Bridge & Rational Verification (pp. 3–5)
+.. rubric:: Symmetric Polynomial Laws of the Tritangent Radii — 1822 Witness Errata, Euler Bridge & Rational Verification (pp. 3–5)
 
 1. Press Correction in § 7 (p. 4, Folio `0024`)
 -----------------------------------------------

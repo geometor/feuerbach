@@ -1,9 +1,9 @@
 .. _fb-summary-s71:
 
-Summary — §§ 71–90: Corner Incircles, Triangle O'O''O''' & Reciprocal Center Duality
-====================================================================================
+§§ 71–90 — Summary
+==================
 
-.. rubric:: Mathematical Overview — *Fünfter Abschnitt, §§. 71–90* (pp. 48–57, Tab. III Fig. 11–13 & Tab. I Fig. 5)
+.. rubric:: Corner Incircles, Triangle O'O''O''' & Reciprocal Center Duality with Contact Triangle DEF (pp. 48–57, *Tab. III Figs. 11–13*)
 
 The sweeping closing sequence of the Fifth Section (**§§ 71–90**) analyzes the three corner subtriangles :math:`\triangle ANP, \triangle BMP, \triangle CMN` cut off by the :term:`orthic triangle <orthic-triangle>` :math:`\triangle MNP`, culminating in an extraordinary half-turn duality between the corner-incenter triangle :math:`\triangle O'O''O'''` and the contact triangle :math:`\triangle DEF`:
 

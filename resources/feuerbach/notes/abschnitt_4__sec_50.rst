@@ -1,9 +1,9 @@
 .. _fb-notes-s50:
 
-§ 50: Sum of Circumcenter–Tritangent Quadrances (12R²) — Notes
-==============================================================
+§ 50 — Notes
+============
 
-.. rubric:: Symbolic Verification, Orthocentric Quadrangle Context & Heronian (15, 13, 14) Benchmark
+.. rubric:: Circumcenter Quadrance Sum (12R²) — Symbolic Verification, Orthocentric Quadrangle Context & Heronian Benchmark (p. 34)
 
 1. Textual & Structural Notes
 -----------------------------

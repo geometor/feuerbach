@@ -1,9 +1,9 @@
 .. _fb-summary-anhang-06:
 
-Summary — Synthetic Appendix, 6th Proposition (6. Satz)
-=======================================================
+Proposition 6 — Summary
+=======================
 
-.. rubric:: Mathematical Overview — *6. Satz: Rechteck der Höhenabschnitte CO · OP = 2Rρ* (p. 60, Tab. IV Fig. 15)
+.. rubric:: Pure Euclidean Proof of the Orthic Incenter O & Altitude-Segment Rectangle CO · OP = 2Rρ (p. 60, *Tab. IV Fig. 15*)
 
 The **6th Proposition (*6. Satz*)** delivers a two-stage pure Euclidean proof of the altitude-segment product law (**§ 37**):
 

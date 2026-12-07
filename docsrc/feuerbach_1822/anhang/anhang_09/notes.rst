@@ -10,10 +10,10 @@
 .. _fb-05-notes:
 .. _fb-notes-anhang-09:
 
-Critical & Symbolic Notes — Synthetic Appendix, 9th Proposition
-===============================================================
+Proposition 9 — Notes
+=====================
 
-.. rubric:: All Nine Points, Historical Priority & Exact Symbolic Verification (Folio 0082, Tab. IV Fig. 17)
+.. rubric:: Synthetic Nine-Point Circle — All Nine Points, Historical Priority & Exact Symbolic Verification (Folio 0082, Tab. IV Fig. 17)
 
 1. All Nine Concyclic Points Revealed in a Single Synthetic Proof
 -----------------------------------------------------------------
@@ -45,20 +45,6 @@ In ``geometor.feuerbach.tangency.construct_nine_point_circle``, for :math:`A = (
 * **Folio 0082 (p. 62)**: Line 14 prints a turned ``u`` sort ``nnd`` for ``und`` after :math:`\frac{1}{2}CO` (silently normalized in ``0082.rst`` and logged in ``0082.notes.rst``). Below the closing line sits a centered decorative rule and the ink library stamp *Bayerische Staatsbibliothek München*.
 * **Plate calibration (``0091.g4.svg``)**: Pure 6-DOF Euclidean construction calibrated against **Tab. IV, Fig. 17** at ``99.9%`` stroke-to-ink overlap.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0082 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0082.png>`__
-     - 62
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0082.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0082.notes.rst>`__)
+   **Archival Provenance:** Folio ``0082`` (p. 62) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/anhang/anhang_09>`_.

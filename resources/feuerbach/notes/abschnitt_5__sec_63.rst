@@ -1,9 +1,9 @@
 .. _fb-notes-s63:
 
-Critical & Symbolic Notes — §§ 63–70: Contact-Orthic Chain & Fraktur Radii
-==========================================================================
+§§ 63–70 — Notes
+================
 
-.. rubric:: Philological Apparatus, 1822 Errata & Exact Symbolic Verification (Folios 0063–0067, Tab. III Fig. 9–10)
+.. rubric:: Contact-Orthic Chain & Fraktur Radii — Philological Apparatus, 1822 Errata & Exact Symbolic Verification (pp. 43–47, Tab. III Figs. 9–10)
 
 1. Angle-Doubling Involution & Homothety (§ 63)
 -----------------------------------------------

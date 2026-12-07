@@ -10,10 +10,10 @@
 .. _fb-04-summary:
 .. _fb-summary-s61:
 
-Summary — §§ 61–62: Mean Geometric Proportionality of ΔMNP and ΔABC
-===================================================================
+§§ 61–62 — Summary
+==================
 
-.. rubric:: Mathematical Overview — *Fünfter Abschnitt, §§. 61–62. Mittlere Proportionalität des Dreiecks MNP* (pp. 41–42, Fig. 8)
+.. rubric:: Mean Geometric Proportionality & Homothetic Parallelism of Triangles ABC, MNP, and def (pp. 41–42, *Tab. III Fig. 8*)
 
 Opening the Fifth Section of :cite:`Feuerbach (1822) <feuerbach_1822>`, §§ 61–62 combine the contact-triangle area law (§ 8) with the :term:`orthic triangle <orthic-triangle>` circumradius (:math:`\frac{1}{2}R`, § 26) and area ratio (§ 25) to establish two fundamental homothety and proportionality theorems:
 

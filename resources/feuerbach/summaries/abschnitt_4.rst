@@ -1,9 +1,9 @@
 .. _fb-abschnitt-4-summary:
 
-Fourth Section: Determination of the Mutual Position of the Principal Points — Summary
-======================================================================================
+Fourth Section — Summary
+========================
 
-.. rubric:: *Vierter Abschnitt: Bestimmung der gegenseitigen Lage der vornehmsten bisher betrachteten Punkte* — :person:`Karl Wilhelm Feuerbach <feuerbach>` (1822, §§ 49–60, pp. 33–41, *Tab. II, Fig. 7*)
+.. rubric:: Mutual Center Quadrances, The Nine-Point Circle, Feuerbach's Fourfold Tangency Theorem (§ 57) & The Euler Line (§§ 49–60, pp. 33–41, *Tab. II Fig. 7*)
 
 Section Overview
 ----------------

@@ -1,20 +1,20 @@
 :layout: book
 :canonical_id: 8. Satz
-:breadcrumb_title: 8. Satz
+:breadcrumb_title: Proposition 8
 :order: 5
 :folios: 0081, 0082
 :page: 61–62
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
-:excerpt: 8th Proposition (8. Satz): Pure Euclidean reflection unfolding proving that the pedal segment GH from altitude foot P equals half the perimeter of orthic triangle MNP (pp. 61–62).
+:excerpt: Pure Euclidean reflection unfolding proving that the pedal segment GH from altitude foot P equals half the perimeter of orthic triangle MNP (pp. 61–62).
 :card_image: 0091.g3.svg
 :media_style: vector
 
 .. _fb-en-anhang-8:
 
-8th Proposition (8. Satz): Reflection Unfolding of the Orthic Perimeter GH = ½(MN + MP + NP)
-============================================================================================
+Proposition 8
+=============
 
-.. rubric:: Karl Wilhelm Feuerbach — *Synthetic Appendix, 8th Proposition* (1822, pp. 61–62, Tab. IV, Fig. 16)
+.. rubric:: Sixth Section (pp. 61–62, Tab. IV Fig. 16)
 
 .. picture:: 0091.g3.svg
    :alt: Tab. IV, Fig. 16 — Synthetic Appendix 8th Proposition: triangle ABC, orthic triangle MNP, perpendiculars PG and PH prolonged to J and K on line MN, and segment GH parallel to JK

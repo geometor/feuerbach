@@ -1,9 +1,9 @@
 .. _fb-notes-s49:
 
-§ 49: Distances from the Circumcenter K to S, S', S'', S''' — Notes
-===================================================================
+§ 49 — Notes
+============
 
-.. rubric:: Historical Citations, Sign-Negation Principle & Exact Heronian (15, 13, 14) Grounding
+.. rubric:: Circumcenter–Tritangent Quadrances (Euler–Fuß) — Historical Citations, Sign-Negation Principle & Heronian Grounding (pp. 33–34)
 
 1. Historical & Philological Apparatus
 --------------------------------------

@@ -2,14 +2,14 @@
 :type: de
 :language: de
 :canonical_id: §§ 71–90
-:breadcrumb_title: §§ 71–90
+:breadcrumb_title: §§. 71–90.
 :order: 3
 :folios: 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077
 :page: 48–57
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§§. 71–90. Weitere Punktsysteme, Inkreise und Abstandssätze
-===========================================================
+§§. 71–90.
+==========
 
 .. rst-class:: german-source
 

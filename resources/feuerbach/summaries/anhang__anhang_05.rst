@@ -1,9 +1,9 @@
 .. _fb-summary-anhang-05:
 
-Summary — Synthetic Appendix, 5th Proposition (5. Satz)
-=======================================================
+Proposition 5 — Summary
+=======================
 
-.. rubric:: Mathematical Overview — *5. Satz: Flächenverhältnis des Höhenfußpunktdreiecks* (p. 60, Tab. IV Fig. 15)
+.. rubric:: Pure Euclidean Proof of the Orthic Area Ratio ΔMNP : ΔABC = ρ : R (p. 60, *Tab. IV Fig. 15*)
 
 The **5th Proposition (*5. Satz*)** gives a three-line pure Euclidean proof of the :term:`orthic triangle <orthic-triangle>` area law proved trigonometrically in **§ 25**:
 

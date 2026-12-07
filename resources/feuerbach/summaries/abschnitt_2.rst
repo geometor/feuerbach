@@ -1,9 +1,9 @@
 .. _fb-abschnitt-2-summary:
 
-Second Section: The Orthocenter and Orthic Triangle (§§ 19–44) — Summary
-========================================================================
+Second Section — Summary
+========================
 
-.. rubric:: Analytical Overview of *Zweiter Abschnitt* (pp. 15–29, *Tab. I Fig. 2–5*)
+.. rubric:: Orthocenter O, Fagnano's Minimal-Perimeter Orthic Triangle MNP, Orthic Inradius ρ & Corner Orthocenters (§§ 19–44, pp. 15–29, *Tab. I Figs. 2–5*)
 
 Executing the dualization announced in § 18, Section II studies an arbitrary triangle :math:`\triangle ABC`, its altitudes :math:`AM, BN, CP` meeting at the orthocenter :math:`O = X(4)`, and its :term:`orthic triangle <orthic-triangle>` :math:`\triangle MNP` across four units (concluding at **§ 44** on p. 29):
 

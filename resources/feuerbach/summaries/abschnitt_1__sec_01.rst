@@ -1,10 +1,10 @@
 .. _fb-01-summary:
 .. _fb-summary-s01:
 
-§ 1. The Four Tritangent Circles — Summary
-==========================================
+§ 1 — Summary
+=============
 
-.. rubric:: Analytical Synopsis of § 1 (*Tab. I, Fig. 1* · pp. 1–2)
+.. rubric:: The Four Tritangent Circles & Excentral Orthocentric Duality (pp. 1–2, *Tab. I Fig. 1*)
 
 1. **The Four Tritangent Circles**: Every plane triangle :math:`\triangle ABC` admits four :term:`tritangent circles <tritangent-circles>` tangent to the three side lines: the internal incircle centered at :math:`S = X(1)` (intersection of the internal angle bisectors, :ref:`Euclid IV.4 <euclid:iv.4>`) and three excircles centered at :math:`S', S'', S'''` (each formed by one internal bisector and two exterior supplementary-angle bisectors).
 2. **Collinearity & Orthogonality Duality**: Because internal and external bisectors at each vertex are mutually perpendicular (:ref:`Euclid I.13 <euclid:i.13>`):

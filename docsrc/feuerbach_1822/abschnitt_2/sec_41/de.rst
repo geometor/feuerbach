@@ -2,14 +2,14 @@
 :type: de
 :language: de
 :canonical_id: §§ 41–44
-:breadcrumb_title: §§ 41–44
+:breadcrumb_title: §§. 41–44.
 :order: 4
 :folios: 0048, 0049
 :page: 28–29
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§§. 41–44. Spiegelpunkte M', N', P' und Sechsecks-Eigenschaften
-===============================================================
+§§. 41–44.
+==========
 
 .. rst-class:: german-source
 

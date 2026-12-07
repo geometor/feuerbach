@@ -1,10 +1,10 @@
 .. _fb-04-notes:
 .. _fb-notes-s61:
 
-Critical & Symbolic Notes — §§ 61–62: Mean Geometric Proportionality
-====================================================================
+§§ 61–62 — Notes
+================
 
-.. rubric:: Philological Apparatus, Homothetic Geometry & Exact Symbolic Verification (Folios 0061–0062, Tab. III Fig. 8)
+.. rubric:: Mean Geometric Proportionality — Philological Apparatus, Homothetic Geometry & Exact Symbolic Verification (pp. 41–42, Tab. III Fig. 8)
 
 1. Homothetic Parallelism in § 61 (Acute & Obtuse Cases)
 --------------------------------------------------------

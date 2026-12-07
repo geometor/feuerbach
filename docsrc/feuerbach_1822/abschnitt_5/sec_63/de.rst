@@ -2,14 +2,14 @@
 :type: de
 :language: de
 :canonical_id: §§ 63–70
-:breadcrumb_title: §§ 63–70
+:breadcrumb_title: §§. 63–70.
 :order: 2
 :folios: 0063, 0064, 0065, 0066, 0067
 :page: 43–47
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§§. 63–70. Fußpunktsdreiecke der Berührungspunkte und ähnliche Kreise
-=====================================================================
+§§. 63–70.
+==========
 
 .. rst-class:: german-source
 

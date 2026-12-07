@@ -9,8 +9,8 @@
 
 .. _fb-summary-tabulae:
 
-Summary — Tabulae I–IV (1822 Copperplates & Interactive Vector Gallery)
-=======================================================================
+Plates I–IV — Summary
+=====================
 
 .. rubric:: Archival Copperplate Atlas & 17-Figure Vector Reconstruction (Folios 0085, 0087, 0089, 0091)
 

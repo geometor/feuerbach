@@ -2,6 +2,14 @@
 Changelog
 =========
 
+0.2.1
+-----
+*2026-12-06*
+
+- **Publication-Grade Title & Track-Language Parity**: Verified all 7 collection containers, 3 front/back-matter units, and 25 numbered paragraph/proposition units directly against the 1822 Nuremberg BSB 300-DPI scans (``0005``–``0085``), restoring Feuerbach's exact 1822 *Erster*–*Sechster Abschnitt* headings verbatim, replacing invented/mismatched German and English subtitles on unheaded units with authentic 1822 numbering (``§. 2.`` / ``§ 2``, ``5. Satz.`` / ``Proposition 5``), establishing 1-to-1 H2 parity across all 28 units, removing ``:math:`` from H1 headings, and moving all rich topical descriptions cleanly into ``:excerpt:``, ``summary.rst`` (``.. rubric::``), and ``notes.rst``.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/feuerbach/assemble.py`` to use shared ``render_provenance_colophon``, hoisted section-opening German headings into clean rubrics without duplicate H1s, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, and added ``test_title_parity_1822_primary_sources`` in ``tests/test_assemble.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (511/511 badges resolved), ``pytest`` (9 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.0
 -----
 *2026-12-03*

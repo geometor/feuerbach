@@ -1,10 +1,10 @@
 .. _fb-05-summary:
 .. _fb-summary-anhang-09:
 
-Summary — Synthetic Appendix, 9th Proposition (9. Satz)
-=======================================================
+Proposition 9 — Summary
+=======================
 
-.. rubric:: Mathematical Overview — *9. Satz: Synthetischer Beweis des Neunpunktekreises* (p. 62, Tab. IV Fig. 17)
+.. rubric:: Pure Euclidean Proof of the Nine-Point Circle Centered at L = mid(OK) with Radius R/2 (p. 62, *Tab. IV Fig. 17*)
 
 Closing the 1822 monograph on its final text page (p. 62, folio ``0082``), the **9th Proposition (*9. Satz*)** delivers :person:`Feuerbach <feuerbach>`'s pure Euclidean proof of the :term:`Nine-Point Circle <nine-point-circle>` (proved analytically in §§ 26, 54–56, and paired with Feuerbach's fourfold tangency theorem in § 57):
 

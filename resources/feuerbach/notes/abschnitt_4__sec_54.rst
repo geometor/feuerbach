@@ -1,10 +1,10 @@
 .. _fb-03-notes:
 .. _fb-notes-s54:
 
-§§ 54–57: The Nine-Point Circle & Feuerbach's Theorem — Notes
-=============================================================
+§§ 54–57 — Notes
+================
 
-.. rubric:: Philological Erratum (§ 55), Why § 57 Is 100% Unscathed, Priority History & Heronian (15, 13, 14) Proof
+.. rubric:: The Nine-Point Circle & Feuerbach's Theorem — § 55 Printing Slip, Exactness of § 57, Priority History & Heronian Proof (pp. 37–38)
 
 1. Printing Slip in § 55 (Folio ``0057``, p. 37)
 ------------------------------------------------

@@ -1,9 +1,9 @@
 .. _fb-notes-s51:
 
-§ 51: Orthocenter–Tritangent Quadrances (OS² = 2r² − 2ρR) — Notes
-=================================================================
+§ 51 — Notes
+============
 
-.. rubric:: Diagnosis of the 1822 Sign-Substitution Slip, Euler E325 Bridge & Heronian (15, 13, 14) Benchmark
+.. rubric:: Orthocenter–Tritangent Quadrances — Diagnosis of the 1822 Sign-Substitution Slip, Euler E325 Bridge & Heronian Benchmark (pp. 34–36)
 
 1. Root-Cause Diagnosis of Feuerbach's 1822 Excenter Sign Slip (§ 51, p. 35)
 ----------------------------------------------------------------------------

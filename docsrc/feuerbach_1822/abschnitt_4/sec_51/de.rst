@@ -2,19 +2,16 @@
 :type: de
 :language: de
 :canonical_id: § 51
-:breadcrumb_title: § 51
+:breadcrumb_title: §. 51.
 :order: 3
 :folios: 0054, 0055, 0056
 :page: 34–36
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§. 51. Abstände des Höhenschnittpunktes O von S, S', S'', S'''
-==============================================================
+§. 51.
+======
 
 .. rst-class:: german-source
-
-§. 51.
-------
 
 Wenn :math:`O` wie bisher der Durchschnittspunkt der Perpendikel :math:`AM, BN, CP` des Dreiecks :math:`ABC` ist, und man zieht :math:`OS`, so ist:
 

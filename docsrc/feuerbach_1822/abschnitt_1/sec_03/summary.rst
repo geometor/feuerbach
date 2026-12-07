@@ -9,10 +9,10 @@
 
 .. _fb-summary-s03:
 
-§§ 3–7. Symmetric Polynomial Laws of the Tritangent Radii — Summary
-===================================================================
+§§ 3–7 — Summary
+================
 
-.. rubric:: Analytical Synopsis of §§ 3–7 (pp. 3–5)
+.. rubric:: Elementary Symmetric Polynomial Laws of the Four Tritangent Radii (pp. 3–5)
 
 Building immediately on :person:`L'Huilier <lhuilier>`'s product theorem (§ 2), Feuerbach derives the complete elementary symmetric basis of the three exradii :math:`(r', r'', r''')` in terms of the side-length invariants :math:`(a, b, c)`, area :math:`\triangle`, inradius :math:`r`, and circumradius :math:`R`:
 

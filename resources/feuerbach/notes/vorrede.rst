@@ -1,7 +1,7 @@
 .. _fb-00-notes:
 
-Preface — Scholarly & Philological Notes
-========================================
+Preface — Notes
+===============
 
 .. rubric:: Witness Notes, Historical Context & 1822 Typographical Errata (pp. III–XVI)
 

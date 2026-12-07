@@ -1,18 +1,18 @@
-:excerpt: Perpendiculars Am, Bn, Cp from vertices to orthic sides, Bernoulli–Carnot segment-product law, Carnot's sum AO+BO+CO = 2(r+R), orthocenter power 2ρR, distance-square sums, and the equal-circumradius theorem for A, B, C, O (§§ 30–40).
+:excerpt: Perpendiculars Am, Bn, Cp from vertices to orthic sides, Bernoulli–Carnot segment-product law, Carnot's sum AO + BO + CO = 2(r + R), orthocenter power 2ρR, distance-square sums, and the equal-circumradius theorem for A, B, C, O (§§ 30–40).
 
 .. _fb-en-s30:
 
-§§ 30–40. Orthocenter Distances, Power Products, and the Four Equal Circumcircles
-=================================================================================
+§§ 30–40
+========
 
-.. rubric:: Second Section — Orthic Exradii, Carnot's Laws, Orthocenter Power & Circumcircle Congruence (*Tab. I, Fig. 4* · pp. 20–27)
+.. rubric:: Second Section (pp. 20–27, Tab. I Fig. 4)
 
 .. picture:: 0085.g4.svg
    :alt: Tab. I, Fig. 4 — Triangle ABC with altitudes AM, BN, CP meeting at O, orthic triangle MNP, and perpendiculars Am, Bn, Cp dropped from A, B, C onto NP, MP, MN
    :caption: **Tab. I, Fig. 4 (§§ 30–40):** Triangle :g:`ABC <0085.g4:< A B C >>` with altitudes :g:`AM <0085.g4:/ A M />`, :g:`BN <0085.g4:/ B N />`, :g:`CP <0085.g4:/ C P />` concurrent at :g:`O <0085.g4:O>`, :term:`orthic triangle <orthic-triangle>` :g:`MNP <0085.g4:< M N P >>`, and vertex perpendiculars :g:`Am <0085.g4:/ A m />` :math:`\perp` :g:`NP <0085.g4:/ N P />`, :g:`Bn <0085.g4:/ B n />` :math:`\perp` :g:`MP <0085.g4:/ P M />`, :g:`Cp <0085.g4:/ C p />` :math:`\perp` :g:`MN <0085.g4:/ M N />` representing the three exradii of :g:`MNP <0085.g4:< M N P >>`.
 
-§ 30. Vertex Perpendiculars :math:`Am, Bn, Cp` as Exradii of :math:`MNP`
-------------------------------------------------------------------------
+§ 30
+----
 
 If from the vertices :g:`A <0085.g4:A>`, :g:`B <0085.g4:B>`, :g:`C <0085.g4:C>` of triangle :g:`ABC <0085.g4:< A B C >>` (*Fig. 4*) one drops upon the opposite sides :g:`NP <0085.g4:/ N P />`, :g:`MP <0085.g4:/ P M />`, :g:`MN <0085.g4:/ M N />` of triangle :g:`MNP <0085.g4:< M N P >>` the perpendiculars :g:`Am <0085.g4:/ A m />`, :g:`Bn <0085.g4:/ B n />`, :g:`Cp <0085.g4:/ C p />`, then :math:`Am = \frac{2 \triangle ANP}{NP}`, and since from §§ 19 and 23 :math:`NP = a \cos \alpha` and :math:`\triangle ANP = \Delta \cos^2 \alpha`, there results:
 
@@ -49,8 +49,8 @@ both of which relations found here agree completely with those given in §§ 16 
    Am \cdot Bn \cdot Cp &= \rho Q^2 = Q \cdot \triangle MNP \\
    \overline{Am}^2 + \overline{Bn}^2 + \overline{Cp}^2 &= (\rho + 2R)^2 - 2Q^2.
 
-§ 31. Equal Parallelepipeds of the Six Side Segments and Orthic Sides
----------------------------------------------------------------------
+§ 31
+----
 
 If one multiplies together the values of the sides of triangle :g:`MNP <0085.g4:< M N P >>` given in § 19, further the segments :math:`AP = b \cos \alpha`, :math:`BM = c \cos \beta`, :math:`CN = a \cos \gamma` (*Fig. 2*), as well as :math:`BP = a \cos \beta`, :math:`CM = b \cos \gamma`, :math:`AN = c \cos \alpha`, then—because by §§ 23 and 24 :math:`\cos \alpha \cos \beta \cos \gamma = \frac{\triangle MNP}{2\Delta} = \frac{\rho}{2R}`—there results:
 
@@ -70,8 +70,8 @@ The property :math:`AP \cdot BM \cdot CN = AN \cdot BP \cdot CM` is already prov
 
 The equality of the first three products can moreover also be drawn here from the observation that the triangles :math:`ANP`, :math:`BMP`, :math:`CMN` are all similar to triangle :g:`ABC <0085.g4:< A B C >>` :just:`[VI. 4] <euclid:vi.4>`; which is readily evident, since circles can be circumscribed about the quadrilaterals :math:`ANOP`, :math:`CMON` :just:`[III. 22] <euclid:iii.22>`, and thus the angle :math:`APN = ACB`, and so forth.
 
-§ 32. Carnot's Sum of Vertex-to-Orthocenter Distances
------------------------------------------------------
+§ 32
+----
 
 Because the angle :math:`AOP = ABC`, we have :math:`AO = \frac{AP}{\sin \beta}`, and since :math:`AP = b \cos \alpha` and :math:`\sin \beta = \frac{b}{2R}`, it becomes:
 
@@ -103,8 +103,8 @@ If the triangle is obtuse-angled, for example at :g:`C <0085.g4:C>`, then :math:
 
 This theorem is already found in *Carnot's* *Geometrie der Stellung* (see Schumacher's translation, p. 272, Altona, 1810). Below in §§ 71 and 73 we shall also obtain the sum of the distances of this point :g:`O <0085.g4:O>` from the sides of the triangle expressed through circle radii.
 
-§ 33. Opposite Side and Orthocenter-Vertex Quadrance Law :math:`4R^2`
----------------------------------------------------------------------
+§ 33
+----
 
 We have :math:`a^2 + \overline{AO}^2 = a^2 + 4R^2 \cos^2 \alpha`, and if one expresses :math:`\cos \alpha` through the sides, then—because :math:`16\Delta^2 + (-a^2 + b^2 + c^2)^2 = 4b^2 c^2`—there results :math:`a^2 + \overline{AO}^2 = 4R^2`; which same value one will find in like manner for :math:`b^2 + \overline{BO}^2` and :math:`c^2 + \overline{CO}^2`, so that:
 
@@ -114,8 +114,8 @@ We have :math:`a^2 + \overline{AO}^2 = a^2 + 4R^2 \cos^2 \alpha`, and if one exp
 
 That is: in every triangle, the square of each of its sides, together with the square of the distance of the opposite vertex from the intersection point of its perpendiculars, is equal to the square of the diameter of the circumscribed circle.
 
-§ 34. Sum of Squares of the Vertex-to-Orthocenter Distances
------------------------------------------------------------
+§ 34
+----
 
 From the equations obtained in the preceding paragraph there follows immediately:
 
@@ -131,8 +131,8 @@ and if from this one subtracts that obtained in § 27, :math:`a^2 + b^2 + c^2 = 
 
 That is: the sum of the squares of the three distances of the vertices of a triangle :g:`ABC <0085.g4:< A B C >>` from the intersection point of its perpendiculars is equal to the square of the diameter of the circumscribed circle, less the rectangle formed by this diameter and the diameter of the circle inscribed in triangle :g:`MNP <0085.g4:< M N P >>`.
 
-§ 35. Power of the Orthocenter :math:`2\rho R`
-----------------------------------------------
+§ 35
+----
 
 We have :math:`OM = BO \cdot \cos \gamma`, and since from § 32 :math:`BO = 2R \cos \beta`, it follows that:
 
@@ -148,8 +148,8 @@ If one multiplies these values in order by those of :math:`AO, BO, CO` (§ 32), 
 
 That is: the intersection point :g:`O <0085.g4:O>` of the three perpendiculars of triangle :g:`ABC <0085.g4:< A B C >>` divides each of them into two such segments that the rectangle formed by them is equal to twice the rectangle of the two radii of the circle inscribed in triangle :g:`MNP <0085.g4:< M N P >>` and the circle circumscribed about triangle :g:`ABC <0085.g4:< A B C >>`.
 
-§ 36. Parallelepipeds of Orthocenter Distances to Sides and Vertices
---------------------------------------------------------------------
+§ 36
+----
 
 If one multiplies together the values of :math:`OM, ON, OP` as well as those of :math:`AO, BO, CO`, there results:
 
@@ -179,8 +179,8 @@ That is: the parallelepipeds described above stand to one another—specifically
 
 If one reflects that the straight lines :math:`AO, BO, CO` are simultaneously the diameters of the circles circumscribed about triangles :math:`NPO, MPO, MNO` :just:`[III. 31] <euclid:iii.31>`, and the straight lines :math:`OM, ON, OP` are simultaneously the distances of the vertices of triangle :g:`MNP <0085.g4:< M N P >>` from the center :g:`O <0085.g4:O>` of the circle inscribed in it, one will easily observe with the aid of § 26 the coincidence of the first two relations with the first relations in § 11 and § 12, as well as of the relations of §§ 33 and 34 with those of §§ 17 and 16.
 
-§ 37. Pairwise Product Relations Among Orthocenter Segments
------------------------------------------------------------
+§ 37
+----
 
 If one adds together the values of the straight lines :math:`AO, BO, CO` (§ 32) and likewise the products of each pair of them, and further performs the same with the straight lines :math:`OM, ON, OP` (§ 35), there follows—because :math:`\rho = 2R \cos \alpha \cos \beta \cos \gamma` (§ 24):
 
@@ -201,8 +201,8 @@ For a triangle obtuse-angled, for example at :g:`A <0085.g4:A>`, these relations
    -AO \cdot BO - AO \cdot CO + BO \cdot CO &= 2R(OM - ON - OP) \\
    OM \cdot ON + OM \cdot OP - ON \cdot OP &= \overset{(1)}{\rho}(-AO + BO + CO).
 
-§ 38. Sum of Orthocenter Distances to the Sides
------------------------------------------------
+§ 38
+----
 
 We have :math:`\cos \alpha \cos \beta + \cos \alpha \cos \gamma + \cos \beta \cos \gamma = \frac{1}{2}(\cos \alpha + \cos \beta + \cos \gamma)^2 - \frac{1}{2}(\cos^2 \alpha + \cos^2 \beta + \cos^2 \gamma)`. Now, however, (§ 32) :math:`\cos \alpha + \cos \beta + \cos \gamma = \frac{r + R}{R}` and (§§ 23, 24) :math:`\cos^2 \alpha + \cos^2 \beta + \cos^2 \gamma = 1 - 2\cos \alpha \cos \beta \cos \gamma = \frac{R - \rho}{R}`; consequently:
 
@@ -224,8 +224,8 @@ For a triangle :g:`ABC <0085.g4:< A B C >>` obtuse-angled, for example at :g:`A 
 
    R(OM - ON - OP) = r^2 + R\bigl(2r - \overset{(1)}{\rho}\bigr).
 
-§ 39. Sum of Squares of Orthocenter Distances to the Sides
-----------------------------------------------------------
+§ 39
+----
 
 We have:
 
@@ -256,8 +256,8 @@ and since also :math:`Q = \frac{1}{2}(MN + MP + NP)`, there arises from this the
 
 In every acute-angled triangle :g:`ABC <0085.g4:< A B C >>`, the sum of the squares of the distances of point :g:`O <0085.g4:O>` from its sides is equal to the square of the semiperimeter of triangle :g:`MNP <0085.g4:< M N P >>`, less the rectangle formed by the excess of twice the diameter of the circle circumscribed about triangle :g:`ABC <0085.g4:< A B C >>` over the radius of the circle inscribed in triangle :g:`MNP <0085.g4:< M N P >>` and this latter radius.
 
-§ 40. Congruence of the Four Circumcircles of an Orthocentric System
---------------------------------------------------------------------
+§ 40
+----
 
 Because :math:`AB \cdot AO \cdot BO = 4cR^2 \cos \alpha \cos \beta` and :math:`\triangle ABO = cR \cos \alpha \cos \beta`, it follows that the radius of the circle circumscribed about triangle :math:`ABO` :just:`[IV. 5] <euclid:iv.5>` equals :math:`\frac{AB \cdot AO \cdot BO}{4 \triangle ABO} = R`, which same value one finds likewise for each radius of the circles circumscribed about triangles :math:`ACO`, :math:`BCO`; whence one obtains the theorem:
 

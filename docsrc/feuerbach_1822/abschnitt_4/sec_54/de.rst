@@ -2,14 +2,14 @@
 :type: de
 :language: de
 :canonical_id: §§ 54–57
-:breadcrumb_title: §§ 54–57 (Feuerbach's Theorem)
+:breadcrumb_title: §§. 54–57.
 :order: 5
 :folios: 0057, 0058
 :page: 37–38
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§§. 54–57. Der Feuerbachsche Neunpunktekreis und sein Berührungssatz
-====================================================================
+§§. 54–57.
+==========
 
 .. rst-class:: german-source
 

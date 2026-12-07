@@ -2,21 +2,18 @@
 :type: de
 :language: de
 :canonical_id: 1.–4. Satz
-:breadcrumb_title: 1.–4. Satz
+:breadcrumb_title: 1.–4. Satz.
 :order: 1
 :folios: 0078, 0079
 :page: 58–59
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-Sechster Abschnitt (Anhang) — 1. bis 4. Satz
-============================================
+1.–4. Satz.
+===========
+
+.. rubric:: Sechster Abschnitt. Anhang von geometrischen Beweisen einiger bisher gefundenen Sätze.
 
 .. rst-class:: german-source
-
-Sechster Abschnitt.
--------------------
-
-**Anhang von geometrischen Beweisen einiger bisher gefundenen Sätze.**
 
 1. Satz.
 --------

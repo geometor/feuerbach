@@ -4,10 +4,10 @@
 .. _fb-04-en:
 .. _fb-en-s61:
 
-Fifth Section (§§ 61–62): Mean Geometric Proportionality of Triangle MNP and Triangle ABC
-=========================================================================================
+§§ 61–62
+========
 
-.. rubric:: Karl Wilhelm Feuerbach — *Fifth Section: Propositions Arising from Comparative Consideration and Mutual Combination of Those Hitherto Presented* (1822, pp. 41–42, Tab. III, Fig. 8)
+.. rubric:: Fifth Section: Propositions Arising from Comparative Consideration and Mutual Combination of Those Hitherto Presented (pp. 41–42, Tab. III Fig. 8)
 
 .. picture:: 0089.g1.svg
    :alt: Tab. III, Fig. 8 — Triangle ABC, orthic triangle MNP, orthocenter O, orthic incircle def, and excircle arc d'e'f' centered at A
@@ -15,8 +15,8 @@ Fifth Section (§§ 61–62): Mean Geometric Proportionality of Triangle MNP and
 
 .. _fb-en-sec61:
 
-§ 61. Mean Geometric Proportionality and Parallelism of Triangles *ABC*, *MNP*, and *def*
------------------------------------------------------------------------------------------
+§ 61
+----
 
 Let :g:`M <0089.g1:M>`, :g:`N <0089.g1:N>`, :g:`P <0089.g1:P>` in triangle :g:`ABC <0089.g1:< A B C >>` (*Fig. 8*) be the feet of the perpendiculars :g:`AM <0089.g1:/ A M />`, :g:`BN <0089.g1:/ B N />`, :g:`CP <0089.g1:/ C P />` dropped from the vertices :g:`A <0089.g1:A>`, :g:`B <0089.g1:B>`, :g:`C <0089.g1:C>` upon the opposite sides, whose point of intersection is :g:`O <0089.g1:O>`; further, in triangle :g:`MNP <0089.g1:< M N P >>`, let :g:`d <0089.g1:d>`, :g:`e <0089.g1:e>`, :g:`f <0089.g1:f>` be the points of contact of its internally touching circle :g:`(O) <0089.g1:( O d )>`, as well as :g:`d' <0089.g1:d1>`, :g:`e' <0089.g1:e1>`, :g:`f' <0089.g1:f1>` the points of contact of its externally touching circle :g:`(A) <0089.g1:( A d1 )>` situated in the plane of angle :math:`PMN`.
 
@@ -48,8 +48,8 @@ At the same time, by a chain of reasoning similar to that of § 40, one will rec
 
 .. _fb-en-sec62:
 
-§ 62. Ratio of Perimeters of the Nested Contact Triangle *def* and Orthic Triangle *MNP*
-----------------------------------------------------------------------------------------
+§ 62
+----
 
 We have :math:`de = 2\rho \cos \frac{1}{2}NPM`, and because angle :math:`NPM = 180^\circ - 2\gamma`, it becomes:
 

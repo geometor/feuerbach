@@ -9,10 +9,10 @@
 
 .. _fb-notes-berichtigungen:
 
-Critical & Philological Notes — 1822 Corrections (*Berichtigungen*)
-===================================================================
+Corrections — Notes
+===================
 
-.. rubric:: Complete Scholarly Cross-Index of All 12 Printed Errata & Unrecorded Slips (Folio 0083)
+.. rubric:: Complete Scholarly Cross-Index of All 12 Printed 1822 Errata & Unrecorded Slips (Folio 0083)
 
 1. Complete Cross-Index of the Twelve 1822 *Berichtigungen*
 -----------------------------------------------------------
@@ -118,20 +118,6 @@ Inspection of the complete 1822 witness alongside exact SymPy verification revea
 
 In accordance with GEOMETOR's Track Purity discipline, the diplomatic German track (``de.rst``) preserves the 1822 Nuremberg print verbatim (with mechanical turned sorts logged in per-folio ``.notes.rst`` files), while the primary English translation (``index.rst``) incorporates Feuerbach's twelve authorial *Berichtigungen* and verified algebraic emendations so the mathematical argument reads cleanly without hidden error.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0083 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0083.png>`__
-     - 63
-     - —
-     - 1. ``S. 1 Z. 11 v. U.`` (folio ``0021``, ``§. 1.``): ``statt: des lies: der`` (corrects *Durchschnittspunkt des ... Geraden*). (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0083.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0083.notes.rst>`__)
+   **Archival Provenance:** Folio ``0083`` (p. 63) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/berichtigungen>`_.

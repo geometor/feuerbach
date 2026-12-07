@@ -1,20 +1,20 @@
 :layout: book
 :canonical_id: 6. Satz
-:breadcrumb_title: 6. Satz
+:breadcrumb_title: Proposition 6
 :order: 3
 :folios: 0080
 :page: 60
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
-:excerpt: 6th Proposition (6. Satz): Pure Euclidean proof that orthocenter O is the incenter of orthic triangle MNP and divides every altitude CP so that CO · OP = 2Rρ (p. 60).
+:excerpt: Pure Euclidean proof that orthocenter O is the incenter of orthic triangle MNP and divides every altitude CP so that CO · OP = 2Rρ (p. 60).
 :card_image: 0091.g2.svg
 :media_style: vector
 
 .. _fb-en-anhang-6:
 
-6th Proposition (6. Satz): Altitude-Segment Rectangle CO · OP = 2Rρ
-===================================================================
+Proposition 6
+=============
 
-.. rubric:: Karl Wilhelm Feuerbach — *Synthetic Appendix, 6th Proposition* (1822, p. 60, Tab. IV, Fig. 15)
+.. rubric:: Sixth Section (p. 60, Tab. IV Fig. 15)
 
 .. picture:: 0091.g2.svg
    :alt: Tab. IV, Fig. 15 — Triangle ABC in circumcircle (K) showing orthocenter O, orthic inradius OJ ⊥ MP, circumdiameter AG, chord BG, and perpendicular KD

@@ -1,9 +1,9 @@
 .. _fb-summary-s51:
 
-§ 51: Orthocenter–Tritangent Quadrances (OS² = 2r² − 2ρR) — Summary
-===================================================================
+§ 51 — Summary
+==============
 
-.. rubric:: Analytical Overview — *§. 51. Abstände des Höhenschnittpunkts O von S, S', S'', S'''* (pp. 34–36)
+.. rubric:: Orthocenter–Incenter & Excenter Quadrances (OS² = 2r² − 2ρR) (pp. 34–36, *Tab. II Fig. 7*)
 
 Section Overview
 ----------------

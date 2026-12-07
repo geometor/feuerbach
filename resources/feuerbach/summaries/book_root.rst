@@ -3,7 +3,7 @@
 Properties of Remarkable Points of the Rectilinear Triangle — Summary
 =====================================================================
 
-.. rubric:: Analytical Overview of :person:`Karl Wilhelm Feuerbach <feuerbach>`'s 1822 Nuremberg Monograph (pp. I–XVI, 1–63, *Tab. I–IV*, *Fig. 1–17*)
+.. rubric:: Analytical Overview of :person:`Karl Wilhelm Feuerbach <feuerbach>`'s 1822 Nuremberg Monograph (pp. I–XVI, 1–63, *Tab. I–IV*, *Figs. 1–17*)
 
 :cite:`*Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* <feuerbach_1822>` (Nürnberg: Riegel und Wießner, 1822) is one of the founding masterpieces of modern triangle geometry. Written by the twenty-two-year-old :person:`Karl Wilhelm Feuerbach <feuerbach>` and introduced by his Freiburg mentor :person:`Karl Buzengeiger <buzengeiger>`, the monograph unifies the metric theory of the four :term:`tritangent circles <tritangent-circles>`, the orthocenter and :term:`orthic triangle <orthic-triangle>`, the circumcenter, the :term:`Euler line <euler-line>`, and the :term:`nine-point circle <nine-point-circle>`, culminating in **Feuerbach's Theorem (§ 57)**—the fourfold tangency of the nine-point circle to the incircle and all three excircles—followed by a purely synthetic Euclidean *Anhang*.
 

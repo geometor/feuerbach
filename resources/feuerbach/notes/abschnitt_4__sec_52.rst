@@ -1,9 +1,9 @@
 .. _fb-notes-s52:
 
-§§ 52–53: Orthocenter Distance Sum & Circumcenter–Orthocenter Quadrance KO² — Notes
-===================================================================================
+§§ 52–53 — Notes
+================
 
-.. rubric:: Propagation Analysis for § 52, Equivalence with Euler § 18 III & Heronian (15, 13, 14) Benchmark
+.. rubric:: Orthocenter Distance Sum & KO² — Propagation Analysis for § 52, Equivalence with Euler § 18 III & Heronian Benchmark (pp. 36–37)
 
 1. Exact Correction of § 52 vs. 1822 First Edition (Folio ``0056``, p. 36)
 --------------------------------------------------------------------------

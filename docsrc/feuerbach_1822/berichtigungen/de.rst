@@ -2,19 +2,16 @@
 :type: de
 :language: de
 :canonical_id: Berichtigungen
-:breadcrumb_title: Errata (1822)
+:breadcrumb_title: Berichtigungen
 :order: 8
 :folios: 0083
 :page: [63]
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-Berichtigungen (Nürnberg, 1822, S. [63])
-========================================
+Berichtigungen
+==============
 
 .. rst-class:: german-source
-
-Berichtigungen.
----------------
 
 | S. 1 Z. 11 v. U. statt: des lies: der
 | S. 5 Z. 11 v. O. lies das Komma vor *des* nach *Kreises*

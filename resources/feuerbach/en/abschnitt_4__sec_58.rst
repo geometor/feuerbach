@@ -1,18 +1,18 @@
-:excerpt: Linear and quadratic distance sums from the nine-point center L to the four tritangent centers (LS + LS' + LS'' + LS''' = 6R and sum LS_i² = 13R² − 4ρR), and collinearity of the centroid G on KO with its distances to K, O, L, and S, S', S'', S''' (§§ 58–60).
+:excerpt: Linear and quadratic distance sums from the nine-point center L to the four tritangent centers (LS + LS' + LS'' + LS''' = 6R and sum LS_i² = 13R² − 4ρR), and collinearity of the centroid G on the Euler line KO with its distances to K, O, L, and S, S', S'', S''' (§§ 58–60).
 
 .. _fb-en-s58:
 
-§§ 58–60. Linear and Quadratic Distance Sums from L and the Centroid G on KO
-============================================================================
+§§ 58–60
+========
 
-.. rubric:: *§§. 58–60. Abstandssummen vom Neunpunktemittelpunkt L und der Schwerpunkt G auf KO* — :person:`Karl Wilhelm Feuerbach <feuerbach>` (1822, pp. 39–41, *Tab. II, Fig. 7*)
+.. rubric:: Fourth Section (pp. 39–41, Tab. II Fig. 7)
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Euler line OLGK with orthocenter O, nine-point center L, centroid G at the intersection of median Cc and KO, circumcenter K, incenter S with joining segments OS, LS, GS, KS, and excenters S', S'', S'''.
    :caption: *Tab. II, Fig. 7.* — The :term:`Euler line <euler-line>` :g:`OLGK <0087.g1:/ O K />` cut by median :g:`Cc <0087.g1:/ C c />` at centroid :g:`G <0087.g1:G>`, with center distances :g:`OS <0087.g1:/ O S />`, :g:`LS <0087.g1:/ S L />`, :g:`GS <0087.g1:/ S G />`, :g:`KS <0087.g1:/ S K />`, parallel perpendiculars :g:`CP <0087.g1:/ C P />` and :g:`Kc <0087.g1:/ K c />`, and excenters :g:`S' <0087.g1:S'>`, :g:`S'' <0087.g1:S''>`, :g:`S''' <0087.g1:S'''>`.
 
-§ 58.
------
+§ 58
+----
 
 If one takes together the values found for the straight lines :math:`LS, LS', LS'', LS'''`, then (§ 5):
 
@@ -24,8 +24,8 @@ That is: *In every triangle, the center of the circle which passes through the f
 
 .. _fb-en-s59:
 
-§ 59.
------
+§ 59
+----
 
 If one raises the values of the straight lines :math:`LS, LS', LS'', LS'''` to the square and adds them, there comes (§§ 28, 5):
 
@@ -43,8 +43,8 @@ That is, because :math:`\overline{KO}^2 = 4\overline{KL}^2`: *In every triangle,
 
 .. _fb-en-s60:
 
-§ 60.
------
+§ 60
+----
 
 It will not be uninteresting to remark here that, as *Carnot* (loc. cit.) has already found, the center of gravity :g:`G <0087.g1:G>` of the triangle :g:`ABC <0087.g1:< A B C >>` likewise lies in the straight line :g:`KO <0087.g1:/ O K />`, and indeed, after one has divided the same into three equal parts, at the first point of division from :g:`K <0087.g1:K>` onward. For if one draws the straight line :g:`Cc <0087.g1:/ C c />`, which may cut :g:`KO <0087.g1:/ O K />` in :g:`G <0087.g1:G>`, then, because :math:`CO` runs parallel to :g:`Kc <0087.g1:/ K c />`, one has :math:`Gc : GC = Kc : OC` :just:`[I. 29, VI. 4] <euclid:vi.4>`. Now, however, (§ 45) :math:`OC = 2Kc`, therefore also :math:`GC = 2Gc`, whence manifestly :g:`G <0087.g1:G>` is the center of gravity of the triangle :g:`ABC <0087.g1:< A B C >>`. — One will be able to determine from this without difficulty the distances of this point from those considered hitherto. Because :math:`GK = \frac{1}{3} KO, GO = \frac{2}{3} KO, GL = \frac{1}{6} KO`, one has at once (§ 53):
 

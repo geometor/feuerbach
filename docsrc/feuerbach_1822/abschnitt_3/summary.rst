@@ -5,10 +5,10 @@
 
 .. _fb-abschnitt-3-summary:
 
-Third Section: On the Center of the Circle Circumscribed about a Triangle — Summary
-===================================================================================
+Third Section — Summary
+=======================
 
-.. rubric:: *Dritter Abschnitt: Vom Mittelpunkte des Kreises, welcher um ein Dreieck beschrieben ist* — :person:`Karl Wilhelm Feuerbach <feuerbach>` (1822, §§ 45–48, pp. 30–32, *Tab. I, Fig. 6*)
+.. rubric:: The Circumcenter K, Perpendicular Apothems Ka, Kb, Kc & Carnot's Identity (§§ 45–48, pp. 30–32, *Tab. I Fig. 6*)
 
 Section Overview
 ----------------

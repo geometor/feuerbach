@@ -1,9 +1,9 @@
 .. _fb-notes-s30:
 
-§§ 30–40. Orthocenter Distances & Power — Scholarly & Symbolic Notes
-====================================================================
+§§ 30–40 — Notes
+================
 
-.. rubric:: 1822 Print Quirks, Bernoulli & Carnot References, Fig. 4 Calibration & Rational Check (pp. 20–27)
+.. rubric:: Orthocenter Distances & Power — 1822 Print Quirks, Bernoulli & Carnot References, Fig. 4 Calibration & Rational Check (pp. 20–27)
 
 1. 1822 Witness Typography & Compositorial Slips
 ------------------------------------------------

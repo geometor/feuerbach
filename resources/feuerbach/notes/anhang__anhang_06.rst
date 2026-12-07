@@ -1,9 +1,9 @@
 .. _fb-notes-anhang-06:
 
-Critical & Symbolic Notes — Synthetic Appendix, 6th Proposition
-===============================================================
+Proposition 6 — Notes
+=====================
 
-.. rubric:: Synthetic Proof of the Orthic Incenter & Exact Verification (Folio 0080, Tab. IV Fig. 15)
+.. rubric:: Orthic Incenter & Orthocenter Power — Synthetic Proof Analysis & Exact Verification (Folio 0080, Tab. IV Fig. 15)
 
 1. Dual Achievement of 6. Satz
 ------------------------------

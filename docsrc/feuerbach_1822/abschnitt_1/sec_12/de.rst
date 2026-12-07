@@ -2,14 +2,14 @@
 :type: de
 :language: de
 :canonical_id: §§ 12–18
-:breadcrumb_title: §§ 12–18
+:breadcrumb_title: §§. 12–18.
 :order: 5
 :folios: 0029, 0030, 0031, 0032, 0033, 0034
 :page: 9–14
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§§. 12–18. Ankreismittelpunkts-Dreieck, Umkreisradien und Abstandssummen
-========================================================================
+§§. 12–18.
+==========
 
 .. rst-class:: german-source
 

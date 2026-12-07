@@ -1,6 +1,6 @@
 :layout: book
 :canonical_id: Tab. I–IV
-:breadcrumb_title: Tabulae I–IV
+:breadcrumb_title: Plates I–IV
 :order: 9
 :folios: 0085, 0087, 0089, 0091
 :page: Tab. I–IV
@@ -11,15 +11,15 @@
 
 .. _fb-en-tabulae:
 
-Tabulae I–IV (1822 Copperplates & Interactive Vector Gallery, Figs. 1–17)
-=========================================================================
+Plates I–IV
+===========
 
-.. rubric:: Karl Wilhelm Feuerbach — *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks* (Nürnberg: Riegel und Wießner, 1822, Tab. I–IV, Folios 0085, 0087, 0089, 0091)
+.. rubric:: *Tab. I–IV* (Figs. 1–17) — Engraved 1822 Nuremberg Folding Copperplates & Calibrated Vector Diagrams (Folios 0085, 0087, 0089, 0091)
 
 Four folding copperplate sheets bound at the close of :cite:`Feuerbach's 1822 monograph <feuerbach_1822>` supply all seventeen engraved geometric diagrams of the treatise: **Tab. I** (*Figs. 1–6*, Sections I–III), **Tab. II** (*Fig. 7*, Feuerbach's full-sheet masterplate of the Nine-Point Circle and fourfold tangency in Section IV), **Tab. III** (*Figs. 8–13*, Section V), and **Tab. IV** (*Figs. 14–17*, the pure Euclidean *Synthetic Appendix*). Below, each inverted white-on-black archival copperplate sheet is paired with its calibrated 5-layer interactive ``.euclid-graphic`` vector reconstructions preserving Feuerbach's exact 1822 lettering.
 
-Tabula I (*Fig. 1–6*, Folio ``0085``)
--------------------------------------
+Plate I (Figs. 1–6)
+-------------------
 
 .. picture:: 0085.g0.png
    :class: archival-plate
@@ -50,8 +50,8 @@ Tabula I (*Fig. 1–6*, Folio ``0085``)
    :alt: Tab. I, Fig. 6 — Triangle ABC inscribed in circumcircle (K, A) with side midpoints a, b, c, radii KA, KB, KC, apothems Ka, Kb, Kc, and orthic triangle MNP
    :caption: **Fig. 6 (§§ 42–48):** Triangle :g:`ABC <0085.g6:< A B C >>` in circumcircle :g:`(K) <0085.g6:( K A )>` with side midpoints :g:`a <0085.g6:a>`, :g:`b <0085.g6:b>`, :g:`c <0085.g6:c>`, circumradii :g:`KA <0085.g6:/ K A />`, :g:`KB <0085.g6:/ K B />`, :g:`KC <0085.g6:/ K C />`, perpendiculars :g:`Ka <0085.g6:/ K a />`, :g:`Kb <0085.g6:/ K b />`, :g:`Kc <0085.g6:/ K c />`, and altitudes :g:`AM <0085.g6:/ A M />`, :g:`BN <0085.g6:/ B N />`, :g:`CP <0085.g6:/ C P />`.
 
-Tabula II (*Fig. 7 — Feuerbach's Masterplate*, Folio ``0087``)
---------------------------------------------------------------
+Plate II (Fig. 7)
+-----------------
 
 .. picture:: 0087.g0.png
    :class: archival-plate
@@ -62,8 +62,8 @@ Tabula II (*Fig. 7 — Feuerbach's Masterplate*, Folio ``0087``)
    :alt: Tab. II, Fig. 7 — Feuerbach's Theorem: Nine-Point Circle (L) through P, M, N, c tangent internally to incircle (S) and externally to excircles (S'), (S''), (S''')
    :caption: **Fig. 7 (§§ 49–60):** Feuerbach's masterplate: triangle :g:`ABC <0087.g1:< A B C >>` with extended sidelines :g:`[AB] <0087.g1:[ A B ]>`, :g:`[BC] <0087.g1:[ B C ]>`, :g:`[AC] <0087.g1:[ A C ]>`, excentral triangle :g:`S'S''S''' <0087.g1:< S' S'' S''' >>`, :term:`Euler Line <euler-line>` :g:`OLGK <0087.g1:/ O K />` joining orthocenter :g:`O <0087.g1:O>`, nine-point center :g:`L <0087.g1:L>`, centroid :g:`G <0087.g1:G>`, and circumcenter :g:`K <0087.g1:K>`, Stewart segments :g:`OS <0087.g1:/ O S />`, :g:`SL <0087.g1:/ S L />`, :g:`SG <0087.g1:/ S G />`, :g:`SK <0087.g1:/ S K />`, projections :g:`SF <0087.g1:/ S F />`, :g:`LJ <0087.g1:/ L J />`, :g:`LH <0087.g1:/ L H />`, :g:`Kc <0087.g1:/ K c />`, and :term:`Nine-Point Circle <nine-point-circle>` :g:`(L) <0087.g1:( L P )>` tangent to incircle :g:`(S) <0087.g1:( S F )>` and excircles :g:`(S') <0087.g1:( S' )>`, :g:`(S'') <0087.g1:( S'' )>`, :g:`(S''') <0087.g1:( S''' )>`.
 
-Tabula III (*Fig. 8–13*, Folio ``0089``)
-----------------------------------------
+Plate III (Figs. 8–13)
+----------------------
 
 .. picture:: 0089.g0.png
    :class: archival-plate
@@ -94,8 +94,8 @@ Tabula III (*Fig. 8–13*, Folio ``0089``)
    :alt: Tab. III, Fig. 13 — Congruent circles (S) around DEF and (J) around O'O''O''', nested orthic triangle mnp, segment JS, and drops O'e, Jg
    :caption: **Fig. 13 (§§ 88–89):** Congruent equal-radius circles :g:`(S) <0089.g6:( S F )>` circumscribing :g:`DEF <0089.g6:< D E F >>` and :g:`(J) <0089.g6:( O1 O2 O3 )>` centered at :g:`J <0089.g6:J>` circumscribing :g:`O'O''O''' <0089.g6:< O1 O2 O3 >>`, nested orthic triangle :g:`mnp <0089.g6:< m n p >>`, Euler-center join :g:`JS <0089.g6:/ J S />`, and perpendiculars :g:`O'e <0089.g6:/ O1 e />`, :g:`Jg <0089.g6:/ J g />`.
 
-Tabula IV (*Fig. 14–17 — Synthetic Appendix*, Folio ``0091``)
--------------------------------------------------------------
+Plate IV (Figs. 14–17)
+----------------------
 
 .. picture:: 0091.g0.png
    :class: archival-plate

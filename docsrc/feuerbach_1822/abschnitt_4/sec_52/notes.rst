@@ -9,10 +9,10 @@
 
 .. _fb-notes-s52:
 
-§§ 52–53: Orthocenter Distance Sum & Circumcenter–Orthocenter Quadrance KO² — Notes
-===================================================================================
+§§ 52–53 — Notes
+================
 
-.. rubric:: Propagation Analysis for § 52, Equivalence with Euler § 18 III & Heronian (15, 13, 14) Benchmark
+.. rubric:: Orthocenter Distance Sum & KO² — Propagation Analysis for § 52, Equivalence with Euler § 18 III & Heronian Benchmark (pp. 36–37)
 
 1. Exact Correction of § 52 vs. 1822 First Edition (Folio ``0056``, p. 36)
 --------------------------------------------------------------------------
@@ -53,24 +53,6 @@ Both ``feuerbach_sec52_sum_OS2_16R_R_minus_rho`` and ``feuerbach_sec53_KO2`` van
 
      \overline{KO}^2 = 2^2 + \left(-\frac{3}{8}\right)^2 = \frac{265}{64} = \left(\frac{65}{8}\right)^2 - 4\left(\frac{495}{32}\right) = R^2 - 4\rho R.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0056 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0056.png>`__
-     - 36
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0056.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0056.notes.rst>`__)
-   * - `0057 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0057.png>`__
-     - 37
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0057.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0057.notes.rst>`__)
+   **Archival Provenance:** Folios ``0056``–``0057`` (pp. 36–37) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/abschnitt_4/sec_52>`_.

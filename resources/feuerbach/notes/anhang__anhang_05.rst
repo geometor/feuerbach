@@ -1,9 +1,9 @@
 .. _fb-notes-anhang-05:
 
-Critical & Symbolic Notes — Synthetic Appendix, 5th Proposition
-===============================================================
+Proposition 5 — Notes
+=====================
 
-.. rubric:: Logical Place in the Synthetic Chain & Exact Verification (Folio 0080, p. 60)
+.. rubric:: Orthic Area Ratio — Logical Place in the Synthetic Chain & Exact Verification (Folio 0080, p. 60)
 
 1. Synthetic Replacement of § 25
 --------------------------------

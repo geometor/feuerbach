@@ -1,9 +1,9 @@
 .. _fb-summary-s41:
 
-§§ 41–44. Corner-Triangle Orthocenters M', N', P' — Summary
-===========================================================
+§§ 41–44 — Summary
+==================
 
-.. rubric:: Analytical Synopsis of §§ 41–44 (*Tab. I, Fig. 5* · pp. 28–29)
+.. rubric:: Corner-Triangle Orthocenters M', N', P' & Reflected Orthic Hexagon (pp. 28–29, *Tab. I Fig. 5*)
 
 Closing Section II, Feuerbach introduces the three secondary orthocenters :math:`M', N', P'` of the corner triangles :math:`\triangle ANP, \triangle BMP, \triangle CMN`—which simultaneously complete the three altitude-parallel parallelograms :math:`ONM'P, OMN'P, OMP'N` engraved on *Tab. I, Fig. 5*—and derives four closing metric laws:
 

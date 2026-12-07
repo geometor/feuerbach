@@ -9,10 +9,10 @@
 
 .. _fb-summary-anhang-01:
 
-Summary — Synthetic Appendix, 1st–4th Propositions (1.–4. Satz)
-===============================================================
+Propositions 1–4 — Summary
+==========================
 
-.. rubric:: Mathematical Overview — *Sechster Abschnitt / Synthetischer Anhang, 1.–4. Satz* (pp. 58–59, Tab. IV Fig. 14–15)
+.. rubric:: Pure Euclidean Proofs of AO = 2KE, CO² + AB² = 4R², Orthic Perimeter 2Δ/R & Perimeter Ratio r : R (pp. 58–59, *Tab. IV Figs. 14–15*)
 
 The opening four theorems of :person:`Feuerbach <feuerbach>`'s *Synthetic Appendix* re-prove four cornerstone metric identities of Sections II–III strictly from :person:`Euclid <euclid>`'s :ref:`Elements <euclid:heath-edition>` (Books I, III, and VI) without trigonometry or coordinates:
 

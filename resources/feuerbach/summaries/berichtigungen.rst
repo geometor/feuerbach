@@ -1,9 +1,9 @@
 .. _fb-summary-berichtigungen:
 
-Summary — Authorial Corrections (*Berichtigungen*, 1822)
-========================================================
+Corrections — Summary
+=====================
 
-.. rubric:: Analytical Overview — Printed 1822 Errata Sheet (p. [63], Folio 0083)
+.. rubric:: Analytical Overview of Feuerbach's Twelve Printed 1822 Errata (p. [63], Folio 0083)
 
 Bound on the unnumbered recto immediately following p. 62 (folio ``0083``), the 1822 Nuremberg edition of :cite:`Feuerbach (1822) <feuerbach_1822>` closes its text sheets with twelve printed *Berichtigungen* covering pp. 1–52 (quires 1–7):
 
