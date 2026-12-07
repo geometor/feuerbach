@@ -9,10 +9,10 @@
 
 .. _fb-summary-s63:
 
-Summary — §§ 63–70: Contact-Orthic Proportionality, Five-Triangle Law & Fraktur Radii
-=====================================================================================
+§§ 63–70 — Summary
+==================
 
-.. rubric:: Mathematical Overview — *Fünfter Abschnitt, §§. 63–70* (pp. 43–47, Tab. III Fig. 9–10)
+.. rubric:: Contact-Orthic Proportionality, Five-Triangle Area Partition Law & Fraktur Radii (pp. 43–47, *Tab. III Figs. 9–10*)
 
 Sections **§§ 63–70** analyze the four contact triangles :math:`\delta, \delta', \delta'', \delta'''` of the :term:`tritangent circles <tritangent-circles>` together with their four nested :term:`orthic triangles <orthic-triangle>` :math:`\mu, \mu', \mu'', \mu'''`, introducing Feuerbach's four **Fraktur radii** :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''`:
 

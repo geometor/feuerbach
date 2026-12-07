@@ -1,9 +1,9 @@
 .. _fb-notes-tabulae:
 
-Critical & Calibration Notes — Tabulae I–IV (Folios 0085, 0087, 0089, 0091)
-===========================================================================
+Plates I–IV — Notes
+===================
 
-.. rubric:: Archival Copperplate Witness Audit & Ink-to-Vector Calibration Summary
+.. rubric:: Archival Copperplate Witness Audit & Ink-to-Vector Calibration Summary (Folios 0085, 0087, 0089, 0091)
 
 1. Complete 4-Plate / 17-Figure Calibration Ledger
 --------------------------------------------------

@@ -9,10 +9,10 @@
 
 .. _fb-summary-s49:
 
-§ 49: Distances from the Circumcenter K to S, S', S'', S''' — Summary
-=====================================================================
+§ 49 — Summary
+==============
 
-.. rubric:: Analytical Overview — *§. 49. Abstände des Umkreismittelpunkts K von den vier Berührungskreismittelpunkten* (pp. 33–34)
+.. rubric:: Circumcenter–Incenter & Excenter Quadrances — Euler (1765), Fuß (1797) & L'Huilier (1810) (pp. 33–34, *Tab. II Fig. 7*)
 
 Section Overview
 ----------------

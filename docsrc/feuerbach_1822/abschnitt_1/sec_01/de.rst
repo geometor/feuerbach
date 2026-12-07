@@ -2,25 +2,18 @@
 :type: de
 :language: de
 :canonical_id: § 1
-:breadcrumb_title: § 1
+:breadcrumb_title: §. 1.
 :order: 1
 :folios: 0021, 0022
 :page: 1–2
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-Erster Abschnitt — §. 1. Grundbezeichnungen und Berührungskreise
-================================================================
+§. 1.
+=====
+
+.. rubric:: Erster Abschnitt. Von den Mittelpunkten der Kreise, welche die drei Seiten eines Dreiecks berühren.
 
 .. rst-class:: german-source
-
-Erster Abschnitt.
------------------
-
-Von den Mittelpunkten der Kreise, welche die drei Seiten eines Dreiecks berühren.
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-§. 1.
------
 
 Bekanntlich sind für jedes beliebige Dreieck :math:`ABC` (*Fig. 1.*) vier unterschiedene, seine drei Seiten berührende Kreise möglich, von welchen nur einer innerhalb, die übrigen aber ausserhalb des Dreiecks liegen. Der erste *innerhalb berührende* oder *einbeschriebene* Kreis berührt alle drei Seiten des Dreiecks selbst und befindet sich in den Ebenen aller drei Winkel desselben zugleich. Jeder der drei letzten hingegen, das ist, jeder *ausserhalb berührende* Kreis berührt nur Eine der drei Seiten selbst und die Verlängerungen der beiden andern, und befindet sich in der Ebene desjenigen Winkels, welcher der von ihm selbst berührten Seite gegenüberliegt.
 

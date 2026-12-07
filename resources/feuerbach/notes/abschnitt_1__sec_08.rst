@@ -1,9 +1,9 @@
 .. _fb-notes-s08:
 
-§§ 8–11. Contact Triangles — Scholarly & Symbolic Notes
-=======================================================
+§§ 8–11 — Notes
+===============
 
-.. rubric:: 1822 Errata, Sign-Involution Method & Rational Benchmark Verification (pp. 5–9)
+.. rubric:: Contact Triangles & Sign-Involution Method — 1822 Errata & Rational Benchmark Verification (pp. 5–9)
 
 1. 1822 Witness Typography & Feuerbach's *Berichtigungen* (p. 63)
 -----------------------------------------------------------------

@@ -1,9 +1,9 @@
 .. _fb-notes-s23:
 
-§§ 23–29. Orthic Inradius ρ & Quadratic Laws — Scholarly & Symbolic Notes
-=========================================================================
+§§ 23–29 — Notes
+================
 
-.. rubric:: Copperplate Fig. 3 Calibration, Duality with § 16 & Rational Verification (pp. 17–20)
+.. rubric:: Orthic Inradius ρ & Quadratic Laws — Copperplate Fig. 3 Calibration, Duality with § 16 & Rational Verification (pp. 17–20)
 
 1. The Role of :math:`\rho` in Feuerbach's Architecture
 -------------------------------------------------------

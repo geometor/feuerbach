@@ -11,10 +11,10 @@
 
 .. _fb-en-s50:
 
-§ 50. Sum of the Squared Distances from Circumcenter K to the Four Tritangent Centers
-=====================================================================================
+§ 50
+====
 
-.. rubric:: *§. 50. Summe der Abstandsquadrate des Umkreismittelpunkts K* — :person:`Karl Wilhelm Feuerbach <feuerbach>` (1822, p. 34)
+.. rubric:: Fourth Section (p. 34, Tab. II Fig. 7)
 
 If one adds the values found for the squares of :math:`KS, KS', KS'', KS'''`, then because (§ 5) :math:`r' + r'' + r''' = r + 4R`, there comes:
 

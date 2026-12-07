@@ -9,10 +9,10 @@
 
 .. _fb-summary-s23:
 
-§§ 23–29. The Orthic Inradius ρ and Nine-Point Radius R/2 — Summary
-===================================================================
+§§ 23–29 — Summary
+==================
 
-.. rubric:: Analytical Synopsis of §§ 23–29 (*Tab. I, Fig. 3* · pp. 17–20)
+.. rubric:: Orthic Inradius ρ, Nine-Point Circumradius R/2 & Side-Radius Quadratic Laws (pp. 17–20, *Tab. I Fig. 3*)
 
 This pivotal unit introduces the two metric invariants that govern the remainder of Feuerbach's monograph—the signed orthic inradius :math:`\rho` and the nine-point radius :math:`\frac{1}{2}R`—and unites Sections I and II through exact quadratic laws:
 

@@ -1,9 +1,9 @@
 .. _fb-summary-anhang-07:
 
-Summary — Synthetic Appendix, 7th Proposition (7. Satz)
-=======================================================
+Proposition 7 — Summary
+=======================
 
-.. rubric:: Mathematical Overview — *7. Satz: Summe der Seitenquadrate a² + b² + c² = 8R² + 4ρR* (p. 61, Tab. IV Fig. 15)
+.. rubric:: Pure Euclidean Proof of the Side-Square Sum AB² + AC² + BC² = 8R² + 4ρR (p. 61, *Tab. IV Fig. 15*)
 
 The **7th Proposition (*7. Satz*)** gives a pure Euclidean Book II + Book VI proof of the squared-sides identity (**§ 28**):
 

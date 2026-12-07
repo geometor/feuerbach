@@ -2,21 +2,18 @@
 :type: de
 :language: de
 :canonical_id: §§ 61–62
-:breadcrumb_title: §§ 61–62
+:breadcrumb_title: §§. 61–62.
 :order: 1
 :folios: 0061, 0062
 :page: 41–42
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-Fünfter Abschnitt — §§. 61–62. Berührungskreise des Fußpunktsdreiecks
-=====================================================================
+§§. 61–62.
+==========
+
+.. rubric:: Fünfter Abschnitt. Sätze, welche sich aus vergleichender Betrachtung und wechselseitiger Verbindung der bisher vorgetragenen ergeben.
 
 .. rst-class:: german-source
-
-Fünfter Abschnitt.
-------------------
-
-**Sätze, welche sich aus vergleichender Betrachtung und wechselseitiger Verbindung der bisher vorgetragenen ergeben.**
 
 §. 61.
 ------

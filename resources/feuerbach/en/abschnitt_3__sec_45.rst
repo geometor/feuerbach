@@ -2,13 +2,13 @@
 
 .. _fb-en-s45:
 
-Third Section: On the Center of the Circle Circumscribed about a Triangle (§§ 45–48)
-====================================================================================
+§§ 45–48
+========
 
-.. rubric:: *Dritter Abschnitt: Vom Mittelpunkte des Kreises, welcher um ein Dreieck beschrieben ist* — :person:`Karl Wilhelm Feuerbach <feuerbach>` (1822, pp. 30–32, *Tab. I, Fig. 6*)
+.. rubric:: Third Section: On the Center of the Circle Circumscribed about a Triangle (pp. 30–32, Tab. I Fig. 6)
 
-§ 45.
------
+§ 45
+----
 
 .. picture:: 0085.g6.svg
    :alt: Tab. I, Fig. 6 — Triangle ABC inscribed in the circumcircle centered at K, with circumradii KA, KB, KC, side midpoints a, b, c, perpendiculars Ka, Kb, Kc, altitudes AM, BN, CP concurring at orthocenter O, and orthic triangle MNP.
@@ -32,8 +32,8 @@ That is: *In every triangle, the distance of the center of the circumscribed cir
 
 .. _fb-en-s46:
 
-§ 46.
------
+§ 46
+----
 
 Accordingly, if in §§ 32, 33, 34, 35,\ [#fn_en_s46_1]_ and 36 (2) one substitutes in place of the straight lines :math:`AO, BO, CO` those doubled perpendiculars :g:`Ka <0085.g6:/ K a />`, :g:`Kb <0085.g6:/ K b />`, :g:`Kc <0085.g6:/ K c />`, one obtains the following relations:
 
@@ -61,8 +61,8 @@ The first of these relations, as well as the theorem in the preceding §, is alr
 
 .. _fb-en-s47:
 
-§ 47.
------
+§ 47
+----
 
 If one denotes the radii of the circles circumscribed about the triangles :math:`BCK, ACK, ABK` in order by :math:`R', R'', R'''`, then :math:`R' = \frac{aR^2}{4 \triangle BCK}`, and because :math:`\triangle BCK = \frac{1}{2} aR \cos \alpha`, there results:
 
@@ -88,8 +88,8 @@ That is: *In every triangle, the rectangle contained by the distance of the inte
 
 .. _fb-en-s48:
 
-§ 48.
------
+§ 48
+----
 
 If one adds these radii :math:`R', R'', R'''`, then because :math:`\cos \alpha \cos \beta \cos \gamma = \frac{\rho}{2R}` and (§ 38) :math:`\cos \alpha \cos \beta + \cos \alpha \cos \gamma + \cos \beta \cos \gamma = \frac{r^2 + R(\rho + 2r)}{2R^2}`, one obtains:
 

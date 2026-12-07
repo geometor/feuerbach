@@ -1,11 +1,11 @@
-:excerpt: 7th Proposition (7. Satz): Pure Euclidean proof that the sum of squares of the sides of an acute triangle ABC equals 8R^2 + 4ρR (p. 61).
+:excerpt: Pure Euclidean proof that the sum of squares of the sides of an acute triangle ABC equals 8R² + 4ρR (p. 61).
 
 .. _fb-en-anhang-7:
 
-7th Proposition (7. Satz): Sum of Squares of the Sides AB² + AC² + BC² = 8R² + 4ρR
-==================================================================================
+Proposition 7
+=============
 
-.. rubric:: Karl Wilhelm Feuerbach — *Synthetic Appendix, 7th Proposition* (1822, p. 61, Tab. IV, Fig. 15)
+.. rubric:: Sixth Section (p. 61, Tab. IV Fig. 15)
 
 .. picture:: 0091.g2.svg
    :alt: Tab. IV, Fig. 15 — Triangle ABC with median CD, altitude CP, midpoint D of AB, orthocenter O, and circumcircle (K)

@@ -11,10 +11,10 @@
 
 .. _fb-en-s63:
 
-§§ 63–70: Contact-Orthic Proportionality, Five-Triangle Area Law & Fraktur Radii
-================================================================================
+§§ 63–70
+========
 
-.. rubric:: Karl Wilhelm Feuerbach — *Fifth Section* (1822, pp. 43–47, Tab. III, Fig. 9–10)
+.. rubric:: Fifth Section (pp. 43–47, Tab. III Figs. 9–10)
 
 .. picture:: 0089.g2.svg
    :alt: Tab. III, Fig. 9 — Triangle ABC, incircle contact triangle DEF, orthocenter J, and nested orthic triangle mnp
@@ -22,8 +22,8 @@
 
 .. _fb-en-sec63:
 
-§ 63. Fourfold Mean-Proportional Law and Parallelism of the Nested Orthic Triangles
------------------------------------------------------------------------------------
+§ 63
+----
 
 Let :g:`D <0089.g2:D>`, :g:`E <0089.g2:E>`, :g:`F <0089.g2:F>` in triangle :g:`ABC <0089.g2:< A B C >>` (*Fig. 9*) be the points of contact of the inscribed circle :g:`(DEF) <0089.g2:( D E F )>`, and let :g:`m <0089.g2:m>`, :g:`n <0089.g2:n>`, :g:`p <0089.g2:p>` be the feet of the perpendiculars :g:`Dm <0089.g2:/ D m />`, :g:`En <0089.g2:/ E n />`, :g:`Fp <0089.g2:/ F p />` dropped in triangle :g:`DEF <0089.g2:< D E F >>` from its vertices :g:`D <0089.g2:D>`, :g:`E <0089.g2:E>`, :g:`F <0089.g2:F>` upon the opposite sides, intersecting at the point :g:`J <0089.g2:J>`.
 
@@ -57,8 +57,8 @@ From this consideration it accordingly follows that the triangles :math:`\mu, \m
 
 .. _fb-en-sec64:
 
-§ 64. The Five-Triangle Area Partition Law
-------------------------------------------
+§ 64
+----
 
 From the proportions found in the preceding section it follows at once (§ 8) that :math:`\mu + \mu' + \mu'' + \mu''' = \frac{\triangle}{4R^2}(r^2 + r'^2 + r''^2 + r'''^2)`. Now, however, (§ 28) :math:`r^2 + r'^2 + r''^2 + r'''^2 = 4R(2R - \rho)` and (§ 25) :math:`\frac{\rho\triangle}{R} = \triangle MNP`, consequently:
 
@@ -76,8 +76,8 @@ If the given triangle is obtuse-angled, then triangle :math:`MNP` becomes negati
 
 .. _fb-en-sec65:
 
-§ 65. Half-Perimeter Relation Between Triangles *mnp* and *MNP*
----------------------------------------------------------------
+§ 65
+----
 
 We have (§ 19) :math:`mn = DE\sin\frac{1}{2}\gamma`, and because :math:`DE = 2r\cos\frac{1}{2}\gamma` and :math:`\sin\gamma = 2\sin\frac{1}{2}\gamma\cos\frac{1}{2}\gamma`, it becomes:
 
@@ -101,8 +101,8 @@ For a triangle :g:`ABC <0089.g2:< A B C >>` obtuse-angled, for example, at :g:`A
 
 .. _fb-en-sec66:
 
-§ 66. The Four Fraktur Radii :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''`
----------------------------------------------------------------------------------------------------
+§ 66
+----
 
 If one denotes in order by :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` the radii of those circles which touch the three sides of the triangles :math:`\mu, \mu', \mu'', \mu'''` and whose centers fall in each case at the points of intersection of the perpendiculars in the triangles :math:`\delta, \delta', \delta'', \delta'''`, then from § 25 one has:
 
@@ -132,8 +132,8 @@ Moreover, because in every case triangle :math:`\delta` is acute-angled, whereas
 
 .. _fb-en-sec67:
 
-§ 67. Product of the Four Fraktur Radii and the Orthic Half-Perimeter
----------------------------------------------------------------------
+§ 67
+----
 
 If one multiplies the values of these four radii :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` together, then because (§ 2) :math:`r r' r'' r''' = \triangle^2` and (§ 20) :math:`\frac{\triangle}{R} = Q`, there arises:
 
@@ -149,8 +149,8 @@ that is, since also :math:`Q = \frac{1}{2}(MN + MP + NP)`:
 
 .. _fb-en-sec68:
 
-§ 68. Sum of the Four Fraktur Radii
------------------------------------
+§ 68
+----
 
 If one adds the values of the four radii :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''`, then according to § 28 there arises:
 
@@ -166,8 +166,8 @@ that is:
 
 .. _fb-en-sec69:
 
-§ 69. Sums of Squares of the Sides of the Four Contact Triangles
-----------------------------------------------------------------
+§ 69
+----
 
 If :math:`d, e, f` denote the sides of triangle :g:`DEF <0089.g2:< D E F >>`, then from § 10 one has :math:`d^2 + e^2 + f^2 = \frac{2r^2(r' + r'' + r''')}{R}`, and therefore, because (§ 66) :math:`\mathfrak{r} = \frac{r^2}{2R}`:
 
@@ -201,8 +201,8 @@ that is:
 
 .. _fb-en-sec70:
 
-§ 70. Solid Parallelepipeds of the Contact-Triangle Sides
----------------------------------------------------------
+§ 70
+----
 
 If one multiplies the values of the sides :math:`d, e, f` in § 10 together, there arises :math:`def = 8r^3 \cos\frac{1}{2}\alpha \cos\frac{1}{2}\beta \cos\frac{1}{2}\gamma`; and if one expresses these cosines through the sides of triangle :g:`ABC <0089.g2:< A B C >>`, then—because
 

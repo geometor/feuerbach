@@ -9,10 +9,10 @@
 
 .. _fb-notes-anhang-06:
 
-Critical & Symbolic Notes — Synthetic Appendix, 6th Proposition
-===============================================================
+Proposition 6 — Notes
+=====================
 
-.. rubric:: Synthetic Proof of the Orthic Incenter & Exact Verification (Folio 0080, Tab. IV Fig. 15)
+.. rubric:: Orthic Incenter & Orthocenter Power — Synthetic Proof Analysis & Exact Verification (Folio 0080, Tab. IV Fig. 15)
 
 1. Dual Achievement of 6. Satz
 ------------------------------
@@ -37,20 +37,6 @@ For :math:`A = (0, 0), B = (14, 0), C = (5, 12)` (:math:`P = (5, 0)`, :math:`O =
 
 Folio ``0080`` prints ``(III. 31)`` without a trailing period after ``31`` and omits the period after ``Rectg`` in the closing equation; both diplomatic details are logged in ``0080.notes.rst``.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0080 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0080.png>`__
-     - 60
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0080.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0080.notes.rst>`__)
+   **Archival Provenance:** Folio ``0080`` (p. 60) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/anhang/anhang_06>`_.

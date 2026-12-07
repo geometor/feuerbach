@@ -1,9 +1,9 @@
 .. _fb-notes-s58:
 
-§§ 58–60: Distance Sums from L and the Centroid G on KO — Notes
-===============================================================
+§§ 58–60 — Notes
+================
 
-.. rubric:: Why §§ 58–59 Are Exact, Harmonic Range, Stewart's Relation, § 60 Sign Analysis & Heronian (15, 13, 14) Benchmark
+.. rubric:: Distance Sums from L & Centroid G — Exactness of §§ 58–59, Harmonic Range, Stewart's Relation, § 60 Sign Analysis & Heronian Benchmark (pp. 39–41)
 
 1. Exactness of §§ 58–59 vs. 1822 Sign & Printing Slips in § 60
 ---------------------------------------------------------------

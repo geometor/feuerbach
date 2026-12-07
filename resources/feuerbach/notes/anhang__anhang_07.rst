@@ -1,9 +1,9 @@
 .. _fb-notes-anhang-07:
 
-Critical & Symbolic Notes — Synthetic Appendix, 7th Proposition
-===============================================================
+Proposition 7 — Notes
+=====================
 
-.. rubric:: Geometric Algebra of Book II, Euler's Distance Law & Exact Verification (Folio 0081, Tab. IV Fig. 15)
+.. rubric:: Side-Square Sum — Book II Geometric Algebra, Euler's Distance Law & Exact Verification (Folio 0081, Tab. IV Fig. 15)
 
 1. Book II Geometric Algebra & Connection to Euler's :math:`OK^2` Formula
 -------------------------------------------------------------------------

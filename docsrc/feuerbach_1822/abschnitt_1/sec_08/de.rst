@@ -2,14 +2,14 @@
 :type: de
 :language: de
 :canonical_id: §§ 8–11
-:breadcrumb_title: §§ 8–11
+:breadcrumb_title: §§. 8–11.
 :order: 4
 :folios: 0025, 0026, 0027, 0028, 0029
 :page: 5–9
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§§. 8–11. Berührungsdreiecke und Abstände von den Ecken
-=======================================================
+§§. 8–11.
+=========
 
 .. rst-class:: german-source
 

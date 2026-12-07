@@ -1,9 +1,9 @@
 .. _fb-notes-anhang-08:
 
-Critical & Symbolic Notes — Synthetic Appendix, 8th Proposition
-===============================================================
+Proposition 8 — Notes
+=====================
 
-.. rubric:: Reflection Unfolding, Fagnano's Problem & 1822 Errata (Folios 0081–0082, Tab. IV Fig. 16)
+.. rubric:: Reflection Unfolding, Fagnano's Billiard Property & 1822 Errata (Folios 0081–0082, Tab. IV Fig. 16)
 
 1. Reflection Unfolding & Fagnano's Billiard Property
 -----------------------------------------------------

@@ -9,10 +9,10 @@
 
 .. _fb-summary-s58:
 
-§§ 58–60: Distance Sums from L and the Centroid G on KO — Summary
-=================================================================
+§§ 58–60 — Summary
+==================
 
-.. rubric:: Analytical Overview — *§§. 58–60. Abstandssummen vom Neunpunktemittelpunkt L und der Schwerpunkt G auf KO* (pp. 39–41)
+.. rubric:: Nine-Point Center Distance Sums & Centroid G on the Euler Line KO (pp. 39–41, *Tab. II Fig. 7*)
 
 Section Overview
 ----------------

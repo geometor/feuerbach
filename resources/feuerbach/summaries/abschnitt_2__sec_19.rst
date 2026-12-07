@@ -1,10 +1,10 @@
 .. _fb-02-summary:
 .. _fb-summary-s19:
 
-§§ 19–22. The Orthic Triangle and Pedal Chord Q — Summary
-=========================================================
+§§ 19–22 — Summary
+==================
 
-.. rubric:: Analytical Synopsis of §§ 19–22 (*Tab. I, Fig. 2* · pp. 15–17)
+.. rubric:: Fagnano's Minimal-Perimeter Orthic Triangle & the Constant Pedal Chord Q (pp. 15–17, *Tab. I Fig. 2*)
 
 Following the inversion of perspective announced in § 18, Section II takes an arbitrary triangle :math:`\triangle ABC`, drops its altitudes :math:`AM, BN, CP` concurrent at orthocenter :math:`O = X(4)`, and investigates the :term:`orthic triangle <orthic-triangle>` :math:`\triangle MNP`:
 

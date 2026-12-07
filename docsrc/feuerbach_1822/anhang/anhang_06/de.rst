@@ -2,19 +2,16 @@
 :type: de
 :language: de
 :canonical_id: 6. Satz
-:breadcrumb_title: 6. Satz
+:breadcrumb_title: 6. Satz.
 :order: 3
 :folios: 0080
 :page: 60
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-6. Satz. Gleichheit der Abstände vom Umkreismittelpunkt
-=======================================================
+6. Satz.
+========
 
 .. rst-class:: german-source
-
-6. Satz.
---------
 
 Der Durchschnittspunkt :math:`O` der Perpendikel im spitzwinkligen Dreieck :math:`ABC` theilt jeden derselben :math:`CP` in zwei solche Abschnitte :math:`CO, OP`, daß das Rechteck aus diesen gleich ist dem Rechteck aus dem Durchmesser des um das Dreieck :math:`ABC` beschriebenen Kreises in den Halbmesser des in das Dreieck :math:`MNP` beschriebenen, welches die Fußpunkte jener Perpendikel bilden.
 

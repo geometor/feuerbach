@@ -1,9 +1,9 @@
 .. _fb-notes-berichtigungen:
 
-Critical & Philological Notes — 1822 Corrections (*Berichtigungen*)
-===================================================================
+Corrections — Notes
+===================
 
-.. rubric:: Complete Scholarly Cross-Index of All 12 Printed Errata & Unrecorded Slips (Folio 0083)
+.. rubric:: Complete Scholarly Cross-Index of All 12 Printed 1822 Errata & Unrecorded Slips (Folio 0083)
 
 1. Complete Cross-Index of the Twelve 1822 *Berichtigungen*
 -----------------------------------------------------------

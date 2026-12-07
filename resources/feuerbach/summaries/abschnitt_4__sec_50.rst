@@ -1,9 +1,9 @@
 .. _fb-summary-s50:
 
-§ 50: Sum of Circumcenter–Tritangent Quadrances (12R²) — Summary
-================================================================
+§ 50 — Summary
+==============
 
-.. rubric:: Analytical Overview — *§. 50.* (p. 34)
+.. rubric:: Sum of Squared Distances from Circumcenter K to S, S', S'', S''' (12R²) (p. 34)
 
 Section Overview
 ----------------

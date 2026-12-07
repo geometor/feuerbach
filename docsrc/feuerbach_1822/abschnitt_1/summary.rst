@@ -5,10 +5,10 @@
 
 .. _fb-abschnitt-1-summary:
 
-First Section: Centers of the Four Tritangent Circles (§§ 1–18) — Summary
-=========================================================================
+First Section — Summary
+=======================
 
-.. rubric:: Analytical Overview of *Erster Abschnitt* (pp. 1–14, *Tab. I Fig. 1*)
+.. rubric:: Tritangent Circles, L'Huilier's Product Law, Sign-Negation Symmetry & Excentral Distances (§§ 1–18, pp. 1–14, *Tab. I Fig. 1*)
 
 Section I constructs the complete algebraic and geometric theory of the four :term:`tritangent circles <tritangent-circles>` of a plane triangle :math:`\triangle ABC`—the incircle centered at :math:`S = X(1)` (radius :math:`r`) and the three excircles centered at :math:`S', S'', S'''` (radii :math:`r', r'', r'''`)—across five thematic units:
 

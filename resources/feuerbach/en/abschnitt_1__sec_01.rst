@@ -3,10 +3,10 @@
 .. _fb-01-en:
 .. _fb-en-s01:
 
-§ 1. The Four Tritangent Circles and the Excentral Orthocentric System
-======================================================================
+§ 1
+===
 
-.. rubric:: First Section: On the Centers of the Circles Touching the Three Sides of a Triangle (*Tab. I, Fig. 1* · pp. 1–2)
+.. rubric:: First Section: On the Centers of the Circles Touching the Three Sides of a Triangle (pp. 1–2, Tab. I Fig. 1)
 
 .. picture:: 0085.g1.svg
    :alt: Tab. I, Fig. 1 — Triangle ABC with inscribed circle (S) and contact triangle DEF, excircle (S') with contact triangle D'E'F' and radius S'D', internal bisectors AS', BS'', CS''' concurrent at S, and excentral triangle S'S''S'''

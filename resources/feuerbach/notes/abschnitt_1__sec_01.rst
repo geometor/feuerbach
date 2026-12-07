@@ -1,10 +1,10 @@
 .. _fb-01-notes:
 .. _fb-notes-s01:
 
-§ 1. The Four Tritangent Circles — Scholarly & Symbolic Notes
-=============================================================
+§ 1 — Notes
+===========
 
-.. rubric:: Witness Apparatus, Copperplate Fig. 1 Calibration & Exact Rational Benchmark (pp. 1–2)
+.. rubric:: The Four Tritangent Circles — Witness Apparatus, Copperplate Fig. 1 Calibration & Exact Rational Benchmark (pp. 1–2)
 
 1. 1822 Print Slip & Feuerbach's *Berichtigungen* (p. 63)
 ---------------------------------------------------------

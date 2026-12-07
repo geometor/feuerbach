@@ -1,9 +1,9 @@
 .. _fb-notes-s45:
 
-Third Section (§§ 45–48): On the Circumcenter K — Notes
-=======================================================
+§§ 45–48 — Notes
+================
 
-.. rubric:: Philological Errata, Euclidean Foundations & Exact Heronian (15, 13, 14) Grounding
+.. rubric:: The Circumcenter K — Philological Errata, Euclidean Foundations & Exact Heronian (15, 13, 14) Grounding (pp. 30–32)
 
 1. 1822 Printing Slips & Sign Analysis in §§ 46 and 48
 ------------------------------------------------------

@@ -9,10 +9,10 @@
 
 .. _fb-summary-s08:
 
-§§ 8–11. Contact Triangles and Vertex-to-Center Products — Summary
-==================================================================
+§§ 8–11 — Summary
+=================
 
-.. rubric:: Analytical Synopsis of §§ 8–11 (pp. 5–9)
+.. rubric:: Sign-Negation Symmetry, Contact Triangles & Vertex-to-Center Products (pp. 5–9)
 
 1. **Feuerbach's Side-Negation Involution (§ 8)**: To pass systematically from the incircle to the three excircles without repeating geometric calculations, Feuerbach formulates the algebraic involution :math:`a \mapsto -a` (and cyclically :math:`b \mapsto -b`, :math:`c \mapsto -c`), under which:
 

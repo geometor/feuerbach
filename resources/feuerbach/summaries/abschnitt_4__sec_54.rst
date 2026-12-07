@@ -1,10 +1,10 @@
 .. _fb-03-summary:
 .. _fb-summary-s54:
 
-§§ 54–57: The Nine-Point Circle & Feuerbach's Theorem — Summary
-===============================================================
+§§ 54–57 — Summary
+==================
 
-.. rubric:: Analytical Overview — *§§. 54–57. Der Neunpunktekreis und der Feuerbachsche Berührungssatz* (pp. 37–38)
+.. rubric:: The Nine-Point Circle & Feuerbach's Fourfold Tangency Theorem (pp. 37–38, *Tab. II Fig. 7*)
 
 Section Overview
 ----------------

@@ -1,14 +1,14 @@
-:excerpt: Sub-triangle circumradii A, B, C, cyclic-quadrilateral chord identities among S, S', S'', S''', the total six-edge squared sum 48R², the opposite-edge orthocentric invariant 16R², and the architectural pivot to Section II (§§ 12–18).
+:excerpt: Sub-triangle circumradii, cyclic-quadrilateral chord identities among S, S', S'', S''', the total six-edge squared sum 48R², the opposite-edge orthocentric invariant 16R², and the architectural pivot to the Second Section (§§ 12–18).
 
 .. _fb-en-s12:
 
-§§ 12–18. Sub-Triangle Circumradii and Mutual Center-Chord Invariants
-=====================================================================
+§§ 12–18
+========
 
-.. rubric:: First Section — Mutual Distances Among the Four Tritangent Centers (pp. 9–14)
+.. rubric:: First Section (pp. 9–14)
 
-§ 12. Triple Products of the Sub-Triangle Circumradii
------------------------------------------------------
+§ 12
+----
 
 If one describes circles about the triangles :just:`[IV. 5] <euclid:iv.5>`
 
@@ -44,8 +44,8 @@ and when one sets :math:`a`, :math:`b`, :math:`c` successively negative in this 
 
 That is: in every triangle, the right parallelepiped formed by the radii of those three circles which pass through the center of any one of its touching circles and each pair of its vertices is equal to the right parallelepiped whose altitude is the diameter of this last circle and whose base is the square of the radius of the circumscribed circle.
 
-§ 13. Sums of Squares of the Sub-Triangle Circumradii
------------------------------------------------------
+§ 13
+----
 
 If one raises the values of :math:`\mathfrak{A}`, :math:`\mathfrak{B}`, :math:`\mathfrak{C}` to the square and adds them, there results
 
@@ -77,8 +77,8 @@ If in this expression one transforms :math:`+a`, :math:`+b`, :math:`+c` successi
 
 That is: in every triangle, the sum of the squares of the radii of those three circles which pass through the center of any externally touching circle and each pair of vertices of the triangle is equal to the rectangle of the diameter of the circumscribed circle and the sum of this diameter and the radius of that externally touching circle.
 
-§ 14. Constant Products of Vertex Distances and Opposite Sub-Radii
-------------------------------------------------------------------
+§ 14
+----
 
 If one multiplies the values of :math:`AS`, :math:`BS`, :math:`CS` stated in § 11 in order by those of :math:`\mathfrak{A}`, :math:`\mathfrak{B}`, :math:`\mathfrak{C}`, then :math:`AS \cdot \mathfrak{A} = BS \cdot \mathfrak{B} = CS \cdot \mathfrak{C} = \frac{r^2}{2 \sin \frac{1}{2}\alpha \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma}`, and therefore, because :math:`\sin \frac{1}{2}\alpha \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma = \frac{r}{4R}`:
 
@@ -96,8 +96,8 @@ If one sets :math:`a`, :math:`b`, :math:`c` successively negative herein and con
 
 That is: in every triangle, the rectangle formed by the distance of the center of any circle touching its three sides from any vertex of the triangle and the radius of the circle passing through the two remaining vertices and that center is equal to twice the rectangle of the radii of the circumscribed circle and that touching circle.
 
-§ 15. Cyclic Quadrilaterals and Center-Chord Parallelepipeds
-------------------------------------------------------------
+§ 15
+----
 
 Since one will readily recognize that circles can be circumscribed about the quadrilaterals :math:`BCSS'`, :math:`ACSS''`, :math:`ABSS'''`, as well as about :math:`BCS''S'''`, :math:`ACS'S'''`, :math:`ABS'S''` :just:`[III. 22] <euclid:iii.22>`, it follows :just:`[III. 31] <euclid:iii.31>`:
 
@@ -150,8 +150,8 @@ If one adds these, then—since we have also found :math:`A'B'C' = 8(a+b+c)R^2`�
 
 That is: the three centers of the externally touching circles have such a position relative to the center of the inscribed circle that the right parallelepiped formed by their mutual distances from one another is equal to the sum of the three right parallelepipeds formed by the distances of each pair of them from one another and from the center of the inscribed circle—namely equal to the right parallelepiped whose base is the square of the diameter of the circumscribed circle and whose altitude is twice the perimeter of the triangle.
 
-§ 16. Squared Distance Sums Among the Four Tritangent Centers
--------------------------------------------------------------
+§ 16
+----
 
 From § 13, with the aid of the notation last introduced, one has these four relations:
 
@@ -186,8 +186,8 @@ and if from this one subtracts the 2nd, 3rd, and 4th in succession, one gains th
 
 That is: the sum of the squares of the three distances of any two centers of the externally touching circles from one another and from the center of the inscribed circle is equal to four times the rectangle formed by the diameter of the circumscribed circle and the excess of twice this diameter over the radius of the third externally touching circle.
 
-§ 17. Opposite-Edge Orthocentric Invariant :math:`16R^2`
---------------------------------------------------------
+§ 17
+----
 
 From § 13 [recte §§ 14–15] one obtains the following relations:
 
@@ -208,8 +208,8 @@ That is: the centers of the four circles touching the three sides of a triangle 
 
 From this follows immediately that :math:`A^2 + B^2 + C^2 + A'^2 + B'^2 + C'^2 = 48R^2`, which relation has already occurred in § 16.
 
-§ 18. Methodological Retrospect and Transition to the Orthocentric System
--------------------------------------------------------------------------
+§ 18
+----
 
 One will easily perceive for what reason we still retained in §§ 12, 13, 14 the special notation for the straight lines :math:`A`, :math:`B`, :math:`C`, :math:`A'`, :math:`B'`, :math:`C'`. Without this, the theorems set forth there would hardly have been discovered, and we at the same time gained the advantage of not having to derive the values of these lines directly from the figure by geometric inspection—whereby all theorems from § 12 onward could accordingly be developed solely from the values of :math:`\mathfrak{A}`, :math:`\mathfrak{B}`, :math:`\mathfrak{C}` by pure calculation.
 

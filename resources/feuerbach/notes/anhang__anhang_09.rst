@@ -1,10 +1,10 @@
 .. _fb-05-notes:
 .. _fb-notes-anhang-09:
 
-Critical & Symbolic Notes — Synthetic Appendix, 9th Proposition
-===============================================================
+Proposition 9 — Notes
+=====================
 
-.. rubric:: All Nine Points, Historical Priority & Exact Symbolic Verification (Folio 0082, Tab. IV Fig. 17)
+.. rubric:: Synthetic Nine-Point Circle — All Nine Points, Historical Priority & Exact Symbolic Verification (Folio 0082, Tab. IV Fig. 17)
 
 1. All Nine Concyclic Points Revealed in a Single Synthetic Proof
 -----------------------------------------------------------------

@@ -1,9 +1,9 @@
 .. _fb-summary-s45:
 
-Third Section (§§ 45–48): On the Circumcenter K — Summary
-=========================================================
+§§ 45–48 — Summary
+==================
 
-.. rubric:: Analytical Overview — *Dritter Abschnitt: Vom Mittelpunkte des Kreises, welcher um ein Dreieck beschrieben ist* (pp. 30–32)
+.. rubric:: The Circumcenter K, Perpendicular Apothems Ka, Kb, Kc & Carnot's Identity (pp. 30–32, *Tab. I Fig. 6*)
 
 Key Results of §§ 45–48
 -----------------------

@@ -2,14 +2,14 @@
 :type: de
 :language: de
 :canonical_id: §§ 30–40
-:breadcrumb_title: §§ 30–40
+:breadcrumb_title: §§. 30–40.
 :order: 3
 :folios: 0040, 0041, 0042, 0043, 0044, 0045, 0046, 0047
 :page: 20–27
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§§. 30–40. Teildreiecke und Höhenabschnitts-Identitäten
-=======================================================
+§§. 30–40.
+==========
 
 .. rst-class:: german-source
 

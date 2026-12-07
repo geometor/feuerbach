@@ -1,10 +1,10 @@
 .. _fb-02-notes:
 .. _fb-notes-s19:
 
-§§ 19–22. The Orthic Triangle — Scholarly & Symbolic Notes
-==========================================================
+§§ 19–22 — Notes
+================
 
-.. rubric:: 1822 Witness Errata, Fagnano's Problem, Copperplate Fig. 2 & Rational Check (pp. 15–17)
+.. rubric:: The Orthic Triangle & Pedal Chord Q — 1822 Witness Errata, Fagnano's Problem, Copperplate Fig. 2 & Rational Check (pp. 15–17)
 
 1. 1822 Print Slips & Feuerbach's *Berichtigungen* (p. 63)
 ----------------------------------------------------------

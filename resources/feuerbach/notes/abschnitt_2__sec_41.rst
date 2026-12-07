@@ -1,9 +1,9 @@
 .. _fb-notes-s41:
 
-§§ 41–44. Corner-Triangle Orthocenters — Scholarly & Symbolic Notes
-===================================================================
+§§ 41–44 — Notes
+================
 
-.. rubric:: Copperplate Fig. 5 Parallelogram Discovery, § 44 Sign Slip & Rational Verification (pp. 28–29)
+.. rubric:: Corner-Triangle Orthocenters M', N', P' — Copperplate Fig. 5 Parallelogram Discovery, § 44 Sign Slip & Rational Verification (pp. 28–29)
 
 1. Geometric Equivalence of Corner Orthocenters and Copperplate Parallelogram Reflections (*Fig. 5*)
 ----------------------------------------------------------------------------------------------------

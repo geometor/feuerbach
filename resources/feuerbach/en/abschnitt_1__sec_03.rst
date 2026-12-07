@@ -1,14 +1,14 @@
-:excerpt: Elementary symmetric identities among the four tritangent radii, including the pairwise exradius sum s², triple exradius product sΔ, Feuerbach's linear sum law r'+r''+r''' = r+4R, and squared exradius sum (§§ 3–7).
+:excerpt: Elementary symmetric identities among the four tritangent radii, including the pairwise exradius sum s², triple exradius product sΔ, Feuerbach's linear sum law r' + r'' + r''' = r + 4R, and squared exradius sum (§§ 3–7).
 
 .. _fb-en-s03:
 
-§§ 3–7. Symmetric Polynomial Laws of the Tritangent Radii
-=========================================================
+§§ 3–7
+======
 
-.. rubric:: First Section — Elementary Symmetric Relations Among :math:`r, r', r'', r'''` (pp. 3–5)
+.. rubric:: First Section (pp. 3–5)
 
-§ 3. Sum of Pairwise Products of the Exradii
---------------------------------------------
+§ 3
+---
 
 If one multiplies the values of :math:`r'`, :math:`r''`, :math:`r'''` two by two together and adds the products, one obtains
 
@@ -24,8 +24,8 @@ and if one substitutes the value of :math:`\triangle`:
 
 That is: the sum of the three rectangles formed by each pair of radii of the externally touching circles is equal to the square of the semiperimeter of the triangle.
 
-§ 4. Triple Product of the Exradii
-----------------------------------
+§ 4
+---
 
 If one substitutes :math:`a+b+c = \frac{2\triangle}{r}` from § 2 into this equation, then—because :math:`\triangle^2 = r r' r'' r'''`—there results :math:`r'r'' + r'r''' + r''r''' = \frac{r'r''r'''}{r}` and :math:`r(r'r'' + r'r''' + r''r''') = r'r''r'''`. If, on the other hand, one multiplies the equations :math:`r'r'' + r'r''' + r''r''' = \frac{1}{4}(a+b+c)^2` and :math:`r = \frac{2\triangle}{a+b+c}` together, one also has :math:`r(r'r'' + r'r''' + r''r''') = \frac{1}{2}(a+b+c)\triangle`. Thus we have:
 
@@ -35,8 +35,8 @@ If one substitutes :math:`a+b+c = \frac{2\triangle}{r}` from § 2 into this equa
 
 That is: the right parallelepiped formed by the three radii of the externally touching circles is equal to a right prism whose base is either the sum of the three rectangles formed by each pair of these radii or the given triangle itself, and whose altitude is, in the first case, the radius of the inscribed circle, and in the second case, the semiperimeter of the triangle.
 
-§ 5. Linear Sum Identity for the Four Radii
--------------------------------------------
+§ 5
+---
 
 If one adds the values of :math:`r'`, :math:`r''`, :math:`r'''`, then—because
 
@@ -59,8 +59,8 @@ Now, however, :math:`\frac{(-a+b+c)(a-b+c)(a+b-c)}{8\triangle} = r`, and—if :m
 
 That is: the sum of the radii of the three externally touching circles is equal to the radius of the inscribed circle together with twice the diameter of the circumscribed circle.
 
-§ 6. Pairwise Sum and Difference Identities
--------------------------------------------
+§ 6
+---
 
 If one multiplies each of the radii :math:`r'`, :math:`r''`, :math:`r'''` by :math:`r` and adds the products, then—because
 
@@ -92,8 +92,8 @@ If, on the contrary, one subtracts the first of those two equations from the sec
 
 That is: the sum of the three rectangles formed by each pair of radii of the three externally touching circles, less the rectangle of the sum of these radii and the radius of the inscribed circle, is equal to half the sum of the squares of the sides of the triangle.
 
-§ 7. Sum of Squares of the Exradii
-----------------------------------
+§ 7
+---
 
 Because :math:`r'^2 + r''^2 + r'''^2 = (r' + r'' + r''')^2 - 2(r'r'' + r'r''' + r''r''')`, by §§ 3 and 5 we obtain:
 

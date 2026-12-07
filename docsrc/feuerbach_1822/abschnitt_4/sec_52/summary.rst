@@ -9,10 +9,10 @@
 
 .. _fb-summary-s52:
 
-§§ 52–53: Orthocenter Distance Sum & Circumcenter–Orthocenter Quadrance KO² — Summary
-=====================================================================================
+§§ 52–53 — Summary
+==================
 
-.. rubric:: Analytical Overview — *§§. 52–53. Abstandsquadratsumme des Höhenschnittpunkts O und Abstand KO* (pp. 36–37)
+.. rubric:: Orthocenter Distance Sum & Circumcenter–Orthocenter Quadrance KO² = R² − 4ρR (pp. 36–37, *Tab. II Fig. 7*)
 
 Section Overview
 ----------------

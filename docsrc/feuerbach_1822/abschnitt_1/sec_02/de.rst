@@ -2,19 +2,16 @@
 :type: de
 :language: de
 :canonical_id: § 2
-:breadcrumb_title: § 2
+:breadcrumb_title: §. 2.
 :order: 2
 :folios: 0022
 :page: 2
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§. 2. Das Vorzeichen-Symmetrieprinzip der Ankreise
-==================================================
+§. 2.
+=====
 
 .. rst-class:: german-source
-
-§. 2.
------
 
 Man bezeichne die Halbmesser der Kreise um die Mittelpunkte :math:`S`, :math:`S'`, :math:`S''`, :math:`S'''` der Ordnung nach durch die Buchstaben :math:`r`, :math:`r'`, :math:`r''`, :math:`r'''` so sind bekanntlich die Werthe derselben:
 

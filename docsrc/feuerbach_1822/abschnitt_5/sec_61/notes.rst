@@ -10,10 +10,10 @@
 .. _fb-04-notes:
 .. _fb-notes-s61:
 
-Critical & Symbolic Notes — §§ 61–62: Mean Geometric Proportionality
-====================================================================
+§§ 61–62 — Notes
+================
 
-.. rubric:: Philological Apparatus, Homothetic Geometry & Exact Symbolic Verification (Folios 0061–0062, Tab. III Fig. 8)
+.. rubric:: Mean Geometric Proportionality — Philological Apparatus, Homothetic Geometry & Exact Symbolic Verification (pp. 41–42, Tab. III Fig. 8)
 
 1. Homothetic Parallelism in § 61 (Acute & Obtuse Cases)
 --------------------------------------------------------
@@ -48,24 +48,6 @@ whose ratio reduces identically to :math:`\frac{8316/845}{1344/65} = \frac{99}{2
 * **Folio 0061 (p. 41, quire signature ``6``)**: A turned letter ``n`` in ``gefällteu`` (*§ 61*, line 2) is normalized in the diplomatic text; authentic 1822 spellings (*seyen*, *ausserhalb*, unhyphenated *Proportional Dreieck* on p. 41 vs. hyphenated *Proportional-Dreieck* on p. 42) are documented in ``0061.notes.rst`` and ``0062.notes.rst``.
 * **Plate calibration (``0089.g1.svg``)**: Calibrated directly against **Tab. III, Fig. 8** at ``99.0%`` stroke-to-ink overlap, preserving the full excircle contact triangle :math:`\triangle d'e'f'` centered at :math:`A` and radius :math:`Ad'`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0061 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0061.png>`__
-     - 41
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0061.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0061.notes.rst>`__)
-   * - `0062 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0062.png>`__
-     - 42
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0062.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0062.notes.rst>`__)
+   **Archival Provenance:** Folios ``0061``–``0062`` (pp. 41–42) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/abschnitt_5/sec_61>`_.

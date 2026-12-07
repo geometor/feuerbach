@@ -10,10 +10,10 @@
 .. _fb-03-notes:
 .. _fb-notes-s54:
 
-§§ 54–57: The Nine-Point Circle & Feuerbach's Theorem — Notes
-=============================================================
+§§ 54–57 — Notes
+================
 
-.. rubric:: Philological Erratum (§ 55), Why § 57 Is 100% Unscathed, Priority History & Heronian (15, 13, 14) Proof
+.. rubric:: The Nine-Point Circle & Feuerbach's Theorem — § 55 Printing Slip, Exactness of § 57, Priority History & Heronian Proof (pp. 37–38)
 
 1. Printing Slip in § 55 (Folio ``0057``, p. 37)
 ------------------------------------------------
@@ -79,24 +79,6 @@ In :func:`geometor.feuerbach.tangency.construct_feuerbach_tangency` and :func:`g
    * - Excircle Tangency :math:`Fe_c` (:math:`S''' = (8, -12)`)
      - :math:`LS''' = \frac{65}{16} + 12 = \frac{257}{16}`, :math:`Fe_c = \left(\frac{1672}{257}, \frac{-24}{257}\right)`
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0057 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0057.png>`__
-     - 37
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0057.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0057.notes.rst>`__)
-   * - `0058 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0058.png>`__
-     - 38
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0058.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0058.notes.rst>`__)
+   **Archival Provenance:** Folios ``0057``–``0058`` (pp. 37–38) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/abschnitt_4/sec_54>`_.

@@ -10,7 +10,7 @@ Assembles 100% of ``docsrc/feuerbach_1822/`` directly from ``resources/feuerbach
   wired to calibrated ``.euclid-graphic`` SVGs and canonical ``euclid:`` InterSphinx records),
   ``de.rst`` (de-paginated diplomatic 1822 German compiled straight from ``folios/0007.rst``–
   ``0091.rst`` with ``.. unit-break::`` splitting and cross-folio hyphenation healing),
-  ``summary.rst``, and ``notes.rst`` (with deterministic GitHub folio provenance tables)
+  ``summary.rst``, and ``notes.rst`` (with deterministic GitHub archival provenance colophons)
 - All 17 calibrated ``Tab. I–IV`` ``.euclid-graphic`` vector SVGs and 4 inverted archival
   copperplate sheets (``0085.g0.png``, ``0087.g0.png``, ``0089.g0.png``, ``0091.g0.png``).
 """
@@ -33,6 +33,7 @@ try:
         audit_edition_structure,
         invert_archival_plate,
         parse_folio_rst,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 except ModuleNotFoundError:
@@ -45,18 +46,19 @@ except ModuleNotFoundError:
         audit_edition_structure,
         invert_archival_plate,
         parse_folio_rst,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 
 EDITION_SLUG = "feuerbach"
 BOOK_DOCSRC = "feuerbach_1822"
-GITHUB_BLOB_BASE = (
-    "https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios"
-)
 UNIT_TRACKS = "English: index | German (1822): de | Summary: summary | Notes: notes"
 ROOT_TRACKS = "English: index | German (1822): title-de | Summary: summary"
 
 _UNIT_BREAK_RE = re.compile(r"^\.\.\s+unit-break::\s*(\S+)\s*$")
+_SECTION_HEADING_RE = re.compile(
+    r"^(?:Erster|Zweiter|Dritter|Vierter|Fünfter|Sechster)\s+Abschnitt\.?$"
+)
 
 __all__ = ["BOOK_DOCSRC", "EDITION_SLUG", "assemble_edition"]
 
@@ -118,22 +120,80 @@ def _split_source_meta_and_body(text: str) -> tuple[dict[str, str], str]:
     return meta, body
 
 
-def _demote_top_headings(blocks: list[str]) -> list[str]:
-    """Demote ``===`` and ``---`` title underlines inside folio bodies beneath unit heading."""
+def _extract_heading_text(block: str) -> str | None:
+    """Return heading text if ``block`` is a 2- or 3-line RST heading, else ``None``."""
+    lines = block.splitlines()
+    if len(lines) == 2 and re.fullmatch(r"[=\-~^]{3,}", lines[1].strip()):
+        return lines[0].strip()
+    if (
+        len(lines) == 3
+        and re.fullmatch(r"[=\-~^]{3,}", lines[0].strip())
+        and re.fullmatch(r"[=\-~^]{3,}", lines[2].strip())
+    ):
+        return lines[1].strip()
+    return None
+
+
+def _demote_top_headings(blocks: list[str], *, is_tabulae: bool = False) -> list[str]:
+    """Demote folio-level headings cleanly beneath the unit H1 heading."""
     out: list[str] = []
     for blk in blocks:
         lines = blk.splitlines()
         if len(lines) == 2 and re.fullmatch(r"={3,}", lines[1].strip()):
-            out.append(f"{lines[0]}\n{'-' * len(lines[1].strip())}")
+            title = lines[0].strip()
+            out.append(f"{title}\n{'-' * max(3, len(title))}")
         elif (
             len(lines) == 3
             and re.fullmatch(r"={3,}", lines[0].strip())
             and re.fullmatch(r"={3,}", lines[2].strip())
         ):
-            out.append(f"{lines[1]}\n{'-' * max(3, len(lines[1].strip()))}")
+            title = lines[1].strip()
+            out.append(f"{title}\n{'-' * max(3, len(title))}")
+        elif is_tabulae and len(lines) == 2 and re.fullmatch(r"-{3,}", lines[1].strip()):
+            title = lines[0].strip()
+            out.append(f"{title}\n{'~' * max(3, len(title))}")
         else:
             out.append(blk)
     return out
+
+
+def _prepare_de_unit_records(
+    u_recs: list[FolioRecord],
+    *,
+    title_de: str,
+) -> tuple[list[FolioRecord], str]:
+    """Extract leading 1822 section rubric and strip duplicate leading unit heading."""
+    if not u_recs:
+        return [], ""
+
+    first = u_recs[0]
+    blocks = list(first.body_blocks)
+    rubric_parts: list[str] = []
+
+    if blocks:
+        lead = _extract_heading_text(blocks[0])
+        if lead and _SECTION_HEADING_RE.match(lead):
+            rubric_parts.append(lead)
+            blocks.pop(0)
+            if blocks:
+                sub_h = _extract_heading_text(blocks[0])
+                if sub_h and not re.match(r"^(?:§+\.?|\d+\.\s*Satz\.?)$", sub_h):
+                    rubric_parts.append(sub_h)
+                    blocks.pop(0)
+                else:
+                    s = blocks[0].strip()
+                    if s.startswith("**") and s.endswith("**") and len(s) > 4:
+                        rubric_parts.append(s[2:-2].strip())
+                        blocks.pop(0)
+
+    if blocks:
+        next_h = _extract_heading_text(blocks[0])
+        if next_h and next_h.rstrip(".") == title_de.rstrip("."):
+            blocks.pop(0)
+
+    updated_first = replace(first, body_blocks=blocks)
+    rubric = " ".join(rubric_parts).strip()
+    return [updated_first, *u_recs[1:]], rubric
 
 
 def _normalize_unit_key(raw: str) -> str:
@@ -174,81 +234,11 @@ def _partition_folios_by_unit(
             seg_rec = replace(
                 rec,
                 unit=ukey,
-                body_blocks=_demote_top_headings(seg_blocks),
+                body_blocks=_demote_top_headings(seg_blocks, is_tabulae=(ukey == "tabulae")),
                 footnote_blocks=rec.footnote_blocks if seg_idx == len(segments) - 1 else [],
             )
             by_unit.setdefault(ukey, []).append(seg_rec)
     return by_unit
-
-
-def _summarize_folio_note(notes_path: Path) -> str:
-    if not notes_path.is_file():
-        return "Visually verified 1822 Nuremberg first-edition folio scan."
-    txt = notes_path.read_text(encoding="utf-8", errors="ignore")
-    for ln in txt.splitlines():
-        s = ln.strip()
-        if (
-            not s
-            or s.startswith((":", "..", "=", "-", "~", "^", "+"))
-            or re.fullmatch(r"[=\-~^\"+#*]{3,}", s)
-        ):
-            continue
-        if s.startswith(("* ", "- ")):
-            s = s[2:].strip()
-        if len(s) >= 18 and not s.lower().startswith("folio "):
-            return s[:180]
-    return "Visually verified 1822 Nuremberg first-edition folio scan."
-
-
-def _render_provenance_table(
-    folios: list[str],
-    smap_folios: dict[str, Any],
-    folios_dir: Path,
-) -> str:
-    plate_assets = {
-        "0085": "``0085.g0.png``; ``0085.g1``–``g6.svg``",
-        "0087": "``0087.g0.png``; ``0087.g1.svg``",
-        "0089": "``0089.g0.png``; ``0089.g1``–``g6.svg``",
-        "0091": "``0091.g0.png``; ``0091.g1``–``g4.svg``",
-    }
-    lines = [
-        "Folio Audit Trail & Scholarly Provenance",
-        "----------------------------------------",
-        "",
-        (
-            "Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger "
-            "merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie "
-            "bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; "
-            "Bayerische Staatsbibliothek München ``bsb10053455``)."
-        ),
-        "",
-        ".. list-table::",
-        "   :header-rows: 1",
-        "   :widths: 12 10 24 54",
-        "",
-        "   * - Folio",
-        "     - 1822 p.",
-        "     - Calibrated Assets",
-        "     - Witness Notes & Archival Links",
-    ]
-    for fid in folios:
-        fmeta = smap_folios.get(fid, {})
-        pp = str(fmeta.get("printed_page") or "—")
-        asset_cell = plate_assets.get(fid, "—")
-        note_summary = _summarize_folio_note(folios_dir / f"{fid}.notes.rst")
-        scan_url = f"{GITHUB_BLOB_BASE}/{fid}.png"
-        rst_url = f"{GITHUB_BLOB_BASE}/{fid}.rst"
-        notes_url = f"{GITHUB_BLOB_BASE}/{fid}.notes.rst"
-        lines.extend(
-            [
-                f"   * - `{fid} <{scan_url}>`__",
-                f"     - {pp}",
-                f"     - {asset_cell}",
-                f"     - {note_summary} (`folio <{rst_url}>`__ · `notes <{notes_url}>`__)",
-            ]
-        )
-    lines.append("")
-    return "\n".join(lines)
 
 
 def _render_title_de(book_docsrc: Path, *, write: bool) -> list[str]:
@@ -257,6 +247,7 @@ def _render_title_de(book_docsrc: Path, *, write: bool) -> list[str]:
         ":type: book_title\n"
         ":layout: book\n"
         ":language: de\n"
+        ":breadcrumb_title: Titelblatt\n"
         ":title: Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks\n"
         ":book_title: Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks\n"
         ":book_subtitle: Karl Wilhelm Feuerbach (Nürnberg, 1822)\n"
@@ -264,8 +255,8 @@ def _render_title_de(book_docsrc: Path, *, write: bool) -> list[str]:
         ":folios: 0005, 0007\n"
         ":page: I, III\n"
         f":tracks: {ROOT_TRACKS}\n"
-        ":excerpt: Original 1822 Nuremberg German title page of Karl Wilhelm Feuerbach's "
-        "monograph with Karl Buzengeiger's Vorrede.\n\n"
+        ":excerpt: Originales Nürnberger Titelblatt (1822) von Karl Wilhelm Feuerbachs "
+        "Abhandlung mit Karl Buzengeigers Vorrede.\n\n"
         ".. _feuerbach-1822-title-de:\n\n"
         "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks\n"
         "===================================================================\n\n"
@@ -376,6 +367,7 @@ def assemble_edition(
         canon_id = str(umeta.get("canonical_id") or ukey)
         crumb = str(umeta.get("breadcrumb_title") or canon_id)
         title_de = str(umeta.get("title_de") or umeta.get("title_en") or ukey)
+        crumb_de = str(umeta.get("breadcrumb_title_de") or title_de)
         pages_str = str(umeta.get("pages") or "")
         folios: list[str] = list(umeta.get("folios") or [])
         folios_csv = ", ".join(folios)
@@ -433,8 +425,9 @@ def assemble_edition(
         # Track 2: Diplomatic 1822 German compiled from folios/<NNNN>.rst -> de.rst
         u_recs = folios_by_unit.get(ukey) or []
         if u_recs:
+            de_recs, de_rubric = _prepare_de_unit_records(u_recs, title_de=title_de)
             raw_de = assemble_unit_folios(
-                u_recs,
+                de_recs,
                 edition_slug="",
                 heading=title_de,
                 canonical_id=canon_id,
@@ -446,12 +439,15 @@ def assemble_edition(
                 emit_inline_folios=False,
             )
             _, de_body = _split_source_meta_and_body(raw_de)
+            if de_rubric:
+                head_blk, sep, rest_blk = de_body.partition("\n\n")
+                de_body = f"{head_blk}\n\n.. rubric:: {de_rubric}{sep}{rest_blk}"
             fm_de = [
                 ":layout: book",
                 ":type: de",
                 ":language: de",
                 f":canonical_id: {canon_id}",
-                f":breadcrumb_title: {crumb}",
+                f":breadcrumb_title: {crumb_de}",
                 f":order: {order_val}",
             ]
             if folios_csv:
@@ -483,15 +479,24 @@ def assemble_edition(
             if _write_if_changed(unit_dir / "summary.rst", rendered_sum, write=write):
                 changed_files.append("summary.rst")
 
-        # Track 4: Notes + deterministic GitHub folio provenance table -> notes.rst
+        # Track 4: Notes + deterministic GitHub archival provenance colophon -> notes.rst
         not_src = ed_dir / "notes" / slug_fn
         if not_src.is_file():
             _, not_body = _split_source_meta_and_body(not_src.read_text(encoding="utf-8"))
         else:
             not_title = f"{umeta.get('title_en', ukey)} — Notes"
             not_body = f"{not_title}\n{'=' * len(not_title)}"
-        not_body = re.split(r"\n+Folio Audit Trail & Scholarly Provenance\n-+", not_body)[0].strip()
-        prov_table = _render_provenance_table(folios, smap_folios, folios_dir)
+        not_body = re.split(
+            r"\n+(?:Folio Audit Trail & Scholarly Provenance\n-+|\.\.\s+container::\s+provenance-colophon)",
+            not_body,
+        )[0].strip()
+        prov_colophon = render_provenance_colophon(
+            u_recs,
+            repo_root=root,
+            gh_org="geometor",
+            gh_repo="feuerbach",
+            unit_rel_docsrc=f"{BOOK_DOCSRC}/{ukey}",
+        ).strip()
         fm_not = [
             ":layout: book",
             ":type: notes",
@@ -504,7 +509,7 @@ def assemble_edition(
         if pages_str:
             fm_not.append(f":page: {pages_str}")
         fm_not.append(f":tracks: {UNIT_TRACKS}")
-        rendered_not = "\n".join(fm_not) + "\n\n" + not_body + "\n\n" + prov_table
+        rendered_not = "\n".join(fm_not) + "\n\n" + not_body + "\n\n" + prov_colophon + "\n"
         if _write_if_changed(unit_dir / "notes.rst", rendered_not, write=write):
             changed_files.append("notes.rst")
 

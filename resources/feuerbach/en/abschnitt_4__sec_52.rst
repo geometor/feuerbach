@@ -2,17 +2,17 @@
 
 .. _fb-en-s52:
 
-§§ 52–53. Sum of Orthocenter–Tritangent Quadrances and the Distance KO
-======================================================================
+§§ 52–53
+========
 
-.. rubric:: *§§. 52–53. Abstandsquadratsumme des Höhenschnittpunkts O und Abstand KO* — :person:`Karl Wilhelm Feuerbach <feuerbach>` (1822, pp. 36–37, *Tab. II, Fig. 7*)
+.. rubric:: Fourth Section (pp. 36–37, Tab. II Fig. 7)
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Triangle ABC with altitudes AM, BN, CP meeting at orthocenter O, circumcenter K with perpendicular Kc onto AB, and the Euler-line segment KO.
    :caption: *Tab. II, Fig. 7.* — Triangle :g:`ABC <0087.g1:< A B C >>` with altitudes :g:`AM <0087.g1:/ A M />`, :g:`BN <0087.g1:/ B N />`, :g:`CP <0087.g1:/ C P />` concurring at :g:`O <0087.g1:O>`, circumcenter :g:`K <0087.g1:K>` with perpendicular :g:`Kc <0087.g1:/ K c />` onto :g:`AB <0087.g1:/ A B />`, and joining segment :g:`KO <0087.g1:/ O K />`.
 
-§ 52.
------
+§ 52
+----
 
 If one adds the values found for the squares of :math:`OS, OS', OS'', OS'''`, then because (§ 28) :math:`r^2 + r'^2 + r''^2 + r'''^2 = 4R(2R - \rho)`, there comes:\ [#fn_en_s52_1]_
 
@@ -24,8 +24,8 @@ That is: *In every acute-angled triangle, the intersection point of its perpendi
 
 .. _fb-en-s53:
 
-§ 53.
------
+§ 53
+----
 
 If one joins the points :g:`K <0087.g1:K>`, :g:`O <0087.g1:O>` by a straight line :g:`KO <0087.g1:/ O K />`, then its square is :just:`[I. 47] <euclid:i.47>`:
 

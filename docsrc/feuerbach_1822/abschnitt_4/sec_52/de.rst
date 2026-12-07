@@ -2,14 +2,14 @@
 :type: de
 :language: de
 :canonical_id: §§ 52–53
-:breadcrumb_title: §§ 52–53
+:breadcrumb_title: §§. 52–53.
 :order: 4
 :folios: 0056, 0057
 :page: 36–37
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§§. 52–53. Entfernung zwischen Höhenschnittpunkt O und Umkreismittelpunkt K
-===========================================================================
+§§. 52–53.
+==========
 
 .. rst-class:: german-source
 

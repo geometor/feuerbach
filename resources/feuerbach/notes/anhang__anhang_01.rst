@@ -1,9 +1,9 @@
 .. _fb-notes-anhang-01:
 
-Critical & Symbolic Notes — Synthetic Appendix, 1st–4th Propositions
-====================================================================
+Propositions 1–4 — Notes
+========================
 
-.. rubric:: Euclidean Dependency Graph, Plate Calibration & Exact Symbolic Verification (Folios 0078–0079, Tab. IV Fig. 14–15)
+.. rubric:: Synthetic Orthic & Altitude Lemmas — Euclidean Dependency Graph, Plate Calibration & Exact Symbolic Verification (pp. 58–59, Tab. IV Figs. 14–15)
 
 1. Pure Euclidean Dependency Chain (1.–4. Satz)
 -----------------------------------------------

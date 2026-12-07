@@ -9,10 +9,10 @@
 
 .. _fb-summary-s02:
 
-§ 2. L'Huilier's Product Law — Summary
-======================================
+§ 2 — Summary
+=============
 
-.. rubric:: Analytical Synopsis of § 2 (p. 2)
+.. rubric:: L'Huilier's Product Law & Sign-Negation Symmetry of the Four Tritangent Radii (p. 2)
 
 1. **Tritangent Radii in Semi-Perimeter Factors**: Introducing side lengths :math:`a = BC`, :math:`b = AC`, :math:`c = BA`, semiperimeter :math:`s = \frac{1}{2}(a + b + c)`, and area :math:`\triangle`, Feuerbach expresses the four tritangent radii as :math:`r = \frac{\triangle}{s}`, :math:`r' = \frac{\triangle}{s - a}`, :math:`r'' = \frac{\triangle}{s - b}`, and :math:`r''' = \frac{\triangle}{s - c}`.
 2. **L'Huilier's Product Identity (1810)**: Multiplying all four expressions and invoking Heron's identity :math:`(a + b + c)(-a + b + c)(a - b + c)(a + b - c) = 16\triangle^2` yields the symmetric invariant

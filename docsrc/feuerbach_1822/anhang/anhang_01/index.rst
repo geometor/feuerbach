@@ -1,11 +1,11 @@
 :layout: book
 :canonical_id: 1.–4. Satz
-:breadcrumb_title: 1.–4. Satz
+:breadcrumb_title: Propositions 1–4
 :order: 1
 :folios: 0078, 0079
 :page: 58–59
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
-:excerpt: Pure Euclidean proofs of Propositions 1–4 in Feuerbach's Synthetic Appendix: AO = 2KE, CO^2 + AB^2 = 4R^2, the orthic perimeter rectangle 2Δ = R(MN + MP + NP), and the perimeter ratio r : R (pp. 58–59).
+:excerpt: Pure Euclidean proofs of Propositions 1–4 in Feuerbach's Appendix: AO = 2KE, CO² + AB² = 4R², the orthic perimeter rectangle 2Δ = R(MN + MP + NP), and the perimeter ratio r : R (pp. 58–59).
 :card_image: 0091.g1.svg
 :media_style: vector
 
@@ -13,15 +13,15 @@
 .. _fb-05-en:
 .. _fb-en-anhang-1-4:
 
-Sixth Section (1st–4th Propositions): Pure Euclidean Proofs of Core Metric Theorems
-===================================================================================
+Propositions 1–4
+================
 
-.. rubric:: Karl Wilhelm Feuerbach — *Sixth Section: Appendix of Geometric Proofs of Several Propositions Hitherto Discovered* (1822, pp. 58–59, Tab. IV, Fig. 14–15)
+.. rubric:: Sixth Section: Appendix of Geometric Proofs of Some Propositions Hitherto Found (pp. 58–59, Tab. IV Figs. 14–15)
 
 .. _fb-en-satz-1:
 
-1st Proposition (1. Satz)
--------------------------
+Proposition 1
+-------------
 
 .. picture:: 0091.g1.svg
    :alt: Tab. IV, Fig. 14 — Synthetic Appendix 1st Proposition: triangle ABC with circumcenter K, orthocenter O, side midpoints D and E, and intersection F
@@ -35,8 +35,8 @@ From :g:`K <0091.g1:K>` erect also upon :g:`AB <0091.g1:/ A B />` the perpendicu
 
 .. _fb-en-satz-2:
 
-2nd Proposition (2. Satz)
--------------------------
+Proposition 2
+-------------
 
 .. picture:: 0091.g2.svg
    :alt: Tab. IV, Fig. 15 — Synthetic Appendix 2nd–7th Propositions: triangle ABC in circumcircle (K, A) with diameter AG, chord BG, perpendicular KD, orthic triangle MNP, orthocenter O, inradius OJ, and median CD
@@ -54,8 +54,8 @@ From the center :g:`K <0091.g2:K>` of the circumscribed circle :g:`(K) <0091.g2:
 
 .. _fb-en-satz-3:
 
-3rd Proposition (3. Satz)
--------------------------
+Proposition 3
+-------------
 
 .. enunciation::
 
@@ -71,8 +71,8 @@ If one now prolongs the radius :g:`AK <0091.g2:/ A K />` until it meets the circ
 
 .. _fb-en-satz-4:
 
-4th Proposition (4. Satz)
--------------------------
+Proposition 4
+-------------
 
 .. enunciation::
 

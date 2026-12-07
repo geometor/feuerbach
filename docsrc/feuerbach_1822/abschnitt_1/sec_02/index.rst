@@ -5,16 +5,16 @@
 :folios: 0022
 :page: 2
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
-:excerpt: Derivation of L'Huilier's product theorem rr'r''r''' = Δ² expressing the triangle area as the geometric mean proportional of the four tritangent radii (§ 2).
+:excerpt: L'Huilier's product theorem rr'r''r''' = Δ² expressing the triangle area as the geometric mean proportional of the four tritangent radii, introducing the sign-symmetry structure of the exradii (§ 2).
 :card_image: ../sec_01/0085.g1.svg
 :media_style: vector
 
 .. _fb-en-s02:
 
-§ 2. L'Huilier's Product Law of the Four Tritangent Radii
-=========================================================
+§ 2
+===
 
-.. rubric:: First Section — Radii of the Incircle and Three Excircles (p. 2)
+.. rubric:: First Section (p. 2)
 
 Let the radii of the circles about the centers :math:`S`, :math:`S'`, :math:`S''`, :math:`S'''` be denoted in order by the letters :math:`r`, :math:`r'`, :math:`r''`, :math:`r'''`; then, as is well known, their values are:
 

@@ -1,9 +1,9 @@
 .. _fb-summary-s12:
 
-§§ 12–18. Sub-Triangle Circumradii and Center-Chord Invariants — Summary
-========================================================================
+§§ 12–18 — Summary
+==================
 
-.. rubric:: Analytical Synopsis of §§ 12–18 (pp. 9–14)
+.. rubric:: Sub-Triangle Circumradii, Excentral Chords & Opposite-Edge Orthocentric Invariants (pp. 9–14)
 
 1. **Sub-Triangle Circumradii (§§ 12–14)**: Denoting the circumradii of :math:`\triangle BCS, \triangle ACS, \triangle ABS` by :math:`\mathfrak{A}, \mathfrak{B}, \mathfrak{C}` (and their excenter analogs by primes), Feuerbach proves purely algebraically:
 

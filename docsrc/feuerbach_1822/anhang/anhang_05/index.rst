@@ -1,20 +1,20 @@
 :layout: book
 :canonical_id: 5. Satz
-:breadcrumb_title: 5. Satz
+:breadcrumb_title: Proposition 5
 :order: 2
 :folios: 0080
 :page: 60
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
-:excerpt: 5th Proposition (5. Satz): Pure Euclidean proof that the area of the orthic triangle MNP is to the area of acute triangle ABC as the orthic inradius ρ is to the circumradius R (p. 60).
+:excerpt: Pure Euclidean proof that the area of the orthic triangle MNP is to the area of acute triangle ABC as the orthic inradius ρ is to the circumradius R (p. 60).
 :card_image: 0091.g2.svg
 :media_style: vector
 
 .. _fb-en-anhang-5:
 
-5th Proposition (5. Satz): Orthic Area Ratio ΔMNP : ΔABC = ρ : R
-================================================================
+Proposition 5
+=============
 
-.. rubric:: Karl Wilhelm Feuerbach — *Synthetic Appendix, 5th Proposition* (1822, p. 60, Tab. IV, Fig. 15)
+.. rubric:: Sixth Section (p. 60, Tab. IV Fig. 15)
 
 .. picture:: 0091.g2.svg
    :alt: Tab. IV, Fig. 15 — Triangle ABC inscribed in circumcircle (K) with orthic triangle MNP and orthic inradius OJ = ρ

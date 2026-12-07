@@ -11,13 +11,13 @@
 
 .. _fb-en-s08:
 
-§§ 8–11. Contact Triangles and Vertex-to-Center Products
-========================================================
+§§ 8–11
+=======
 
-.. rubric:: First Section — Contact-Triangle Areas, Side-Square Sums & Half-Angle Products (pp. 5–9)
+.. rubric:: First Section (pp. 5–9)
 
-§ 8. Area Proportionality of the Four Contact Triangles
--------------------------------------------------------
+§ 8
+---
 
 If :math:`D`, :math:`E`, :math:`F` are the points of contact of the circle inscribed in triangle :math:`ABC` with its sides :math:`BC`, :math:`AC`, :math:`AB`, then:
 
@@ -53,8 +53,8 @@ In the same way the expressions for the two remaining triangles formed by the po
 
 And from this arises the theorem: in every triangle, the triangle determined by the points of contact of any circle touching its three sides stands to the given triangle as the radius of that very circle stands to the diameter of the circle circumscribed about the given triangle.
 
-§ 9. Area Sum Identity of the Four Contact Triangles
-----------------------------------------------------
+§ 9
+---
 
 If one adds together the values just found for the triangles :math:`\delta'`, :math:`\delta''`, :math:`\delta'''`, then—because in § 5 we found :math:`r' + r'' + r''' = r + 4R`—there results :math:`\delta' + \delta'' + \delta''' = \frac{r\triangle}{2R} + 2\triangle`, and since (§ 8) :math:`\delta = \frac{r\triangle}{2R}`:
 
@@ -64,8 +64,8 @@ If one adds together the values just found for the triangles :math:`\delta'`, :m
 
 That is: if one joins the points of contact of each externally touching circle and likewise of the inscribed circle to one another by straight lines, there arise four triangles such that the areas of the first three taken together are equal to the area of the last together with twice the given triangle.
 
-§ 10. Sum of Squares of the Sides of the Contact Triangles
-----------------------------------------------------------
+§ 10
+----
 
 Since the straight line :math:`AS` bisects both :math:`EF` and the angle :math:`CAB`, we have :math:`\frac{1}{2}EF = r \cos \frac{1}{2}\alpha`; hence:
 
@@ -113,8 +113,8 @@ That is: in every triangle, the sum of the squares of the sides of the triangle 
 
 We shall moreover return once again to the consideration of the sides of these triangles :math:`\delta`, :math:`\delta'`, :math:`\delta''`, :math:`\delta'''` in §§ 69 and 70.
 
-§ 11. Triple Product of Vertex Distances to Each Tritangent Center
-------------------------------------------------------------------
+§ 11
+----
 
 We have :math:`AS = \frac{r}{\sin \frac{1}{2}\alpha}`, :math:`BS = \frac{r}{\sin \frac{1}{2}\beta}`, :math:`CS = \frac{r}{\sin \frac{1}{2}\gamma}`; hence :math:`AS \cdot BS \cdot CS = \frac{r^3}{\sin \frac{1}{2}\alpha \sin \frac{1}{2}\beta \sin \frac{1}{2}\gamma}`.
 

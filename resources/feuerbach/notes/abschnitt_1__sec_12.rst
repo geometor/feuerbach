@@ -1,9 +1,9 @@
 .. _fb-notes-s12:
 
-§§ 12–18. Sub-Triangle Circumradii & Center Chords — Scholarly & Symbolic Notes
-===============================================================================
+§§ 12–18 — Notes
+================
 
-.. rubric:: 1822 Cross-Reference Slips, Implicit Algebraic Steps & Rational Verification (pp. 9–14)
+.. rubric:: Sub-Triangle Circumradii & Center Chords — 1822 Cross-Reference Slips, Implicit Algebraic Steps & Rational Verification (pp. 9–14)
 
 1. Two Historical Cross-Reference Slips in the 1822 Edition
 -----------------------------------------------------------

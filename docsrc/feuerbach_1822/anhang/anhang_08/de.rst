@@ -2,19 +2,16 @@
 :type: de
 :language: de
 :canonical_id: 8. Satz
-:breadcrumb_title: 8. Satz
+:breadcrumb_title: 8. Satz.
 :order: 5
 :folios: 0081, 0082
 :page: 61–62
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-8. Satz. Synthetischer Beweis der Fußpunktsdreiecks-Eigenschaft
-===============================================================
+8. Satz.
+========
 
 .. rst-class:: german-source
-
-8. Satz.
---------
 
 *[Fig. 16.]*
 

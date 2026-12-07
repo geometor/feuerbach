@@ -1,9 +1,9 @@
 .. _fb-notes-s71:
 
-Critical & Symbolic Notes — §§ 71–90: Corner Incircles & Reciprocal Duality
-===========================================================================
+§§ 71–90 — Notes
+================
 
-.. rubric:: Philological Apparatus, Complete Recovery of §§ 88–90 & Exact Symbolic Verification (Folios 0068–0077, Tab. III Fig. 11–13)
+.. rubric:: Corner Incircles & Reciprocal Duality — Complete Recovery of §§ 88–90, 1822 Errata & Exact Symbolic Verification (pp. 48–57, Tab. III Figs. 11–13)
 
 1. Complete Recovery of §§ 88–90 & Structural Bridge to the Synthetic Appendix
 ------------------------------------------------------------------------------
