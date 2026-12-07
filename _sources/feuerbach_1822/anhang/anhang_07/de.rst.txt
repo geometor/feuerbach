@@ -2,19 +2,16 @@
 :type: de
 :language: de
 :canonical_id: 7. Satz
-:breadcrumb_title: 7. Satz
+:breadcrumb_title: 7. Satz.
 :order: 4
 :folios: 0081
 :page: 61
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-7. Satz. Synthetischer Beweis der Abstandsrelationen am Höhenschnittpunkt
-=========================================================================
+7. Satz.
+========
 
 .. rst-class:: german-source
-
-7. Satz.
---------
 
 Die Summe der Quadrate von den Seiten eines spitzwinkligen Dreiecks :math:`ABC` ist gleich dem doppelten Quadrat vom Durchmesser des umbeschriebenen Kreises, sammt dem Rechteck aus diesem Durchmesser in den Durchmesser des in das Dreieck :math:`MNP` beschriebenen, welches die Fußpunkte der Perpendikel im Dreieck :math:`ABC` bilden.
 

@@ -9,10 +9,10 @@
 
 .. _fb-notes-anhang-07:
 
-Critical & Symbolic Notes — Synthetic Appendix, 7th Proposition
-===============================================================
+Proposition 7 — Notes
+=====================
 
-.. rubric:: Geometric Algebra of Book II, Euler's Distance Law & Exact Verification (Folio 0081, Tab. IV Fig. 15)
+.. rubric:: Side-Square Sum — Book II Geometric Algebra, Euler's Distance Law & Exact Verification (Folio 0081, Tab. IV Fig. 15)
 
 1. Book II Geometric Algebra & Connection to Euler's :math:`OK^2` Formula
 -------------------------------------------------------------------------
@@ -40,20 +40,6 @@ For :math:`(a, b, c) = (15, 13, 14)` (:math:`R = \frac{65}{8}`, :math:`\rho = \f
 
 Folio ``0081`` omits trailing periods inside ``(VI. 4)`` and ``(II. 3)`` and shows faint inking on the multiplication dot in :math:`2CO \cdot OP` and the vincula at the end of line 16; every symbol was verified at high zoom in ``0081.notes.rst``.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0081 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0081.png>`__
-     - 61
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0081.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0081.notes.rst>`__)
+   **Archival Provenance:** Folio ``0081`` (p. 61) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/anhang/anhang_07>`_.

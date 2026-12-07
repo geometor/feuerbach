@@ -2,14 +2,14 @@
 :type: de
 :language: de
 :canonical_id: §§ 23–29
-:breadcrumb_title: §§ 23–29
+:breadcrumb_title: §§. 23–29.
 :order: 2
 :folios: 0037, 0038, 0039, 0040
 :page: 17–20
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§§. 23–29. Inkreisradius ρ des Fußpunktsdreiecks und Umfangssätze
-=================================================================
+§§. 23–29.
+==========
 
 .. rst-class:: german-source
 

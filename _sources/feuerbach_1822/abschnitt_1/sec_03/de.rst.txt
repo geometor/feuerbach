@@ -2,14 +2,14 @@
 :type: de
 :language: de
 :canonical_id: §§ 3–7
-:breadcrumb_title: §§ 3–7
+:breadcrumb_title: §§. 3–7.
 :order: 3
 :folios: 0023, 0024, 0025
 :page: 3–5
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§§. 3–7. Symmetrische Relationen der vier Berührungsradien
-==========================================================
+§§. 3–7.
+========
 
 .. rst-class:: german-source
 

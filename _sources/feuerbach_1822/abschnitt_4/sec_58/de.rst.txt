@@ -2,14 +2,14 @@
 :type: de
 :language: de
 :canonical_id: §§ 58–60
-:breadcrumb_title: §§ 58–60
+:breadcrumb_title: §§. 58–60.
 :order: 6
 :folios: 0059, 0060, 0061
 :page: 39–41
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§§. 58–60. Die Eulersche Gerade, Schwerpunkt G und gegenseitige Abstände
-========================================================================
+§§. 58–60.
+==========
 
 .. rst-class:: german-source
 

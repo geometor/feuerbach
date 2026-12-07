@@ -9,10 +9,10 @@
 
 .. _fb-notes-tabulae:
 
-Critical & Calibration Notes — Tabulae I–IV (Folios 0085, 0087, 0089, 0091)
-===========================================================================
+Plates I–IV — Notes
+===================
 
-.. rubric:: Archival Copperplate Witness Audit & Ink-to-Vector Calibration Summary
+.. rubric:: Archival Copperplate Witness Audit & Ink-to-Vector Calibration Summary (Folios 0085, 0087, 0089, 0091)
 
 1. Complete 4-Plate / 17-Figure Calibration Ledger
 --------------------------------------------------
@@ -138,32 +138,6 @@ All four folding copperplates were scanned at 300 DPI from the Bayerische Staats
 * **Physical condition**: Binder clips at the right margins of raw scans ``0085.png`` and ``0087.png`` are trimmed cleanly outside the plate-sheet crop boxes ``0085.g0.png`` and ``0087.g0.png``. A horizontal fold crease traverses the lower tier of **Tab. I**, and a gentle vertical binding crease near ``x ≈ 1715`` slightly tents **Tab. III** toward vertex ``B`` in Figs. 9, 11, and 13; **Tab. IV** lies completely flat on slightly darker aged rag paper (``white_point = 169``).
 * **Interactive ``data-id`` convention**: Primed labels on **Tab. I** and **Tab. II** use ASCII primes directly in their ``data-id``s (``S'``, ``S''``, ``S'''``, ``D'``, ``M'``), while primed labels on **Tab. III** use alphanumeric canonical tokens (``d1, e1, f1``, ``D1, E1, F1``, ``m1, n1, p1``, ``O1, O2, O3``) paired with Unicode-prime display labels and aliases. All ``#layer-highlights`` sub-segments cited in prose highlight cleanly without double-stroking the base construction.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0085 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0085.png>`__
-     - Tab. I
-     - ``0085.g0.png``; ``0085.g1``–``g6.svg``
-     - Physical Witness & Archival Plate Sheet (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0085.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0085.notes.rst>`__)
-   * - `0087 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0087.png>`__
-     - Tab. II
-     - ``0087.g0.png``; ``0087.g1.svg``
-     - Physical Witness & Archival Plate Sheet (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0087.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0087.notes.rst>`__)
-   * - `0089 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0089.png>`__
-     - Tab. III
-     - ``0089.g0.png``; ``0089.g1``–``g6.svg``
-     - Philological & Calibration Notes — Folio 0089 (Tab. III, Fig. 8–13) (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0089.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0089.notes.rst>`__)
-   * - `0091 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0091.png>`__
-     - Tab. IV
-     - ``0091.g0.png``; ``0091.g1``–``g4.svg``
-     - Philological & Calibration Notes — Folio 0091 (Tab. IV, Fig. 14–17) (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0091.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0091.notes.rst>`__)
+   **Archival Provenance:** Folios ``0085``–``0091`` (pp. Tab. I–Tab. IV) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/tabulae>`_.

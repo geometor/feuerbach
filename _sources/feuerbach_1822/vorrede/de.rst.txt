@@ -2,19 +2,16 @@
 :type: de
 :language: de
 :canonical_id: Vorrede
-:breadcrumb_title: Preface
+:breadcrumb_title: Vorrede
 :order: 1
 :folios: 0007, 0008, 0009, 0010, 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020
 :page: III–XVI
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-Vorrede von Karl Buzengeiger (S. III–XVI)
-=========================================
+Vorrede
+=======
 
 .. rst-class:: german-source
-
-Vorrede.
---------
 
 Die Mathematik läßt sich aus zwei sehr von einander verschiedenen Gesichtspunkten betrachten: so erscheint sie einmal als Wissenschaft, und das anderemal als Kunst. In der ersten erblickt man ihre Methode, eine Reihe von Wahrheiten zu verbinden, und in ein System zu vereinigen, so daß jede einzelne aus der vorhergegangenen auf eine einfache und evidente Art erkannt werden kann. In der zweiten müssen die Methoden und die Kunstgriffe dargelegt seyn, die sich anwenden lassen, um etwas Gesuchtes erfinden zu können. Um sie von der ersten Seite kennen zu lernen, giebt es unter ältern und neuern kein besseres Werk als Euklids Elemente. Die geometrischen analytischen Werke von Euklides und Apollonius, wovon wir freilich die Originale nicht selber, wohl aber die trefflichen Wiederherstellungen von Robert Simson besitzen, vorzüglich aber die noch vorhandenen Schriften Diophants sind die ältesten Produkte mathematischen Scharfsinns, aus welchen der Anfänger die Mathematik von der andern Seite kennen lernen kann. Um geometrische Aufgaben zu lösen, gebrauchten die Griechen eine Methode, die sie analytische hießen, und deren Erfindung insgemein Plato zugeschrieben wird.
 

@@ -17,7 +17,7 @@ src.geometor.feuerbach.assemble
      wired to calibrated ``.euclid-graphic`` SVGs and canonical ``euclid:`` InterSphinx records),
      ``de.rst`` (de-paginated diplomatic 1822 German compiled straight from ``folios/0007.rst``–
      ``0091.rst`` with ``.. unit-break::`` splitting and cross-folio hyphenation healing),
-     ``summary.rst``, and ``notes.rst`` (with deterministic GitHub folio provenance tables)
+     ``summary.rst``, and ``notes.rst`` (with deterministic GitHub archival provenance colophons)
    - All 17 calibrated ``Tab. I–IV`` ``.euclid-graphic`` vector SVGs and 4 inverted archival
      copperplate sheets (``0085.g0.png``, ``0087.g0.png``, ``0089.g0.png``, ``0091.g0.png``).
 

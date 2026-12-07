@@ -2,24 +2,18 @@
 :type: de
 :language: de
 :canonical_id: § 49
-:breadcrumb_title: § 49
+:breadcrumb_title: §. 49.
 :order: 1
 :folios: 0053, 0054
 :page: 33–34
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-Vierter Abschnitt — §. 49. Abstände des Umkreismittelpunktes von den Berührungskreisen
-======================================================================================
+§. 49.
+======
+
+.. rubric:: Vierter Abschnitt. Bestimmung der gegenseitigen Lage der vornehmsten bisher betrachteten Punkte.
 
 .. rst-class:: german-source
-
-Vierter Abschnitt.
-------------------
-
-**Bestimmung der gegenseitigen Lage der vornehmsten bisher betrachteten Punkte.**
-
-§. 49.
-------
 
 *Fig. 7.*
 

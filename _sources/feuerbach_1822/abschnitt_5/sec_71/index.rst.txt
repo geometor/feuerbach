@@ -11,15 +11,15 @@
 
 .. _fb-en-s71:
 
-§§ 71–90: Corner Incircles, Triangle O'O''O''' & Reciprocal Center Duality with DEF
-===================================================================================
+§§ 71–90
+========
 
-.. rubric:: Karl Wilhelm Feuerbach — *Fifth Section* (1822, pp. 48–57, Tab. III, Fig. 11–13)
+.. rubric:: Fifth Section (pp. 48–57, Tab. III Figs. 11–13)
 
 .. _fb-en-sec71:
 
-§ 71. Sum of Orthocenter Distances to the Sides via the Fraktur Radius
-----------------------------------------------------------------------
+§ 71
+----
 
 From § 58 it follows at once that :math:`OM + ON + OP = \rho + 2r + \frac{r^2}{R}`, and therefore, because (§ 66) :math:`\mathfrak{r} = \frac{r^2}{2R}` (*Fig. 8, 9*):
 
@@ -37,8 +37,8 @@ If triangle :g:`ABC <0089.g4:< A B C >>` is obtuse-angled—for example, at :g:`
 
 .. _fb-en-sec72:
 
-§ 72. Inradii of the Three Corner Subtriangles *ANP*, *BMP*, *CMN*
-------------------------------------------------------------------
+§ 72
+----
 
 .. picture:: 0089.g4.svg
    :alt: Tab. III, Fig. 11 — Triangle ABC, altitudes AM, BN, CP meeting at O, and corner incircles centered at O', O'', O''' of triangles ANP, BMP, CMN
@@ -66,8 +66,8 @@ When triangle :g:`ABC <0089.g4:< A B C >>` is obtuse-angled—for example, at :g
 
 .. _fb-en-sec73:
 
-§ 73. Five-Inradius Sum Formula for the Orthocenter Distances
--------------------------------------------------------------
+§ 73
+----
 
 If one substitutes the value :math:`r + 2\mathfrak{r} = \rho' + \rho'' + \rho'''` into the relation found in § 71, there also follows:
 
@@ -85,8 +85,8 @@ For a triangle :g:`ABC <0089.g4:< A B C >>` obtuse-angled at :g:`A <0089.g4:A>`,
 
 .. _fb-en-sec74:
 
-§ 74. Sum of Squares of the Corner Inradii
-------------------------------------------
+§ 74
+----
 
 If one squares the values of :math:`\rho', \rho'', \rho'''` and adds them, then because (§§ 23, 24) :math:`\cos^2\alpha + \cos^2\beta + \cos^2\gamma = \frac{R - \rho}{R}`, there arises:
 
@@ -102,8 +102,8 @@ that is:
 
 .. _fb-en-sec75:
 
-§ 75. Sum of Pairwise Products of the Corner Inradii
-----------------------------------------------------
+§ 75
+----
 
 Because :math:`2(\rho'\rho'' + \rho'\rho''' + \rho''\rho''') = (\rho' + \rho'' + \rho''')^2 - \rho'^2 - \rho''^2 - \rho'''^2`, it follows from §§ 72 and 74 that:
 
@@ -119,8 +119,8 @@ that is:
 
 .. _fb-en-sec76:
 
-§ 76. Product of the Three Corner Inradii
------------------------------------------
+§ 76
+----
 
 If one multiplies the values of :math:`\rho', \rho'', \rho'''` together, then because :math:`\cos\alpha \cos\beta \cos\gamma = \frac{\rho}{2R}`, there arises:
 
@@ -136,8 +136,8 @@ that is:
 
 .. _fb-en-sec77:
 
-§ 77. Area Ratio of the Corner-Inradius Triangle to the Upper-Altitude Triangle
--------------------------------------------------------------------------------
+§ 77
+----
 
 If one denotes by :math:`\triangle'` the area of the triangle determined by the radii :math:`\rho', \rho'', \rho'''`, and by :math:`\triangle''` the area of the triangle formed by the straight lines :g:`AO <0089.g4:/ A O />`, :g:`BO <0089.g4:/ B O />`, :g:`CO <0089.g4:/ C O />`, and further denotes by :math:`P` the product :math:`(\cos\alpha + \cos\beta + \cos\gamma)(-\cos\alpha + \cos\beta + \cos\gamma)(\cos\alpha - \cos\beta + \cos\gamma)(\cos\alpha + \cos\beta - \cos\gamma)`, then :math:`\triangle' = \frac{1}{4}r^2\sqrt{P}` and :math:`\triangle'' = R^2\sqrt{P}`; consequently, because :math:`r^2 = 2\mathfrak{r}R`:
 
@@ -153,8 +153,8 @@ that is:
 
 .. _fb-en-sec78:
 
-§ 78. Product of Vertex Distances to the Corner Incenters *O'*, *O''*, *O'''*
------------------------------------------------------------------------------
+§ 78
+----
 
 If :g:`O' <0089.g4:O1>`, :g:`O'' <0089.g4:O2>`, :g:`O''' <0089.g4:O3>` are the centers of the circles inscribed in triangles :g:`ANP <0089.g4:< A N P >>`, :g:`BMP <0089.g4:< B M P >>`, :g:`CMN <0089.g4:< C M N >>`, and one draws the straight lines :g:`AO' <0089.g4:/ A O1 />`, :g:`BO'' <0089.g4:/ B O2 />`, :g:`CO''' <0089.g4:/ C O3 />`, then:
 
@@ -178,8 +178,8 @@ Moreover, just as in § 31, one will be able to assemble from the remaining six 
 
 .. _fb-en-sec79:
 
-§ 79. Product of the Circumradii of Triangles *NPO'*, *MPO''*, *MNO'''*
------------------------------------------------------------------------
+§ 79
+----
 
 Denote the radii of the circles circumscribed about triangles :math:`NPO'`, :math:`MPO''`, :math:`MNO'''` by :math:`\mathfrak{R}', \mathfrak{R}'', \mathfrak{R}'''`; then :math:`\mathfrak{R}' = \frac{NP \cdot NO' \cdot PO'}{4\triangle NPO'}`. However, :math:`NP = a\cos\alpha`, :math:`NO' = \frac{\rho'}{\sin\frac{1}{2}\beta}`, :math:`PO' = \frac{\rho'}{\sin\frac{1}{2}\gamma}`, and :math:`\triangle NPO' = \frac{1}{2}a\rho'\cos\alpha`, consequently:
 
@@ -203,8 +203,8 @@ that is:
 
 .. _fb-en-sec80:
 
-§ 80. Perpendiculars from the Corner Incenters *O'*, *O''*, *O'''* to the Opposite Sides
-----------------------------------------------------------------------------------------
+§ 80
+----
 
 From each of the centers :g:`O' <0089.g4:O1>`, :g:`O'' <0089.g4:O2>`, :g:`O''' <0089.g4:O3>` drop a perpendicular upon that side of triangle :g:`ABC <0089.g4:< A B C >>` which the corresponding circle does not touch, and denote these three perpendiculars in order by :g:`p' <0089.g4:/ O1 f1 />`, :g:`p'' <0089.g4:/ O2 f2 />`, :g:`p''' <0089.g4:/ O3 f3 />`; then evidently:
 
@@ -248,8 +248,8 @@ that is:
 
 .. _fb-en-sec81:
 
-§ 81. Constant Sum of Each Opposite Perpendicular and Its Own Corner Inradius
------------------------------------------------------------------------------
+§ 81
+----
 
 If in each of the equations just found one adds to both sides the missing radius among :math:`\rho', \rho'', \rho'''`, then by § 72 one obtains immediately:
 
@@ -265,8 +265,8 @@ that is:
 
 .. _fb-en-sec82:
 
-§ 82. Distances of Orthocenter *J* of Contact Triangle *DEF* to the Sides of *ABC*
-----------------------------------------------------------------------------------
+§ 82
+----
 
 If from the point of intersection :g:`J <0089.g6:J>` of the perpendiculars in triangle :g:`DEF <0089.g6:< D E F >>` (*Fig. 9*) one drops perpendiculars upon the sides :g:`BC <0089.g6:/ B C />`, :g:`AC <0089.g6:/ C A />`, :g:`AB <0089.g6:/ A B />` of triangle :g:`ABC <0089.g6:< A B C >>`, and denotes these three perpendiculars in order by :math:`\pi', \pi'', \pi'''`, then :math:`\pi' = DJ \sin JDC`. However, (§ 32) :math:`DJ = 2r\sin\frac{1}{2}\alpha` and the angle :math:`JDC = EDC + EDJ = 90^\circ + \frac{1}{2}(\beta - \gamma)`, consequently :math:`\pi' = 2r\sin\frac{1}{2}\alpha \cos\frac{1}{2}(\beta - \gamma)`. Now, :math:`\sin\frac{1}{2}\alpha = \cos\frac{1}{2}(\beta + \gamma)` and :math:`2\cos\frac{1}{2}(\beta + \gamma)\cos\frac{1}{2}(\beta - \gamma) = \cos\beta + \cos\gamma`, so one obtains :math:`\pi' = r(\cos\beta + \cos\gamma)`, and by § 72:
 
@@ -286,8 +286,8 @@ that is:
 
 .. _fb-en-sec83:
 
-§ 83. Constant Sum of Each Distance of *J* and Its Complementary Corner Inradius
---------------------------------------------------------------------------------
+§ 83
+----
 
 If in each of the equations just found one adds to both sides the missing radius among :math:`\rho', \rho'', \rho'''`, then by § 72 one obtains immediately:
 
@@ -303,8 +303,8 @@ that is:
 
 .. _fb-en-sec84:
 
-§ 84. Constant Difference Between the Perpendiculars *p* and *π*
-----------------------------------------------------------------
+§ 84
+----
 
 Substituting the equations found in § 82 into those of § 80, there follows at once:
 
@@ -320,8 +320,8 @@ that is:
 
 .. _fb-en-sec85:
 
-§ 85. Congruence of the Corner-Incenter Triangle *O'O''O'''* with Contact Triangle *DEF*
-----------------------------------------------------------------------------------------
+§ 85
+----
 
 .. picture:: 0089.g5.svg
    :alt: Tab. III, Fig. 12 — Triangle ABC, incircle S with contact triangle DEF, orthic triangle MNP, congruent parallel triangle O'O''O''', rays SO', SO'', SO''', SF, and perpendiculars Ee and Dd onto AB
@@ -366,8 +366,8 @@ These values of the straight lines :g:`O'O'' <0089.g5:/ O1 O2 />`, :g:`O'O''' <0
 
 .. _fb-en-sec86:
 
-§ 86. Parallelism of *O'O''O'''* and *DEF*, and Orthocenters of the Contact Corner Triangles
---------------------------------------------------------------------------------------------
+§ 86
+----
 
 If one prolongs the perpendicular :g:`O'e <0089.g5:/ O1 e />` until it meets side :g:`AC <0089.g5:/ C A />` at :g:`E <0089.g5:E>`, then :math:`AE = \frac{Ae}{\cos\alpha}`, and because :math:`Ae = \frac{1}{2}(-a + b + c)\cos\alpha`, we have :math:`AE = \frac{1}{2}(-a + b + c)`, whence one recognizes that :g:`E <0089.g5:E>` is that point in which the circle :g:`(S) <0089.g5:( S F )>` inscribed in triangle :g:`ABC <0089.g5:< A B C >>` touches side :g:`AC <0089.g5:/ C A />`. In the same way it is shown that the prolongation of the perpendicular :g:`O''d <0089.g5:/ O2 d />` meets side :g:`BC <0089.g5:/ B C />` at its point of contact :g:`D <0089.g5:D>` with that inscribed circle. Since now :g:`O''D <0089.g5:/ D O2 />` runs parallel to :g:`O'E <0089.g5:/ E O1 />`, and from § 85 it is known that :math:`DE = O'O''`, it follows also that :g:`DE <0089.g5:/ D E />` runs parallel to :g:`O'O'' <0089.g5:/ O1 O2 />`.
 
@@ -377,8 +377,8 @@ From the proof of this proposition it also follows that the centers :g:`O' <0089
 
 .. _fb-en-sec87:
 
-§ 87. The Incenter *S* of *ABC* Is the Orthocenter of Triangle *O'O''O'''*
---------------------------------------------------------------------------
+§ 87
+----
 
 If :g:`S <0089.g5:S>` is the center of the circle inscribed in triangle :g:`ABC <0089.g5:< A B C >>`, and one draws the straight lines :g:`SF <0089.g5:/ S F />`, :g:`SO' <0089.g5:/ S O1 />`, :g:`SO'' <0089.g5:/ S O2 />`, :g:`SO''' <0089.g5:/ S O3 />`, then:
 
@@ -406,8 +406,8 @@ Now, however (*Fig. 9*), because angle :math:`FDE = 90^\circ - \frac{1}{2}\alpha
 
 .. _fb-en-sec88:
 
-§ 88. The Orthocenter *J* of *DEF* Is the Circumcenter of Triangle *O'O''O'''*
-------------------------------------------------------------------------------
+§ 88
+----
 
 .. picture:: 0089.g6.svg
    :alt: Tab. III, Fig. 13 — Triangle ABC, incircle S around DEF, congruent circumcircle around O'O''O''' centered at J, nested orthic triangle mnp, segment JS, and perpendiculars O'e, Jg onto AB
@@ -445,8 +445,8 @@ Substituting now into the expression for :math:`\overline{O'J}^2`, there arises 
 
 .. _fb-en-sec89:
 
-§ 89. Coincidence of Nine-Point Centers and Half-Turn Symmetry Between *DEF* and *O'O''O'''*
---------------------------------------------------------------------------------------------
+§ 89
+----
 
 Because :g:`J <0089.g6:J>` is the point of intersection of the perpendiculars in triangle :g:`DEF <0089.g6:< D E F >>` and :g:`S <0089.g6:S>` is at the same time the center of the circle circumscribed about this triangle, the center of the circle circumscribed about triangle :g:`mnp <0089.g6:< m n p >>` lies (§ 55) at the midpoint of the straight line :g:`SJ <0089.g6:/ J S />`. Since now, however, by § 88 the point :g:`J <0089.g6:J>` is also the center of the circle circumscribed about triangle :g:`O'O''O''' <0089.g6:< O1 O2 O3 >>`, and by § 87 the point :g:`S <0089.g6:S>` is at the same time the point of intersection of the perpendiculars in this triangle, the center of the circle through the feet of the perpendiculars of triangle :g:`O'O''O''' <0089.g6:< O1 O2 O3 >>` likewise lies at the midpoint of the straight line :g:`SJ <0089.g6:/ J S />` (§ 55); and thus is manifest the proposition:
 
@@ -458,8 +458,8 @@ One may therefore imagine triangle :g:`O'O''O''' <0089.g6:< O1 O2 O3 >>` as havi
 
 .. _fb-en-sec90:
 
-§ 90. Congruence and Parallelism of the Corner-Orthocenter Triangle *M'N'P'* with *MNP*
----------------------------------------------------------------------------------------
+§ 90
+----
 
 If :math:`M', N', P'` are, as in § 41, the points of intersection of the perpendiculars in triangles :math:`ANP`, :math:`BMP`, :math:`CMN` (*Fig. 5*), there arises by simple geometric consideration the proposition:
 

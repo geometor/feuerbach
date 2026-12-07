@@ -9,10 +9,10 @@
 
 .. _fb-notes-s03:
 
-§§ 3–7. Symmetric Polynomial Laws — Scholarly & Symbolic Notes
-==============================================================
+§§ 3–7 — Notes
+==============
 
-.. rubric:: 1822 Witness Errata, Euler Symmetric-Polynomial Bridge & Rational Verification (pp. 3–5)
+.. rubric:: Symmetric Polynomial Laws of the Tritangent Radii — 1822 Witness Errata, Euler Bridge & Rational Verification (pp. 3–5)
 
 1. Press Correction in § 7 (p. 4, Folio `0024`)
 -----------------------------------------------
@@ -44,28 +44,6 @@ With :math:`(a, b, c) = (15, 13, 14)`, :math:`s = 21`, :math:`\triangle = 84`, :
 - **§ 6 (2)**: :math:`441 - 146 = 295 = \frac{1}{2}(225 + 169 + 196)`.
 - **§ 7**: :math:`14^2 + \bigl(\frac{21}{2}\bigr)^2 + 12^2 = \frac{1801}{4} = \bigl(\frac{73}{2}\bigr)^2 - \frac{1}{2}(42)^2`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0023 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0023.png>`__
-     - 3
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0023.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0023.notes.rst>`__)
-   * - `0024 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0024.png>`__
-     - 4
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0024.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0024.notes.rst>`__)
-   * - `0025 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0025.png>`__
-     - 5
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0025.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0025.notes.rst>`__)
+   **Archival Provenance:** Folios ``0023``–``0025`` (pp. 3–5) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/abschnitt_1/sec_03>`_.

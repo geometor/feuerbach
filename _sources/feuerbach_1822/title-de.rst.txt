@@ -1,6 +1,7 @@
 :type: book_title
 :layout: book
 :language: de
+:breadcrumb_title: Titelblatt
 :title: Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks
 :book_title: Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks
 :book_subtitle: Karl Wilhelm Feuerbach (Nürnberg, 1822)
@@ -8,7 +9,7 @@
 :folios: 0005, 0007
 :page: I, III
 :tracks: English: index | German (1822): title-de | Summary: summary
-:excerpt: Original 1822 Nuremberg German title page of Karl Wilhelm Feuerbach's monograph with Karl Buzengeiger's Vorrede.
+:excerpt: Originales Nürnberger Titelblatt (1822) von Karl Wilhelm Feuerbachs Abhandlung mit Karl Buzengeigers Vorrede.
 
 .. _feuerbach-1822-title-de:
 

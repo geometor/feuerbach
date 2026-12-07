@@ -5,10 +5,10 @@
 
 .. _fb-abschnitt-5-summary:
 
-Summary — Fifth Section: Comparative Proportions Among Derived Triangles (§§ 61–90)
-===================================================================================
+Fifth Section — Summary
+=======================
 
-.. rubric:: Analytical Overview — *Fünfter Abschnitt* (1822, pp. 41–57, Tab. III Fig. 8–13 & Tab. I Fig. 5)
+.. rubric:: Comparative Proportions Among Derived Pedal Triangles, Fraktur Radii & Reciprocal Center Duality (§§ 61–90, pp. 41–57, *Tab. III Figs. 8–13*)
 
 In the **Fifth Section** of :cite:`Feuerbach (1822) <feuerbach_1822>`, :person:`Karl Wilhelm Feuerbach <feuerbach>` synthesizes the formulas of Sections I–IV into thirty interlocking propositions (**§§ 61–90**) governing nested contact triangles, :term:`orthic triangles <orthic-triangle>`, corner incircles, and reciprocal half-turn symmetries:
 

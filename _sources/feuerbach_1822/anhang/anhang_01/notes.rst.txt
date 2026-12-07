@@ -9,10 +9,10 @@
 
 .. _fb-notes-anhang-01:
 
-Critical & Symbolic Notes — Synthetic Appendix, 1st–4th Propositions
-====================================================================
+Propositions 1–4 — Notes
+========================
 
-.. rubric:: Euclidean Dependency Graph, Plate Calibration & Exact Symbolic Verification (Folios 0078–0079, Tab. IV Fig. 14–15)
+.. rubric:: Synthetic Orthic & Altitude Lemmas — Euclidean Dependency Graph, Plate Calibration & Exact Symbolic Verification (pp. 58–59, Tab. IV Figs. 14–15)
 
 1. Pure Euclidean Dependency Chain (1.–4. Satz)
 -----------------------------------------------
@@ -39,24 +39,6 @@ For :math:`(a, b, c) = (15, 13, 14)` (:math:`\triangle = 84`, :math:`R = \frac{6
 * **Folio 0079 (p. 59)**: Mechanical turned sort ``siud`` for ``sind`` on line 1 (2. Satz) is normalized in ``0079.rst``; exact period variation in ``Rectg.`` vs. ``Rectg`` in 3. Satz is logged in ``0079.notes.rst``.
 * **Plate calibration (``0091.g1.svg``, ``0091.g2.svg``)**: **Fig. 14** aligns at ``98.1%`` stroke-to-ink overlap (preserving the 1822 engraver's slight leftward shift of :math:`D` while keeping exact perpendicularity and collinearity :math:`A\text{--}O\text{--}F` and :math:`D\text{--}E\text{--}F`); **Fig. 15** aligns at ``99.9%`` as a pure 6-DOF Euclidean construction from :math:`A, B, C`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0078 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0078.png>`__
-     - 58
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0078.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0078.notes.rst>`__)
-   * - `0079 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0079.png>`__
-     - 59
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0079.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0079.notes.rst>`__)
+   **Archival Provenance:** Folios ``0078``–``0079`` (pp. 58–59) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/anhang/anhang_01>`_.

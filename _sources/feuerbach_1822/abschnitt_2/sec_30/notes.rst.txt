@@ -9,10 +9,10 @@
 
 .. _fb-notes-s30:
 
-§§ 30–40. Orthocenter Distances & Power — Scholarly & Symbolic Notes
-====================================================================
+§§ 30–40 — Notes
+================
 
-.. rubric:: 1822 Print Quirks, Bernoulli & Carnot References, Fig. 4 Calibration & Rational Check (pp. 20–27)
+.. rubric:: Orthocenter Distances & Power — 1822 Print Quirks, Bernoulli & Carnot References, Fig. 4 Calibration & Rational Check (pp. 20–27)
 
 1. 1822 Witness Typography & Compositorial Slips
 ------------------------------------------------
@@ -45,48 +45,6 @@ For :math:`(a, b, c) = (15, 13, 14)`, :math:`\Delta = 84`, :math:`R = \frac{65}{
 - **§ 35–36**: :math:`OM = \frac{99}{20}`, :math:`ON = \frac{165}{52}`, :math:`OP = \frac{15}{4}`; constant power :math:`AO \cdot OM = BO \cdot ON = CO \cdot OP = \frac{495}{16} = 2\rho R`; products :math:`OM \cdot ON \cdot OP = \frac{49005}{832} = 2\rho^2 R` and :math:`AO \cdot BO \cdot CO = \frac{32175}{64} = 4\rho R^2`.
 - **§ 38–39**: :math:`R(OM + ON + OP) = \frac{3087}{32} = r^2 + R(\rho + 2r)`; :math:`\overline{OM}^2 + \overline{ON}^2 + \overline{OP}^2 = \frac{3287619}{67600} = Q^2 - \rho(4R - \rho)`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0040 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0040.png>`__
-     - 20
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0040.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0040.notes.rst>`__)
-   * - `0041 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0041.png>`__
-     - 21
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0041.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0041.notes.rst>`__)
-   * - `0042 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0042.png>`__
-     - 22
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0042.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0042.notes.rst>`__)
-   * - `0043 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0043.png>`__
-     - 23
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0043.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0043.notes.rst>`__)
-   * - `0044 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0044.png>`__
-     - 24
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0044.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0044.notes.rst>`__)
-   * - `0045 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0045.png>`__
-     - 25
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0045.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0045.notes.rst>`__)
-   * - `0046 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0046.png>`__
-     - 26
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0046.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0046.notes.rst>`__)
-   * - `0047 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0047.png>`__
-     - 27
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0047.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0047.notes.rst>`__)
+   **Archival Provenance:** Folios ``0040``–``0047`` (pp. 20–27) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/abschnitt_2/sec_30>`_.

@@ -9,10 +9,10 @@
 
 .. _fb-notes-s02:
 
-§ 2. L'Huilier's Product Law — Scholarly & Symbolic Notes
-=========================================================
+§ 2 — Notes
+===========
 
-.. rubric:: Bibliographic Provenance, Geometric Mean Formulation & Rational Check (p. 2)
+.. rubric:: L'Huilier's Product Law & Sign Symmetry — Bibliographic Provenance, Geometric Mean Formulation & Rational Check (p. 2)
 
 1. L'Huilier's 1810 Citation
 ----------------------------
@@ -35,20 +35,6 @@ For :math:`(a, b, c) = (15, 13, 14)` and :math:`\triangle = 84`, the four tritan
 
 whose product is :math:`4 \cdot 14 \cdot \frac{21}{2} \cdot 12 = 7056 = 84^2 = \triangle^2`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0022 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0022.png>`__
-     - 2
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0022.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0022.notes.rst>`__)
+   **Archival Provenance:** Folio ``0022`` (p. 2) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/abschnitt_1/sec_02>`_.

@@ -2,21 +2,18 @@
 :type: de
 :language: de
 :canonical_id: §§ 45–48
-:breadcrumb_title: §§ 45–48
+:breadcrumb_title: §§. 45–48.
 :order: 1
 :folios: 0050, 0051, 0052
 :page: 30–32
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-Dritter Abschnitt — §§. 45–48. Vom Mittelpunkte des umbeschriebenen Kreises
-===========================================================================
+§§. 45–48.
+==========
+
+.. rubric:: Dritter Abschnitt. Vom Mittelpunkte des Kreises, welcher um ein Dreieck beschrieben ist.
 
 .. rst-class:: german-source
-
-Dritter Abschnitt.
-------------------
-
-**Vom Mittelpunkte des Kreises, welcher um ein Dreieck beschrieben ist.**
 
 §. 45.
 ------

@@ -2,19 +2,16 @@
 :type: de
 :language: de
 :canonical_id: 9. Satz
-:breadcrumb_title: 9. Satz
+:breadcrumb_title: 9. Satz.
 :order: 6
 :folios: 0082
 :page: 62
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-9. Satz. Rein geometrischer Beweis des Neunpunktekreises
-========================================================
+9. Satz.
+========
 
 .. rst-class:: german-source
-
-9. Satz.
---------
 
 *[Fig. 17.]*
 

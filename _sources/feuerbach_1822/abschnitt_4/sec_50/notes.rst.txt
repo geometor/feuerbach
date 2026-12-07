@@ -9,10 +9,10 @@
 
 .. _fb-notes-s50:
 
-§ 50: Sum of Circumcenter–Tritangent Quadrances (12R²) — Notes
-==============================================================
+§ 50 — Notes
+============
 
-.. rubric:: Symbolic Verification, Orthocentric Quadrangle Context & Heronian (15, 13, 14) Benchmark
+.. rubric:: Circumcenter Quadrance Sum (12R²) — Symbolic Verification, Orthocentric Quadrangle Context & Heronian Benchmark (p. 34)
 
 1. Textual & Structural Notes
 -----------------------------
@@ -33,20 +33,6 @@ Verified identically to symbolic ``0`` in :func:`geometor.feuerbach.euler.prove_
    = \frac{12675}{16}
    = 12\left(\frac{65}{8}\right)^2.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0054 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0054.png>`__
-     - 34
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0054.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0054.notes.rst>`__)
+   **Archival Provenance:** Folio ``0054`` (p. 34) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/abschnitt_4/sec_50>`_.

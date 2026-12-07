@@ -9,10 +9,10 @@
 
 .. _fb-summary-s30:
 
-§§ 30–40. Orthocenter Distances, Power & Equal Circumcircles — Summary
-======================================================================
+§§ 30–40 — Summary
+==================
 
-.. rubric:: Analytical Synopsis of §§ 30–40 (*Tab. I, Fig. 4* · pp. 20–27)
+.. rubric:: Orthocenter Distances, Carnot's Laws, Orthocenter Power 2ρR & Four Equal Circumcircles (pp. 20–27, *Tab. I Fig. 4*)
 
 This centerpiece unit develops the complete metric calculus of the orthocenter :math:`O = X(4)` relative to both the vertices and the sides of :math:`\triangle ABC`, establishing exact formulas used directly in Section IV to prove Feuerbach's Theorem:
 

@@ -9,10 +9,10 @@
 
 .. _fb-notes-anhang-08:
 
-Critical & Symbolic Notes — Synthetic Appendix, 8th Proposition
-===============================================================
+Proposition 8 — Notes
+=====================
 
-.. rubric:: Reflection Unfolding, Fagnano's Problem & 1822 Errata (Folios 0081–0082, Tab. IV Fig. 16)
+.. rubric:: Reflection Unfolding, Fagnano's Billiard Property & 1822 Errata (Folios 0081–0082, Tab. IV Fig. 16)
 
 1. Reflection Unfolding & Fagnano's Billiard Property
 -----------------------------------------------------
@@ -34,24 +34,6 @@ For :math:`(a, b, c) = (15, 13, 14)` (:math:`\triangle = 84`, :math:`R = \frac{6
 
 At line 2 of folio ``0082`` (p. 62), the 1822 typesetter accidentally inserted an extraneous digit ``2`` immediately after ``PJ``, printing ``PJ2 = 2 PG``; a 19th-century reader struck through the stray ``2`` with a vertical ink stroke. Emended cleanly to :math:`PJ = 2PG` and logged in ``0082.notes.rst``. **Fig. 16** (``0091.g3.svg``) aligns to the 1822 plate at ``99.9%`` stroke-to-ink overlap.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Karl Wilhelm Feuerbach, *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, und mehrerer durch sie bestimmten Linien und Figuren* (Nürnberg: Bei Riegel und Wießner, 1822; Bayerische Staatsbibliothek München ``bsb10053455``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - 1822 p.
-     - Calibrated Assets
-     - Witness Notes & Archival Links
-   * - `0081 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0081.png>`__
-     - 61
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0081.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0081.notes.rst>`__)
-   * - `0082 <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0082.png>`__
-     - 62
-     - —
-     - Visually verified 1822 Nuremberg first-edition folio scan. (`folio <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0082.rst>`__ · `notes <https://github.com/geometor/feuerbach/blob/main/resources/feuerbach/folios/0082.notes.rst>`__)
+   **Archival Provenance:** Folios ``0081``–``0082`` (pp. 61–62) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/feuerbach/tree/main/resources/feuerbach/folios>`_ · `Edit this unit <https://github.com/geometor/feuerbach/tree/main/docsrc/feuerbach_1822/anhang/anhang_08>`_.

@@ -2,21 +2,18 @@
 :type: de
 :language: de
 :canonical_id: §§ 19–22
-:breadcrumb_title: §§ 19–22
+:breadcrumb_title: §§. 19–22.
 :order: 1
 :folios: 0035, 0036, 0037
 :page: 15–17
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-Zweiter Abschnitt — §§. 19–22. Höhen, Höhenschnittpunkt und Fußpunktsdreieck
-============================================================================
+§§. 19–22.
+==========
+
+.. rubric:: Zweiter Abschnitt. Vom Durchschnittspunkte der Senkrechten, welche aus den Winkelpunkten eines Dreiecks auf die gegenüberliegenden Seiten gefällt sind.
 
 .. rst-class:: german-source
-
-Zweiter Abschnitt.
-------------------
-
-**Vom Durchschnittspunkte der Senkrechten, welche aus den Winkelpunkten eines Dreiecks auf die gegenüberliegenden Seiten gefällt sind.**
 
 §. 19.
 ------

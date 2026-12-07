@@ -11,10 +11,10 @@
 
 .. _fb-en-s51:
 
-§ 51. Distances from the Orthocenter O to the Four Tritangent Centers S, S', S'', S'''
-======================================================================================
+§ 51
+====
 
-.. rubric:: *§. 51. Abstände des Höhenschnittpunkts O von den vier Berührungskreismittelpunkten* — :person:`Karl Wilhelm Feuerbach <feuerbach>` (1822, pp. 34–36, *Tab. II, Fig. 7*)
+.. rubric:: Fourth Section (pp. 34–36, Tab. II Fig. 7)
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Triangle ABC with altitudes AM, BN, CP concurring at orthocenter O, incircle (S) with perpendicular SF, joining segment OS, and excircles (S'), (S''), (S''').

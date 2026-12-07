@@ -2,19 +2,16 @@
 :type: de
 :language: de
 :canonical_id: § 50
-:breadcrumb_title: § 50
+:breadcrumb_title: §. 50.
 :order: 2
 :folios: 0054
 :page: 34
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-§. 50. Summe der Abstandsquadrate von K zu den vier Berührungskreismittelpunkten
-================================================================================
+§. 50.
+======
 
 .. rst-class:: german-source
-
-§. 50.
-------
 
 Addirt man die gefundenen Werthe der Quadrate von :math:`KS, KS', KS'', KS'''`, so kommt, weil (§. 5.) :math:`r' + r'' + r''' = r + 4R`:
 

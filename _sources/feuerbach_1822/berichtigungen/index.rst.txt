@@ -1,6 +1,6 @@
 :layout: book
 :canonical_id: Berichtigungen
-:breadcrumb_title: Errata (1822)
+:breadcrumb_title: Corrections
 :order: 8
 :folios: 0083
 :page: [63]
@@ -11,10 +11,10 @@
 
 .. _fb-en-berichtigungen:
 
-Corrections (*Berichtigungen*)
-==============================
+Corrections
+===========
 
-.. rubric:: Karl Wilhelm Feuerbach — *Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks* (Nürnberg, 1822, unnumbered p. [63], Folio 0083)
+.. rubric:: *Berichtigungen* — :person:`Karl Wilhelm Feuerbach <feuerbach>` (Nürnberg, 1822, p. [63], Folio 0083)
 
 | Page 1, line 11 from bottom: instead of *des*, read: *der*
 | Page 5, line 11 from top: read the comma before *des* after *Kreises*

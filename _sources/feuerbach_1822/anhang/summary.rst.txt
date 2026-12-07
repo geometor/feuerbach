@@ -5,10 +5,10 @@
 
 .. _fb-anhang-summary:
 
-Summary — Sixth Section (Synthetic Appendix): Pure Euclidean Proofs (1.–9. Satz)
-================================================================================
+Sixth Section — Summary
+=======================
 
-.. rubric:: Analytical Overview — *Sechster Abschnitt / Anhang von geometrischen Beweisen* (1822, pp. 58–62, Tab. IV Fig. 14–17)
+.. rubric:: Appendix of Pure Euclidean Synthetic Proofs Culminating in the Nine-Point Circle (Propositions 1–9, pp. 58–62, *Tab. IV Figs. 14–17*)
 
 Closing :cite:`Feuerbach (1822) <feuerbach_1822>`, the **Sixth Section (*Synthetischer Anhang*)** demonstrates nine foundational metric theorems of the orthocenter, :term:`orthic triangle <orthic-triangle>`, and :term:`Nine-Point Circle <nine-point-circle>` strictly from :person:`Euclid <euclid>`'s :ref:`Elements <euclid:heath-edition>` (:ref:`Books I <euclid:book-i>`, :ref:`II <euclid:book-ii>`, :ref:`III <euclid:book-iii>`, :ref:`IV <euclid:book-iv>`, and :ref:`VI <euclid:book-vi>`), without trigonometry or algebraic coordinates:
 

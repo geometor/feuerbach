@@ -11,13 +11,10 @@
 
 .. _fb-en-s49:
 
-Fourth Section: Determination of the Mutual Position of the Principal Points Considered Hitherto (§ 49)
-=======================================================================================================
+§ 49
+====
 
-.. rubric:: *Vierter Abschnitt: Bestimmung der gegenseitigen Lage der vornehmsten bisher betrachteten Punkte* — :person:`Karl Wilhelm Feuerbach <feuerbach>` (1822, pp. 33–34, *Tab. II, Fig. 7*)
-
-§ 49.
------
+.. rubric:: Fourth Section: Determination of the Mutual Position of the Principal Points Considered Hitherto (pp. 33–34, Tab. II Fig. 7)
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Feuerbach's masterplate showing triangle ABC, incircle (S) with perpendicular SF, excircles (S'), (S''), (S'''), altitudes AM, BN, CP meeting at O, circumcenter K with perpendicular Kc, nine-point center L with circle (LP), centroid G on median Cc, and the Euler line OLGK.

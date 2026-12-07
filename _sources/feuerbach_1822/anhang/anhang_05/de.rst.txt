@@ -2,19 +2,16 @@
 :type: de
 :language: de
 :canonical_id: 5. Satz
-:breadcrumb_title: 5. Satz
+:breadcrumb_title: 5. Satz.
 :order: 2
 :folios: 0080
 :page: 60
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
 
-5. Satz. Verbindung der Seitenmitten und Höhenabschnitte
-========================================================
+5. Satz.
+========
 
 .. rst-class:: german-source
-
-5. Satz.
---------
 
 Der Inhalt des Dreiecks :math:`MNP`, welches die Fußpunkte der Perpendikel im spitzwinkligen Dreieck :math:`ABC` bilden, verhält sich zum Inhalt des Dreiecks :math:`ABC`, wie der Halbmesser des in jenes zum Halbmesser des um dieses beschriebenen Kreises.
 

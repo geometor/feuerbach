@@ -9,10 +9,10 @@
 
 .. _fb-summary-anhang-08:
 
-Summary — Synthetic Appendix, 8th Proposition (8. Satz)
-=======================================================
+Proposition 8 — Summary
+=======================
 
-.. rubric:: Mathematical Overview — *8. Satz: Spiegelungsbeweis für GH = ½(MN + MP + NP)* (pp. 61–62, Tab. IV Fig. 16)
+.. rubric:: Reflection Unfolding Proof of the Half-Perimeter Chord GH = ½(MN + MP + NP) (pp. 61–62, *Tab. IV Fig. 16*)
 
 The **8th Proposition (*8. Satz*)** gives a gemlike pure synthetic reflection proof of **§ 20** (:math:`Q = GH = \frac{1}{2}(MN + MP + NP)`):
 

@@ -1,20 +1,20 @@
 :layout: book
 :canonical_id: 9. Satz
-:breadcrumb_title: 9. Satz
+:breadcrumb_title: Proposition 9
 :order: 6
 :folios: 0082
 :page: 62
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
-:excerpt: 9th Proposition (9. Satz): Feuerbach's closing pure Euclidean proof of the Nine-Point Circle, proving that midpoint L of OK is the circumcenter of orthic triangle MNP with radius R/2 (p. 62).
+:excerpt: Feuerbach's closing pure Euclidean proof of the Nine-Point Circle, proving that midpoint L of OK is the circumcenter of orthic triangle MNP with radius R/2 (p. 62).
 :card_image: 0091.g4.svg
 :media_style: vector
 
 .. _fb-en-anhang-9:
 
-9th Proposition (9. Satz): Pure Euclidean Proof of the Nine-Point Circle
-========================================================================
+Proposition 9
+=============
 
-.. rubric:: Karl Wilhelm Feuerbach — *Synthetic Appendix, 9th Proposition* (1822, p. 62, Tab. IV, Fig. 17)
+.. rubric:: Sixth Section (p. 62, Tab. IV Fig. 17)
 
 .. picture:: 0091.g4.svg
    :alt: Tab. IV, Fig. 17 — Synthetic Appendix 9th Proposition: Pure Euclidean proof of the Nine-Point Circle centered at midpoint L of OK with radius LP = LD = LJ = ½CK = ½R
