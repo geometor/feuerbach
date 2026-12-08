@@ -11,7 +11,7 @@
 :publisher: Bei Riegel und Wießner
 :location: Nürnberg
 :year: 1822
-:tracks: English: index | German (1822): title-de | Summary: summary
+:tracks: English: index | German: title-de | Summary: summary
 :folios: 0005, 0007
 :kicker: Nuremberg First Edition · 1822 · 96 Folios · 4 Copperplates · 17 Calibrated Vector Figures
 :description: Karl Wilhelm Feuerbach's complete 1822 Nuremberg monograph discovering the nine-point circle and proving its fourfold tangency with the incircle and excircles (§ 57), assembled from 96 BSB MDZ archival scans and all 17 calibrated copperplate figures.
