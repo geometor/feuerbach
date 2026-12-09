@@ -66,3 +66,7 @@ Und wenn man hierin nach und nach :math:`a, b, c` negativ setzt:
 Da nun (§. 26.) :math:`\frac{1}{2} R` der Halbmesser des um das Dreieck :math:`MNP` beschriebenen Kreises selbst ist, so ergiebt sich hieraus nach einer bekannten Eigenschaft der Kreise, welche einander berühren, folgender Satz:
 
 Der Kreis, welcher durch die Fußpunkte der Perpendikel eines Dreiecks geht, berührt alle vier die drei Seiten desselben berührenden Kreise, und zwar den innerhalb berührenden innerhalb, jeden der ausserhalb berührenden aber ausserhalb.
+
+.. picture:: 0087.g1.svg
+   :alt: Tab. II, Fig. 7 — Feuerbach's masterplate demonstrating the Nine-Point Circle (L, LP) passing through altitude feet P, M, N and side midpoint c, touching incircle (S, SF) internally and excircles (S'), (S''), (S''') externally along the Euler line OLGK.
+   :caption: *Tab. II, Fig. 7.* — The :term:`nine-point circle <nine-point-circle>` :g:`(L) <0087.g1:( L P )>` centered at :g:`L <0087.g1:L>` (midpoint of :g:`OK <0087.g1:/ O K />`) passing through :g:`P <0087.g1:P>`, :g:`M <0087.g1:M>`, :g:`N <0087.g1:N>`, and :g:`c <0087.g1:c>`, touching the incircle :g:`(S) <0087.g1:( S F )>` internally and the three excircles :g:`(S') <0087.g1:( S' )>`, :g:`(S'') <0087.g1:( S'' )>`, :g:`(S''') <0087.g1:( S''' )>` externally, with perpendiculars :g:`LJ <0087.g1:/ L J />`, :g:`LH <0087.g1:/ L H />`, :g:`Kc <0087.g1:/ K c />`, radius :g:`LP <0087.g1:/ L P />`, and center segments :g:`OS <0087.g1:/ O S />`, :g:`LS <0087.g1:/ S L />`, :g:`KS <0087.g1:/ S K />`.

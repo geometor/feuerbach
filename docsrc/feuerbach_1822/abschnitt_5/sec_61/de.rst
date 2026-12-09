@@ -66,3 +66,7 @@ und (§. 19.) :math:`MN + MP + NP = \frac{2\triangle}{R}`:
 d\. h. wenn man sich an die §. 24. angegebene Beziehung der Winkelpunkte :math:`ABC` zum Dreieck :math:`MNP` erinnert:
 
 Der Umfang des Dreiecks :math:`def`, welches die Berührungspunkte des in das Dreieck :math:`MNP` beschriebenen Kreises bilden, verhält sich zum Umfang des letzten Dreiecks, wie sich verhält der Halbmesser dieses Kreises zum Halbmesser des in das Dreieck :math:`ABC` beschriebenen, welches die Mittelpunkte der ausserhalb berührenden Kreise des Dreiecks :math:`MNP` bestimmen.
+
+.. picture:: 0089.g1.svg
+   :alt: Tab. III, Fig. 8 — Triangle ABC, orthic triangle MNP, orthocenter O, orthic incircle def, and excircle arc d'e'f' centered at A
+   :caption: **Tab. III, Fig. 8 (§§ 61–62):** Triangle :g:`ABC <0089.g1:< A B C >>` with altitudes :g:`AM <0089.g1:/ A M />`, :g:`BN <0089.g1:/ B N />`, :g:`CP <0089.g1:/ C P />` concurrent at :g:`O <0089.g1:O>`, :term:`orthic triangle <orthic-triangle>` :g:`MNP <0089.g1:< M N P >>`, its inscribed circle :g:`def <0089.g1:( O d )>` with contact triangle :g:`def <0089.g1:< d e f >>`, and its escribed circle :g:`d'e'f' <0089.g1:( A d1 )>` centered at :g:`A <0089.g1:A>` with contact triangle :g:`d'e'f' <0089.g1:< d1 e1 f1 >>`.

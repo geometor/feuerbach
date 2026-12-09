@@ -516,7 +516,7 @@
           "„Der Kreis, welcher durch die Fußpunkte der Perpendikel eines Dreiecks geht, berührt alle vier Kreise, welche die drei Seiten desselben berühren: nämlich den innerhalb berührenden berührt er innerhalb, jeden der ausserhalb berührenden aber ausserhalb.“",
           "“The circle which passes through the feet of the altitudes of a triangle touches all four circles touching the three sides of the same: namely, it touches the internally touching circle internally, whereas it touches each of the externally touching circles externally.”"
         ],
-        "attribution": ":person:`Karl Wilhelm Feuerbach <feuerbach>`, :cite:`*Eigenschaften* <feuerbach_1822>`, **§ 57** (p. 38, folio ``0058``)"
+        "attribution": ":person:`Karl Wilhelm Feuerbach <feuerbach>`, :cite:`*Eigenschaften* <feuerbach_1822>`, **§ 57** (p. 38)"
       },
       "separator_before_collection": true,
       "collection_heading": "Sections, Synthetic Appendix & Copperplates",
@@ -1237,7 +1237,7 @@
       "figures": [],
       "card_image": "abschnitt_4/sec_54/0087.g1.svg",
       "media_style": "vector",
-      "excerpt": "Complete English translation of all twelve printed 1822 authorial errata (Berichtigungen) at the close of Feuerbach's Nuremberg monograph (unnumbered p. [63], folio 0083)."
+      "excerpt": "Complete English translation of all twelve printed 1822 authorial errata (Berichtigungen) at the close of Feuerbach's Nuremberg monograph (unnumbered p. [63])."
     },
     {
       "unit": "tabulae",

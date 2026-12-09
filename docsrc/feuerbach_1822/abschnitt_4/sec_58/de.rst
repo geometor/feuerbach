@@ -81,3 +81,7 @@ Da wir (§. 52.) :math:`\overline{OS}^2 + \overline{OS'}^2 + \overline{OS''}^2 +
    9\left(\overline{GS}^2 + \overline{GS'}^2 + \overline{GS''}^2 + \overline{GS'''}^2\right) = 7\left(\overline{OS}^2 + \overline{OS'}^2 + \overline{OS''}^2 + \overline{OS'''}^2\right)
 
 d\. h. In jedem Dreieck haben die Mittelpunkte seiner vier berührenden Kreise eine solche Lage zu seinem Schwerpunkt und dem Durchschnittspunkt seiner Perpendikel, daß die Summe der Quadrate ihrer Abstände vom ersten Punkt sich zu der Summe der Quadrate ihrer Abstände vom zweiten Punkt verhält, wie 7 zu 9.
+
+.. picture:: 0087.g1.svg
+   :alt: Tab. II, Fig. 7 — Euler line OLGK with orthocenter O, nine-point center L, centroid G at the intersection of median Cc and KO, circumcenter K, incenter S with joining segments OS, LS, GS, KS, and excenters S', S'', S'''.
+   :caption: *Tab. II, Fig. 7.* — The :term:`Euler line <euler-line>` :g:`OLGK <0087.g1:/ O K />` cut by median :g:`Cc <0087.g1:/ C c />` at centroid :g:`G <0087.g1:G>`, with center distances :g:`OS <0087.g1:/ O S />`, :g:`LS <0087.g1:/ S L />`, :g:`GS <0087.g1:/ S G />`, :g:`KS <0087.g1:/ S K />`, parallel perpendiculars :g:`CP <0087.g1:/ C P />` and :g:`Kc <0087.g1:/ K c />`, and excenters :g:`S' <0087.g1:S'>`, :g:`S'' <0087.g1:S''>`, :g:`S''' <0087.g1:S'''>`.

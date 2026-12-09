@@ -60,3 +60,7 @@ woraus man erhält:
 d. h. In jedem spitzwinkligen Dreieck ist das Quadrat vom Abstand des Durchschnittspunkts seiner Perpendikel vom Mittelpunkte des umbeschriebenen
 
 Kreises, gleich dem Quadrat vom Halbmesser dieses Kreises, weniger dem doppelten Rechteck aus eben diesem Halbmesser in den Durchmesser desjenigen Kreises, welcher in das durch die Fußpunkte jener Perpendikel bestimmte Dreieck beschrieben ist.
+
+.. picture:: 0087.g1.svg
+   :alt: Tab. II, Fig. 7 — Triangle ABC with altitudes AM, BN, CP meeting at orthocenter O, circumcenter K with perpendicular Kc onto AB, and the Euler-line segment KO.
+   :caption: *Tab. II, Fig. 7.* — Triangle :g:`ABC <0087.g1:< A B C >>` with altitudes :g:`AM <0087.g1:/ A M />`, :g:`BN <0087.g1:/ B N />`, :g:`CP <0087.g1:/ C P />` concurring at :g:`O <0087.g1:O>`, circumcenter :g:`K <0087.g1:K>` with perpendicular :g:`Kc <0087.g1:/ K c />` onto :g:`AB <0087.g1:/ A B />`, and joining segment :g:`KO <0087.g1:/ O K />`.

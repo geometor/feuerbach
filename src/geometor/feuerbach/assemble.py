@@ -442,6 +442,17 @@ def assemble_edition(
             if de_rubric:
                 head_blk, sep, rest_blk = de_body.partition("\n\n")
                 de_body = f"{head_blk}\n\n.. rubric:: {de_rubric}{sep}{rest_blk}"
+            # Sync calibrated Tab. I-IV SVGs from English track into de.rst if absent
+            if en_src.is_file():
+                for m_pic in re.finditer(r"(\.\.\s+picture::\s+(0\d{3}\.g\d+\.svg)(?:\n[ \t]+:[^\n]+)*)", en_body):
+                    pic_blk, svg_fn = m_pic.group(1), m_pic.group(2)
+                    if svg_fn in de_body:
+                        continue
+                    if "\n\n----\n\n" in de_body:
+                        pre, fn_part = de_body.split("\n\n----\n\n", 1)
+                        de_body = pre.rstrip() + "\n\n" + pic_blk + "\n\n----\n\n" + fn_part
+                    else:
+                        de_body = de_body.rstrip() + "\n\n" + pic_blk
             fm_de = [
                 ":layout: book",
                 ":type: de",

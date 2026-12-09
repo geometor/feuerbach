@@ -2,6 +2,15 @@
 Changelog
 =========
 
+
+0.2.2
+-----
+*2026-12-08*
+
+- **fixed**: Escaped ``title``, ``aria-label``, ``data-ref``, and ``data-aliases`` in ``render.py`` via ``html.escape``, regenerated all 4 static construction SVGs (**46/46 SVGs pass strict XML parsing**), and added XML parsing assertions in ``tests/test_feuerbach.py``.
+- **fixed**: Restored ``skip_leading_headings=False`` in ``assemble.py`` so multi-section range units preserve their opening German H2 subsection headings (``§. 3.``–``§. 71.``, ``1. Satz.``, ``Tab. I``) in 1-to-1 parity with English.
+- **fixed**: Scrubbed remaining reading-track folio reference leaks at resource roots (**9/9 tests pass**, clean HTML & strict-XML EPUB 3).
+
 0.2.1
 -----
 *2026-12-06*

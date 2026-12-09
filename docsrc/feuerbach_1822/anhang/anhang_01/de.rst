@@ -48,3 +48,11 @@ Verlängert man nun den Halbmesser :math:`AK`, bis er den Kreis in :math:`G` tri
 Der Umfang des Dreiecks :math:`MNP`, welches die Fußpunkte der Perpendikel im spitzwinkligen Dreieck :math:`ABC` bilden, verhält sich zum Umfang des Dreiecks :math:`ABC`, wie der Halbmesser des in dasselbe zum Halbmesser des um dasselbe beschriebenen Kreises.
 
 Denn wenn der Halbmesser des in das Dreieck :math:`ABC` beschriebenen Kreises :math:`r` und der Halbmesser des umbeschriebenen :math:`R`, so ist bekanntlich :math:`2\triangle ABC = r(AB + AC + BC)` und folglich nach dem vorigen Satz :math:`r(AB + AC + BC) = R(MN + MP + NP)`; also (VI. 16.) :math:`MN + MP + NP : AB + AC + BC = r : R`.
+
+.. picture:: 0091.g1.svg
+   :alt: Tab. IV, Fig. 14 — Synthetic Appendix 1st Proposition: triangle ABC with circumcenter K, orthocenter O, side midpoints D and E, and intersection F
+   :caption: **Tab. IV, Fig. 14 (1st Proposition):** Triangle :g:`ABC <0091.g1:< A B C >>` with side midpoints :g:`D <0091.g1:D>`, :g:`E <0091.g1:E>`, circumcenter :g:`K <0091.g1:K>`, perpendiculars :g:`KD <0091.g1:/ K D />`, :g:`KE <0091.g1:/ K E />`, orthocenter :g:`O <0091.g1:O>`, segment :g:`CO <0091.g1:/ C O />`, and intersection :g:`F <0091.g1:F>` of prolonged :g:`AO <0091.g1:/ A F />` and :g:`DE <0091.g1:/ D F />`, establishing :math:`AO = 2KE`.
+
+.. picture:: 0091.g2.svg
+   :alt: Tab. IV, Fig. 15 — Synthetic Appendix 2nd–7th Propositions: triangle ABC in circumcircle (K, A) with diameter AG, chord BG, perpendicular KD, orthic triangle MNP, orthocenter O, inradius OJ, and median CD
+   :caption: **Tab. IV, Fig. 15 (2nd–4th Propositions):** Triangle :g:`ABC <0091.g2:< A B C >>` inscribed in circumcircle :g:`(K) <0091.g2:( K A )>` with circumdiameter :g:`AG <0091.g2:/ A G />`, chord :g:`BG <0091.g2:/ B G />`, perpendicular :g:`KD <0091.g2:/ K D />` onto midpoint :g:`D <0091.g2:D>` of :g:`AB <0091.g2:/ A B />`, altitudes :g:`AM <0091.g2:/ A M />`, :g:`BN <0091.g2:/ B N />`, :g:`CP <0091.g2:/ C P />` concurrent at :g:`O <0091.g2:O>`, and :term:`orthic triangle <orthic-triangle>` :g:`MNP <0091.g2:< M N P >>`.

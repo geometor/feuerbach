@@ -145,6 +145,8 @@ def test_construct_feuerbach_tangency_exact_coordinates() -> None:
 
 def test_svg_export_and_scholarly_resources(tmp_path: Path) -> None:
     """Exported SVGs satisfy .euclid-graphic schema and JSON resources validate cleanly."""
+    import xml.etree.ElementTree as ET
+
     written = export_all_codex_svgs(tmp_path)
     assert set(written.keys()) == {
         "euler_1765_centers",
@@ -154,6 +156,7 @@ def test_svg_export_and_scholarly_resources(tmp_path: Path) -> None:
     }
     for svg_path in written.values():
         content = svg_path.read_text(encoding="utf-8")
+        ET.fromstring(content)
         assert 'class="euclid-graphic"' in content
         assert 'id="highlights"' in content
         assert 'id="geom-tick-1"' in content

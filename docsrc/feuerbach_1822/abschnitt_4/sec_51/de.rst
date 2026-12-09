@@ -58,3 +58,7 @@ d. h. In jedem spitzwinkligen Dreieck ist das Quadrat vom Abstande des Durchschn
 messer desjenigen Kreises, welcher in das durch die Fußpunkte jener Perpendikel bestimmte Dreieck beschrieben ist.
 
 Es wird keine Schwierigkeit haben, diese Sätze so wie die folgenden für das stumpfwinklige Dreieck umzuformen und auszudrücken, wenn man sich nur der in §. 24. beschriebenen Natur des Halbmessers :math:`\rho` erinnert.
+
+.. picture:: 0087.g1.svg
+   :alt: Tab. II, Fig. 7 — Triangle ABC with altitudes AM, BN, CP concurring at orthocenter O, incircle (S) with perpendicular SF, joining segment OS, and excircles (S'), (S''), (S''').
+   :caption: *Tab. II, Fig. 7.* — Triangle :g:`ABC <0087.g1:< A B C >>` with altitudes :g:`AM <0087.g1:/ A M />`, :g:`BN <0087.g1:/ B N />`, :g:`CP <0087.g1:/ C P />` intersecting at :g:`O <0087.g1:O>`, incircle :g:`(S) <0087.g1:( S F )>` with perpendicular :g:`SF <0087.g1:/ S F />` onto :g:`AB <0087.g1:/ A B />`, joining segment :g:`OS <0087.g1:/ O S />`, and externally touching circles :g:`(S') <0087.g1:( S' )>`, :g:`(S'') <0087.g1:( S'' )>`, :g:`(S''') <0087.g1:( S''' )>`.

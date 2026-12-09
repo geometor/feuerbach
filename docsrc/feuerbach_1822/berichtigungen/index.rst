@@ -5,8 +5,8 @@
 :folios: 0083
 :page: [63]
 :tracks: English: index | German (1822): de | Summary: summary | Notes: notes
-:excerpt: Complete English translation of all twelve printed 1822 authorial errata (Berichtigungen) at the close of Feuerbach's Nuremberg monograph (unnumbered p. [63], folio 0083).
-:card_image: ../abschnitt_4/sec_54/0087.g1.svg
+:excerpt: Complete English translation of all twelve printed 1822 authorial errata (Berichtigungen) at the close of Feuerbach's Nuremberg monograph (unnumbered p. [63]).
+:card_image: abschnitt_4/sec_54/0087.g1.svg
 :media_style: vector
 
 .. _fb-en-berichtigungen:
@@ -14,7 +14,7 @@
 Corrections
 ===========
 
-.. rubric:: *Berichtigungen* — :person:`Karl Wilhelm Feuerbach <feuerbach>` (Nürnberg, 1822, p. [63], Folio 0083)
+.. rubric:: *Berichtigungen* — :person:`Karl Wilhelm Feuerbach <feuerbach>` (Nürnberg, 1822, p. [63])
 
 | Page 1, line 11 from bottom: instead of *des*, read: *der*
 | Page 5, line 11 from top: read the comma before *des* after *Kreises*

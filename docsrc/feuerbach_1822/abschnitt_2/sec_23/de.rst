@@ -119,3 +119,7 @@ Addirt man die so eben erhaltene Gleichung zu der in §. 27. entwickelten, so er
    a^2 + b^2 + c^2 + r^2 + r'^2 + r''^2 + r'''^2 = 16R^2
 
 d. h. In jedem Dreieck ist die Summe der Quadrate von seinen drei Seiten und den Halbmessern seiner vier berührenden Kreise gleich dem vierfachen Quadrat vom Durchmesser des umbeschriebenen Kreises.
+
+.. picture:: 0085.g3.svg
+   :alt: Tab. I, Fig. 3 — Triangle ABC with altitude CP and secondary perpendiculars PG onto AC and PH onto BC forming triangle PGH with chord GH = Q = Δ/R
+   :caption: **Tab. I, Fig. 3 (Companion to §§ 20, 23–29):** Triangle :g:`ABC <0085.g3:< A B C >>` with altitude :g:`CP <0085.g3:/ C P />` onto :g:`AB <0085.g3:/ A B />` and secondary perpendiculars :g:`PG <0085.g3:/ P G />` upon :g:`AC <0085.g3:/ C A />` and :g:`PH <0085.g3:/ P H />` upon :g:`BC <0085.g3:/ B C />`, yielding triangle :g:`PGH <0085.g3:< P G H >>` whose chord :g:`GH <0085.g3:/ G H />` equals :math:`Q = \Delta/R`, half the perimeter of the orthic triangle :math:`MNP`.

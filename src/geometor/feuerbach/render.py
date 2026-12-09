@@ -14,6 +14,7 @@ from exact :class:`~geometor.model.Model` constructions. Every geometric element
 from __future__ import annotations
 
 from dataclasses import dataclass
+from html import escape
 from pathlib import Path
 from typing import Sequence
 
@@ -135,13 +136,14 @@ def _format_svg_label(label: str) -> str:
 def _svg_header(canvas: _Canvas, title: str) -> list[str]:
     gid = canvas.spec.graphic_id
     clip_id = f"clip-{gid.replace('.', '-')}"
+    esc_title = escape(title, quote=True)
     return [
         f'<svg xmlns="http://www.w3.org/2000/svg" class="euclid-graphic" '
         f'data-graphic-id="{gid}" data-folio="{canvas.spec.folio}" '
         f'data-graphic="{canvas.spec.graphic}" '
         f'viewBox="0 0 {canvas.width} {canvas.height}" '
-        f'width="{canvas.width}" height="{canvas.height}" role="img" aria-label="{title}">',
-        f"  <title>{title}</title>",
+        f'width="{canvas.width}" height="{canvas.height}" role="img" aria-label="{esc_title}">',
+        f"  <title>{escape(title)}</title>",
         "  <style>",
         "    :root { --geom-fg: #18181b; --geom-accent: #c88a1e; --geom-assert: #16a34a; --geom-coincide: #0891b2; --geom-point-stroke: #ffffff; }",
         "    @media (prefers-color-scheme: dark) { :root { --geom-fg: #d6cfc5; --geom-accent: #e8b85a; --geom-assert: #5ec27e; --geom-coincide: #38bdf8; --geom-point-stroke: #1e1e20; } }",
@@ -186,12 +188,13 @@ def _build_svg(
     for pts_seq, ref, stroke, fill_col, fill_op in polygons:
         coords = [canvas.xy(p) for p in pts_seq]
         pts_attr = " ".join(f"{_fmt(x)},{_fmt(y)}" for x, y in coords)
+        ref_esc = escape(ref, quote=True)
         elements_g.append(
-            f'    <polygon class="polygon" data-ref="{ref}" points="{pts_attr}" '
+            f'    <polygon class="polygon" data-ref="{ref_esc}" points="{pts_attr}" '
             f'fill="{fill_col}" fill-opacity="{fill_op:.2f}" stroke="{stroke}" stroke-width="1.6"/>'
         )
         highlights_g.append(
-            f'    <polygon class="polygon geom-overlay" data-ref="{ref}" points="{pts_attr}" '
+            f'    <polygon class="polygon geom-overlay" data-ref="{ref_esc}" points="{pts_attr}" '
             f'fill="var(--geom-accent)" fill-opacity="0.20" stroke="var(--geom-accent)" stroke-width="2.0"/>'
         )
 
@@ -208,12 +211,13 @@ def _build_svg(
         (x1, y1), (x2, y2) = canvas.xy(clipped[0]), canvas.xy(clipped[1])
         d_str = _mid_seg_d(x1, y1, x2, y2)
         dash_attr = f' stroke-dasharray="{dash}"' if dash else ""
+        ref_esc = escape(ref, quote=True)
         graphics_g.append(
-            f'    <path class="line" data-ref="{ref}" d="{d_str}" fill="none" '
+            f'    <path class="line" data-ref="{ref_esc}" d="{d_str}" fill="none" '
             f'stroke="{stroke}" stroke-width="{width:.2f}" stroke-opacity="{opacity:.2f}"{dash_attr}/>'
         )
         highlights_g.append(
-            f'    <path class="line geom-overlay" data-ref="{ref}" d="{d_str}" fill="none" '
+            f'    <path class="line geom-overlay" data-ref="{ref_esc}" d="{d_str}" fill="none" '
             f'stroke="var(--geom-accent)" stroke-width="2.4"/>'
         )
 
@@ -222,12 +226,13 @@ def _build_svg(
         x2, y2 = canvas.xy(p2)
         d_str = _mid_seg_d(x1, y1, x2, y2)
         dash_attr = f' stroke-dasharray="{dash}"' if dash else ""
+        ref_esc = escape(ref, quote=True)
         elements_g.append(
-            f'    <path class="segment" data-ref="{ref}" d="{d_str}" fill="none" '
+            f'    <path class="segment" data-ref="{ref_esc}" d="{d_str}" fill="none" '
             f'stroke="{stroke}" stroke-width="{width:.2f}" stroke-opacity="{opacity:.2f}"{dash_attr}/>'
         )
         highlights_g.append(
-            f'    <path class="segment geom-overlay" data-ref="{ref}" d="{d_str}" fill="none" '
+            f'    <path class="segment geom-overlay" data-ref="{ref_esc}" d="{d_str}" fill="none" '
             f'stroke="var(--geom-accent)" stroke-width="2.6"/>'
         )
 
@@ -235,30 +240,32 @@ def _build_svg(
         cx, cy = canvas.xy(circ.center)
         r_px = canvas.radius(circ.radius)
         dash_attr = f' stroke-dasharray="{dash}"' if dash else ""
-        alias_attr = f' data-aliases="{aliases}"' if aliases else ""
+        ref_esc = escape(ref, quote=True)
+        alias_attr = f' data-aliases="{escape(aliases, quote=True)}"' if aliases else ""
         elements_g.append(
-            f'    <circle class="circle" data-ref="{ref}"{alias_attr} '
+            f'    <circle class="circle" data-ref="{ref_esc}"{alias_attr} '
             f'cx="{_fmt(cx)}" cy="{_fmt(cy)}" r="{_fmt(r_px)}" fill="none" '
             f'stroke="{stroke}" stroke-width="{width:.2f}" stroke-opacity="{opacity:.2f}"{dash_attr}/>'
         )
         highlights_g.append(
-            f'    <circle class="circle geom-overlay" data-ref="{ref}"{alias_attr} '
+            f'    <circle class="circle geom-overlay" data-ref="{ref_esc}"{alias_attr} '
             f'cx="{_fmt(cx)}" cy="{_fmt(cy)}" r="{_fmt(r_px)}" fill="none" '
             f'stroke="var(--geom-accent)" stroke-width="2.6"/>'
         )
 
     for pt, ref, aliases, color, rad, display_lbl, (dx, dy) in points:
         px, py = canvas.xy(pt)
-        alias_attr = f' data-aliases="{aliases}"' if aliases else ""
+        ref_esc = escape(ref, quote=True)
+        alias_attr = f' data-aliases="{escape(aliases, quote=True)}"' if aliases else ""
         points_g.append(
-            f'    <circle class="point geom-point" data-ref="{ref}"{alias_attr} '
+            f'    <circle class="point geom-point" data-ref="{ref_esc}"{alias_attr} '
             f'cx="{_fmt(px)}" cy="{_fmt(py)}" r="{rad:.1f}" fill="{color}" '
             f'stroke="var(--geom-point-stroke, #1e1e20)" stroke-width="1.2"/>'
         )
         if display_lbl:
             lx, ly = px + dx, py + dy
             labels_g.append(
-                f'    <text class="label geom-label" data-ref="{ref}"{alias_attr} '
+                f'    <text class="label geom-label" data-ref="{ref_esc}"{alias_attr} '
                 f'x="{_fmt(lx)}" y="{_fmt(ly)}" fill="{color}" '
                 f'font-family="EB Garamond, Georgia, serif" font-size="14" font-style="italic">'
                 f"{_format_svg_label(display_lbl)}</text>"

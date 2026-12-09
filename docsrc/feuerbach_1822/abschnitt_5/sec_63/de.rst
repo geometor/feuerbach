@@ -166,3 +166,11 @@ Setzt man in diesem Ausdruck nach und nach :math:`a, b, c` negativ, so erhält m
    d'e'f' = 4\mathfrak{r}'\triangle, \quad d''e''f'' = 4\mathfrak{r}''\triangle, \quad d'''e'''f''' = 4\mathfrak{r}'''\triangle
 
 d\. h. In jedem Dreieck ist das senkrechte Parallelepiped aus den Seiten desjenigen Dreiecks, welches die Berührungspunkte irgend eines seiner ausserhalb berührenden Kreise bilden, gleich dem senkrechten Prisma, dessen Höhe der doppelte Durchmesser des zugehörigen der Kreise von den Halbmessern :math:`\mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` (§. 66.) und dessen Grundfläche das vorgegebene Dreieck selbst ist.
+
+.. picture:: 0089.g2.svg
+   :alt: Tab. III, Fig. 9 — Triangle ABC, incircle contact triangle DEF, orthocenter J, and nested orthic triangle mnp
+   :caption: **Tab. III, Fig. 9 (§§ 63–65):** Triangle :g:`ABC <0089.g2:< A B C >>` with inscribed circle :g:`(DEF) <0089.g2:( D E F )>`, contact triangle :g:`DEF <0089.g2:< D E F >>`, altitudes :g:`Dm <0089.g2:/ D m />`, :g:`En <0089.g2:/ E n />`, :g:`Fp <0089.g2:/ F p />` intersecting at :g:`J <0089.g2:J>`, and nested orthic triangle :g:`mnp <0089.g2:< m n p >>` homothetic to :g:`ABC <0089.g2:< A B C >>`.
+
+.. picture:: 0089.g3.svg
+   :alt: Tab. III, Fig. 10 — Triangle ABC, excircle contact triangle D'E'F', and nested orthic triangle m'n'p'
+   :caption: **Tab. III, Fig. 10 (§§ 63, 66):** Triangle :g:`ABC <0089.g3:< A B C >>` with escribed circle :g:`(D'E'F') <0089.g3:( D1 E1 F1 )>` touching :g:`BC <0089.g3:/ B C />` at :g:`D' <0089.g3:D1>` and extended sides :g:`AC <0089.g3:/ A E1 />`, :g:`AB <0089.g3:/ A F1 />` at :g:`E' <0089.g3:E1>`, :g:`F' <0089.g3:F1>`, together with altitudes :g:`D'm' <0089.g3:/ D1 m1 />`, :g:`E'n' <0089.g3:/ E1 n1 />`, :g:`F'p' <0089.g3:/ F1 p1 />` forming :g:`m'n'p' <0089.g3:< m1 n1 p1 >>` parallel to :g:`ABC <0089.g3:< A B C >>`.
