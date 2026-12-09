@@ -95,6 +95,10 @@ Wenn :math:`r` wie bisher den Halbmesser des in das Dreieck :math:`ABC` beschrie
 
 d. h. Die Umfange der Dreiecke :math:`MNP` und :math:`ABC` verhalten sich respektive wie die Halbmesser der in und um das Dreieck :math:`ABC` beschriebenen Kreise.
 
+.. picture:: 0085.g2.svg
+   :alt: Tab. I, Fig. 2 — Triangle ABC with altitudes AM, BN, CP intersecting at orthocenter O, orthic triangle MNP, and equal exterior angle arcs at M, N, P
+   :caption: **Tab. I, Fig. 2 (§§ 19–22):** Base triangle :g:`ABC <0085.g2:< A B C >>` with altitudes :g:`AM <0085.g2:/ A M />`, :g:`BN <0085.g2:/ B N />`, :g:`CP <0085.g2:/ C P />` concurrent at the orthocenter :g:`O <0085.g2:O>`, forming the :term:`orthic triangle <orthic-triangle>` :g:`MNP <0085.g2:< M N P >>` with equal reflection angles (:g:`∠APN <0085.g2:< A P N )>` = :g:`∠BPM <0085.g2:< B P M )>`, :g:`∠ANP <0085.g2:< A N P )>` = :g:`∠CNM <0085.g2:< C N M )>`, :g:`∠CMN <0085.g2:< C M N )>` = :g:`∠BMP <0085.g2:< B M P )>`).
+
 ----
 
 .. [#p15_1] Fagnani lehrte dieß vielleicht zuerst in der Abhandl. *Problemata quaedam ad methodum max. et min. spectantia.* Acta Erud. mens. Junii 1775.

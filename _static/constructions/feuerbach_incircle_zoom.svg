@@ -18,8 +18,8 @@
     </marker>
   </defs>
   <g id="elements" clip-path="url(#clip-0038-g3)">
-    <polygon class="polygon" data-ref="< A B C >" points="56.67,526.19 623.33,526.19 259.05,40.48" fill="var(--geom-fg)" fill-opacity="0.03" stroke="var(--geom-fg)" stroke-width="1.6"/>
-    <polygon class="polygon" data-ref="< F1 F2 F3 >" points="436.08,275.21 152.73,292.71 320.00,529.97" fill="var(--geom-assert)" fill-opacity="0.06" stroke="var(--geom-assert)" stroke-width="1.6"/>
+    <polygon class="polygon" data-ref="&lt; A B C &gt;" points="56.67,526.19 623.33,526.19 259.05,40.48" fill="var(--geom-fg)" fill-opacity="0.03" stroke="var(--geom-fg)" stroke-width="1.6"/>
+    <polygon class="polygon" data-ref="&lt; F1 F2 F3 &gt;" points="436.08,275.21 152.73,292.71 320.00,529.97" fill="var(--geom-assert)" fill-opacity="0.06" stroke="var(--geom-assert)" stroke-width="1.6"/>
     <path class="segment" data-ref="/ A B /" d="M 56.67 526.19 L 340.00 526.19 L 623.33 526.19" fill="none" stroke="var(--geom-fg)" stroke-width="1.60" stroke-opacity="0.92"/>
     <path class="segment" data-ref="/ B C /" d="M 623.33 526.19 L 441.19 283.33 L 259.05 40.48" fill="none" stroke="var(--geom-fg)" stroke-width="1.60" stroke-opacity="0.92"/>
     <path class="segment" data-ref="/ C A /" d="M 259.05 40.48 L 157.86 283.33 L 56.67 526.19" fill="none" stroke="var(--geom-fg)" stroke-width="1.60" stroke-opacity="0.92"/>
@@ -34,8 +34,8 @@
     <path class="line" data-ref="[ X3 X4 ]" d="M 0.00 422.98 L 340.00 359.23 L 680.00 295.48" fill="none" stroke="var(--geom-accent)" stroke-width="1.30" stroke-opacity="0.65" stroke-dasharray="5,3"/>
   </g>
   <g id="highlights" clip-path="url(#clip-0038-g3)" style="pointer-events: none;">
-    <polygon class="polygon geom-overlay" data-ref="< A B C >" points="56.67,526.19 623.33,526.19 259.05,40.48" fill="var(--geom-accent)" fill-opacity="0.20" stroke="var(--geom-accent)" stroke-width="2.0"/>
-    <polygon class="polygon geom-overlay" data-ref="< F1 F2 F3 >" points="436.08,275.21 152.73,292.71 320.00,529.97" fill="var(--geom-accent)" fill-opacity="0.20" stroke="var(--geom-accent)" stroke-width="2.0"/>
+    <polygon class="polygon geom-overlay" data-ref="&lt; A B C &gt;" points="56.67,526.19 623.33,526.19 259.05,40.48" fill="var(--geom-accent)" fill-opacity="0.20" stroke="var(--geom-accent)" stroke-width="2.0"/>
+    <polygon class="polygon geom-overlay" data-ref="&lt; F1 F2 F3 &gt;" points="436.08,275.21 152.73,292.71 320.00,529.97" fill="var(--geom-accent)" fill-opacity="0.20" stroke="var(--geom-accent)" stroke-width="2.0"/>
     <path class="line geom-overlay" data-ref="[ X5 X1 ]" d="M 299.52 599.05 L 299.52 299.52 L 299.52 0.00" fill="none" stroke="var(--geom-accent)" stroke-width="2.4"/>
     <path class="line geom-overlay" data-ref="[ X3 X4 ]" d="M 0.00 422.98 L 340.00 359.23 L 680.00 295.48" fill="none" stroke="var(--geom-accent)" stroke-width="2.4"/>
     <path class="segment geom-overlay" data-ref="/ A B /" d="M 56.67 526.19 L 340.00 526.19 L 623.33 526.19" fill="none" stroke="var(--geom-accent)" stroke-width="2.6"/>

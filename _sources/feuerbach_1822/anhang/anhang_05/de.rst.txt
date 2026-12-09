@@ -16,3 +16,7 @@
 Der Inhalt des Dreiecks :math:`MNP`, welches die Fußpunkte der Perpendikel im spitzwinkligen Dreieck :math:`ABC` bilden, verhält sich zum Inhalt des Dreiecks :math:`ABC`, wie der Halbmesser des in jenes zum Halbmesser des um dieses beschriebenen Kreises.
 
 Denn wenn der Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises :math:`\rho` ist, und :math:`r, R` wie vorhin die Halbmesser der in und um das Dreieck :math:`ABC` beschriebenen Kreise, so ist bekanntlich :math:`2\triangle MNP = \rho(MN + MP + NP)` und :math:`2\triangle ABC = r(AB + AC + BC)`, also :math:`\triangle MNP : \triangle ABC = \rho(MN + MP + NP) : r(AB + AC + BC)`. Nun folgt aber aus dem vorigen Satz (VI. 16.) :math:`r(AB + AC + BC) = R(MN + MP + NP)` und also ist :math:`\triangle MNP : \triangle ABC = \rho : R`.
+
+.. picture:: 0091.g2.svg
+   :alt: Tab. IV, Fig. 15 — Triangle ABC inscribed in circumcircle (K) with orthic triangle MNP and orthic inradius OJ = ρ
+   :caption: **Tab. IV, Fig. 15 (5th Proposition):** Acute triangle :g:`ABC <0091.g2:< A B C >>` inscribed in circumcircle :g:`(K) <0091.g2:( K A )>` of radius :math:`R = AK` with :term:`orthic triangle <orthic-triangle>` :g:`MNP <0091.g2:< M N P >>` and orthic inradius :g:`OJ <0091.g2:/ O J />` (:math:`= \rho`).

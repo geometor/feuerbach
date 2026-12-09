@@ -24,7 +24,7 @@ Plate I (Figs. 1–6)
 .. picture:: 0085.g0.png
    :class: archival-plate
    :alt: Full 1822 folding copperplate sheet Tabula I (Figs. 1–6) from Karl Wilhelm Feuerbach (Nürnberg, 1822), inverted for the Nocturnal Codex.
-   :caption: **Tabula I (Nürnberg, 1822, Folio 0085).** Complete engraved folding copperplate (*Tab. I*, Figs. 1–6) inverted white-on-black for archival study.
+   :caption: **Tabula I (Nürnberg, 1822).** Complete engraved folding copperplate (*Tab. I*, Figs. 1–6) inverted white-on-black for archival study.
 
 .. picture:: 0085.g1.svg
    :alt: Tab. I, Fig. 1 — Triangle ABC with incircle (S), contact triangle DEF, excircle (S'), contact triangle D'E'F', and excentral triangle S'S''S'''
@@ -56,7 +56,7 @@ Plate II (Fig. 7)
 .. picture:: 0087.g0.png
    :class: archival-plate
    :alt: Full 1822 folding copperplate sheet Tabula II (Fig. 7 — Feuerbach's Nine-Point Circle and fourfold tangency), inverted for the Nocturnal Codex.
-   :caption: **Tabula II (Nürnberg, 1822, Folio 0087).** Dedicated full-sheet folding copperplate (*Tab. II.*, Fig. 7) illustrating the Nine-Point Circle internally tangent to the incircle and externally tangent to all three excircles (§ 57).
+   :caption: **Tabula II (Nürnberg, 1822).** Dedicated full-sheet folding copperplate (*Tab. II.*, Fig. 7) illustrating the Nine-Point Circle internally tangent to the incircle and externally tangent to all three excircles (§ 57).
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Feuerbach's Theorem: Nine-Point Circle (L) through P, M, N, c tangent internally to incircle (S) and externally to excircles (S'), (S''), (S''')
@@ -68,7 +68,7 @@ Plate III (Figs. 8–13)
 .. picture:: 0089.g0.png
    :class: archival-plate
    :alt: Full 1822 folding copperplate sheet Tabula III (Figs. 8–13) illustrating Section V of Feuerbach (1822), inverted for the Nocturnal Codex.
-   :caption: **Tabula III (Nürnberg, 1822, Folio 0089).** Complete engraved folding copperplate (*Tab. III.*, Figs. 8–13) illustrating the comparative proportions and half-turn dualities of Section V (§§ 61–89).
+   :caption: **Tabula III (Nürnberg, 1822).** Complete engraved folding copperplate (*Tab. III.*, Figs. 8–13) illustrating the comparative proportions and half-turn dualities of Section V (§§ 61–89).
 
 .. picture:: 0089.g1.svg
    :alt: Tab. III, Fig. 8 — Triangle ABC, orthic triangle MNP, orthic incircle def about O, and excircle arc d'e'f' about A
@@ -100,7 +100,7 @@ Plate IV (Figs. 14–17)
 .. picture:: 0091.g0.png
    :class: archival-plate
    :alt: Full 1822 folding copperplate sheet Tabula IV (Figs. 14–17) illustrating Feuerbach's Synthetic Appendix (1.–9. Satz), inverted for the Nocturnal Codex.
-   :caption: **Tabula IV (Nürnberg, 1822, Folio 0091).** Complete engraved folding copperplate (*Tab. IV.*, Figs. 14–17) accompanying the pure Euclidean proofs of the *Synthetic Appendix* (`1.–9. Satz`, pp. 58–62).
+   :caption: **Tabula IV (Nürnberg, 1822).** Complete engraved folding copperplate (*Tab. IV.*, Figs. 14–17) accompanying the pure Euclidean proofs of the *Synthetic Appendix* (`1.–9. Satz`, pp. 58–62).
 
 .. picture:: 0091.g1.svg
    :alt: Tab. IV, Fig. 14 — Synthetic Appendix 1st Proposition: triangle ABC with midpoints D and E, circumcenter K, orthocenter O, and intersection F

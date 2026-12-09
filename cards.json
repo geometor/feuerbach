@@ -305,7 +305,7 @@
       "title": "Changelog",
       "url": "https://geometor.github.io/feuerbach/changelog.html",
       "kicker": "GEOMETOR • feuerbach",
-      "description": "Publication-Grade Title & Track-Language Parity: Verified all 7 collection containers, 3 front/back-matter units, and 25 numbered paragraph/proposition units directly against the 1822 Nuremberg BSB 300-DPI scans (0005–0085), restoring…",
+      "description": "fixed: Escaped title, aria-label, data-ref, and data-aliases in render.py via html.escape, regenerated all 4 static construction SVGs (46/46 SVGs pass strict XML parsing), and added XML parsing assertions in tests/test_feuerbach.py.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
       "image_alt": "Changelog"
@@ -2891,10 +2891,10 @@
       "title": "Corrections",
       "url": "https://geometor.github.io/feuerbach/feuerbach_1822/berichtigungen/",
       "kicker": "GEOMETOR • feuerbach",
-      "description": "Complete English translation of all twelve printed 1822 authorial errata (Berichtigungen) at the close of Feuerbach’s Nuremberg monograph (unnumbered p. [63], folio 0083).",
+      "description": "Complete English translation of all twelve printed 1822 authorial errata (Berichtigungen) at the close of Feuerbach’s Nuremberg monograph (unnumbered p. [63]).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
-      "image": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_4/sec_54/0087.g1.svg",
+      "image": "https://geometor.github.io/feuerbach/_images/0087.g1.svg",
       "image_alt": "Corrections",
       "media_style": "vector",
       "facets": {
@@ -3163,7 +3163,7 @@
       "description": "Karl Buzengeiger’s complete Preface (16 March 1822) distinguishing mathematics as demonstrative science from heuristic art, tracing its great historical epochs from Euclid to calculus, and introducing Feuerbach’s treatise on the plane…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/feuerbach/_static/medallion.svg",
-      "image": "https://geometor.github.io/feuerbach/feuerbach_1822/abschnitt_1/sec_01/0085.g1.svg",
+      "image": "https://geometor.github.io/feuerbach/_images/0085.g1.svg",
       "image_alt": "Preface",
       "media_style": "vector",
       "facets": {

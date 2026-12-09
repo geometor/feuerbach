@@ -11,7 +11,7 @@
 :publisher: Bei Riegel und Wießner
 :location: Nürnberg
 :year: 1822
-:tracks: English: index | German: title-de | Summary: summary
+:tracks: English: index | German (1822): title-de | Summary: summary
 :folios: 0005, 0007
 :kicker: Nuremberg First Edition · 1822 · 96 Folios · 4 Copperplates · 17 Calibrated Vector Figures
 :description: Karl Wilhelm Feuerbach's complete 1822 Nuremberg monograph discovering the nine-point circle and proving its fourfold tangency with the incircle and excircles (§ 57), assembled from 96 BSB MDZ archival scans and all 17 calibrated copperplate figures.
@@ -40,7 +40,7 @@ Properties of Remarkable Points of the Rectilinear Triangle
 
    “The circle which passes through the feet of the altitudes of a triangle touches all four circles touching the three sides of the same: namely, it touches the internally touching circle internally, whereas it touches each of the externally touching circles externally.”
 
-   — :person:`Karl Wilhelm Feuerbach <feuerbach>`, :cite:`*Eigenschaften* <feuerbach_1822>`, **§ 57** (p. 38, folio ``0058``)
+   — :person:`Karl Wilhelm Feuerbach <feuerbach>`, :cite:`*Eigenschaften* <feuerbach_1822>`, **§ 57** (p. 38)
 
 ----
 

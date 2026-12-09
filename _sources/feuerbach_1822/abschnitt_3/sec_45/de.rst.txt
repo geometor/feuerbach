@@ -116,3 +116,7 @@ Für ein z. B. bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` ist
 .. math::
 
    R'' + R''' - R' : OM - ON - OP = R : 2\overset{(1)}{\rho}.
+
+.. picture:: 0085.g6.svg
+   :alt: Tab. I, Fig. 6 — Triangle ABC inscribed in the circumcircle centered at K, with circumradii KA, KB, KC, side midpoints a, b, c, perpendiculars Ka, Kb, Kc, altitudes AM, BN, CP concurring at orthocenter O, and orthic triangle MNP.
+   :caption: *Tab. I, Fig. 6.* — Triangle :g:`ABC <0085.g6:< A B C >>` inscribed in the circumscribed circle :g:`(K) <0085.g6:( K A )>` with center :g:`K <0085.g6:K>`, side midpoints :g:`a <0085.g6:a>`, :g:`b <0085.g6:b>`, :g:`c <0085.g6:c>`, radii :g:`KA <0085.g6:/ K A />`, :g:`KB <0085.g6:/ K B />`, :g:`KC <0085.g6:/ K C />`, perpendiculars :g:`Ka <0085.g6:/ K a />`, :g:`Kb <0085.g6:/ K b />`, :g:`Kc <0085.g6:/ K c />`, altitudes :g:`AM <0085.g6:/ A M />`, :g:`BN <0085.g6:/ B N />`, :g:`CP <0085.g6:/ C P />` concurring at :g:`O <0085.g6:O>`, and :term:`orthic triangle <orthic-triangle>` :g:`MNP <0085.g6:< M N P >>`.
