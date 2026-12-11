@@ -133,6 +133,11 @@ def test_construct_feuerbach_tangency_exact_coordinates() -> None:
     assert (feb.x, feb.y) == (sp.Rational(553, 233), sp.Rational(1344, 233))
     assert (fec.x, fec.y) == (sp.Rational(1672, 257), sp.Rational(-24, 257))
 
+    # Exact center-distance quadrances Q(X5, Jk) = (R9 + rk)^2
+    r9 = res.nine_point_circle.radius
+    for ex_ctr, ex_circ in zip(res.excenters, res.excircles, strict=True):
+        assert quadrance(res.x5_nine_point_center, ex_ctr) == (r9 + ex_circ.radius) ** 2
+
     # Harmonic division along the Euler line: (X4, X2; X5, X3) = -1
     assert res.harmonic_cross_ratio == sp.Integer(-1)
     assert is_harmonic(
@@ -141,6 +146,20 @@ def test_construct_feuerbach_tangency_exact_coordinates() -> None:
         res.x5_nine_point_center,
         res.x3_circumcenter,
     )
+
+
+def test_construct_feuerbach_tangency_obtuse_heronian() -> None:
+    """Feuerbach's Fourfold Tangency holds over Q on an obtuse (10, 17, 21) triangle."""
+    res = construct_feuerbach_tangency(vertices=((0, 0), (21, 0), (15, 8)))
+    _assert_zero_floats_in_model(res.model)
+
+    r9 = res.nine_point_circle.radius
+    assert r9 == sp.Rational(85, 16)
+    assert res.incircle.radius == sp.Rational(7, 2)
+    assert quadrance(res.x5_nine_point_center, res.x1_incenter) == (r9 - res.incircle.radius) ** 2
+    for ex_ctr, ex_circ in zip(res.excenters, res.excircles, strict=True):
+        assert quadrance(res.x5_nine_point_center, ex_ctr) == (r9 + ex_circ.radius) ** 2
+    assert res.harmonic_cross_ratio == sp.Integer(-1)
 
 
 def test_svg_export_and_scholarly_resources(tmp_path: Path) -> None:
@@ -156,9 +175,14 @@ def test_svg_export_and_scholarly_resources(tmp_path: Path) -> None:
     }
     for svg_path in written.values():
         content = svg_path.read_text(encoding="utf-8")
-        ET.fromstring(content)
-        assert 'class="euclid-graphic"' in content
+        root = ET.fromstring(content)
+        cls_tokens = (root.attrib.get("class") or "").split()
+        assert "euclid-graphic" in cls_tokens
+        assert "geometor-svg" in cls_tokens
+        assert 'data-layer="graphics"' in content
         assert 'id="highlights"' in content
+        assert 'id="el-seg-' in content
+        assert 'id="lbl-' in content
         assert 'id="geom-tick-1"' in content
         assert "data-ref=" in content
 

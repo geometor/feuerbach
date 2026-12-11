@@ -1,4 +1,5 @@
 :excerpt: Mean geometric proportionality and homothetic parallelism linking the orthic triangle MNP, its contact triangle def, and the reference triangle ABC (§§ 61–62, pp. 41–42).
+:subtitle: Mean Proportionality and Parallelism of Orthic Contact Triangles
 
 .. _fb-04:
 .. _fb-04-en:
@@ -7,7 +8,7 @@
 §§ 61–62
 ========
 
-.. rubric:: Fifth Section: Propositions Arising from Comparative Consideration and Mutual Combination of Those Hitherto Presented (pp. 41–42, Tab. III Fig. 8)
+.. rubric:: *Fünfter Abschnitt. Sätze, welche sich aus vergleichender Betrachtung und wechselseitiger Verbindung der bisher vorgetragenen ergeben.* (pp. 41–42, Tab. III Fig. 8)
 
 .. picture:: 0089.g1.svg
    :alt: Tab. III, Fig. 8 — Triangle ABC, orthic triangle MNP, orthocenter O, orthic incircle def, and excircle arc d'e'f' centered at A

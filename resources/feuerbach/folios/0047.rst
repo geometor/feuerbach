@@ -15,7 +15,7 @@ Stellt man nun die Summe :math:`\overline{OM}^2 + \overline{ON}^2 + \overline{OP
 
 und, da auch :math:`Q = \frac{1}{2}(MN + MP + NP)`, so entsteht hieraus der Satz:
 
-In jedem spitzwinkligen Dreieck :math:`ABC` ist die Summe der Quadrate von den Abständen des Punkts :math:`O` von seinen Seiten, gleich dem Quadrat vom halben Umfang des Dreiecks :math:`MNP`, weniger dem Rechteck aus dem Überschuß des doppelten Durchmessers des um das Dreieck :math:`ABC` beschriebenen Kreises über den Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises, in den letzten Halbmesser.
+In jedem spitzwinkligen Dreieck :g:`ABC <0085.g4:< A B C >>` ist die Summe der Quadrate von den Abständen des Punkts :g:`O <0085.g4:O>` von seinen Seiten, gleich dem Quadrat vom halben Umfang des Dreiecks :g:`MNP <0085.g4:< M N P >>`, weniger dem Rechteck aus dem Überschuß des doppelten Durchmessers des um das Dreieck :g:`ABC <0085.g4:< A B C >>` beschriebenen Kreises über den Halbmesser des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen Kreises, in den letzten Halbmesser.
 
 §. 40.
 ------
@@ -24,6 +24,6 @@ Weil :math:`AB \cdot AO \cdot BO = 4cR^2 \cos \alpha \cos \beta` und :math:`\tri
 
 Die drei Winkelpunkte eines jeden Dreiecks sammt dem Durchschnittspunkt seiner Perpendikel sind vier solche Punkte, daß die Kreise durch je drei derselben alle von gleicher Grösse sind.
 
-Da wir aus §. 1. wissen, daß, wenn für ein beliebiges Dreieck :math:`MNP` die Punkte :math:`A, B, C` der Ordnung nach die Mittelpunkte der ausserhalb berührenden in den Ebenen der Winkel :math:`NMP, MNP, NPM` befindlichen Kreise sind, und :math:`O` der Mittelpunkt des innerhalb berührenden, die Geraden :math:`AM, BN, CP` sich im Punkt :math:`O` schneiden, und daß die Punkte :math:`M, N, P` zugleich die Fußpunkte der Perpendikel im Dreieck :math:`ABC` sind; so wird man leicht erkennen, daß durch den so eben bewiesenen Satz zugleich auch dieser dargethan ist:
+Da wir aus §. 1. wissen, daß, wenn für ein beliebiges Dreieck :g:`MNP <0085.g4:< M N P >>` die Punkte :g:`A <0085.g4:A>`, :g:`B <0085.g4:B>`, :g:`C <0085.g4:C>` der Ordnung nach die Mittelpunkte der ausserhalb berührenden in den Ebenen der Winkel :math:`NMP, MNP, NPM` befindlichen Kreise sind, und :g:`O <0085.g4:O>` der Mittelpunkt des innerhalb berührenden, die Geraden :g:`AM <0085.g4:/ A M />`, :g:`BN <0085.g4:/ B N />`, :g:`CP <0085.g4:/ C P />` sich im Punkt :g:`O <0085.g4:O>` schneiden, und daß die Punkte :g:`M <0085.g4:M>`, :g:`N <0085.g4:N>`, :g:`P <0085.g4:P>` zugleich die Fußpunkte der Perpendikel im Dreieck :g:`ABC <0085.g4:< A B C >>` sind; so wird man leicht erkennen, daß durch den so eben bewiesenen Satz zugleich auch dieser dargethan ist:
 
 In jedem Dreieck haben die Mittelpunkte seiner vier berührenden Kreise eine solche Lage zu einander, daß die Kreise durch je drei derselben alle von gleicher Grösse sind.

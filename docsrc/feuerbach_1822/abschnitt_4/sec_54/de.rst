@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: §§ 54–57
 :breadcrumb_title: §§. 54–57.
+:subtitle: Der Neunpunktekreis und die vierfache Berührung der Kreise
 :order: 5
 :folios: 0057, 0058
 :page: 37–38
@@ -16,40 +17,40 @@
 §. 54.
 ------
 
-Man nehme :math:`L` für den Mittelpunkt des um das Dreieck :math:`MNP` beschriebenen Kreises, dessen Halbmesser (§. 26.) gleich :math:`\frac{1}{2} R` gefunden wurde, und ziehe die Gerade :math:`OL`; so ist, weil :math:`O` zugleich der Mittelpunkt des in das Dreieck :math:`MNP` beschriebenen Kreises, (§. 49.) :math:`\overline{OL}^2 = \frac{1}{4} R^2 - \rho R` und, da wir so eben :math:`\overline{KO}^2 = R^2 - 4\rho R` hatten, so folgt :math:`\overline{KO}^2 = 4\overline{OL}^2` oder:
+Man nehme :g:`L <0087.g1:L>` für den Mittelpunkt des um das Dreieck :g:`MNP <0087.g1:< M N P >>` beschriebenen Kreises, dessen Halbmesser (§. 26.) gleich :math:`\frac{1}{2} R` gefunden wurde, und ziehe die Gerade :math:`OL`; so ist, weil :g:`O <0087.g1:O>` zugleich der Mittelpunkt des in das Dreieck :g:`MNP <0087.g1:< M N P >>` beschriebenen Kreises, (§. 49.) :math:`\overline{OL}^2 = \frac{1}{4} R^2 - \rho R` und, da wir so eben :math:`\overline{KO}^2 = R^2 - 4\rho R` hatten, so folgt :math:`\overline{KO}^2 = 4\overline{OL}^2` oder:
 
 .. math::
 
    KO = 2OL
 
-Wäre das Dreieck :math:`ABC` stumpfwinklig, z. B. bei :math:`A`, so würde man aus den Werthen :math:`\overline{OL}^2 = \frac{1}{4} R^2 + \overset{(1)}{\rho} R` und :math:`\overline{KO}^2 = R^2 + 4\overset{(1)}{\rho} R` das nämliche Resultat finden, so daß man den Satz erhält:
+Wäre das Dreieck :g:`ABC <0087.g1:< A B C >>` stumpfwinklig, z. B. bei :g:`A <0087.g1:A>`, so würde man aus den Werthen :math:`\overline{OL}^2 = \frac{1}{4} R^2 + \overset{(1)}{\rho} R` und :math:`\overline{KO}^2 = R^2 + 4\overset{(1)}{\rho} R` das nämliche Resultat finden, so daß man den Satz erhält:
 
 In jedem Dreieck ist der Durchschnittspunkt seiner Perpendikel vom Mittelpunkt des umbeschriebenen Kreises noch einmal so weit entfernt als vom Mittelpunkte desjenigen Kreises, welcher durch die Fußpunkte jener Perpendikel geht.
 
 §. 55.
 ------
 
-Man fälle aus dem Mittelpunkte :math:`L` auf die Geraden :math:`AB, CP` die Senkrechten :math:`LJ, LH`, so ist :math:`LJ = PH` und, weil bei :math:`H` ein rechter Winkel, so ist bekanntlich im Dreieck :math:`OPL`, :math:`PH = \frac{-\overline{OL}^2 + \overline{OP}^2 + \overline{LP}^2}{2OP}`. Nun ist aber :math:`LP = \frac{1}{2} R` und (§. 54.) :math:`\overline{OL}^2 = \frac{1}{2} R^2 - \rho R`, ferner (§. 35. 45.) :math:`OP \cdot Kc = \rho R`, folglich :math:`\overline{LP}^2 - \overline{OL}^2 = OP \cdot Kc`. Substituirt man diesen Ausdruck in :math:`PH = LJ` so ergiebt sich:
+Man fälle aus dem Mittelpunkte :g:`L <0087.g1:L>` auf die Geraden :g:`AB <0087.g1:/ A B />`, :g:`CP <0087.g1:/ C P />` die Senkrechten :g:`LJ <0087.g1:/ L J />`, :g:`LH <0087.g1:/ L H />`, so ist :math:`LJ = PH` und, weil bei :g:`H <0087.g1:H>` ein rechter Winkel, so ist bekanntlich im Dreieck :math:`OPL`, :math:`PH = \frac{-\overline{OL}^2 + \overline{OP}^2 + \overline{LP}^2}{2OP}`. Nun ist aber :math:`LP = \frac{1}{2} R` und (§. 54.) :math:`\overline{OL}^2 = \frac{1}{2} R^2 - \rho R`, ferner (§. 35. 45.) :math:`OP \cdot Kc = \rho R`, folglich :math:`\overline{LP}^2 - \overline{OL}^2 = OP \cdot Kc`. Substituirt man diesen Ausdruck in :math:`PH = LJ` so ergiebt sich:
 
 .. math::
 
    LJ = \frac{1}{2}(OP + Kc)
 
-Aus welcher Eigenschaft man bekanntlich schließt, daß die Punkte :math:`O, L, K` in ein und derselben geraden Linie liegen, und es erhellet der Satz:
+Aus welcher Eigenschaft man bekanntlich schließt, daß die Punkte :g:`O <0087.g1:O>`, :g:`L <0087.g1:L>`, :g:`K <0087.g1:K>` in ein und derselben geraden Linie liegen, und es erhellet der Satz:
 
 In jedem Dreieck liegen der Mittelpunkt des umbeschriebenen Kreises, der Durchschnittspunkt seiner Perpendikel und der Mittelpunkt des Kreises durch die Fußpunkte derselben in ein und derselben geraden Linie, deren Mitte zugleich letzter Punkt ist.
 
 §. 56.
 ------
 
-Weil also der Punkt :math:`L` in der Mitte der Geraden :math:`KO` liegt, so ist auch der Punkt :math:`J` die Mitte der Geraden :math:`Pc`, und, da hieraus :math:`Lc = LP = \frac{1}{2} R` folgt, und eben dieses auf gleiche Weise für die Seiten :math:`AC, BC` statt findet, so entsteht der Satz:
+Weil also der Punkt :g:`L <0087.g1:L>` in der Mitte der Geraden :g:`KO <0087.g1:/ O K />` liegt, so ist auch der Punkt :g:`J <0087.g1:J>` die Mitte der Geraden :math:`Pc`, und, da hieraus :math:`Lc = LP = \frac{1}{2} R` folgt, und eben dieses auf gleiche Weise für die Seiten :g:`AC <0087.g1:/ C A />`, :g:`BC <0087.g1:/ B C />` statt findet, so entsteht der Satz:
 
 In jedem Dreieck trifft der Kreis, welcher durch die Fußpunkte seiner Perpendikel geht, zugleich die Seiten desselben in ihren Mitten.
 
 §. 57.
 ------
 
-Wenn man die Gerade :math:`LS` zieht, so ist bekanntlich im Dreieck :math:`KOS`, weil :math:`L` die Mitte von :math:`KO` ist, :math:`2\overline{LS}^2 + 2\overline{OL}^2 = \overline{KS}^2 + \overline{OS}^2`. Substituirt man hierin die aus §. 54. 49. 51. bekannten Werthe der Quadrate von :math:`OL, KS, OS`, so kommt :math:`\overline{LS}^2 = \frac{1}{4} R^2 - rR + r^2 = \left(\frac{1}{2} R - r\right)^2` oder:
+Wenn man die Gerade :g:`LS <0087.g1:/ S L />` zieht, so ist bekanntlich im Dreieck :math:`KOS`, weil :g:`L <0087.g1:L>` die Mitte von :g:`KO <0087.g1:/ O K />` ist, :math:`2\overline{LS}^2 + 2\overline{OL}^2 = \overline{KS}^2 + \overline{OS}^2`. Substituirt man hierin die aus §. 54. 49. 51. bekannten Werthe der Quadrate von :math:`OL, KS, OS`, so kommt :math:`\overline{LS}^2 = \frac{1}{4} R^2 - rR + r^2 = \left(\frac{1}{2} R - r\right)^2` oder:
 
 .. math::
 
@@ -63,7 +64,7 @@ Und wenn man hierin nach und nach :math:`a, b, c` negativ setzt:
    LS'' &= \frac{1}{2} R + r'' \\
    LS''' &= \frac{1}{2} R + r'''
 
-Da nun (§. 26.) :math:`\frac{1}{2} R` der Halbmesser des um das Dreieck :math:`MNP` beschriebenen Kreises selbst ist, so ergiebt sich hieraus nach einer bekannten Eigenschaft der Kreise, welche einander berühren, folgender Satz:
+Da nun (§. 26.) :math:`\frac{1}{2} R` der Halbmesser des um das Dreieck :g:`MNP <0087.g1:< M N P >>` beschriebenen Kreises selbst ist, so ergiebt sich hieraus nach einer bekannten Eigenschaft der Kreise, welche einander berühren, folgender Satz:
 
 Der Kreis, welcher durch die Fußpunkte der Perpendikel eines Dreiecks geht, berührt alle vier die drei Seiten desselben berührenden Kreise, und zwar den innerhalb berührenden innerhalb, jeden der ausserhalb berührenden aber ausserhalb.
 

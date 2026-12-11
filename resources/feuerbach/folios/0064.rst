@@ -31,6 +31,6 @@ Addirt man diese Werthe, so kommt, da :math:`\sin\alpha + \sin\beta + \sin\gamma
 
    mn + mp + np = \frac{1}{2}(MN + MP + NP)
 
-d\. h. Der Umfang des Dreiecks, welches die Fußpunkte der Perpendikel im Dreieck :math:`DEF` bilden, ist halb so groß, als der Umfang des Dreiecks, welches die Fußpunkte der Perpendikel im Dreieck :math:`ABC` bilden.
+d\. h. Der Umfang des Dreiecks, welches die Fußpunkte der Perpendikel im Dreieck :g:`DEF <0089.g2:< D E F >>` bilden, ist halb so groß, als der Umfang des Dreiecks, welches die Fußpunkte der Perpendikel im Dreieck :g:`ABC <0089.g2:< A B C >>` bilden.
 
-Für ein z. B. bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` wird die Seite :math:`NP` im Umfange des Dreiecks :math:`MNP` negativ, so daß alsdann :math:`mn + mp + np = \frac{1}{2}(MN + MP - NP)`.
+Für ein z. B. bei :g:`A <0089.g2:A>` stumpfwinkliges Dreieck :g:`ABC <0089.g2:< A B C >>` wird die Seite :math:`NP` im Umfange des Dreiecks :math:`MNP` negativ, so daß alsdann :math:`mn + mp + np = \frac{1}{2}(MN + MP - NP)`.

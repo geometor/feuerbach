@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 41–44
 :breadcrumb_title: §§ 41–44
+:subtitle: Orthocenters of the Corner Subtriangles and Parallelogram Reflections
 :order: 4
 :folios: 0048, 0049
 :page: 28–29
@@ -14,7 +15,7 @@
 §§ 41–44
 ========
 
-.. rubric:: Second Section (pp. 28–29, Tab. I Fig. 5)
+.. rubric:: *Zweiter Abschnitt* (pp. 28–29, Tab. I Fig. 5)
 
 .. picture:: 0085.g5.svg
    :alt: Tab. I, Fig. 5 — Triangle ABC with altitudes AM, BN, CP meeting at O, orthic triangle MNP, and corner-triangle orthocenters M', N', P' completing the three parallelograms ONM'P, OMN'P, OMP'N and centrally symmetric hexagon NP'MN'PM'

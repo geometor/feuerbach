@@ -23,9 +23,9 @@ Addirt man demnach die in §. 35. gegebenen Werthe der :math:`OM, ON, OP`, so wi
 
    R(OM + ON + OP) = r^2 + R(\rho + 2r)
 
-d. h. In jedem spitzwinkligen Dreieck :math:`ABC` ist das Rechteck aus der Summe der drei Abstände des Punkts :math:`O` von seinen Seiten in den Halbmesser des umbeschriebenen Kreises, gleich dem Quadrat vom Halbmesser des einbeschriebenen, sammt dem Rechteck aus jenem Halbmesser in das Doppelte von diesem, sammt dem Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises.
+d. h. In jedem spitzwinkligen Dreieck :g:`ABC <0085.g4:< A B C >>` ist das Rechteck aus der Summe der drei Abstände des Punkts :g:`O <0085.g4:O>` von seinen Seiten in den Halbmesser des umbeschriebenen Kreises, gleich dem Quadrat vom Halbmesser des einbeschriebenen, sammt dem Rechteck aus jenem Halbmesser in das Doppelte von diesem, sammt dem Halbmesser des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen Kreises.
 
-Für ein z. B. bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` gilt diese Relation:
+Für ein z. B. bei :g:`A <0085.g4:A>` stumpfwinkliges Dreieck :g:`ABC <0085.g4:< A B C >>` gilt diese Relation:
 
 .. math::
 

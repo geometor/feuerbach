@@ -18,7 +18,7 @@ Multiplicirt man diese Werthe der Ordnung nach in die von :math:`AO, BO, CO` (§
 
    AO \cdot OM = BO \cdot ON = CO \cdot OP = 2\rho R
 
-d. h. Der Durchschnittspunkt :math:`O` der drei Perpendikel des Dreiecks :math:`ABC` theilt jeden derselben in zwei solche Theile, daß das Rechteck aus ihnen gleich ist dem doppelten Rechteck aus den beiden Halbmessern des in das Dreieck :math:`MNP` und um das Dreieck :math:`ABC` beschriebenen Kreises.
+d. h. Der Durchschnittspunkt :g:`O <0085.g4:O>` der drei Perpendikel des Dreiecks :g:`ABC <0085.g4:< A B C >>` theilt jeden derselben in zwei solche Theile, daß das Rechteck aus ihnen gleich ist dem doppelten Rechteck aus den beiden Halbmessern des in das Dreieck :g:`MNP <0085.g4:< M N P >>` und um das Dreieck :g:`ABC <0085.g4:< A B C >>` beschriebenen Kreises.
 
 §. 36.
 ------
@@ -30,9 +30,9 @@ Multiplicirt man die Werthe der :math:`OM, ON, OP` so wie der :math:`AO, BO, CO`
    OM \cdot ON \cdot OP &= 2\rho^2 R \qquad (1) \\
    AO \cdot BO \cdot CO &= 4\rho R^2 \qquad (2)
 
-d. h. 1.) Das senkrechte Parallelepiped aus den drei Abständen des Punkts :math:`O` von den Seiten des Dreiecks :math:`ABC` ist gleich dem senkrechten Parallelepiped, dessen Höhe der Durchmesser des umbeschriebenen Kreises ist, und dessen Grundfläche das Quadrat vom Halbmesser des in das Dreieck :math:`MNP` beschriebenen.
+d. h. 1.) Das senkrechte Parallelepiped aus den drei Abständen des Punkts :g:`O <0085.g4:O>` von den Seiten des Dreiecks :g:`ABC <0085.g4:< A B C >>` ist gleich dem senkrechten Parallelepiped, dessen Höhe der Durchmesser des umbeschriebenen Kreises ist, und dessen Grundfläche das Quadrat vom Halbmesser des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen.
 
-2.) Das senkrechte Parallelepiped aus den drei Abständen des Punkts :math:`O` von den Winkelpunkten des Dreiecks :math:`ABC` ist gleich dem senkrechten Parallelepiped, dessen Grundfläche das Quadrat vom Durchmesser des umbeschriebenen Kreises ist, und dessen Höhe der Halbmesser des in das Dreieck :math:`MNP` beschriebenen.
+2.) Das senkrechte Parallelepiped aus den drei Abständen des Punkts :g:`O <0085.g4:O>` von den Winkelpunkten des Dreiecks :g:`ABC <0085.g4:< A B C >>` ist gleich dem senkrechten Parallelepiped, dessen Grundfläche das Quadrat vom Durchmesser des umbeschriebenen Kreises ist, und dessen Höhe der Halbmesser des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen.
 
 Zugleich ergiebt sich das Verhältniß dieser beiden Parallelepipeden:
 

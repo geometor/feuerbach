@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 23–29
 :breadcrumb_title: §§ 23–29
+:subtitle: The Orthic Inradius ρ and the Nine-Point Radius ½R
 :order: 2
 :folios: 0037, 0038, 0039, 0040
 :page: 17–20
@@ -14,7 +15,7 @@
 §§ 23–29
 ========
 
-.. rubric:: Second Section (pp. 17–20, Tab. I Fig. 3)
+.. rubric:: *Zweiter Abschnitt* (pp. 17–20, Tab. I Fig. 3)
 
 .. picture:: 0085.g3.svg
    :alt: Tab. I, Fig. 3 — Triangle ABC with altitude CP and secondary perpendiculars PG onto AC and PH onto BC forming triangle PGH with chord GH = Q = Δ/R

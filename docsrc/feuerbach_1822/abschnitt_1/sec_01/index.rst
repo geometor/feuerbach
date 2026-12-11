@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: § 1
 :breadcrumb_title: § 1
+:subtitle: The Four Tritangent Circles and the Excentral Triangle
 :order: 1
 :folios: 0021, 0022
 :page: 1–2
@@ -15,7 +16,7 @@
 § 1
 ===
 
-.. rubric:: First Section: On the Centers of the Circles Touching the Three Sides of a Triangle (pp. 1–2, Tab. I Fig. 1)
+.. rubric:: *Erster Abschnitt. Von den Mittelpunkten der Kreise, welche die drei Seiten eines Dreiecks berühren.* (pp. 1–2, Tab. I Fig. 1)
 
 .. picture:: 0085.g1.svg
    :alt: Tab. I, Fig. 1 — Triangle ABC with inscribed circle (S) and contact triangle DEF, excircle (S') with contact triangle D'E'F' and radius S'D', internal bisectors AS', BS'', CS''' concurrent at S, and excentral triangle S'S''S'''

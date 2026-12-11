@@ -11,8 +11,8 @@ Section Overview
 This unit pairs the orthocenter's four-center :term:`quadrance <quadrance>` sum (**§ 52**) with the decisive circumcenter–orthocenter distance law (**§ 53**) that unlocks the :term:`nine-point circle <nine-point-circle>` in §§ 54–57:
 
 * **§ 52 — Orthocenter–Tritangent Quadrance Sum**: Combining § 28 (:math:`r^2 + r'^2 + r''^2 + r'''^2 = 4R(2R - \rho)`) with the four orthocenter distances of § 51:
-  - Using Feuerbach's printed excenter expressions (`+2\rho R` in § 51) produces the 1822 formula :math:`\sum \overline{OS_i}^2 = 4R(4R - \rho)`.
-  - Using the exact excenter identities (`-2\rho R`) gives the true universal law:
+  - Using Feuerbach's printed excenter expressions (:math:`+2\rho R` in § 51) produces the 1822 formula :math:`\sum \overline{OS_i}^2 = 4R(4R - \rho)`.
+  - Using the exact excenter identities (:math:`-2\rho R`) gives the true universal law:
 
     .. math::
 

@@ -9,13 +9,13 @@ h. d. Die drei senkrechten Parallelepipeden:
 
 2.) aus den drei übrigen dieser sechs Abschnitte;
 
-3.) aus den drei Seiten des Dreiecks :math:`MNP`;
+3.) aus den drei Seiten des Dreiecks :g:`MNP <0085.g4:< M N P >>`;
 
-sind alle von einerlei Rauminhalt: und zwar gleich dem senkrechten Prisma, dessen Grundfläche entweder das Dreieck :math:`MNP` oder :math:`ABC` ist, und dessen Höhe im ersten Falle der Durchmesser des um das Dreieck :math:`ABC` im zweiten aber des in das Dreieck :math:`MNP` beschriebenen Kreises ist.
+sind alle von einerlei Rauminhalt: und zwar gleich dem senkrechten Prisma, dessen Grundfläche entweder das Dreieck :g:`MNP <0085.g4:< M N P >>` oder :g:`ABC <0085.g4:< A B C >>` ist, und dessen Höhe im ersten Falle der Durchmesser des um das Dreieck :g:`ABC <0085.g4:< A B C >>` im zweiten aber des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen Kreises ist.
 
 Die Eigenschaft :math:`AP \cdot BM \cdot CN = AN \cdot BP \cdot CM` ist schon durch einen allgemeineren Satz von *Johann Bernoulli* (Op. Tom. IV. pag. 33.) bewiesen. *Carnot* beweist ihn ebenfalls in einer Abhandlung über neue Eigenschaften der Vielecke, die sich in Bossut's *Cours de mathematiques* An. IX.—1800, pag. 401 u. f. findet, und, von *Schellig* ins Teutsche übersetzt, Dresden, 1802, besonders gedruckt erschienen ist.
 
-Die Gleichheit der drei ersten Producte kann übrigens hier auch aus der Betrachtung gezogen werden, daß die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` sämmtlich dem Dreiecke :math:`ABC` ähnlich sind; was leicht erhellet, da sich um die Vierecke :math:`ANOP`, :math:`CMON` Kreise beschreiben lassen, und also der Winkel :math:`APN = ACB` u. s. w.
+Die Gleichheit der drei ersten Producte kann übrigens hier auch aus der Betrachtung gezogen werden, daß die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` sämmtlich dem Dreiecke :g:`ABC <0085.g4:< A B C >>` ähnlich sind; was leicht erhellet, da sich um die Vierecke :math:`ANOP`, :math:`CMON` Kreise beschreiben lassen, und also der Winkel :math:`APN = ACB` u. s. w.
 
 §. 32.
 ------

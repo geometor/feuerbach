@@ -5,7 +5,7 @@
 
 tes des umbeschriebenen Kreises von irgend einer Seite desselben in den Durchmesser des Kreises, welcher durch die Endpunkte dieser Seite und den genannten Mittelpunkt geht, jedesmal gleich dem Quadrate vom Halbmesser jenes umbeschriebenen Kreises.
 
-Setzt man in diesen Gleichheiten statt :math:`Ka, Kb, Kc` die gleichgeltenden Werthe :math:`\frac{1}{2} AO, \frac{1}{2} BO, \frac{1}{2} CO`, so hat man auch:
+Setzt man in diesen Gleichheiten statt :g:`Ka <0085.g6:/ K a />`, :g:`Kb <0085.g6:/ K b />`, :g:`Kc <0085.g6:/ K c />` die gleichgeltenden Werthe :math:`\frac{1}{2} AO, \frac{1}{2} BO, \frac{1}{2} CO`, so hat man auch:
 
 .. math::
 
@@ -30,7 +30,7 @@ welchen nämlichen Werth wir oben §. 38. für :math:`R(OM + ON + OP)` gefunden 
 
 d. h. In jedem spitzwinkligen Dreieck verhält sich die Summe der Halbmesser derjenigen drei Kreise, welche durch je zwei Winkelpunkte und den Mittelpunkt des umbeschriebenen Kreises gehen, zur Summe der Abstände des Durchschnittspunkts seiner Perpendikel von seinen Seiten, wie sich verhält der Halbmesser jenes umbeschriebenen Kreises zum Durchmesser desjenigen Kreises, welcher in das durch die Fußpunkte jener Perpendikel bestimmte Dreieck beschrieben ist.
 
-Für ein z. B. bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` ist
+Für ein z. B. bei :g:`A <0085.g6:A>` stumpfwinkliges Dreieck :g:`ABC <0085.g6:< A B C >>` ist
 
 .. math::
 

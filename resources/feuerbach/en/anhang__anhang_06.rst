@@ -1,11 +1,12 @@
 :excerpt: Pure Euclidean proof that orthocenter O is the incenter of orthic triangle MNP and divides every altitude CP so that CO · OP = 2Rρ (p. 60).
+:subtitle: Orthocenter as Orthic Incenter and Altitude Product CO · OP = 2Rρ
 
 .. _fb-en-anhang-6:
 
 Proposition 6
 =============
 
-.. rubric:: Sixth Section (p. 60, Tab. IV Fig. 15)
+.. rubric:: *Sechster Abschnitt / Anhang* (p. 60, Tab. IV Fig. 15)
 
 .. picture:: 0091.g2.svg
    :alt: Tab. IV, Fig. 15 — Triangle ABC in circumcircle (K) showing orthocenter O, orthic inradius OJ ⊥ MP, circumdiameter AG, chord BG, and perpendicular KD

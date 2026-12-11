@@ -8,7 +8,7 @@
 
 *[Fig. 9.]*
 
-Es seyen im Dreieck :math:`ABC`, :math:`D, E, F` die Berührungspunkte des einbeschriebenen Kreises, und :math:`m, n, p` die Fußpunkte der Senkrechten, welche im Dreieck :math:`DEF` aus seinen Winkelpunkten :math:`D, E, F` auf die gegenüberliegenden Seiten gefällt sind, und sich im Punkte :math:`J` schneiden sollen.
+Es seyen im Dreieck :g:`ABC <0089.g2:< A B C >>`, :g:`D <0089.g2:D>`, :g:`E <0089.g2:E>`, :g:`F <0089.g2:F>` die Berührungspunkte des einbeschriebenen Kreises, und :g:`m <0089.g2:m>`, :g:`n <0089.g2:n>`, :g:`p <0089.g2:p>` die Fußpunkte der Senkrechten, welche im Dreieck :g:`DEF <0089.g2:< D E F >>` aus seinen Winkelpunkten :g:`D <0089.g2:D>`, :g:`E <0089.g2:E>`, :g:`F <0089.g2:F>` auf die gegenüberliegenden Seiten gefällt sind, und sich im Punkte :g:`J <0089.g2:J>` schneiden sollen.
 
 Weil nun der Winkel :math:`FDE = 90 - \frac{1}{2}\alpha`, :math:`DEF = 90 - \frac{1}{2}\beta`, :math:`EFD = 90 - \frac{1}{2}\gamma`, so erhält man (§. 25.) :math:`\triangle mnp = 2\triangle DEF \cdot \sin\frac{1}{2}\alpha \sin\frac{1}{2}\beta \sin\frac{1}{2}\gamma`; allein :math:`\sin\frac{1}{2}\alpha \sin\frac{1}{2}\beta \sin\frac{1}{2}\gamma = \frac{r}{4R}` und (§. 8.) :math:`\frac{\triangle DEF}{\triangle} = \frac{r}{2R}`, folglich:
 
@@ -16,7 +16,7 @@ Weil nun der Winkel :math:`FDE = 90 - \frac{1}{2}\alpha`, :math:`DEF = 90 - \fra
 
    \triangle mnp : \triangle DEF = \triangle DEF : \triangle
 
-Bezeichnet man demnach gleichwie in §. 8. durch :math:`\delta, \delta', \delta'', \delta'''` die Inhalte derjenigen Dreiecke, welche durch die Berührungspunkte der Kreise von den Halbmessern :math:`r, r', r'', r'''` bestimmt werden; ferner durch :math:`\mu, \mu', \mu'', \mu'''` die Inhalte derjenigen Dreiecke, welche die Fußpunkte der Perpendikel in den Dreiecken :math:`\delta, \delta', \delta'', \delta'''` bilden; so ergeben sich, nachdem man in dem Werthe des Dreiecks :math:`mnp` nach und nach :math:`a, b, c` negativ gesetzt hat, folgende Proportionen:
+Bezeichnet man demnach gleichwie in §. 8. durch :math:`\delta, \delta', \delta'', \delta'''` die Inhalte derjenigen Dreiecke, welche durch die Berührungspunkte der Kreise von den Halbmessern :math:`r, r', r'', r'''` bestimmt werden; ferner durch :math:`\mu, \mu', \mu'', \mu'''` die Inhalte derjenigen Dreiecke, welche die Fußpunkte der Perpendikel in den Dreiecken :math:`\delta, \delta', \delta'', \delta'''` bilden; so ergeben sich, nachdem man in dem Werthe des Dreiecks :g:`mnp <0089.g2:< m n p >>` nach und nach :math:`a, b, c` negativ gesetzt hat, folgende Proportionen:
 
 .. math::
 
@@ -24,6 +24,6 @@ Bezeichnet man demnach gleichwie in §. 8. durch :math:`\delta, \delta', \delta'
 
 d\. h. In jedem Dreieck ist dasjenige Dreieck, welches die Berührungspunkte irgend eines seiner vier berührenden Kreise bilden, zugleich das mittlere geometrische Proportionaldreieck zwischen jenem und demjenigen, welches die Fußpunkte der Perpendikel in diesem bestimmen.
 
-Da übrigens die Seite :math:`AC` den einbeschriebenen Kreis in :math:`E` berührt, so ist der Winkel :math:`AEF = FDE`, und weil :math:`FDE = Emp` so geht :math:`AC` mit :math:`mp` parallel, und eben so :math:`AB`, :math:`BC` parallel mit :math:`mn`, :math:`np`. — Ferner seyen (Fig. 10.) :math:`m', n', p'` die Fußpunkte der Perpendikel :math:`D'm'`, :math:`E'n'`, :math:`F'p'` im Dreieck :math:`D'E'F'`, welches die Berührungspunkte des Kreises vom Halbmesser :math:`r'` bilden. Da also die verlängerte :math:`AC` diesen ausserhalb berührenden Kreis in :math:`E'` berührt, so ist Winkel :math:`AE'F' = p'D'F'`, und weil :math:`p'D'F' = p'm'F'` so geht :math:`AC` mit :math:`m'p'` parallel, und eben so :math:`AB` parallel mit :math:`m'n'`. Und weil der Winkel :math:`m'n'D' = m'E'D'` und :math:`F'E'D' = BF'D' = \frac{1}{2}ABC`, so folgt, daß der Winkel :math:`m'n'p' = ABC` und also auch :math:`BC` parallel mit :math:`n'p'` geht.
+Da übrigens die Seite :g:`AC <0089.g2:/ C A />` den einbeschriebenen Kreis in :g:`E <0089.g2:E>` berührt, so ist der Winkel :math:`AEF = FDE`, und weil :math:`FDE = Emp` so geht :g:`AC <0089.g2:/ C A />` mit :g:`mp <0089.g2:/ p m />` parallel, und eben so :g:`AB <0089.g2:/ A B />`, :g:`BC <0089.g2:/ B C />` parallel mit :g:`mn <0089.g2:/ m n />`, :g:`np <0089.g2:/ n p />`. — Ferner seyen (Fig. 10.) :math:`m', n', p'` die Fußpunkte der Perpendikel :math:`D'm'`, :math:`E'n'`, :math:`F'p'` im Dreieck :math:`D'E'F'`, welches die Berührungspunkte des Kreises vom Halbmesser :math:`r'` bilden. Da also die verlängerte :g:`AC <0089.g2:/ C A />` diesen ausserhalb berührenden Kreis in :math:`E'` berührt, so ist Winkel :math:`AE'F' = p'D'F'`, und weil :math:`p'D'F' = p'm'F'` so geht :g:`AC <0089.g2:/ C A />` mit :math:`m'p'` parallel, und eben so :g:`AB <0089.g2:/ A B />` parallel mit :math:`m'n'`. Und weil der Winkel :math:`m'n'D' = m'E'D'` und :math:`F'E'D' = BF'D' = \frac{1}{2}ABC`, so folgt, daß der Winkel :math:`m'n'p' = ABC` und also auch :g:`BC <0089.g2:/ B C />` parallel mit :math:`n'p'` geht.
 
 Aus dieser Betrachtung ergiebt sich demnach, daß die Dreiecke :math:`\mu, \mu', \mu''`,

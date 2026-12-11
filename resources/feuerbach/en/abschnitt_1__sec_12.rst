@@ -1,11 +1,12 @@
 :excerpt: Sub-triangle circumradii, cyclic-quadrilateral chord identities among S, S', S'', S''', the total six-edge squared sum 48R², the opposite-edge orthocentric invariant 16R², and the architectural pivot to the Second Section (§§ 12–18).
+:subtitle: Excentral Circumradii and Mutual Distance-Square Invariants
 
 .. _fb-en-s12:
 
 §§ 12–18
 ========
 
-.. rubric:: First Section (pp. 9–14)
+.. rubric:: *Erster Abschnitt* (pp. 9–14)
 
 § 12
 ----

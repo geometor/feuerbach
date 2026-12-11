@@ -1,11 +1,12 @@
 :excerpt: Area of the orthic triangle, introduction of Feuerbach's signed orthic inradius ρ = 2R cos α cos β cos γ, discovery of the nine-point radius R/2, and the quadratic invariant a² + b² + c² + r² + r'² + r''² + r'''² = 16R² (§§ 23–29).
+:subtitle: The Orthic Inradius ρ and the Nine-Point Radius ½R
 
 .. _fb-en-s23:
 
 §§ 23–29
 ========
 
-.. rubric:: Second Section (pp. 17–20, Tab. I Fig. 3)
+.. rubric:: *Zweiter Abschnitt* (pp. 17–20, Tab. I Fig. 3)
 
 .. picture:: 0085.g3.svg
    :alt: Tab. I, Fig. 3 — Triangle ABC with altitude CP and secondary perpendiculars PG onto AC and PH onto BC forming triangle PGH with chord GH = Q = Δ/R

@@ -1,11 +1,12 @@
 :excerpt: Derivation of the exact orthocenter–incenter distance formula OS² = 2r² − 2ρR via orthic inradius ρ, followed by Feuerbach's 1822 excenter extension OS^(k)² = 2r^(k)² + 2ρR and remark on obtuse triangles (§ 51).
+:subtitle: Orthocenter Distances to the Incenter and Excircles via ρ
 
 .. _fb-en-s51:
 
 § 51
 ====
 
-.. rubric:: Fourth Section (pp. 34–36, Tab. II Fig. 7)
+.. rubric:: *Vierter Abschnitt* (pp. 34–36, Tab. II Fig. 7)
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Triangle ABC with altitudes AM, BN, CP concurring at orthocenter O, incircle (S) with perpendicular SF, joining segment OS, and excircles (S'), (S''), (S''').

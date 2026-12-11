@@ -1,11 +1,12 @@
 :excerpt: Perpendiculars Am, Bn, Cp from vertices to orthic sides, Bernoulli–Carnot segment-product law, Carnot's sum AO + BO + CO = 2(r + R), orthocenter power 2ρR, distance-square sums, and the equal-circumradius theorem for A, B, C, O (§§ 30–40).
+:subtitle: Orthic Perpendiculars, Carnot's Identity, and Equal Circumcircles
 
 .. _fb-en-s30:
 
 §§ 30–40
 ========
 
-.. rubric:: Second Section (pp. 20–27, Tab. I Fig. 4)
+.. rubric:: *Zweiter Abschnitt* (pp. 20–27, Tab. I Fig. 4)
 
 .. picture:: 0085.g4.svg
    :alt: Tab. I, Fig. 4 — Triangle ABC with altitudes AM, BN, CP meeting at O, orthic triangle MNP, and perpendiculars Am, Bn, Cp dropped from A, B, C onto NP, MP, MN

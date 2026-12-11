@@ -25,7 +25,7 @@ Addirt man die Werthe der vier Halbmesser :math:`\mathfrak{r}, \mathfrak{r}', \m
 
    \mathfrak{r} + \mathfrak{r}' + \mathfrak{r}'' + \mathfrak{r}''' = 2(2R - \rho)
 
-d\. h. Die Summe der vier §. 66. beschriebenen Halbmesser :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` ist gleich dem doppelten Durchmesser des um das Dreieck :math:`ABC` beschriebenen Kreises, weniger dem Durchmesser des in das Dreieck :math:`MNP` beschriebenen.
+d\. h. Die Summe der vier §. 66. beschriebenen Halbmesser :math:`\mathfrak{r}, \mathfrak{r}', \mathfrak{r}'', \mathfrak{r}'''` ist gleich dem doppelten Durchmesser des um das Dreieck :g:`ABC <0089.g3:< A B C >>` beschriebenen Kreises, weniger dem Durchmesser des in das Dreieck :math:`MNP` beschriebenen.
 
 §. 69.
 ------
@@ -36,6 +36,6 @@ Wenn :math:`d, e, f` die Seiten des Dreiecks :math:`DEF` bezeichnen, so hat man 
 
    d^2 + e^2 + f^2 = 4\mathfrak{r}(r' + r'' + r''')
 
-d\. h. Die Summe der Quadrate von den Seiten des Dreiecks :math:`DEF` ist gleich dem Rechteck aus dem Durchmesser des in das Dreieck :math:`mnp` beschriebenen Kreises in die Summe der Durchmesser von den drei ausserhalb berührenden Kreisen des Dreiecks :math:`ABC`.
+d\. h. Die Summe der Quadrate von den Seiten des Dreiecks :math:`DEF` ist gleich dem Rechteck aus dem Durchmesser des in das Dreieck :math:`mnp` beschriebenen Kreises in die Summe der Durchmesser von den drei ausserhalb berührenden Kreisen des Dreiecks :g:`ABC <0089.g3:< A B C >>`.
 
 Weil übrigens :math:`r' + r'' + r''' = r + 4R` und :math:`4\mathfrak{r}(r + 4R) = 4\mathfrak{r}r + 8r^2`, so kommt auch :math:`d^2 + e^2 + f^2 = 4r(\mathfrak{r} + 2r)`, welches vollkommen mit dem §. 27. erwiesenen Satz übereinstimmt, indem :math:`r` zugleich der Halbmesser des um das Dreieck :math:`DEF` beschriebenen Kreises ist.

@@ -3,7 +3,7 @@
 :language: de
 :unit: feuerbach_1822/abschnitt_4/sec_58
 
-und für ein z. B. bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` der Ausdruck :math:`4R - \rho` in :math:`4R + \overset{(1)}{\rho}` übergeht, so erhält man allgemein noch folgende Relation:
+und für ein z. B. bei :g:`A <0087.g1:A>` stumpfwinkliges Dreieck :g:`ABC <0087.g1:< A B C >>` der Ausdruck :math:`4R - \rho` in :math:`4R + \overset{(1)}{\rho}` übergeht, so erhält man allgemein noch folgende Relation:
 
 .. math::
 
@@ -23,15 +23,15 @@ Fünfter Abschnitt.
 
 *[Fig. 8.]*
 
-Es seyen im Dreieck :math:`ABC`, :math:`M, N, P` die Fußpunkte der aus den Winkelpunkten :math:`A, B, C` auf die gegenüberliegenden Seiten gefällten Senkrechten, deren Durchschnittspunkt :math:`O`; ferner im Dreieck :math:`MNP`, :math:`d, e, f` die Berührungspunkte seines innerhalb berührenden Kreises, so wie :math:`d', e', f'` die Berührungspunkte seines ausserhalb berührenden in der Ebene des Winkels :math:`PMN` befindlichen Kreises.
+Es seyen im Dreieck :g:`ABC <0089.g1:< A B C >>`, :g:`M <0089.g1:M>`, :g:`N <0089.g1:N>`, :g:`P <0089.g1:P>` die Fußpunkte der aus den Winkelpunkten :g:`A <0089.g1:A>`, :g:`B <0089.g1:B>`, :g:`C <0089.g1:C>` auf die gegenüberliegenden Seiten gefällten Senkrechten, deren Durchschnittspunkt :g:`O <0089.g1:O>`; ferner im Dreieck :g:`MNP <0089.g1:< M N P >>`, :g:`d <0089.g1:d>`, :g:`e <0089.g1:e>`, :g:`f <0089.g1:f>` die Berührungspunkte seines innerhalb berührenden Kreises, so wie :g:`d' <0089.g1:d1>`, :g:`e' <0089.g1:e1>`, :g:`f' <0089.g1:f1>` die Berührungspunkte seines ausserhalb berührenden in der Ebene des Winkels :math:`PMN` befindlichen Kreises.
 
-Weil (§. 26.) der Halbmesser des um das Dreieck :math:`MNP` beschriebenen Kreises gleich :math:`\frac{1}{2}R`, so ist (§. 8.) :math:`\triangle def : \triangle MNP = \rho : R`, und, da (§. 25.) :math:`\triangle MNP : \triangle = \rho : R`, so folgt:
+Weil (§. 26.) der Halbmesser des um das Dreieck :g:`MNP <0089.g1:< M N P >>` beschriebenen Kreises gleich :math:`\frac{1}{2}R`, so ist (§. 8.) :math:`\triangle def : \triangle MNP = \rho : R`, und, da (§. 25.) :math:`\triangle MNP : \triangle = \rho : R`, so folgt:
 
 .. math::
 
    \triangle def : \triangle MNP = \triangle MNP : \triangle.
 
-Wenn das Dreieck :math:`ABC` stumpfwinklig, z. B. bei :math:`A`, so ist (§. 24. 25.) :math:`\triangle MNP : \triangle = \overset{(1)}{\rho} : R`, und, weil auch (§. 8.) :math:`\triangle d'e'f' : \triangle MNP = \overset{(1)}{\rho} : R`, so ist für diesen Fall:
+Wenn das Dreieck :g:`ABC <0089.g1:< A B C >>` stumpfwinklig, z. B. bei :g:`A <0089.g1:A>`, so ist (§. 24. 25.) :math:`\triangle MNP : \triangle = \overset{(1)}{\rho} : R`, und, weil auch (§. 8.) :math:`\triangle d'e'f' : \triangle MNP = \overset{(1)}{\rho} : R`, so ist für diesen Fall:
 
 .. math::
 
@@ -39,4 +39,4 @@ Wenn das Dreieck :math:`ABC` stumpfwinklig, z. B. bei :math:`A`, so ist (§. 24.
 
 woher man den Satz erhält:
 
-Das Dreieck :math:`MNP` ist das mittlere geometrische Proportional Dreieck zwi-
+Das Dreieck :g:`MNP <0089.g1:< M N P >>` ist das mittlere geometrische Proportional Dreieck zwi-

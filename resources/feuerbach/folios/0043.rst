@@ -5,9 +5,9 @@
 
 d. h. In jedem spitzwinkligen Dreieck ist die Summe aus den drei Abständen des Durchschnittspunkts seiner Perpendikel von seinen Winkelpunkten, gleich der Summe aus den beiden Durchmessern des ein- und umbeschriebenen Kreises.
 
-Ist das Dreieck stumpfwinklig z. B. bei :math:`C`, so ist :math:`CO = -2R \cos \gamma`, folglich alsdann :math:`AO + BO - CO = 2(r + R)`.
+Ist das Dreieck stumpfwinklig z. B. bei :g:`C <0085.g4:C>`, so ist :math:`CO = -2R \cos \gamma`, folglich alsdann :math:`AO + BO - CO = 2(r + R)`.
 
-Dieser Satz findet sich schon in *Carnot's* Geometrie der Stellung (s. Schumacher's Übersetzung pag. 272. Altona, 1810). Wir werden unten §. 71. 73. auch die Summe der Abstände dieses Punkts :math:`O` von den Seiten des Dreiecks durch Kreishalbmesser ausgedrückt erhalten.
+Dieser Satz findet sich schon in *Carnot's* Geometrie der Stellung (s. Schumacher's Übersetzung pag. 272. Altona, 1810). Wir werden unten §. 71. 73. auch die Summe der Abstände dieses Punkts :g:`O <0085.g4:O>` von den Seiten des Dreiecks durch Kreishalbmesser ausgedrückt erhalten.
 
 §. 33.
 ------
@@ -35,4 +35,4 @@ und wenn man hiervon die in §. 27. erhaltene :math:`a^2 + b^2 + c^2 = 4\rho R +
 
    \overline{AO}^2 + \overline{BO}^2 + \overline{CO}^2 = 4R(R - \rho) = 4R^2 - 4\rho R
 
-d. h. Die Summe der Quadrate von den drei Abständen der Winkelpunkte eines Dreiecks :math:`ABC` vom Durchschnittspunkte seiner Perpendikel, ist gleich dem Quadrate vom Durchmesser des umbeschriebenen Kreises, weniger dem Rechteck aus diesem Durchmesser in den Durchmesser des in das Dreieck :math:`MNP` beschriebenen.
+d. h. Die Summe der Quadrate von den drei Abständen der Winkelpunkte eines Dreiecks :g:`ABC <0085.g4:< A B C >>` vom Durchschnittspunkte seiner Perpendikel, ist gleich dem Quadrate vom Durchmesser des umbeschriebenen Kreises, weniger dem Rechteck aus diesem Durchmesser in den Durchmesser des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen.

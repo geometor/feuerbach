@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: Tab. I–IV
 :breadcrumb_title: Tab. I–IV
+:subtitle: Vier invertierte Kupfertafeln (1822) und siebzehn vektorisierte Figuren
 :order: 9
 :folios: 0085, 0087, 0089, 0091
 :page: Tab. I–IV

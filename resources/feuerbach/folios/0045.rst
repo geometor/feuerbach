@@ -8,9 +8,9 @@
 
    OM \cdot ON \cdot OP : AO \cdot BO \cdot CO = \overset{(1)}{\rho} \overset{(2)}{\rho} \overset{(3)}{\rho} : AM \cdot BN \cdot CP
 
-d. h. Die oben beschriebenen Parallelepipeden verhalten sich zu einander, und zwar das erste verhält sich zum zweiten, wie das senkrechte Parallelepiped aus den Halbmessern der drei ausserhalb berührenden Kreise des Dreiecks :math:`MNP` zu dem senkrechten Parallelepipede aus den drei Perpendikeln des Dreiecks :math:`ABC`.
+d. h. Die oben beschriebenen Parallelepipeden verhalten sich zu einander, und zwar das erste verhält sich zum zweiten, wie das senkrechte Parallelepiped aus den Halbmessern der drei ausserhalb berührenden Kreise des Dreiecks :g:`MNP <0085.g4:< M N P >>` zu dem senkrechten Parallelepipede aus den drei Perpendikeln des Dreiecks :g:`ABC <0085.g4:< A B C >>`.
 
-Wenn man bedenkt, daß die Geraden :math:`AO, BO, CO` zugleich die Durchmesser der um die Dreiecke :math:`NPO, MPO, MNO` beschriebenen Kreise sind, und die Geraden :math:`OM, ON, OP` zugleich die Abstände der Winkelpunkte des Dreiecks :math:`MNP` vom Mittelpunkt :math:`O` des in dasselbe beschriebenen Kreises; so wird man leicht mit Hülfe des §. 26. die Übereinstimmung der beiden ersten Relationen mit den ersten in §. 11. und §. 12., so wie der Relationen der §§. 33. 34. mit denen der §§. 17. 16. bemerken.
+Wenn man bedenkt, daß die Geraden :math:`AO, BO, CO` zugleich die Durchmesser der um die Dreiecke :math:`NPO, MPO, MNO` beschriebenen Kreise sind, und die Geraden :math:`OM, ON, OP` zugleich die Abstände der Winkelpunkte des Dreiecks :g:`MNP <0085.g4:< M N P >>` vom Mittelpunkt :g:`O <0085.g4:O>` des in dasselbe beschriebenen Kreises; so wird man leicht mit Hülfe des §. 26. die Übereinstimmung der beiden ersten Relationen mit den ersten in §. 11. und §. 12., so wie der Relationen der §§. 33. 34. mit denen der §§. 17. 16. bemerken.
 
 §. 37.
 ------
@@ -22,10 +22,10 @@ Wenn man die Werthe der Geraden :math:`AO, BO, CO` (§. 32.) zusammen addirt und
    AO \cdot BO + AO \cdot CO + BO \cdot CO &= 2R(OM + ON + OP) \qquad (1) \\
    OM \cdot ON + OM \cdot OP + ON \cdot OP &= \rho(AO + BO + CO) \qquad (2)
 
-d. h. In jedem spitzwinkligen Dreieck :math:`ABC` ist:
+d. h. In jedem spitzwinkligen Dreieck :g:`ABC <0085.g4:< A B C >>` ist:
 
-1.) Die Summe der drei Rechtecke aus je zweien Abständen des Punkts :math:`O` von seinen Winkelpunkten, gleich dem Rechteck aus der Summe der Abstände dieses Punkts von seinen Seiten in den Durchmesser des umbeschriebenen Kreises;
+1.) Die Summe der drei Rechtecke aus je zweien Abständen des Punkts :g:`O <0085.g4:O>` von seinen Winkelpunkten, gleich dem Rechteck aus der Summe der Abstände dieses Punkts von seinen Seiten in den Durchmesser des umbeschriebenen Kreises;
 
-2.) die Summe der drei Rechtecke aus je zweien Abständen des Punkts :math:`O` von seinen Seiten, gleich dem Rechteck aus der Summe der Abstände dieses Punkts von seinen Winkelpunkten in den Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises.
+2.) die Summe der drei Rechtecke aus je zweien Abständen des Punkts :g:`O <0085.g4:O>` von seinen Seiten, gleich dem Rechteck aus der Summe der Abstände dieses Punkts von seinen Winkelpunkten in den Halbmesser des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen Kreises.
 
-Für ein z. B. bei :math:`A` stumpfwinkliges Dreieck verwandeln sich diese Relationen in folgende:
+Für ein z. B. bei :g:`A <0085.g4:A>` stumpfwinkliges Dreieck verwandeln sich diese Relationen in folgende:

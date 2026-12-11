@@ -1,11 +1,12 @@
 :excerpt: L'Huilier's product theorem rr'r''r''' = Δ² expressing the triangle area as the geometric mean proportional of the four tritangent radii, introducing the sign-symmetry structure of the exradii (§ 2).
+:subtitle: L'Huilier's Product Law for the Four Tritangent Radii
 
 .. _fb-en-s02:
 
 § 2
 ===
 
-.. rubric:: First Section (p. 2)
+.. rubric:: *Erster Abschnitt* (p. 2)
 
 Let the radii of the circles about the centers :math:`S`, :math:`S'`, :math:`S''`, :math:`S'''` be denoted in order by the letters :math:`r`, :math:`r'`, :math:`r''`, :math:`r'''`; then, as is well known, their values are:
 

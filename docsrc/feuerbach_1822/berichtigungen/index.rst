@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Berichtigungen
 :breadcrumb_title: Corrections
+:subtitle: Twelve Printed Errata of the 1822 Nuremberg First Edition
 :order: 8
 :folios: 0083
 :page: [63]

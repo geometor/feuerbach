@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 8–11
 :breadcrumb_title: §§ 8–11
+:subtitle: Contact Triangles, Sign-Negation Symmetry, and Center Products
 :order: 4
 :folios: 0025, 0026, 0027, 0028, 0029
 :page: 5–9
@@ -14,7 +15,7 @@
 §§ 8–11
 =======
 
-.. rubric:: First Section (pp. 5–9)
+.. rubric:: *Erster Abschnitt* (pp. 5–9)
 
 § 8
 ---

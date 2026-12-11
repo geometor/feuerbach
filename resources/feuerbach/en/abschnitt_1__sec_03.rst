@@ -1,11 +1,12 @@
 :excerpt: Elementary symmetric identities among the four tritangent radii, including the pairwise exradius sum s², triple exradius product sΔ, Feuerbach's linear sum law r' + r'' + r''' = r + 4R, and squared exradius sum (§§ 3–7).
+:subtitle: Elementary Symmetric Identities Among the Tritangent Radii
 
 .. _fb-en-s03:
 
 §§ 3–7
 ======
 
-.. rubric:: First Section (pp. 3–5)
+.. rubric:: *Erster Abschnitt* (pp. 3–5)
 
 § 3
 ---

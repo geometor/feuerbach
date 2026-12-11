@@ -23,7 +23,7 @@ d. h. In jedem spitzwinkligen Dreieck liegt der Durchschnittspunkt seiner Perpen
 §. 53.
 ------
 
-Verbindet man die Punkte :math:`K, O` durch eine Gerade, so ist das Quadrat derselben:
+Verbindet man die Punkte :g:`K <0087.g1:K>`, :g:`O <0087.g1:O>` durch eine Gerade, so ist das Quadrat derselben:
 
 .. math::
 

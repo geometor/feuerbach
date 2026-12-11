@@ -1,0 +1,122 @@
+prop: FEUERBACH 1822 • § 57 (9th Theorem)
+title: feuerbach's fourfold tangency theorem
+g_id: FB.57
+folio: Folio 0057–0059 • pp. 37–39 • Tab. II Fig. 7
+enunciation: The circle passing through the feet of the altitudes of any triangle touches the inscribed circle and all three escribed circles.
+svg: ../../docsrc/_static/constructions/feuerbach_tangency.svg
+hide: H1
+next: FB.60 | Euler line harmonic division
+
+=== intro ===
+[bell:proposition]
+[style:brisk]
+
+[screen: INTRO]
+show: *
+active: ( X5 H1 ), X11, F1, F2, F3
+say_wide: Karl Wilhelm Feuerbach. Erlangen, 1822. Section fifty seven, the Ninth Theorem. <pause> The Nine-Point Circle touches all four tritangent circles of a triangle.
+say_short: Erlangen, 1822. Feuerbach's miracle: one circle touches all four tritangent circles.
+
+=== enunciation ===
+[style:brisk]
+
+[screen: GIVEN]
+show: / A B /, / B C /, / C A /, < A B C >
+active: < A B C >
+symbolic: given: < A B C > with sides (15, 13, 14)
+clause: given(< A B C >) | a = 15, b = 13, c = 14
+just: FB.57 • Heronian Reference | A=(0,0), B=(14,0), C=(5,12)
+say: [sfx:segment] Given triangle A B C with integer sides fifteen, thirteen, and fourteen. <pause>
+
+[screen: GOAL]
+show: / A B /, / B C /, / C A /, < A B C >, ( X5 H1 ), ( X1 X11 ), ( J1 F1 ), ( J2 F2 ), ( J3 F3 )
+active: ( X5 H1 ), X11, F1, F2, F3
+symbolic: nine_point_circle(( X5 H1 )) tangent to incircle and 3 excircles
+clause: tangent(( X5 H1 ), { ( X1 X11 ), ( J1 F1 ), ( J2 F2 ), ( J3 F3 ) })
+just: FB.57 • 9. Satz | Fourfold Tangency Theorem
+say: [sfx:qed] Prove that its nine-point circle touches the incircle and all three excircles at four exact rational points. <pause>
+
+=== construction ===
+[bell:construction]
+[style:brisk]
+
+[screen: CONSTRUCT]
+show: / A B /, / B C /, / C A /, < A B C >, [ A B ], [ B C ], [ C A ]
+active: [ A B ], [ B C ], [ C A ]
+symbolic: extend_sidelines(< A B C >) → [ A B ], [ B C ], [ C A ]
+clause: extend([ A B ], [ B C ], [ C A ])
+just: I.Post.2 | Extended Triangle Sidelines
+say: [sfx:segment] Extend the three sides of triangle A B C to frame the exterior circle regions. <pause>
+
+[screen: CONSTRUCT]
+show: / A B /, / B C /, / C A /, < A B C >, [ A B ], [ B C ], [ C A ], ( X5 H1 ), X5
+active: ( X5 H1 )
+symbolic: nine_point_circle(X5, R9) → ( X5 H1 )
+clause: circle(X5, R9) → ( X5 H1 ) | R9 = R / 2 = 65 / 16
+just: FB.56 • Nine-Point Center | X5 = (6, 63/16)
+say: [sfx:circle] Centered at X five, construct the nine-point circle with radius one half R, equal to sixty-five sixteenths. <pause>
+
+[screen: CONSTRUCT]
+show: / A B /, / B C /, / C A /, < A B C >, [ A B ], [ B C ], [ C A ], ( X5 H1 ), X5, ( X1 X11 ), X1
+active: ( X1 X11 )
+symbolic: incircle(X1, r) → ( X1 X11 )
+clause: circle(X1, r) → ( X1 X11 ) | X1 = (6, 4), r = 4
+just: I.9 & IV.4 • Incircle | X1 = (6, 4), r = 4
+say: [sfx:circle] Centered at incenter X one equals six comma four, construct the inscribed circle of radius four. <pause>
+
+[screen: CONSTRUCT]
+show: / A B /, / B C /, / C A /, < A B C >, [ A B ], [ B C ], [ C A ], ( X5 H1 ), X5, ( X1 X11 ), X1, ( J1 F1 ), J1, ( J2 F2 ), J2, ( J3 F3 ), J3
+active: ( J1 F1 ), ( J2 F2 ), ( J3 F3 )
+symbolic: excircles(J1, J2, J3) → ( J1 F1 ), ( J2 F2 ), ( J3 F3 )
+clause: excircle(J1, 14) | excircle(J2, 21/2) | excircle(J3, 12)
+just: FB.1 • Tritangent Excenters | S′, S″, S‴
+say: [sfx:circle] Construct the three escribed circles centered at J one, J two, and J three, tangent to all three extended sidelines. <pause>
+
+[screen: INTERSECT]
+show: *
+active: X11, F1, F2, F3
+symbolic: ( X5 H1 ) ∩ tritangents → { X11, F1, F2, F3 }
+clause: ( X5 H1 ) ∩ ( X1 X11 ) → X11 | ( X5 H1 ) ∩ ( Jk Fk ) → F1, F2, F3
+just: ∩ • Radical-Axis Roots | Zero Discriminant
+say: [sfx:intersect] The radical-axis discriminants vanish identically, locking onto four exact contact points: X eleven, F one, F two, and F three. <pause>
+
+=== demonstration ===
+[bell:insight]
+[style:brisk]
+
+[screen: ASSERT]
+show: *
+active: ( X5 H1 ), ( X1 X11 ), X11
+symbolic: Q(X5, X1) = (R/2 - r)^2 = 1/256
+clause: Q(X5, X1) = (65/16 - 4)^2 = 1/256 | → X11 = (6, 8)
+just: FB.57 & III.11 | Internal Tangency Criterion
+say: [sfx:equal] Between nine-point center X five and incenter X one, the squared distance equals half R minus r squared, just one over two hundred fifty-six, forcing internal tangency at X eleven equals six comma eight. <pause>
+
+[screen: ASSERT]
+show: *
+active: / X5 J1 /, / X5 J2 /, / X5 J3 /, F1, F2, F3
+symbolic: Q(X5, Jk) = (R/2 + r_k)^2
+clause: / X5 J1 / = 65/16 + 14 | / X5 J2 / = 65/16 + 21/2 | / X5 J3 / = 65/16 + 12
+just: FB.57 & III.12 | External Excircle Tangency
+say: [sfx:equal] Along each joining segment from X five to J one, J two, and J three, the center distance equals half R plus each exradius, certifying external tangency at F one, F two, and F three. <pause>
+
+[screen: ∴ | punchline: true]
+show: *
+active: < F1 F2 F3 >, X11
+symbolic: fourfold tangency verified over Q ∴
+clause: internal(X11) ∧ external(F1, F2, F3) → < F1 F2 F3 >
+just: Feuerbach.1822.57 | Q.E.D.
+say: [sfx:qed] One circle, four exact tangencies, proven symbolically without a single floating-point approximation.
+
+=== review ===
+[bell:construction]
+[review: auto | pace: 0.90]
+
+=== outro ===
+[bell:insight]
+
+[screen: OUTRO]
+show: *
+active: ( X5 H1 ), X11, < F1 F2 F3 >
+symbolic: @geometor • Explore the Feuerbach 1822 Digital Scriptorium Codex
+say: [sfx:qed]

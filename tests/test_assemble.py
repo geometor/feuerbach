@@ -160,9 +160,11 @@ def test_title_parity_1822_primary_sources() -> None:
             assert _UNHEADED_EN_RE.fullmatch(en_h1), f"{ukey} invented EN H1: {en_h1!r}"
             assert _UNHEADED_DE_RE.fullmatch(de_h1), f"{ukey} invented DE H1: {de_h1!r}"
 
-        # Track-language breadcrumb parity
+        # Track-language breadcrumb & subtitle parity
         assert en_meta.get("breadcrumb_title") == en_h1
         assert de_meta.get("breadcrumb_title") == de_h1
+        assert en_meta.get("subtitle"), f"{ukey} missing :subtitle: in EN"
+        assert de_meta.get("subtitle"), f"{ukey} missing :subtitle: in DE"
         assert en_meta.get("excerpt"), f"{ukey} missing :excerpt: for collection card"
 
         # 1-to-1 H2 paragraph / proposition / plate parity between EN and DE

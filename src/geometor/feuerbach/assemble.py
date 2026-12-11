@@ -368,6 +368,8 @@ def assemble_edition(
         crumb = str(umeta.get("breadcrumb_title") or canon_id)
         title_de = str(umeta.get("title_de") or umeta.get("title_en") or ukey)
         crumb_de = str(umeta.get("breadcrumb_title_de") or title_de)
+        subtitle_en = str(umeta.get("subtitle_en") or "").strip()
+        subtitle_de = str(umeta.get("subtitle_de") or "").strip()
         pages_str = str(umeta.get("pages") or "")
         folios: list[str] = list(umeta.get("folios") or [])
         folios_csv = ", ".join(folios)
@@ -401,12 +403,15 @@ def assemble_edition(
             en_meta, en_body = _split_source_meta_and_body(en_src.read_text(encoding="utf-8"))
             en_body = re.split(r"\n+\.\.\s+toctree::\b", en_body)[0].strip()
             ex = excerpt or en_meta.get("excerpt") or ""
+            sub_en = subtitle_en or en_meta.get("subtitle") or ""
             fm_en = [
                 ":layout: book",
                 f":canonical_id: {canon_id}",
                 f":breadcrumb_title: {crumb}",
-                f":order: {order_val}",
             ]
+            if sub_en:
+                fm_en.append(f":subtitle: {sub_en}")
+            fm_en.append(f":order: {order_val}")
             if folios_csv:
                 fm_en.append(f":folios: {folios_csv}")
             if pages_str:
@@ -459,8 +464,10 @@ def assemble_edition(
                 ":language: de",
                 f":canonical_id: {canon_id}",
                 f":breadcrumb_title: {crumb_de}",
-                f":order: {order_val}",
             ]
+            if subtitle_de:
+                fm_de.append(f":subtitle: {subtitle_de}")
+            fm_de.append(f":order: {order_val}")
             if folios_csv:
                 fm_de.append(f":folios: {folios_csv}")
             if pages_str:

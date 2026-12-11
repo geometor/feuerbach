@@ -18,7 +18,7 @@ d\. h. In jedem Dreieck ist die Summe der Quadrate von den Seiten desjenigen Dre
 §. 70.
 ------
 
-Multiplicirt man in §. 10. die Werthe der Seiten :math:`d, e, f` in einander, so kommt :math:`def = 8r^3 \cos\frac{1}{2}\alpha \cos\frac{1}{2}\beta \cos\frac{1}{2}\gamma` und, drückt man diese Cosinus durch die Seiten des Dreiecks :math:`ABC` aus, so entsteht, weil alsdann:
+Multiplicirt man in §. 10. die Werthe der Seiten :math:`d, e, f` in einander, so kommt :math:`def = 8r^3 \cos\frac{1}{2}\alpha \cos\frac{1}{2}\beta \cos\frac{1}{2}\gamma` und, drückt man diese Cosinus durch die Seiten des Dreiecks :g:`ABC <0089.g3:< A B C >>` aus, so entsteht, weil alsdann:
 
 .. math::
 
@@ -30,7 +30,7 @@ und :math:`\mathfrak{r} = \frac{r^2}{2R}` (§. 66.):
 
    def = 4\mathfrak{r}\triangle
 
-d\. h. Das senkrechte Parallelepiped aus den Seiten des Dreiecks :math:`DEF` ist gleich dem senkrechten Prisma, dessen Grundfläche das Dreieck :math:`ABC` und dessen Höhe der doppelte Durchmesser des in das Dreieck :math:`mnp` beschriebenen Kreises.
+d\. h. Das senkrechte Parallelepiped aus den Seiten des Dreiecks :math:`DEF` ist gleich dem senkrechten Prisma, dessen Grundfläche das Dreieck :g:`ABC <0089.g3:< A B C >>` und dessen Höhe der doppelte Durchmesser des in das Dreieck :math:`mnp` beschriebenen Kreises.
 
 Setzt man in diesem Ausdruck nach und nach :math:`a, b, c` negativ, so erhält man für die Seiten der Dreiecke :math:`\delta', \delta'', \delta'''`:
 

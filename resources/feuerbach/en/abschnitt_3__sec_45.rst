@@ -1,11 +1,12 @@
 :excerpt: Perpendiculars Ka, Kb, Kc from the circumcenter K equal half the orthocenter-vertex distances AO, BO, CO, yielding Carnot's identity Ka + Kb + Kc = r + R, quadratic and orthic-product relations, and circumradius reciprocals for triangles BCK, ACK, ABK (§§ 45–48).
+:subtitle: The Circumcenter, Its Side Apothems, and Carnot's Theorem
 
 .. _fb-en-s45:
 
 §§ 45–48
 ========
 
-.. rubric:: Third Section: On the Center of the Circle Circumscribed about a Triangle (pp. 30–32, Tab. I Fig. 6)
+.. rubric:: *Dritter Abschnitt. Vom Mittelpunkte des Kreises, welcher um ein Dreieck beschrieben ist.* (pp. 30–32, Tab. I Fig. 6)
 
 § 45
 ----

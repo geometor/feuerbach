@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: §§ 30–40
 :breadcrumb_title: §§. 30–40.
+:subtitle: Lote auf die Fußpunktseiten, Carnots Summe und gleiche Umkreise
 :order: 3
 :folios: 0040, 0041, 0042, 0043, 0044, 0045, 0046, 0047
 :page: 20–27
@@ -16,7 +17,7 @@
 §. 30.
 ------
 
-Fällt man aus den Winkelpunkten :math:`A, B, C` des Dreiecks :math:`ABC` (*Fig. 4.*) auf die denselben gegenüberliegenden Seiten :math:`NP, MP, MN` des Dreiecks :math:`MNP` die Senkrechten :math:`Am, Bn,` :math:`Cp`, so ist :math:`Am = \frac{2 \triangle ANP}{NP}` und, da aus §. 19. 23. :math:`NP = a \cos \alpha` und :math:`\triangle ANP = \Delta \cos \alpha^2`, so kommt:
+Fällt man aus den Winkelpunkten :g:`A <0085.g4:A>`, :g:`B <0085.g4:B>`, :g:`C <0085.g4:C>` des Dreiecks :g:`ABC <0085.g4:< A B C >>` (*Fig. 4.*) auf die denselben gegenüberliegenden Seiten :g:`NP <0085.g4:/ N P />`, :g:`MP <0085.g4:/ P M />`, :g:`MN <0085.g4:/ M N />` des Dreiecks :g:`MNP <0085.g4:< M N P >>` die Senkrechten :math:`Am, Bn,` :math:`Cp`, so ist :math:`Am = \frac{2 \triangle ANP}{NP}` und, da aus §. 19. 23. :math:`NP = a \cos \alpha` und :math:`\triangle ANP = \Delta \cos \alpha^2`, so kommt:
 
 .. math::
 
@@ -32,7 +33,7 @@ Addirt man diese drei Ausdrücke, so kommt, weil:
 
    a^2 + b^2 + c^2 = 4R(Am + Bn + Cp)
 
-d. h. Die Summe der Quadrate von den Seiten des Dreiecks :math:`ABC` ist gleich dem doppelten Rechteck aus dem Durchmesser seines umbeschriebenen Kreises in die Summe aus den drei Abständen seiner Winkelpunkte von den diesen gegenüberliegenden Seiten des Dreiecks :math:`MNP`.
+d. h. Die Summe der Quadrate von den Seiten des Dreiecks :g:`ABC <0085.g4:< A B C >>` ist gleich dem doppelten Rechteck aus dem Durchmesser seines umbeschriebenen Kreises in die Summe aus den drei Abständen seiner Winkelpunkte von den diesen gegenüberliegenden Seiten des Dreiecks :g:`MNP <0085.g4:< M N P >>`.
 
 In Verbindung mit §. 27. ergiebt sich hieraus sogleich noch:
 
@@ -40,7 +41,7 @@ In Verbindung mit §. 27. ergiebt sich hieraus sogleich noch:
 
    Am + Bn + Cp = \rho + 2R;
 
-welche beide hier gefundenen Relationen vollkommen mit den in §. 16. 5. gegebenen übereinstimmen, wenn man nur bedenkt, daß die Senkrechten :math:`Am, Bn, Cp` nichts anderes sind, als die Halbmesser :math:`\overset{(1)}{\rho}, \overset{(2)}{\rho}, \overset{(3)}{\rho}` (§. 24.) der ausserhalb berührenden Kreise des Dreiecks :math:`MNP`, und daß der Halbmesser des um das Dreieck :math:`MNP` beschriebenen Kreises gleich :math:`\frac{1}{2} R` ist (§. 26.). Man wird nach dieser Bemerkung unmittelbar aus §. 2. 5. 4. 7. noch folgende Relationen erhalten, wobei ich erinnere, daß (§. 20.) :math:`Q = \frac{1}{2}(MN + MP + NP)`:
+welche beide hier gefundenen Relationen vollkommen mit den in §. 16. 5. gegebenen übereinstimmen, wenn man nur bedenkt, daß die Senkrechten :g:`Am <0085.g4:/ A m />`, :g:`Bn <0085.g4:/ B n />`, :g:`Cp <0085.g4:/ C p />` nichts anderes sind, als die Halbmesser :math:`\overset{(1)}{\rho}, \overset{(2)}{\rho}, \overset{(3)}{\rho}` (§. 24.) der ausserhalb berührenden Kreise des Dreiecks :g:`MNP <0085.g4:< M N P >>`, und daß der Halbmesser des um das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen Kreises gleich :math:`\frac{1}{2} R` ist (§. 26.). Man wird nach dieser Bemerkung unmittelbar aus §. 2. 5. 4. 7. noch folgende Relationen erhalten, wobei ich erinnere, daß (§. 20.) :math:`Q = \frac{1}{2}(MN + MP + NP)`:
 
 .. math::
 
@@ -52,7 +53,7 @@ welche beide hier gefundenen Relationen vollkommen mit den in §. 16. 5. gegeben
 §. 31.
 ------
 
-Multiplicirt man die in §. 19. gegebenen Werthe der Seiten des Dreiecks :math:`MNP` in einander, ferner die Abschnitte :math:`AP = b \cos \alpha`, :math:`BM = c \cos \beta`, :math:`CN = a \cos \gamma` (*Fig. 2.*), so wie auch die :math:`BP = a \cos \beta`, :math:`CM = b \cos \gamma`, :math:`AN = c \cos \alpha`, so kommt, weil §. 23. 24. :math:`\cos \alpha \cos \beta \cos \gamma = \frac{\triangle MNP}{2\Delta} = \frac{\rho}{2R}`:
+Multiplicirt man die in §. 19. gegebenen Werthe der Seiten des Dreiecks :g:`MNP <0085.g4:< M N P >>` in einander, ferner die Abschnitte :math:`AP = b \cos \alpha`, :math:`BM = c \cos \beta`, :math:`CN = a \cos \gamma` (*Fig. 2.*), so wie auch die :math:`BP = a \cos \beta`, :math:`CM = b \cos \gamma`, :math:`AN = c \cos \alpha`, so kommt, weil §. 23. 24. :math:`\cos \alpha \cos \beta \cos \gamma = \frac{\triangle MNP}{2\Delta} = \frac{\rho}{2R}`:
 
 .. math::
 
@@ -64,13 +65,13 @@ h. d. Die drei senkrechten Parallelepipeden:
 
 2.) aus den drei übrigen dieser sechs Abschnitte;
 
-3.) aus den drei Seiten des Dreiecks :math:`MNP`;
+3.) aus den drei Seiten des Dreiecks :g:`MNP <0085.g4:< M N P >>`;
 
-sind alle von einerlei Rauminhalt: und zwar gleich dem senkrechten Prisma, dessen Grundfläche entweder das Dreieck :math:`MNP` oder :math:`ABC` ist, und dessen Höhe im ersten Falle der Durchmesser des um das Dreieck :math:`ABC` im zweiten aber des in das Dreieck :math:`MNP` beschriebenen Kreises ist.
+sind alle von einerlei Rauminhalt: und zwar gleich dem senkrechten Prisma, dessen Grundfläche entweder das Dreieck :g:`MNP <0085.g4:< M N P >>` oder :g:`ABC <0085.g4:< A B C >>` ist, und dessen Höhe im ersten Falle der Durchmesser des um das Dreieck :g:`ABC <0085.g4:< A B C >>` im zweiten aber des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen Kreises ist.
 
 Die Eigenschaft :math:`AP \cdot BM \cdot CN = AN \cdot BP \cdot CM` ist schon durch einen allgemeineren Satz von *Johann Bernoulli* (Op. Tom. IV. pag. 33.) bewiesen. *Carnot* beweist ihn ebenfalls in einer Abhandlung über neue Eigenschaften der Vielecke, die sich in Bossut's *Cours de mathematiques* An. IX.—1800, pag. 401 u. f. findet, und, von *Schellig* ins Teutsche übersetzt, Dresden, 1802, besonders gedruckt erschienen ist.
 
-Die Gleichheit der drei ersten Producte kann übrigens hier auch aus der Betrachtung gezogen werden, daß die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` sämmtlich dem Dreiecke :math:`ABC` ähnlich sind; was leicht erhellet, da sich um die Vierecke :math:`ANOP`, :math:`CMON` Kreise beschreiben lassen, und also der Winkel :math:`APN = ACB` u. s. w.
+Die Gleichheit der drei ersten Producte kann übrigens hier auch aus der Betrachtung gezogen werden, daß die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` sämmtlich dem Dreiecke :g:`ABC <0085.g4:< A B C >>` ähnlich sind; was leicht erhellet, da sich um die Vierecke :math:`ANOP`, :math:`CMON` Kreise beschreiben lassen, und also der Winkel :math:`APN = ACB` u. s. w.
 
 §. 32.
 ------
@@ -99,9 +100,9 @@ folglich:
 
 d. h. In jedem spitzwinkligen Dreieck ist die Summe aus den drei Abständen des Durchschnittspunkts seiner Perpendikel von seinen Winkelpunkten, gleich der Summe aus den beiden Durchmessern des ein- und umbeschriebenen Kreises.
 
-Ist das Dreieck stumpfwinklig z. B. bei :math:`C`, so ist :math:`CO = -2R \cos \gamma`, folglich alsdann :math:`AO + BO - CO = 2(r + R)`.
+Ist das Dreieck stumpfwinklig z. B. bei :g:`C <0085.g4:C>`, so ist :math:`CO = -2R \cos \gamma`, folglich alsdann :math:`AO + BO - CO = 2(r + R)`.
 
-Dieser Satz findet sich schon in *Carnot's* Geometrie der Stellung (s. Schumacher's Übersetzung pag. 272. Altona, 1810). Wir werden unten §. 71. 73. auch die Summe der Abstände dieses Punkts :math:`O` von den Seiten des Dreiecks durch Kreishalbmesser ausgedrückt erhalten.
+Dieser Satz findet sich schon in *Carnot's* Geometrie der Stellung (s. Schumacher's Übersetzung pag. 272. Altona, 1810). Wir werden unten §. 71. 73. auch die Summe der Abstände dieses Punkts :g:`O <0085.g4:O>` von den Seiten des Dreiecks durch Kreishalbmesser ausgedrückt erhalten.
 
 §. 33.
 ------
@@ -129,7 +130,7 @@ und wenn man hiervon die in §. 27. erhaltene :math:`a^2 + b^2 + c^2 = 4\rho R +
 
    \overline{AO}^2 + \overline{BO}^2 + \overline{CO}^2 = 4R(R - \rho) = 4R^2 - 4\rho R
 
-d. h. Die Summe der Quadrate von den drei Abständen der Winkelpunkte eines Dreiecks :math:`ABC` vom Durchschnittspunkte seiner Perpendikel, ist gleich dem Quadrate vom Durchmesser des umbeschriebenen Kreises, weniger dem Rechteck aus diesem Durchmesser in den Durchmesser des in das Dreieck :math:`MNP` beschriebenen.
+d. h. Die Summe der Quadrate von den drei Abständen der Winkelpunkte eines Dreiecks :g:`ABC <0085.g4:< A B C >>` vom Durchschnittspunkte seiner Perpendikel, ist gleich dem Quadrate vom Durchmesser des umbeschriebenen Kreises, weniger dem Rechteck aus diesem Durchmesser in den Durchmesser des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen.
 
 §. 35.
 ------
@@ -146,7 +147,7 @@ Multiplicirt man diese Werthe der Ordnung nach in die von :math:`AO, BO, CO` (§
 
    AO \cdot OM = BO \cdot ON = CO \cdot OP = 2\rho R
 
-d. h. Der Durchschnittspunkt :math:`O` der drei Perpendikel des Dreiecks :math:`ABC` theilt jeden derselben in zwei solche Theile, daß das Rechteck aus ihnen gleich ist dem doppelten Rechteck aus den beiden Halbmessern des in das Dreieck :math:`MNP` und um das Dreieck :math:`ABC` beschriebenen Kreises.
+d. h. Der Durchschnittspunkt :g:`O <0085.g4:O>` der drei Perpendikel des Dreiecks :g:`ABC <0085.g4:< A B C >>` theilt jeden derselben in zwei solche Theile, daß das Rechteck aus ihnen gleich ist dem doppelten Rechteck aus den beiden Halbmessern des in das Dreieck :g:`MNP <0085.g4:< M N P >>` und um das Dreieck :g:`ABC <0085.g4:< A B C >>` beschriebenen Kreises.
 
 §. 36.
 ------
@@ -158,9 +159,9 @@ Multiplicirt man die Werthe der :math:`OM, ON, OP` so wie der :math:`AO, BO, CO`
    OM \cdot ON \cdot OP &= 2\rho^2 R \qquad (1) \\
    AO \cdot BO \cdot CO &= 4\rho R^2 \qquad (2)
 
-d. h. 1.) Das senkrechte Parallelepiped aus den drei Abständen des Punkts :math:`O` von den Seiten des Dreiecks :math:`ABC` ist gleich dem senkrechten Parallelepiped, dessen Höhe der Durchmesser des umbeschriebenen Kreises ist, und dessen Grundfläche das Quadrat vom Halbmesser des in das Dreieck :math:`MNP` beschriebenen.
+d. h. 1.) Das senkrechte Parallelepiped aus den drei Abständen des Punkts :g:`O <0085.g4:O>` von den Seiten des Dreiecks :g:`ABC <0085.g4:< A B C >>` ist gleich dem senkrechten Parallelepiped, dessen Höhe der Durchmesser des umbeschriebenen Kreises ist, und dessen Grundfläche das Quadrat vom Halbmesser des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen.
 
-2.) Das senkrechte Parallelepiped aus den drei Abständen des Punkts :math:`O` von den Winkelpunkten des Dreiecks :math:`ABC` ist gleich dem senkrechten Parallelepiped, dessen Grundfläche das Quadrat vom Durchmesser des umbeschriebenen Kreises ist, und dessen Höhe der Halbmesser des in das Dreieck :math:`MNP` beschriebenen.
+2.) Das senkrechte Parallelepiped aus den drei Abständen des Punkts :g:`O <0085.g4:O>` von den Winkelpunkten des Dreiecks :g:`ABC <0085.g4:< A B C >>` ist gleich dem senkrechten Parallelepiped, dessen Grundfläche das Quadrat vom Durchmesser des umbeschriebenen Kreises ist, und dessen Höhe der Halbmesser des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen.
 
 Zugleich ergiebt sich das Verhältniß dieser beiden Parallelepipeden:
 
@@ -174,9 +175,9 @@ Da ferner aus §. 4. 24. :math:`\overset{(1)}{\rho} \overset{(2)}{\rho} \overset
 
    OM \cdot ON \cdot OP : AO \cdot BO \cdot CO = \overset{(1)}{\rho} \overset{(2)}{\rho} \overset{(3)}{\rho} : AM \cdot BN \cdot CP
 
-d. h. Die oben beschriebenen Parallelepipeden verhalten sich zu einander, und zwar das erste verhält sich zum zweiten, wie das senkrechte Parallelepiped aus den Halbmessern der drei ausserhalb berührenden Kreise des Dreiecks :math:`MNP` zu dem senkrechten Parallelepipede aus den drei Perpendikeln des Dreiecks :math:`ABC`.
+d. h. Die oben beschriebenen Parallelepipeden verhalten sich zu einander, und zwar das erste verhält sich zum zweiten, wie das senkrechte Parallelepiped aus den Halbmessern der drei ausserhalb berührenden Kreise des Dreiecks :g:`MNP <0085.g4:< M N P >>` zu dem senkrechten Parallelepipede aus den drei Perpendikeln des Dreiecks :g:`ABC <0085.g4:< A B C >>`.
 
-Wenn man bedenkt, daß die Geraden :math:`AO, BO, CO` zugleich die Durchmesser der um die Dreiecke :math:`NPO, MPO, MNO` beschriebenen Kreise sind, und die Geraden :math:`OM, ON, OP` zugleich die Abstände der Winkelpunkte des Dreiecks :math:`MNP` vom Mittelpunkt :math:`O` des in dasselbe beschriebenen Kreises; so wird man leicht mit Hülfe des §. 26. die Übereinstimmung der beiden ersten Relationen mit den ersten in §. 11. und §. 12., so wie der Relationen der §§. 33. 34. mit denen der §§. 17. 16. bemerken.
+Wenn man bedenkt, daß die Geraden :math:`AO, BO, CO` zugleich die Durchmesser der um die Dreiecke :math:`NPO, MPO, MNO` beschriebenen Kreise sind, und die Geraden :math:`OM, ON, OP` zugleich die Abstände der Winkelpunkte des Dreiecks :g:`MNP <0085.g4:< M N P >>` vom Mittelpunkt :g:`O <0085.g4:O>` des in dasselbe beschriebenen Kreises; so wird man leicht mit Hülfe des §. 26. die Übereinstimmung der beiden ersten Relationen mit den ersten in §. 11. und §. 12., so wie der Relationen der §§. 33. 34. mit denen der §§. 17. 16. bemerken.
 
 §. 37.
 ------
@@ -188,13 +189,13 @@ Wenn man die Werthe der Geraden :math:`AO, BO, CO` (§. 32.) zusammen addirt und
    AO \cdot BO + AO \cdot CO + BO \cdot CO &= 2R(OM + ON + OP) \qquad (1) \\
    OM \cdot ON + OM \cdot OP + ON \cdot OP &= \rho(AO + BO + CO) \qquad (2)
 
-d. h. In jedem spitzwinkligen Dreieck :math:`ABC` ist:
+d. h. In jedem spitzwinkligen Dreieck :g:`ABC <0085.g4:< A B C >>` ist:
 
-1.) Die Summe der drei Rechtecke aus je zweien Abständen des Punkts :math:`O` von seinen Winkelpunkten, gleich dem Rechteck aus der Summe der Abstände dieses Punkts von seinen Seiten in den Durchmesser des umbeschriebenen Kreises;
+1.) Die Summe der drei Rechtecke aus je zweien Abständen des Punkts :g:`O <0085.g4:O>` von seinen Winkelpunkten, gleich dem Rechteck aus der Summe der Abstände dieses Punkts von seinen Seiten in den Durchmesser des umbeschriebenen Kreises;
 
-2.) die Summe der drei Rechtecke aus je zweien Abständen des Punkts :math:`O` von seinen Seiten, gleich dem Rechteck aus der Summe der Abstände dieses Punkts von seinen Winkelpunkten in den Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises.
+2.) die Summe der drei Rechtecke aus je zweien Abständen des Punkts :g:`O <0085.g4:O>` von seinen Seiten, gleich dem Rechteck aus der Summe der Abstände dieses Punkts von seinen Winkelpunkten in den Halbmesser des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen Kreises.
 
-Für ein z. B. bei :math:`A` stumpfwinkliges Dreieck verwandeln sich diese Relationen in folgende:
+Für ein z. B. bei :g:`A <0085.g4:A>` stumpfwinkliges Dreieck verwandeln sich diese Relationen in folgende:
 
 .. math::
 
@@ -216,9 +217,9 @@ Addirt man demnach die in §. 35. gegebenen Werthe der :math:`OM, ON, OP`, so wi
 
    R(OM + ON + OP) = r^2 + R(\rho + 2r)
 
-d. h. In jedem spitzwinkligen Dreieck :math:`ABC` ist das Rechteck aus der Summe der drei Abstände des Punkts :math:`O` von seinen Seiten in den Halbmesser des umbeschriebenen Kreises, gleich dem Quadrat vom Halbmesser des einbeschriebenen, sammt dem Rechteck aus jenem Halbmesser in das Doppelte von diesem, sammt dem Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises.
+d. h. In jedem spitzwinkligen Dreieck :g:`ABC <0085.g4:< A B C >>` ist das Rechteck aus der Summe der drei Abstände des Punkts :g:`O <0085.g4:O>` von seinen Seiten in den Halbmesser des umbeschriebenen Kreises, gleich dem Quadrat vom Halbmesser des einbeschriebenen, sammt dem Rechteck aus jenem Halbmesser in das Doppelte von diesem, sammt dem Halbmesser des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen Kreises.
 
-Für ein z. B. bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` gilt diese Relation:
+Für ein z. B. bei :g:`A <0085.g4:A>` stumpfwinkliges Dreieck :g:`ABC <0085.g4:< A B C >>` gilt diese Relation:
 
 .. math::
 
@@ -254,7 +255,7 @@ Stellt man nun die Summe :math:`\overline{OM}^2 + \overline{ON}^2 + \overline{OP
 
 und, da auch :math:`Q = \frac{1}{2}(MN + MP + NP)`, so entsteht hieraus der Satz:
 
-In jedem spitzwinkligen Dreieck :math:`ABC` ist die Summe der Quadrate von den Abständen des Punkts :math:`O` von seinen Seiten, gleich dem Quadrat vom halben Umfang des Dreiecks :math:`MNP`, weniger dem Rechteck aus dem Überschuß des doppelten Durchmessers des um das Dreieck :math:`ABC` beschriebenen Kreises über den Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises, in den letzten Halbmesser.
+In jedem spitzwinkligen Dreieck :g:`ABC <0085.g4:< A B C >>` ist die Summe der Quadrate von den Abständen des Punkts :g:`O <0085.g4:O>` von seinen Seiten, gleich dem Quadrat vom halben Umfang des Dreiecks :g:`MNP <0085.g4:< M N P >>`, weniger dem Rechteck aus dem Überschuß des doppelten Durchmessers des um das Dreieck :g:`ABC <0085.g4:< A B C >>` beschriebenen Kreises über den Halbmesser des in das Dreieck :g:`MNP <0085.g4:< M N P >>` beschriebenen Kreises, in den letzten Halbmesser.
 
 §. 40.
 ------
@@ -263,7 +264,7 @@ Weil :math:`AB \cdot AO \cdot BO = 4cR^2 \cos \alpha \cos \beta` und :math:`\tri
 
 Die drei Winkelpunkte eines jeden Dreiecks sammt dem Durchschnittspunkt seiner Perpendikel sind vier solche Punkte, daß die Kreise durch je drei derselben alle von gleicher Grösse sind.
 
-Da wir aus §. 1. wissen, daß, wenn für ein beliebiges Dreieck :math:`MNP` die Punkte :math:`A, B, C` der Ordnung nach die Mittelpunkte der ausserhalb berührenden in den Ebenen der Winkel :math:`NMP, MNP, NPM` befindlichen Kreise sind, und :math:`O` der Mittelpunkt des innerhalb berührenden, die Geraden :math:`AM, BN, CP` sich im Punkt :math:`O` schneiden, und daß die Punkte :math:`M, N, P` zugleich die Fußpunkte der Perpendikel im Dreieck :math:`ABC` sind; so wird man leicht erkennen, daß durch den so eben bewiesenen Satz zugleich auch dieser dargethan ist:
+Da wir aus §. 1. wissen, daß, wenn für ein beliebiges Dreieck :g:`MNP <0085.g4:< M N P >>` die Punkte :g:`A <0085.g4:A>`, :g:`B <0085.g4:B>`, :g:`C <0085.g4:C>` der Ordnung nach die Mittelpunkte der ausserhalb berührenden in den Ebenen der Winkel :math:`NMP, MNP, NPM` befindlichen Kreise sind, und :g:`O <0085.g4:O>` der Mittelpunkt des innerhalb berührenden, die Geraden :g:`AM <0085.g4:/ A M />`, :g:`BN <0085.g4:/ B N />`, :g:`CP <0085.g4:/ C P />` sich im Punkt :g:`O <0085.g4:O>` schneiden, und daß die Punkte :g:`M <0085.g4:M>`, :g:`N <0085.g4:N>`, :g:`P <0085.g4:P>` zugleich die Fußpunkte der Perpendikel im Dreieck :g:`ABC <0085.g4:< A B C >>` sind; so wird man leicht erkennen, daß durch den so eben bewiesenen Satz zugleich auch dieser dargethan ist:
 
 In jedem Dreieck haben die Mittelpunkte seiner vier berührenden Kreise eine solche Lage zu einander, daß die Kreise durch je drei derselben alle von gleicher Grösse sind.
 

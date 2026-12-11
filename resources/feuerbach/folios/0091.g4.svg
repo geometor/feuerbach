@@ -81,8 +81,9 @@
       stroke-width: 1.2;
     }
     .geom-label {
-      font-family: "EB Garamond", Georgia, "Times New Roman", serif;
-      font-style: italic;
+      font-family: "Fira Sans Condensed", "Fira Sans", "Liberation Sans", sans-serif;
+      font-weight: 700;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -170,17 +171,17 @@
     <circle class="point geom-point" data-id="D" data-ref="D" cx="446.50" cy="388.75" r="3.00" fill="#18181b" stroke="#ffffff" stroke-width="1.2"/>
   </g>
   <g id="layer-labels" data-layer="labels">
-    <text class="label geom-label" data-id="A" data-ref="A" data-point-id="A" x="158.00" y="406.50" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#18181b">A</text>
-    <text class="label geom-label" data-id="B" data-ref="B" data-point-id="B" x="727.00" y="397.00" text-anchor="start" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#18181b">B</text>
-    <text class="label geom-label" data-id="C" data-ref="C" data-point-id="C" x="306.00" y="53.00" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#18181b">C</text>
-    <text class="label geom-label" data-id="M" data-ref="M" data-point-id="M" x="404.21" y="126.28" text-anchor="start" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">M</text>
-    <text class="label geom-label" data-id="N" data-ref="N" data-point-id="N" x="232.72" y="216.68" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">N</text>
-    <text class="label geom-label" data-id="P" data-ref="P" data-point-id="P" x="312.62" y="422.65" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">P</text>
-    <text class="label geom-label" data-id="O" data-ref="O" data-point-id="O" x="294.35" y="232.86" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#18181b">O</text>
-    <text class="label geom-label" data-id="J" data-ref="J" data-point-id="J" x="295.18" y="151.93" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#18181b">J</text>
-    <text class="label geom-label" data-id="L" data-ref="L" data-point-id="L" x="391.84" y="282.34" text-anchor="start" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#18181b">L</text>
-    <text class="label geom-label" data-id="K" data-ref="K" data-point-id="K" x="459.32" y="323.82" text-anchor="start" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">K</text>
-    <text class="label geom-label" data-id="E" data-ref="E" data-point-id="E" x="379.56" y="421.70" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">E</text>
-    <text class="label geom-label" data-id="D" data-ref="D" data-point-id="D" x="450.50" y="420.75" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">D</text>
+    <text class="label geom-label" data-id="A" data-ref="A" data-point-id="A" x="158.00" y="406.50" text-anchor="end" font-size="30" fill="#18181b">A</text>
+    <text class="label geom-label" data-id="B" data-ref="B" data-point-id="B" x="727.00" y="397.00" text-anchor="start" font-size="30" fill="#18181b">B</text>
+    <text class="label geom-label" data-id="C" data-ref="C" data-point-id="C" x="306.00" y="53.00" text-anchor="middle" font-size="30" fill="#18181b">C</text>
+    <text class="label geom-label" data-id="M" data-ref="M" data-point-id="M" x="404.21" y="126.28" text-anchor="start" font-size="28" fill="#18181b">M</text>
+    <text class="label geom-label" data-id="N" data-ref="N" data-point-id="N" x="232.72" y="216.68" text-anchor="end" font-size="28" fill="#18181b">N</text>
+    <text class="label geom-label" data-id="P" data-ref="P" data-point-id="P" x="312.62" y="422.65" text-anchor="middle" font-size="28" fill="#18181b">P</text>
+    <text class="label geom-label" data-id="O" data-ref="O" data-point-id="O" x="294.35" y="232.86" text-anchor="end" font-size="24" fill="#18181b">O</text>
+    <text class="label geom-label" data-id="J" data-ref="J" data-point-id="J" x="295.18" y="151.93" text-anchor="end" font-size="24" fill="#18181b">J</text>
+    <text class="label geom-label" data-id="L" data-ref="L" data-point-id="L" x="391.84" y="282.34" text-anchor="start" font-size="26" fill="#18181b">L</text>
+    <text class="label geom-label" data-id="K" data-ref="K" data-point-id="K" x="459.32" y="323.82" text-anchor="start" font-size="28" fill="#18181b">K</text>
+    <text class="label geom-label" data-id="E" data-ref="E" data-point-id="E" x="379.56" y="421.70" text-anchor="middle" font-size="28" fill="#18181b">E</text>
+    <text class="label geom-label" data-id="D" data-ref="D" data-point-id="D" x="450.50" y="420.75" text-anchor="middle" font-size="28" fill="#18181b">D</text>
   </g>
 </svg>

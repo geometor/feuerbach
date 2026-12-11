@@ -11,13 +11,13 @@ bisher betrachteten ohne Schwierigkeit bestimmen können. Weil :math:`GK = \frac
    \overline{GO}^2 &= \frac{4}{9}(R^2 - 4\rho R) \\
    \overline{GL}^2 &= \frac{1}{36}(R^2 - 4\rho R).
 
-Ferner ziehe man die Gerade :math:`GS`, so ist :math:`\overline{GS}^2 = \overline{KS}^2 + \frac{1}{9}\overline{KO}^2 - \frac{2}{3} KS \cdot KO \cdot \cos SKO`. Nun ist aber :math:`\cos SKO = \frac{-\overline{OS}^2 + \overline{KS}^2 + \overline{KO}^2}{2KS \cdot KO}`, also :math:`\overline{GS}^2 = \frac{1}{9}(6\overline{KS}^2 + 3\overline{OS}^2 - 2\overline{KO}^2)` und, wenn man hierin die (§. 49. 51. 53.) gefundenen Werthe der Quadrate von :math:`KS, OS, KO` substituirt, so ergiebt sich endlich:
+Ferner ziehe man die Gerade :g:`GS <0087.g1:/ S G />`, so ist :math:`\overline{GS}^2 = \overline{KS}^2 + \frac{1}{9}\overline{KO}^2 - \frac{2}{3} KS \cdot KO \cdot \cos SKO`. Nun ist aber :math:`\cos SKO = \frac{-\overline{OS}^2 + \overline{KS}^2 + \overline{KO}^2}{2KS \cdot KO}`, also :math:`\overline{GS}^2 = \frac{1}{9}(6\overline{KS}^2 + 3\overline{OS}^2 - 2\overline{KO}^2)` und, wenn man hierin die (§. 49. 51. 53.) gefundenen Werthe der Quadrate von :g:`KS <0087.g1:/ S K />`, :g:`OS <0087.g1:/ O S />`, :g:`KO <0087.g1:/ O K />` substituirt, so ergiebt sich endlich:
 
 .. math::
 
    \overline{GS}^2 = \frac{2}{9} R(2R + \rho) - \frac{2}{3} r(2R - r).
 
-Um die Abstände des Punkts :math:`G` von den Mittelpunkten :math:`S', S'', S'''` zu erhalten, setze man nur in diesem Ausdruck nach und nach :math:`a, b, c` negativ, so kommt ferner:
+Um die Abstände des Punkts :g:`G <0087.g1:G>` von den Mittelpunkten :g:`S' <0087.g1:S'>`, :g:`S'' <0087.g1:S''>`, :g:`S''' <0087.g1:S'''>` zu erhalten, setze man nur in diesem Ausdruck nach und nach :math:`a, b, c` negativ, so kommt ferner:
 
 .. math::
 

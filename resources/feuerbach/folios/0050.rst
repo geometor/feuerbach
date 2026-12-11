@@ -13,13 +13,13 @@ Dritter Abschnitt.
 
 *Fig. 6.*
 
-Wenn :math:`K` der Mittelpunkt des um das beliebige Dreieck :math:`ABC` beschriebenen Kreises ist, und man fällt aus demselben auf die Seiten :math:`BC, AC, AB` die Senkrechten :math:`Ka, Kb, Kc`, so ist, wenn man :math:`AK` zieht, :math:`Kc = AK \cdot \cos AKc`; und, weil :math:`AK = R` und der Winkel :math:`AKc = ACB`, so wird:
+Wenn :g:`K <0085.g6:K>` der Mittelpunkt des um das beliebige Dreieck :g:`ABC <0085.g6:< A B C >>` beschriebenen Kreises ist, und man fällt aus demselben auf die Seiten :g:`BC <0085.g6:/ B C />`, :g:`AC <0085.g6:/ C A />`, :g:`AB <0085.g6:/ A B />` die Senkrechten :g:`Ka <0085.g6:/ K a />`, :g:`Kb <0085.g6:/ K b />`, :g:`Kc <0085.g6:/ K c />`, so ist, wenn man :g:`AK <0085.g6:/ K A />` zieht, :math:`Kc = AK \cdot \cos AKc`; und, weil :math:`AK = R` und der Winkel :math:`AKc = ACB`, so wird:
 
 .. math::
 
    Kc = R \cos \gamma; \quad \text{eben so } Kb = R \cos \beta, \quad \text{und } Ka = R \cos \alpha.
 
-Vergleicht man diese Werthe mit den in §. 32. gefundenen der Geraden :math:`AO, BO, CO`, wo :math:`O` wie bisher der Durchschnittspunkt der Perpendikel :math:`AM, BN, CP` im Dreiecke :math:`ABC`, so ergiebt sich sogleich:
+Vergleicht man diese Werthe mit den in §. 32. gefundenen der Geraden :math:`AO, BO, CO`, wo :g:`O <0085.g6:O>` wie bisher der Durchschnittspunkt der Perpendikel :g:`AM <0085.g6:/ A M />`, :g:`BN <0085.g6:/ B N />`, :g:`CP <0085.g6:/ C P />` im Dreiecke :g:`ABC <0085.g6:< A B C >>`, so ergiebt sich sogleich:
 
 .. math::
 
@@ -32,7 +32,7 @@ d. h. In jedem Dreieck ist der Abstand des Mittelpunkts des umbeschriebenen Krei
 §. 46.
 ------
 
-Substituirt man demnach in §. 32. 33. 34. 45. 36. (2) statt der Geraden :math:`AO, BO, CO` jene doppelten Senkrechten :math:`Ka, Kb, Kc`, so erhält man folgende Relationen:
+Substituirt man demnach in §. 32. 33. 34. 45. 36. (2) statt der Geraden :math:`AO, BO, CO` jene doppelten Senkrechten :g:`Ka <0085.g6:/ K a />`, :g:`Kb <0085.g6:/ K b />`, :g:`Kc <0085.g6:/ K c />`, so erhält man folgende Relationen:
 
 .. math::
 

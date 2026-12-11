@@ -1,4 +1,5 @@
 :excerpt: Pure Euclidean proofs of Propositions 1–4 in Feuerbach's Appendix: AO = 2KE, CO² + AB² = 4R², the orthic perimeter rectangle 2Δ = R(MN + MP + NP), and the perimeter ratio r : R (pp. 58–59).
+:subtitle: Synthetic Proofs of AO = 2KE, CO² + AB² = 4R², and Orthic Perimeter
 
 .. _fb-05:
 .. _fb-05-en:
@@ -7,7 +8,7 @@
 Propositions 1–4
 ================
 
-.. rubric:: Sixth Section: Appendix of Geometric Proofs of Some Propositions Hitherto Found (pp. 58–59, Tab. IV Figs. 14–15)
+.. rubric:: *Sechster Abschnitt. Anhang von geometrischen Beweisen einiger bisher gefundenen Sätze.* (pp. 58–59, Tab. IV Figs. 14–15)
 
 .. _fb-en-satz-1:
 

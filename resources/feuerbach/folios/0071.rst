@@ -3,7 +3,7 @@
 :language: de
 :unit: feuerbach_1822/abschnitt_5/sec_71
 
-Man wird übrigens, gleichwie in §. 31. aus den übrigen sechs Abständen :math:`NO'`, :math:`PO'`, :math:`MO''`, :math:`PO''`, :math:`MO'''`, :math:`NO'''` noch zwei Produkte von gleicher Grösse zusammensetzen können, was sich auch leicht aus der Aehnlichkeit der Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` ergiebt. Diese Bemerkung ist auch auf den folgenden §. anzuwenden.
+Man wird übrigens, gleichwie in §. 31. aus den übrigen sechs Abständen :g:`NO' <0089.g4:/ N O1 />`, :g:`PO' <0089.g4:/ P O1 />`, :g:`MO'' <0089.g4:/ M O2 />`, :g:`PO'' <0089.g4:/ P O2 />`, :g:`MO''' <0089.g4:/ M O3 />`, :g:`NO''' <0089.g4:/ N O3 />` noch zwei Produkte von gleicher Grösse zusammensetzen können, was sich auch leicht aus der Aehnlichkeit der Dreiecke :g:`ANP <0089.g4:< A N P >>`, :g:`BMP <0089.g4:< B M P >>`, :g:`CMN <0089.g4:< C M N >>` ergiebt. Diese Bemerkung ist auch auf den folgenden §. anzuwenden.
 
 §. 79.
 ------
@@ -18,12 +18,12 @@ Multiplicirt man diese drei Werthe in einander, so kommt, weil (§. 76.) :math:`
 
    \mathfrak{R}'\mathfrak{R}''\mathfrak{R}''' = \rho r R
 
-d\. h. Das senkrechte Parallelepiped aus den Halbmessern der um die Dreiecke :math:`NPO'`, :math:`MPO''`, :math:`MNO'''` beschriebenen Kreise ist gleich dem senkrechten Parallelepiped aus den Halbmessern der Kreise, welche in das Dreieck :math:`MNP` und in und um das Dreieck :math:`ABC` beschrieben sind.
+d\. h. Das senkrechte Parallelepiped aus den Halbmessern der um die Dreiecke :math:`NPO'`, :math:`MPO''`, :math:`MNO'''` beschriebenen Kreise ist gleich dem senkrechten Parallelepiped aus den Halbmessern der Kreise, welche in das Dreieck :g:`MNP <0089.g4:< M N P >>` und in und um das Dreieck :g:`ABC <0089.g4:< A B C >>` beschrieben sind.
 
 §. 80.
 ------
 
-Man fälle aus jedem der Mittelpunkte :math:`O', O'', O'''` auf diejenige Seite des Dreiecks :math:`ABC`, welche der zugehörige Kreis nicht berührt, eine Senkrechte, und bezeichne diese drei Senkrechten der Ordnung nach durch :math:`p', p'', p'''`, so ist offenbar:
+Man fälle aus jedem der Mittelpunkte :g:`O' <0089.g4:O1>`, :g:`O'' <0089.g4:O2>`, :g:`O''' <0089.g4:O3>` auf diejenige Seite des Dreiecks :g:`ABC <0089.g4:< A B C >>`, welche der zugehörige Kreis nicht berührt, eine Senkrechte, und bezeichne diese drei Senkrechten der Ordnung nach durch :g:`p' <0089.g4:/ O1 f1 />`, :g:`p'' <0089.g4:/ O2 f2 />`, :g:`p''' <0089.g4:/ O3 f3 />`, so ist offenbar:
 
 .. math::
 
@@ -33,7 +33,7 @@ Man fälle aus jedem der Mittelpunkte :math:`O', O'', O'''` auf diejenige Seite 
    cp''' + (a + b)\rho''' &= 2\triangle
    \end{aligned}
 
-Nun ist aber wenn man die Werthe der Halbmesser :math:`\rho', \rho'', \rho'''` (§. 72.) durch die Seiten des Dreiecks :math:`ABC` darstellt:
+Nun ist aber wenn man die Werthe der Halbmesser :math:`\rho', \rho'', \rho'''` (§. 72.) durch die Seiten des Dreiecks :g:`ABC <0089.g4:< A B C >>` darstellt:
 
 .. math::
 

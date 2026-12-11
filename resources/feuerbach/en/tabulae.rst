@@ -1,13 +1,14 @@
 :excerpt: Complete archival gallery of all four inverted 1822 Nuremberg folding copperplates (Tabulae I–IV) alongside all seventeen calibrated interactive vector diagrams (Figs. 1–17).
+:subtitle: Four Inverted 1822 Copperplates and Seventeen Calibrated Vector Figures
 
 .. _fb-en-tabulae:
 
 Plates I–IV
 ===========
 
-.. rubric:: *Tab. I–IV* (Figs. 1–17) — Engraved 1822 Nuremberg Folding Copperplates & Calibrated Vector Diagrams (Folios 0085, 0087, 0089, 0091)
+.. rubric:: *Tab. I–IV* (Figs. 1–17) · Nürnberg, 1822 (Folios 0085, 0087, 0089, 0091)
 
-Four folding copperplate sheets bound at the close of :cite:`Feuerbach's 1822 monograph <feuerbach_1822>` supply all seventeen engraved geometric diagrams of the treatise: **Tab. I** (*Figs. 1–6*, Sections I–III), **Tab. II** (*Fig. 7*, Feuerbach's full-sheet masterplate of the Nine-Point Circle and fourfold tangency in Section IV), **Tab. III** (*Figs. 8–13*, Section V), and **Tab. IV** (*Figs. 14–17*, the pure Euclidean *Synthetic Appendix*). Below, each inverted white-on-black archival copperplate sheet is paired with its calibrated 5-layer interactive ``.euclid-graphic`` vector reconstructions preserving Feuerbach's exact 1822 lettering.
+Four folding copperplate sheets bound at the close of :cite:`Feuerbach's 1822 monograph <feuerbach_1822>` supply all seventeen engraved geometric diagrams of the treatise: **Tab. I** (*Figs. 1–6*, Sections I–III), **Tab. II** (*Fig. 7*, Feuerbach's full-sheet masterplate of the Nine-Point Circle and fourfold tangency in Section IV), **Tab. III** (*Figs. 8–13*, Section V), and **Tab. IV** (*Figs. 14–17*, the pure :ref:`Euclidean <euclid:heath-edition>` *Synthetic Appendix*). Below, each inverted white-on-black archival copperplate sheet is paired with its calibrated 5-layer interactive ``.euclid-graphic`` vector reconstructions preserving Feuerbach's exact 1822 lettering.
 
 Plate I (Figs. 1–6)
 -------------------

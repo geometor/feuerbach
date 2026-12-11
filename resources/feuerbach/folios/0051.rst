@@ -3,17 +3,17 @@
 :language: de
 :unit: feuerbach_1822/abschnitt_3/sec_45
 
-d. h. Den drei Abständen des Mittelpunkts des um das Dreieck :math:`ABC` beschriebenen Kreises von den Seiten dieses Dreiecks kommen folgende Eigenschaften zu:
+d. h. Den drei Abständen des Mittelpunkts des um das Dreieck :g:`ABC <0085.g6:< A B C >>` beschriebenen Kreises von den Seiten dieses Dreiecks kommen folgende Eigenschaften zu:
 
 1.) Ihre Summe ist gleich der Summe der Halbmesser vom ein- und umbeschrieben Kreise.
 
 2.) Das Quadrat jeder Seite eines Dreiecks sammt dem vierfachen Quadrat ihres Abstands vom Mittelpunkt des umbeschriebenen Kreises, ist gleich dem Quadrat vom Durchmesser dieses Kreises.
 
-3.) Die Summe ihrer Quadrate ist gleich dem Quadrat vom Halbmesser des umbeschriebenen Kreises, weniger dem Rechteck aus diesem Halbmesser in den Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises.
+3.) Die Summe ihrer Quadrate ist gleich dem Quadrat vom Halbmesser des umbeschriebenen Kreises, weniger dem Rechteck aus diesem Halbmesser in den Halbmesser des in das Dreieck :g:`MNP <0085.g6:< M N P >>` beschriebenen Kreises.
 
-4.) Das Rechteck aus irgend einem dieser Abstände in den Abstand der nämlichen Seite vom Durchschnittspunkt der Perpendikel im Dreieck :math:`ABC`, ist gleich dem Rechteck aus den Halbmessern des in das Dreieck :math:`MNP` und um das Dreieck :math:`ABC` beschriebenen Kreises.
+4.) Das Rechteck aus irgend einem dieser Abstände in den Abstand der nämlichen Seite vom Durchschnittspunkt der Perpendikel im Dreieck :g:`ABC <0085.g6:< A B C >>`, ist gleich dem Rechteck aus den Halbmessern des in das Dreieck :g:`MNP <0085.g6:< M N P >>` und um das Dreieck :g:`ABC <0085.g6:< A B C >>` beschriebenen Kreises.
 
-5.) Das senkrechte Parallelepiped aus ihnen ist halb so groß als das senkrechte Parallelepiped, dessen Grundfläche das Quadrat vom Halbmesser des umbeschriebenen Kreises ist, und dessen Höhe der Halbmesser des in das Dreieck :math:`MNP` beschriebenen.
+5.) Das senkrechte Parallelepiped aus ihnen ist halb so groß als das senkrechte Parallelepiped, dessen Grundfläche das Quadrat vom Halbmesser des umbeschriebenen Kreises ist, und dessen Höhe der Halbmesser des in das Dreieck :g:`MNP <0085.g6:< M N P >>` beschriebenen.
 
 Die erste dieser Relationen, so wie der Satz im vorigen §., findet sich schon in *Carnot's* Geometrie der Stellung.
 
@@ -26,7 +26,7 @@ Bezeichnet man die Halbmesser der um die Dreiecke :math:`BCK, ACK, ABK` beschrie
 
    R' = \frac{R}{2\cos \alpha}; \quad \text{eben so } R'' = \frac{R}{2\cos \beta}, \quad \text{und } R''' = \frac{R}{2\cos \gamma}.
 
-Multiplicirt man diese Werthe in die von :math:`Ka, Kb, Kc`, so wird:
+Multiplicirt man diese Werthe in die von :g:`Ka <0085.g6:/ K a />`, :g:`Kb <0085.g6:/ K b />`, :g:`Kc <0085.g6:/ K c />`, so wird:
 
 .. math::
 

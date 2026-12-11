@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 61–62
 :breadcrumb_title: §§ 61–62
+:subtitle: Mean Proportionality and Parallelism of Orthic Contact Triangles
 :order: 1
 :folios: 0061, 0062
 :page: 41–42
@@ -16,7 +17,7 @@
 §§ 61–62
 ========
 
-.. rubric:: Fifth Section: Propositions Arising from Comparative Consideration and Mutual Combination of Those Hitherto Presented (pp. 41–42, Tab. III Fig. 8)
+.. rubric:: *Fünfter Abschnitt. Sätze, welche sich aus vergleichender Betrachtung und wechselseitiger Verbindung der bisher vorgetragenen ergeben.* (pp. 41–42, Tab. III Fig. 8)
 
 .. picture:: 0089.g1.svg
    :alt: Tab. III, Fig. 8 — Triangle ABC, orthic triangle MNP, orthocenter O, orthic incircle def, and excircle arc d'e'f' centered at A

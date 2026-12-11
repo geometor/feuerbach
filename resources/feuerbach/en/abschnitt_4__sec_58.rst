@@ -1,11 +1,12 @@
 :excerpt: Linear and quadratic distance sums from the nine-point center L to the four tritangent centers (LS + LS' + LS'' + LS''' = 6R and sum LS_i² = 13R² − 4ρR), and collinearity of the centroid G on the Euler line KO with its distances to K, O, L, and S, S', S'', S''' (§§ 58–60).
+:subtitle: Nine-Point Distance Sums and the Centroid on the Euler Line
 
 .. _fb-en-s58:
 
 §§ 58–60
 ========
 
-.. rubric:: Fourth Section (pp. 39–41, Tab. II Fig. 7)
+.. rubric:: *Vierter Abschnitt* (pp. 39–41, Tab. II Fig. 7)
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Euler line OLGK with orthocenter O, nine-point center L, centroid G at the intersection of median Cc and KO, circumcenter K, incenter S with joining segments OS, LS, GS, KS, and excenters S', S'', S'''.

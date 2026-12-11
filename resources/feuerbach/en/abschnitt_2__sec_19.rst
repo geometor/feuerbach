@@ -1,4 +1,5 @@
 :excerpt: Fagnano's minimal-perimeter orthic triangle MNP, its perimeter 2Δ/R, the constant double-pedal chord Q = Δ/R, the altitude parallelepiped law, and the perimeter-to-radius proportion r : R (§§ 19–22).
+:subtitle: The Orthocenter and Fagnano's Minimal-Perimeter Orthic Triangle
 
 .. _fb-02-en:
 .. _fb-en-s19:
@@ -6,7 +7,7 @@
 §§ 19–22
 ========
 
-.. rubric:: Second Section: On the Intersection Point of the Perpendiculars Dropped from the Vertices of a Triangle onto the Opposite Sides (pp. 15–17, Tab. I Fig. 2)
+.. rubric:: *Zweiter Abschnitt. Vom Durchschnittspunkte der Senkrechten, welche aus den Winkelpunkten eines Dreiecks auf die gegenüberliegenden Seiten gefällt sind.* (pp. 15–17, Tab. I Fig. 2)
 
 .. picture:: 0085.g2.svg
    :alt: Tab. I, Fig. 2 — Triangle ABC with altitudes AM, BN, CP intersecting at orthocenter O, orthic triangle MNP, and equal exterior angle arcs at M, N, P

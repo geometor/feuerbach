@@ -1,4 +1,5 @@
 :excerpt: Complete English translation of all twelve printed 1822 authorial errata (Berichtigungen) at the close of Feuerbach's Nuremberg monograph (unnumbered p. [63]).
+:subtitle: Twelve Printed Errata of the 1822 Nuremberg First Edition
 
 .. _fb-en-berichtigungen:
 

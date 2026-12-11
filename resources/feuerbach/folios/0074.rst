@@ -12,7 +12,7 @@ Nun ist aber:
    Pd &= \frac{1}{2}(-BM + BP + MP) = \frac{(a + b - c)(a^2 - b^2 + c^2)}{4ac};
    \end{aligned}
 
-Ferner, wenn man die Werthe der Halbmesser :math:`\rho', \rho''` (§. 72.) durch die Seiten des Dreiecks :math:`ABC` ausdrückt:
+Ferner, wenn man die Werthe der Halbmesser :math:`\rho', \rho''` (§. 72.) durch die Seiten des Dreiecks :g:`ABC <0089.g5:< A B C >>` ausdrückt:
 
 .. math::
 
@@ -28,11 +28,11 @@ Substituirt man nun im Ausdrucke für :math:`\overline{O'O''}^2`, so kommt endli
    \text{und}\qquad O''O''' &= 2r\cos\frac{1}{2}\alpha
    \end{aligned}
 
-Welche Werthe der Geraden :math:`O'O''`, :math:`O'O'''`, :math:`O''O'''` die nämlichen sind, welche wir in §. 10. für die Seiten :math:`DE, DF, EF` des Dreiecks :math:`DEF` angegeben haben, und es ergiebt sich demnach der Satz:
+Welche Werthe der Geraden :g:`O'O'' <0089.g5:/ O1 O2 />`, :g:`O'O''' <0089.g5:/ O3 O1 />`, :g:`O''O''' <0089.g5:/ O2 O3 />` die nämlichen sind, welche wir in §. 10. für die Seiten :g:`DE <0089.g5:/ D E />`, :g:`DF <0089.g5:/ F D />`, :g:`EF <0089.g5:/ E F />` des Dreiecks :g:`DEF <0089.g5:< D E F >>` angegeben haben, und es ergiebt sich demnach der Satz:
 
-Wenn man die Mittelpunkte der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise durch gerade Linien verbindet, so entspringt das nämliche Dreieck, welches die Berührungspunkte des in das Dreieck :math:`ABC` beschriebenen Kreises bilden.
+Wenn man die Mittelpunkte der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise durch gerade Linien verbindet, so entspringt das nämliche Dreieck, welches die Berührungspunkte des in das Dreieck :g:`ABC <0089.g5:< A B C >>` beschriebenen Kreises bilden.
 
 §. 86.
 ------
 
-Verlängert man die Senkrechte :math:`O'e` bis sie die Seite :math:`AC` in :math:`E` trifft, so ist :math:`AE = \frac{Ae}{\cos\alpha}`, und, weil :math:`Ae = \frac{1}{4}(-a + b + c)\cos\alpha`, :math:`AE = \frac{1}{2}(-a + b + c)`; woraus man erkennt, daß :math:`E` derjenige Punkt ist, in welchem der in das Dreieck :math:`ABC` beschriebenen Kreis die Seite :math:`AC` berührt. Eben so wird gezeigt, daß die Verlängerung der Senkrechten :math:`O''d` die Seite :math:`BC` in ihrem Berührungspunkte :math:`D` mit jenen einbeschriebenen Kreise trifft. Da nun :math:`O''D` mit :math:`O'E` parallel geht, und aus §. 85. bekannt ist, daß :math:`DE = O'O''`, so folgt auch, daß :math:`DE` parallel mit :math:`O'O''` geht.
+Verlängert man die Senkrechte :g:`O'e <0089.g5:/ O1 e />` bis sie die Seite :g:`AC <0089.g5:/ C A />` in :g:`E <0089.g5:E>` trifft, so ist :math:`AE = \frac{Ae}{\cos\alpha}`, und, weil :math:`Ae = \frac{1}{4}(-a + b + c)\cos\alpha`, :math:`AE = \frac{1}{2}(-a + b + c)`; woraus man erkennt, daß :g:`E <0089.g5:E>` derjenige Punkt ist, in welchem der in das Dreieck :g:`ABC <0089.g5:< A B C >>` beschriebenen Kreis die Seite :g:`AC <0089.g5:/ C A />` berührt. Eben so wird gezeigt, daß die Verlängerung der Senkrechten :g:`O''d <0089.g5:/ O2 d />` die Seite :g:`BC <0089.g5:/ B C />` in ihrem Berührungspunkte :g:`D <0089.g5:D>` mit jenen einbeschriebenen Kreise trifft. Da nun :g:`O''D <0089.g5:/ D O2 />` mit :g:`O'E <0089.g5:/ E O1 />` parallel geht, und aus §. 85. bekannt ist, daß :math:`DE = O'O''`, so folgt auch, daß :g:`DE <0089.g5:/ D E />` parallel mit :g:`O'O'' <0089.g5:/ O1 O2 />` geht.

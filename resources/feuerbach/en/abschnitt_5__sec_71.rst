@@ -1,11 +1,12 @@
 :excerpt: Corner-subtriangle inradii, symmetric distance and circumradius identities, congruence and reciprocal center-swapping of triangles O'O''O''' and DEF, shared nine-point center, and orthocenter triangle M'N'P' (§§ 71–90, pp. 48–57).
+:subtitle: Corner-Subtriangle Incenters, Dual Triangles, and Homothetic Circles
 
 .. _fb-en-s71:
 
 §§ 71–90
 ========
 
-.. rubric:: Fifth Section (pp. 48–57, Tab. III Figs. 11–13)
+.. rubric:: *Fünfter Abschnitt* (pp. 48–57, Tab. III Figs. 11–13)
 
 .. _fb-en-sec71:
 

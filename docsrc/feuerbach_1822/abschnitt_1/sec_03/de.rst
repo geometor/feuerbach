@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: §§ 3–7
 :breadcrumb_title: §§. 3–7.
+:subtitle: Symmetrische Relationen der vier Berührungshalbmesser
 :order: 3
 :folios: 0023, 0024, 0025
 :page: 3–5

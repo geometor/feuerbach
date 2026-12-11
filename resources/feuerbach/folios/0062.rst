@@ -3,9 +3,9 @@
 :language: de
 :unit: feuerbach_1822/abschnitt_5/sec_61
 
-schen dem Dreieck :math:`ABC` und jenem, welches die Berührungspunkte desjenigen die drei Seiten des Dreiecks :math:`MNP` berührenden Kreises bilden, dessen Mittelpunkt jedesmal in den Durchschnittspunkt der Perpendikel des Dreiecks :math:`ABC` fällt.
+schen dem Dreieck :g:`ABC <0089.g1:< A B C >>` und jenem, welches die Berührungspunkte desjenigen die drei Seiten des Dreiecks :g:`MNP <0089.g1:< M N P >>` berührenden Kreises bilden, dessen Mittelpunkt jedesmal in den Durchschnittspunkt der Perpendikel des Dreiecks :g:`ABC <0089.g1:< A B C >>` fällt.
 
-Da übrigens die Gerade :math:`ON` sowohl senkrecht auf :math:`AC` als :math:`df`, so ist :math:`AC` mit :math:`df` parallel und eben so :math:`de`, :math:`ef` parallel mit :math:`AB`, :math:`BC`; woraus folgt, daß die Dreiecke :math:`ABC`, :math:`def` einander ähnlich also liegen, daß ihre den gleichen Winkeln gegenüberliegenden Seiten mit einander parallel gehn; welche nämliche Beschaffenheit auch den Dreiecken :math:`BCO`, :math:`d'e'f'` zukommt, indem die Gerade :math:`AP` sowohl senkrecht auf :math:`CP`, als :math:`d'e'`, etc. etc.
+Da übrigens die Gerade :g:`ON <0089.g1:/ O N />` sowohl senkrecht auf :g:`AC <0089.g1:/ C A />` als :g:`df <0089.g1:/ f d />`, so ist :g:`AC <0089.g1:/ C A />` mit :g:`df <0089.g1:/ f d />` parallel und eben so :g:`de <0089.g1:/ d e />`, :g:`ef <0089.g1:/ e f />` parallel mit :g:`AB <0089.g1:/ A B />`, :g:`BC <0089.g1:/ B C />`; woraus folgt, daß die Dreiecke :g:`ABC <0089.g1:< A B C >>`, :g:`def <0089.g1:( O d )>` einander ähnlich also liegen, daß ihre den gleichen Winkeln gegenüberliegenden Seiten mit einander parallel gehn; welche nämliche Beschaffenheit auch den Dreiecken :math:`BCO`, :g:`d'e'f' <0089.g1:( A d1 )>` zukommt, indem die Gerade :math:`AP` sowohl senkrecht auf :g:`CP <0089.g1:/ C P />`, als :g:`d'e' <0089.g1:/ d1 e1 />`, etc. etc.
 
 Zugleich wird man nach ähnlicher Schlußfolge wie §. 40. durch den vorhin bewiesenen Satz auch die Richtigkeit des folgenden einsehen:
 
@@ -30,6 +30,6 @@ und (§. 19.) :math:`MN + MP + NP = \frac{2\triangle}{R}`:
 
    de + df + ef : MN + MP + NP = \rho : r
 
-d\. h. wenn man sich an die §. 24. angegebene Beziehung der Winkelpunkte :math:`ABC` zum Dreieck :math:`MNP` erinnert:
+d\. h. wenn man sich an die §. 24. angegebene Beziehung der Winkelpunkte :g:`ABC <0089.g1:< A B C >>` zum Dreieck :g:`MNP <0089.g1:< M N P >>` erinnert:
 
-Der Umfang des Dreiecks :math:`def`, welches die Berührungspunkte des in das Dreieck :math:`MNP` beschriebenen Kreises bilden, verhält sich zum Umfang des letzten Dreiecks, wie sich verhält der Halbmesser dieses Kreises zum Halbmesser des in das Dreieck :math:`ABC` beschriebenen, welches die Mittelpunkte der ausserhalb berührenden Kreise des Dreiecks :math:`MNP` bestimmen.
+Der Umfang des Dreiecks :g:`def <0089.g1:( O d )>`, welches die Berührungspunkte des in das Dreieck :g:`MNP <0089.g1:< M N P >>` beschriebenen Kreises bilden, verhält sich zum Umfang des letzten Dreiecks, wie sich verhält der Halbmesser dieses Kreises zum Halbmesser des in das Dreieck :g:`ABC <0089.g1:< A B C >>` beschriebenen, welches die Mittelpunkte der ausserhalb berührenden Kreise des Dreiecks :g:`MNP <0089.g1:< M N P >>` bestimmen.

@@ -1,11 +1,12 @@
 :excerpt: Pure Euclidean proof that the sum of squares of the sides of an acute triangle ABC equals 8R² + 4ρR (p. 61).
+:subtitle: Sum of Squared Sides Equals 8R² + 4ρR
 
 .. _fb-en-anhang-7:
 
 Proposition 7
 =============
 
-.. rubric:: Sixth Section (p. 61, Tab. IV Fig. 15)
+.. rubric:: *Sechster Abschnitt / Anhang* (p. 61, Tab. IV Fig. 15)
 
 .. picture:: 0091.g2.svg
    :alt: Tab. IV, Fig. 15 — Triangle ABC with median CD, altitude CP, midpoint D of AB, orthocenter O, and circumcircle (K)

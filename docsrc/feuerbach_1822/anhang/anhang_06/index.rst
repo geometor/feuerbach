@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: 6. Satz
 :breadcrumb_title: Proposition 6
+:subtitle: Orthocenter as Orthic Incenter and Altitude Product CO · OP = 2Rρ
 :order: 3
 :folios: 0080
 :page: 60
@@ -14,7 +15,7 @@
 Proposition 6
 =============
 
-.. rubric:: Sixth Section (p. 60, Tab. IV Fig. 15)
+.. rubric:: *Sechster Abschnitt / Anhang* (p. 60, Tab. IV Fig. 15)
 
 .. picture:: 0091.g2.svg
    :alt: Tab. IV, Fig. 15 — Triangle ABC in circumcircle (K) showing orthocenter O, orthic inradius OJ ⊥ MP, circumdiameter AG, chord BG, and perpendicular KD

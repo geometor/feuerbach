@@ -20,7 +20,7 @@ und wenn man auf beiden Seiten dieser Gleichung :math:`2(a^2 + b^2 + c^2)` hinzu
 
    r^2 + r'^2 + r''^2 + r'''^2 = 4R(2R - \rho) = 8R^2 - 4\rho R
 
-d. h. In jedem spitzwinkligen Dreieck :math:`ABC` ist die Summe der Quadrate von den Halbmessern seiner vier berührenden Kreise gleich dem doppelten Quadrate vom Durchmesser des umbeschriebenen Kreises, weniger dem Rechteck aus diesem Durchmesser in den Durchmesser des in das Dreieck :math:`MNP` beschriebenen.
+d. h. In jedem spitzwinkligen Dreieck :g:`ABC <0085.g3:< A B C >>` ist die Summe der Quadrate von den Halbmessern seiner vier berührenden Kreise gleich dem doppelten Quadrate vom Durchmesser des umbeschriebenen Kreises, weniger dem Rechteck aus diesem Durchmesser in den Durchmesser des in das Dreieck :math:`MNP` beschriebenen.
 
 §. 29.
 ------
@@ -38,4 +38,4 @@ d. h. In jedem Dreieck ist die Summe der Quadrate von seinen drei Seiten und den
 §. 30.
 ------
 
-Fällt man aus den Winkelpunkten :math:`A, B, C` des Dreiecks :math:`ABC` (*Fig. 4.*) auf die denselben gegenüberliegenden Seiten :math:`NP, MP, MN` des Dreiecks :math:`MNP` die Senkrechten :math:`Am, Bn,`
+Fällt man aus den Winkelpunkten :g:`A <0085.g4:A>`, :g:`B <0085.g4:B>`, :g:`C <0085.g4:C>` des Dreiecks :g:`ABC <0085.g4:< A B C >>` (*Fig. 4.*) auf die denselben gegenüberliegenden Seiten :g:`NP <0085.g4:/ N P />`, :g:`MP <0085.g4:/ P M />`, :g:`MN <0085.g4:/ M N />` des Dreiecks :g:`MNP <0085.g4:< M N P >>` die Senkrechten :math:`Am, Bn,`

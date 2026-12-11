@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 45–48
 :breadcrumb_title: §§ 45–48
+:subtitle: The Circumcenter, Its Side Apothems, and Carnot's Theorem
 :order: 1
 :folios: 0050, 0051, 0052
 :page: 30–32
@@ -14,7 +15,7 @@
 §§ 45–48
 ========
 
-.. rubric:: Third Section: On the Center of the Circle Circumscribed about a Triangle (pp. 30–32, Tab. I Fig. 6)
+.. rubric:: *Dritter Abschnitt. Vom Mittelpunkte des Kreises, welcher um ein Dreieck beschrieben ist.* (pp. 30–32, Tab. I Fig. 6)
 
 § 45
 ----

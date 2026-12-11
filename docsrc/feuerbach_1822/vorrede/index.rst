@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: Vorrede
 :breadcrumb_title: Preface
+:subtitle: Mathematics as Demonstrative Science and Heuristic Art
 :order: 1
 :folios: 0007, 0008, 0009, 0010, 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020
 :page: III–XVI

@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: Berichtigungen
 :breadcrumb_title: Berichtigungen
+:subtitle: Zwölf gedruckte Druckfehler der Nürnberger Erstausgabe 1822
 :order: 8
 :folios: 0083
 :page: [63]

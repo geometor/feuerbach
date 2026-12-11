@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: § 2
 :breadcrumb_title: §. 2.
+:subtitle: L'Huiliers Produktsatz für die vier Berührungshalbmesser
 :order: 2
 :folios: 0022
 :page: 2

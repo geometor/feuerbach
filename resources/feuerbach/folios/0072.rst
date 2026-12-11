@@ -19,7 +19,7 @@ und, wenn man hier wieder die Halbmesser :math:`\rho', \rho'', r` einführt:
    \text{und}\qquad p''' &= \rho' + \rho'' + r
    \end{aligned}
 
-d\. h. Jede der Senkrechten aus den Mittelpunkten :math:`O', O'', O'''` auf diejenige Seite des Dreiecks :math:`ABC`, welche der zugehörige Kreis nicht berührt, ist gleich der Summe aus dem Halbmesser des in das Dreieck :math:`ABC` beschriebenen Kreises und den Halbmessern derjenigen Kreise, welche den beiden andern Mittelpunkten angehören.
+d\. h. Jede der Senkrechten aus den Mittelpunkten :g:`O' <0089.g4:O1>`, :g:`O'' <0089.g4:O2>`, :g:`O''' <0089.g4:O3>` auf diejenige Seite des Dreiecks :g:`ABC <0089.g4:< A B C >>`, welche der zugehörige Kreis nicht berührt, ist gleich der Summe aus dem Halbmesser des in das Dreieck :g:`ABC <0089.g4:< A B C >>` beschriebenen Kreises und den Halbmessern derjenigen Kreise, welche den beiden andern Mittelpunkten angehören.
 
 §. 81.
 ------
@@ -30,11 +30,11 @@ Addirt man in jeder der so eben gefundenen Gleichungen auf beiden Seiten den feh
 
    p' + \rho' = p'' + \rho'' = p''' + \rho''' = r + \rho' + \rho'' + \rho''' = 2(r + \mathfrak{r})
 
-d\. h. Die §. 80. beschriebenen Senkrechten :math:`p', p'', p'''` werden alle einander gleich, wenn man zu jeder den Halbmesser desjenigen Kreises hinzuthut, aus dessen Mittelpunkt sie gefällt wurde; und zwar gleich der Summe aus den Durchmessern der in die Dreiecke :math:`mnp` (Fig. 9.) und :math:`ABC` beschriebenen Kreise.
+d\. h. Die §. 80. beschriebenen Senkrechten :g:`p' <0089.g4:/ O1 f1 />`, :g:`p'' <0089.g4:/ O2 f2 />`, :g:`p''' <0089.g4:/ O3 f3 />` werden alle einander gleich, wenn man zu jeder den Halbmesser desjenigen Kreises hinzuthut, aus dessen Mittelpunkt sie gefällt wurde; und zwar gleich der Summe aus den Durchmessern der in die Dreiecke :math:`mnp` (Fig. 9.) und :g:`ABC <0089.g4:< A B C >>` beschriebenen Kreise.
 
 §. 82.
 ------
 
 *[Fig. 9.]*
 
-Wenn man aus dem Durchschnittspunkt :math:`J` der Perpendikel im Dreieck :math:`DEF` Senkrechte auf die Seiten :math:`BC`, :math:`AC`, :math:`AB` des Dreiecks :math:`ABC` fällt, und diese drei Senkrechten der Ordnung durch :math:`\pi', \pi'', \pi'''` bezeichnet, so ist :math:`\pi' = DJ \sin JDC`; allein (§. 32.) :math:`DJ = 2r\sin\frac{1}{2}\alpha` und der Winkel :math:`JDC = EDC + EDJ = 90 + \frac{1}{2}(\beta - \gamma)`, folglich :math:`\pi' = 2r\sin\frac{1}{2}\alpha \cos\frac{1}{2}(\beta - \gamma)`. Nun ist aber :math:`\sin\frac{1}{2}\alpha = \cos\frac{1}{2}(\beta + \gamma)` und :math:`2\cos\frac{1}{2}(\beta + \gamma)\cos\frac{1}{2}(\beta - \gamma) = \cos\beta + \cos\gamma`, also erhält man :math:`\pi' = r(\cos\beta + \cos\gamma)` und nach §. 72.:
+Wenn man aus dem Durchschnittspunkt :math:`J` der Perpendikel im Dreieck :math:`DEF` Senkrechte auf die Seiten :g:`BC <0089.g4:/ B C />`, :g:`AC <0089.g4:/ C A />`, :g:`AB <0089.g4:/ A B />` des Dreiecks :g:`ABC <0089.g4:< A B C >>` fällt, und diese drei Senkrechten der Ordnung durch :math:`\pi', \pi'', \pi'''` bezeichnet, so ist :math:`\pi' = DJ \sin JDC`; allein (§. 32.) :math:`DJ = 2r\sin\frac{1}{2}\alpha` und der Winkel :math:`JDC = EDC + EDJ = 90 + \frac{1}{2}(\beta - \gamma)`, folglich :math:`\pi' = 2r\sin\frac{1}{2}\alpha \cos\frac{1}{2}(\beta - \gamma)`. Nun ist aber :math:`\sin\frac{1}{2}\alpha = \cos\frac{1}{2}(\beta + \gamma)` und :math:`2\cos\frac{1}{2}(\beta + \gamma)\cos\frac{1}{2}(\beta - \gamma) = \cos\beta + \cos\gamma`, also erhält man :math:`\pi' = r(\cos\beta + \cos\gamma)` und nach §. 72.:

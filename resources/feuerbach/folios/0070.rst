@@ -3,23 +3,23 @@
 :language: de
 :unit: feuerbach_1822/abschnitt_5/sec_71
 
-d\. h. Das senkrechte Parallelepiped aus den Halbmessern der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise, ist gleich dem senkrechten Parallelepiped aus den Halbmessern der in die Dreiecke :math:`mnp`, (Fig. 9.), :math:`MNP`, :math:`ABC` beschriebenen Kreise.
+d\. h. Das senkrechte Parallelepiped aus den Halbmessern der in die Dreiecke :g:`ANP <0089.g4:< A N P >>`, :g:`BMP <0089.g4:< B M P >>`, :g:`CMN <0089.g4:< C M N >>` beschriebenen Kreise, ist gleich dem senkrechten Parallelepiped aus den Halbmessern der in die Dreiecke :math:`mnp`, (Fig. 9.), :g:`MNP <0089.g4:< M N P >>`, :g:`ABC <0089.g4:< A B C >>` beschriebenen Kreise.
 
 §. 77.
 ------
 
-Bezeichnet man den Inhalt des Dreiecks, welches die Halbmesser :math:`\rho', \rho'', \rho'''` bestimmen, durch :math:`\triangle'` und den Inhalt des Dreiecks aus den Geraden :math:`AO, BO, CO` durch :math:`\triangle''`, ferner das Produkt :math:`(\cos\alpha + \cos\beta + \cos\gamma)(-\cos\alpha + \cos\beta + \cos\gamma)(\cos\alpha - \cos\beta + \cos\gamma)(\cos\alpha + \cos\beta - \cos\gamma)` durch :math:`P`; so ist :math:`\triangle' = \frac{1}{4}r^2\sqrt{P}` und :math:`\triangle'' = R^2\sqrt{P}`, folglich weil :math:`r^2 = 2\mathfrak{r}R`:
+Bezeichnet man den Inhalt des Dreiecks, welches die Halbmesser :math:`\rho', \rho'', \rho'''` bestimmen, durch :math:`\triangle'` und den Inhalt des Dreiecks aus den Geraden :g:`AO <0089.g4:/ A O />`, :g:`BO <0089.g4:/ B O />`, :g:`CO <0089.g4:/ C O />` durch :math:`\triangle''`, ferner das Produkt :math:`(\cos\alpha + \cos\beta + \cos\gamma)(-\cos\alpha + \cos\beta + \cos\gamma)(\cos\alpha - \cos\beta + \cos\gamma)(\cos\alpha + \cos\beta - \cos\gamma)` durch :g:`P <0089.g4:P>`; so ist :math:`\triangle' = \frac{1}{4}r^2\sqrt{P}` und :math:`\triangle'' = R^2\sqrt{P}`, folglich weil :math:`r^2 = 2\mathfrak{r}R`:
 
 .. math::
 
    \triangle' : \triangle'' = \mathfrak{r} : 2R
 
-d\. h. Der Inhalt des Dreiecks aus den Halbmessern der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise, verhält sich zum Inhalt des Dreiecks aus den Geraden :math:`AO, BO, CO`, wie der Halbmesser des in das Dreieck :math:`mnp` (Fig. 9.) beschriebenen Kreises zum Durchmesser des um das Dreieck :math:`ABC` beschriebenen.
+d\. h. Der Inhalt des Dreiecks aus den Halbmessern der in die Dreiecke :g:`ANP <0089.g4:< A N P >>`, :g:`BMP <0089.g4:< B M P >>`, :g:`CMN <0089.g4:< C M N >>` beschriebenen Kreise, verhält sich zum Inhalt des Dreiecks aus den Geraden :g:`AO <0089.g4:/ A O />`, :g:`BO <0089.g4:/ B O />`, :g:`CO <0089.g4:/ C O />`, wie der Halbmesser des in das Dreieck :math:`mnp` (Fig. 9.) beschriebenen Kreises zum Durchmesser des um das Dreieck :g:`ABC <0089.g4:< A B C >>` beschriebenen.
 
 §. 78.
 ------
 
-Wenn :math:`O', O'', O'''` die Mittelpunkte der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise sind, und man zieht die Geraden :math:`AO'`, :math:`BO''`, :math:`CO'''`, so ist:
+Wenn :g:`O' <0089.g4:O1>`, :g:`O'' <0089.g4:O2>`, :g:`O''' <0089.g4:O3>` die Mittelpunkte der in die Dreiecke :g:`ANP <0089.g4:< A N P >>`, :g:`BMP <0089.g4:< B M P >>`, :g:`CMN <0089.g4:< C M N >>` beschriebenen Kreise sind, und man zieht die Geraden :g:`AO' <0089.g4:/ A O1 />`, :g:`BO'' <0089.g4:/ B O2 />`, :g:`CO''' <0089.g4:/ C O3 />`, so ist:
 
 .. math::
 
@@ -31,4 +31,4 @@ folglich :math:`AO' \cdot BO'' \cdot CO''' = \frac{\rho'\rho''\rho'''}{\sin\frac
 
    AO' \cdot BO'' \cdot CO''' = 4\mathfrak{r}\rho R = 2\rho r^2
 
-d\. h. Das senkrechte Parallelepiped aus den Abständen :math:`AO'`, :math:`BO''`, :math:`CO'''` ist gleich dem senkrechten Parallelepiped, dessen Grundfläche das Quadrat vom Halbmesser des in das Dreieck :math:`ABC` beschriebenen Kreises ist, und dessen Höhe der Durchmesser des in das Dreieck :math:`MNP` beschriebenen.
+d\. h. Das senkrechte Parallelepiped aus den Abständen :g:`AO' <0089.g4:/ A O1 />`, :g:`BO'' <0089.g4:/ B O2 />`, :g:`CO''' <0089.g4:/ C O3 />` ist gleich dem senkrechten Parallelepiped, dessen Grundfläche das Quadrat vom Halbmesser des in das Dreieck :g:`ABC <0089.g4:< A B C >>` beschriebenen Kreises ist, und dessen Höhe der Durchmesser des in das Dreieck :g:`MNP <0089.g4:< M N P >>` beschriebenen.

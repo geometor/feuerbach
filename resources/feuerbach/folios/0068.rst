@@ -14,16 +14,16 @@ Aus §. 58. folgt sogleich :math:`OM + ON + OP = \rho + 2r + \frac{r^2}{R}` und 
 
    OM + ON + OP = \rho + 2(r + \mathfrak{r})
 
-d\. h. Die Summe aus den drei Abständen des Durchschnittspunkts der Perpendikel im Dreieck :math:`ABC` von den Seiten desselben, ist gleich dem Halbmesser des in das Dreieck :math:`MNP` beschriebenen Kreises, sammt den Durchmessern der in die Dreiecke :math:`mnp` und :math:`ABC` beschriebenen Kreise.
+d\. h. Die Summe aus den drei Abständen des Durchschnittspunkts der Perpendikel im Dreieck :g:`ABC <0089.g4:< A B C >>` von den Seiten desselben, ist gleich dem Halbmesser des in das Dreieck :g:`MNP <0089.g4:< M N P >>` beschriebenen Kreises, sammt den Durchmessern der in die Dreiecke :math:`mnp` und :g:`ABC <0089.g4:< A B C >>` beschriebenen Kreise.
 
-Ist das Dreieck :math:`ABC` stumpfwinklig z. B. bei :math:`A`, so wird :math:`OM - ON - OP = 2(r + \mathfrak{r}) - \overset{(1)}{\rho}`.
+Ist das Dreieck :g:`ABC <0089.g4:< A B C >>` stumpfwinklig z. B. bei :g:`A <0089.g4:A>`, so wird :math:`OM - ON - OP = 2(r + \mathfrak{r}) - \overset{(1)}{\rho}`.
 
 §. 72.
 ------
 
 *[Fig. 11]*
 
-Wenn wie bisher :math:`M, N, P` die Fußpunkte der Perpendikel im Dreieck :math:`ABC` vorstellen, und man beschreibt in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` Kreise, deren Halbmesser wir der Ordnung nach durch die Buchstaben :math:`\rho', \rho'', \rho'''` bezeichnen wollen, so ist :math:`\rho' = \frac{2\triangle ANP}{AN + AP + NP}`, folglich, weil (§. 23.) :math:`\triangle ANP = \triangle \cos\alpha^2` und (§. 19.) :math:`AN + AP + NP = (a + b + c)\cos\alpha`:
+Wenn wie bisher :g:`M <0089.g4:M>`, :g:`N <0089.g4:N>`, :g:`P <0089.g4:P>` die Fußpunkte der Perpendikel im Dreieck :g:`ABC <0089.g4:< A B C >>` vorstellen, und man beschreibt in die Dreiecke :g:`ANP <0089.g4:< A N P >>`, :g:`BMP <0089.g4:< B M P >>`, :g:`CMN <0089.g4:< C M N >>` Kreise, deren Halbmesser wir der Ordnung nach durch die Buchstaben :math:`\rho', \rho'', \rho'''` bezeichnen wollen, so ist :math:`\rho' = \frac{2\triangle ANP}{AN + AP + NP}`, folglich, weil (§. 23.) :math:`\triangle ANP = \triangle \cos\alpha^2` und (§. 19.) :math:`AN + AP + NP = (a + b + c)\cos\alpha`:
 
 :math:`\rho' = r\cos\alpha`; eben so :math:`\rho'' = r\cos\beta`, und :math:`\rho''' = r\cos\gamma`.
 
@@ -33,9 +33,9 @@ Nimmt man diese Werthe zusammen, so kommt, weil (§. 32.) :math:`\cos\alpha + \c
 
    \rho' + \rho'' + \rho''' = r + 2\mathfrak{r}
 
-d\. h. Die Summe der Halbmesser der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise ist gleich dem Halbmesser des in das Dreieck :math:`ABC` beschriebenen, sammt dem Durchmesser des in das Dreieck :math:`mnp` (Fig. 9.) beschriebenen Kreises.
+d\. h. Die Summe der Halbmesser der in die Dreiecke :g:`ANP <0089.g4:< A N P >>`, :g:`BMP <0089.g4:< B M P >>`, :g:`CMN <0089.g4:< C M N >>` beschriebenen Kreise ist gleich dem Halbmesser des in das Dreieck :g:`ABC <0089.g4:< A B C >>` beschriebenen, sammt dem Durchmesser des in das Dreieck :math:`mnp` (Fig. 9.) beschriebenen Kreises.
 
-Wenn das Dreieck :math:`ABC` stumpfwinklig z. B. bei :math:`A`, so ist :math:`\rho'' + \rho''' - \rho' = r + 2\mathfrak{r}`.
+Wenn das Dreieck :g:`ABC <0089.g4:< A B C >>` stumpfwinklig z. B. bei :g:`A <0089.g4:A>`, so ist :math:`\rho'' + \rho''' - \rho' = r + 2\mathfrak{r}`.
 
 §. 73.
 ------

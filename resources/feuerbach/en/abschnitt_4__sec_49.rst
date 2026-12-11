@@ -1,11 +1,12 @@
 :excerpt: Derivation of Euler's circumcenter–incenter formula KS² = R² − 2rR and its three excenter counterparts KS^(k)² = R² + 2r^(k)R, with Feuerbach's historical tribute to Euler (1765), L'Huilier (1810), and Fuß (1797) (§ 49).
+:subtitle: Euler–Fuß Distances from Circumcenter to Tritangent Centers
 
 .. _fb-en-s49:
 
 § 49
 ====
 
-.. rubric:: Fourth Section: Determination of the Mutual Position of the Principal Points Considered Hitherto (pp. 33–34, Tab. II Fig. 7)
+.. rubric:: *Vierter Abschnitt. Bestimmung der gegenseitigen Lage der vornehmsten bisher betrachteten Punkte.* (pp. 33–34, Tab. II Fig. 7)
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Feuerbach's masterplate showing triangle ABC, incircle (S) with perpendicular SF, excircles (S'), (S''), (S'''), altitudes AM, BN, CP meeting at O, circumcenter K with perpendicular Kc, nine-point center L with circle (LP), centroid G on median Cc, and the Euler line OLGK.

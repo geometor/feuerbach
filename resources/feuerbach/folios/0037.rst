@@ -4,7 +4,7 @@
 :signature: 3
 :unit: feuerbach_1822/abschnitt_2/sec_19
 
-aus irgend einem Winkelpunkt dieses Dreiecks auf die Seiten des Dreiecks :math:`ABC` gefällt sind.
+aus irgend einem Winkelpunkt dieses Dreiecks auf die Seiten des Dreiecks :g:`ABC <0085.g2:< A B C >>` gefällt sind.
 
 §. 21.
 ------
@@ -20,13 +20,13 @@ d. h. Das senkrechte Parallelepiped aus den drei Perpendikeln eines Dreiecks ist
 §. 22.
 ------
 
-Wenn :math:`r` wie bisher den Halbmesser des in das Dreieck :math:`ABC` beschriebenen Kreises vorstellt, so ist :math:`2\Delta = r(a + b + c)`; also aus §. 19. :math:`MN + MP + NP = \frac{r(a + b + c)}{R}` oder:
+Wenn :math:`r` wie bisher den Halbmesser des in das Dreieck :g:`ABC <0085.g2:< A B C >>` beschriebenen Kreises vorstellt, so ist :math:`2\Delta = r(a + b + c)`; also aus §. 19. :math:`MN + MP + NP = \frac{r(a + b + c)}{R}` oder:
 
 .. math::
 
    MN + MP + NP : a + b + c = r : R
 
-d. h. Die Umfange der Dreiecke :math:`MNP` und :math:`ABC` verhalten sich respektive wie die Halbmesser der in und um das Dreieck :math:`ABC` beschriebenen Kreise.
+d. h. Die Umfange der Dreiecke :g:`MNP <0085.g2:< M N P >>` und :g:`ABC <0085.g2:< A B C >>` verhalten sich respektive wie die Halbmesser der in und um das Dreieck :g:`ABC <0085.g2:< A B C >>` beschriebenen Kreise.
 
 .. unit-break:: feuerbach_1822/abschnitt_2/sec_23
 

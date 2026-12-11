@@ -12,7 +12,7 @@ Da wir in §. 34. gefunden haben, daß :math:`\overline{AO}^2 + \overline{BO}^2 
 
    \overline{AO}^2 + \overline{BO}^2 + \overline{CO}^2 = 2R(AM' + BN' + CP')
 
-d. h. Die Summe der Quadrate von den Abständen des Punktes :math:`O` von den Winkelpunkten :math:`A, B, C` des Dreiecks :math:`ABC`, ist gleich dem Rechteck aus der Summe der Abstände dieser Winkelpunkte von den Durchschnittspunkten der Perpendikel in den Dreiecken :math:`ANP, BMP, CMN`, in den Durchmesser des um das Dreieck :math:`ABC` beschriebenen Kreises.
+d. h. Die Summe der Quadrate von den Abständen des Punktes :g:`O <0085.g5:O>` von den Winkelpunkten :g:`A <0085.g5:A>`, :g:`B <0085.g5:B>`, :g:`C <0085.g5:C>` des Dreiecks :g:`ABC <0085.g5:< A B C >>`, ist gleich dem Rechteck aus der Summe der Abstände dieser Winkelpunkte von den Durchschnittspunkten der Perpendikel in den Dreiecken :math:`ANP, BMP, CMN`, in den Durchmesser des um das Dreieck :g:`ABC <0085.g5:< A B C >>` beschriebenen Kreises.
 
 §. 44.
 ------
@@ -23,4 +23,4 @@ Es ist :math:`\overline{AM'}^2 + \overline{BN'}^2 + \overline{CP'}^2 = (AM' + BN
 
    \overline{AM'}^2 + \overline{BN'}^2 + \overline{CP'}^2 = 4R^2 + 2(\rho^2 + Q^2)
 
-d. h. Die Summe der Quadrate von den Abständen der Punkte :math:`M', N', P'` von den Winkelpunkten :math:`A, B, C` des Dreiecks :math:`ABC`, ist gleich dem Quadrat vom Durchmesser des um dasselbe beschriebenen Kreises, sammt dem doppelten Quadrat vom Halbmesser des in das Dreieck :math:`MNP` beschriebenen, sammt dem halben Quadrat vom Umfange dieses Dreiecks.
+d. h. Die Summe der Quadrate von den Abständen der Punkte :g:`M' <0085.g5:M'>`, :g:`N' <0085.g5:N'>`, :g:`P' <0085.g5:P'>` von den Winkelpunkten :g:`A <0085.g5:A>`, :g:`B <0085.g5:B>`, :g:`C <0085.g5:C>` des Dreiecks :g:`ABC <0085.g5:< A B C >>`, ist gleich dem Quadrat vom Durchmesser des um dasselbe beschriebenen Kreises, sammt dem doppelten Quadrat vom Halbmesser des in das Dreieck :g:`MNP <0085.g5:< M N P >>` beschriebenen, sammt dem halben Quadrat vom Umfange dieses Dreiecks.

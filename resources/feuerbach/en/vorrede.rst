@@ -1,4 +1,5 @@
 :excerpt: Karl Buzengeiger's complete Preface (16 March 1822) distinguishing mathematics as demonstrative science from heuristic art, tracing its great historical epochs from Euclid to calculus, and introducing Feuerbach's treatise on the plane triangle.
+:subtitle: Mathematics as Demonstrative Science and Heuristic Art
 
 .. _fb-00:
 .. _fb-00-en:

@@ -1,11 +1,12 @@
 :excerpt: Summing the four circumcenter-to-tritangent-center quadrances via r' + r'' + r''' = r + 4R yields KS² + KS'² + KS''² + KS'''² = 12R², three times the squared circumdiameter (§ 50).
+:subtitle: Sum of Squared Circumcenter–Tritangent Distances (12R²)
 
 .. _fb-en-s50:
 
 § 50
 ====
 
-.. rubric:: Fourth Section (p. 34, Tab. II Fig. 7)
+.. rubric:: *Vierter Abschnitt* (p. 34, Tab. II Fig. 7)
 
 If one adds the values found for the squares of :math:`KS, KS', KS'', KS'''`, then because (§ 5) :math:`r' + r'' + r''' = r + 4R`, there comes:
 

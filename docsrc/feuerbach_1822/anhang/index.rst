@@ -1,4 +1,5 @@
 :layout: book
+:canonical_id: Sixth Section
 :order: 7
 :breadcrumb_title: Sixth Section
 :title: Sixth Section: Appendix of Geometric Proofs of Some Propositions Hitherto Found

@@ -1,11 +1,12 @@
 :excerpt: Pure Euclidean proof that the area of the orthic triangle MNP is to the area of acute triangle ABC as the orthic inradius ρ is to the circumradius R (p. 60).
+:subtitle: Ratio of the Orthic Triangle Area to the Reference Triangle (ρ : R)
 
 .. _fb-en-anhang-5:
 
 Proposition 5
 =============
 
-.. rubric:: Sixth Section (p. 60, Tab. IV Fig. 15)
+.. rubric:: *Sechster Abschnitt / Anhang* (p. 60, Tab. IV Fig. 15)
 
 .. picture:: 0091.g2.svg
    :alt: Tab. IV, Fig. 15 — Triangle ABC inscribed in circumcircle (K) with orthic triangle MNP and orthic inradius OJ = ρ

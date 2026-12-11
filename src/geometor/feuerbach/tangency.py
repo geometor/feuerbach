@@ -81,12 +81,24 @@ class FeuerbachTangencyResult:
     title="The Nine-Point Circle and Feuerbach's Fourfold Tritangent Circle Tangency (1822)",
     hide_guides=True,
 )
-def construct_feuerbach_tangency(model: Model | None = None) -> FeuerbachTangencyResult:
+def construct_feuerbach_tangency(
+    model: Model | None = None,
+    *,
+    vertices: tuple[
+        tuple[sp.Expr | int, sp.Expr | int],
+        tuple[sp.Expr | int, sp.Expr | int],
+        tuple[sp.Expr | int, sp.Expr | int],
+    ]
+    | None = None,
+) -> FeuerbachTangencyResult:
     """Construct the nine-point circle, tritangent circles, and four Feuerbach tangency points.
 
     Args:
         model: Optional existing :class:`~geometor.model.Model`. When ``None``, initializes
             a clean model with ``auto_intersect=False``.
+        vertices: Optional 3-tuple of exact ``(x, y)`` coordinates for ``(A, B, C)``.
+            Defaults to the canonical acute Heronian ``(15, 13, 14)`` triangle
+            ``((0, 0), (14, 0), (5, 12))``.
 
     Returns:
         :class:`FeuerbachTangencyResult` with all exact :class:`sympy.Rational` points and circles.
@@ -98,10 +110,18 @@ def construct_feuerbach_tangency(model: Model | None = None) -> FeuerbachTangenc
     if model is None:
         model = Model("feuerbach_1822_sec57", auto_intersect=False, enable_logging=False)
 
-    # Act I: Given Heronian (15, 13, 14) triangle ABC
-    pt_a = model.given_point(sp.Integer(0), sp.Integer(0), ID="A")
-    pt_b = model.given_point(sp.Integer(14), sp.Integer(0), ID="B")
-    pt_c = model.given_point(sp.Integer(5), sp.Integer(12), ID="C")
+    # Act I: Given reference triangle ABC (default: Heronian (15, 13, 14))
+    if vertices is None:
+        coords = (
+            (sp.Integer(0), sp.Integer(0)),
+            (sp.Integer(14), sp.Integer(0)),
+            (sp.Integer(5), sp.Integer(12)),
+        )
+    else:
+        coords = tuple((sp.sympify(vx), sp.sympify(vy)) for vx, vy in vertices)
+    pt_a = model.given_point(coords[0][0], coords[0][1], ID="A")
+    pt_b = model.given_point(coords[1][0], coords[1][1], ID="B")
+    pt_c = model.given_point(coords[2][0], coords[2][1], ID="C")
 
     line_bc = model.construct_line(pt_b, pt_c, ID="a", classes=["side"], intersect=False, by="Post.1")
     line_ca = model.construct_line(pt_c, pt_a, ID="b", classes=["side"], intersect=False, by="Post.1")
@@ -259,12 +279,19 @@ def construct_feuerbach_tangency(model: Model | None = None) -> FeuerbachTangenc
             f"Expected harmonic Euler range (X4, X2; X5, X3) = -1, got {cr_val}."
         )
 
-    # Feuerbach § 57 center-distance quadrance criteria:
+    # Feuerbach § 54 (KO = 2*OL) and § 57 center-distance quadrance criteria:
     # Q(X5, X1) == (R_9 - r)^2 and Q(X5, Jk) == (R_9 + r_k)^2
+    if not zero_test(4 * quadrance(x5, x3) - quadrance(x4, x3)):
+        raise ProofAssertionError("Euler-line midpoint identity KO = 2*OL (§ 54) failed.")
+
     r9 = nine_point_circle.radius
     r_in = incircle.radius
     if not zero_test(quadrance(x5, x1) - (r9 - r_in) ** 2):
         raise ProofAssertionError("Internal tangency condition Q(X5, X1) = (R9 - r)^2 failed.")
+    model.assert_incident(x11, nine_point_circle, by="FB.57")
+    model.assert_incident(x11, incircle, by="FB.57")
+    if not zero_test(quadrance(x5, x11) - r9**2) or not zero_test(quadrance(x1, x11) - r_in**2):
+        raise ProofAssertionError("Tangency contact X11 radii check failed.")
 
     for ex_ctr, ex_circ, fe_pt in (
         (ja, excircle_a, fea),
@@ -275,6 +302,12 @@ def construct_feuerbach_tangency(model: Model | None = None) -> FeuerbachTangenc
             raise ProofAssertionError(
                 f"External tangency condition failed for {model[ex_ctr].ID}."
             )
+        model.assert_incident(fe_pt, nine_point_circle, by="FB.57")
+        model.assert_incident(fe_pt, ex_circ, by="FB.57")
+        if not zero_test(quadrance(x5, fe_pt) - r9**2) or not zero_test(
+            quadrance(ex_ctr, fe_pt) - ex_circ.radius**2
+        ):
+            raise ProofAssertionError(f"Tangency contact radii check failed for {model[fe_pt].ID}.")
         model.assert_collinear(
             x5,
             ex_ctr,
@@ -282,6 +315,11 @@ def construct_feuerbach_tangency(model: Model | None = None) -> FeuerbachTangenc
             by="III.12",
             label=f"Centers X5, {model[ex_ctr].ID} and tangency {model[fe_pt].ID} are collinear",
         )
+
+    # Feuerbach § 59: sum(LS_i^2) = 13*R^2 - 4*R*rho = 12*R^2 + KO^2 (§ 53)
+    sum_ls_sq = sum(quadrance(x5, ctr) for ctr in (x1, ja, jb, jc))
+    if not zero_test(sum_ls_sq - (12 * circumcircle.radius**2 + quadrance(x3, x4))):
+        raise ProofAssertionError("Feuerbach § 59 quadrature sum identity failed.")
 
     model.assert_collinear(
         x5,

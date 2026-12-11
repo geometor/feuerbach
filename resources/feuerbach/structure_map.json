@@ -488,7 +488,7 @@
       "breadcrumb_title": "Remarkable Points",
       "title": "Properties of Remarkable Points of the Rectilinear Triangle",
       "book_title": "Properties of Remarkable Points of the Rectilinear Triangle",
-      "book_subtitle": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks — K. W. Feuerbach (1822)",
+      "book_subtitle": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks",
       "author": "Karl Wilhelm Feuerbach",
       "publisher": "Bei Riegel und Wießner",
       "location": "Nürnberg",
@@ -701,7 +701,9 @@
       "figures": [],
       "card_image": "abschnitt_1/sec_01/0085.g1.svg",
       "media_style": "vector",
-      "excerpt": "Karl Buzengeiger's complete Preface (16 March 1822) distinguishing mathematics as demonstrative science from heuristic art, tracing its great historical epochs from Euclid to calculus, and introducing Feuerbach's treatise on the plane triangle."
+      "excerpt": "Karl Buzengeiger's complete Preface (16 March 1822) distinguishing mathematics as demonstrative science from heuristic art, tracing its great historical epochs from Euclid to calculus, and introducing Feuerbach's treatise on the plane triangle.",
+      "subtitle_en": "Mathematics as Demonstrative Science and Heuristic Art",
+      "subtitle_de": "Die Mathematik als Wissenschaft und als Kunst"
     },
     {
       "unit": "abschnitt_1/sec_01",
@@ -721,7 +723,9 @@
       ],
       "card_image": "0085.g1.svg",
       "media_style": "vector",
-      "excerpt": "Characterization of the four tritangent circles of triangle ABC and proof that vertices A, B, C are the altitude feet of the excentral triangle S'S''S''' with incenter S as its orthocenter (§ 1)."
+      "excerpt": "Characterization of the four tritangent circles of triangle ABC and proof that vertices A, B, C are the altitude feet of the excentral triangle S'S''S''' with incenter S as its orthocenter (§ 1).",
+      "subtitle_en": "The Four Tritangent Circles and the Excentral Triangle",
+      "subtitle_de": "Die vier berührenden Kreise und das Ankreisdreieck"
     },
     {
       "unit": "abschnitt_1/sec_02",
@@ -738,7 +742,9 @@
       "figures": [],
       "card_image": "../sec_01/0085.g1.svg",
       "media_style": "vector",
-      "excerpt": "L'Huilier's product theorem rr'r''r''' = Δ² expressing the triangle area as the geometric mean proportional of the four tritangent radii, introducing the sign-symmetry structure of the exradii (§ 2)."
+      "excerpt": "L'Huilier's product theorem rr'r''r''' = Δ² expressing the triangle area as the geometric mean proportional of the four tritangent radii, introducing the sign-symmetry structure of the exradii (§ 2).",
+      "subtitle_en": "L'Huilier's Product Law for the Four Tritangent Radii",
+      "subtitle_de": "L'Huiliers Produktsatz für die vier Berührungshalbmesser"
     },
     {
       "unit": "abschnitt_1/sec_03",
@@ -757,7 +763,9 @@
       "figures": [],
       "card_image": "../sec_01/0085.g1.svg",
       "media_style": "vector",
-      "excerpt": "Elementary symmetric identities among the four tritangent radii, including the pairwise exradius sum s², triple exradius product sΔ, Feuerbach's linear sum law r' + r'' + r''' = r + 4R, and squared exradius sum (§§ 3–7)."
+      "excerpt": "Elementary symmetric identities among the four tritangent radii, including the pairwise exradius sum s², triple exradius product sΔ, Feuerbach's linear sum law r' + r'' + r''' = r + 4R, and squared exradius sum (§§ 3–7).",
+      "subtitle_en": "Elementary Symmetric Identities Among the Tritangent Radii",
+      "subtitle_de": "Symmetrische Relationen der vier Berührungshalbmesser"
     },
     {
       "unit": "abschnitt_1/sec_08",
@@ -778,7 +786,9 @@
       "figures": [],
       "card_image": "../sec_01/0085.g1.svg",
       "media_style": "vector",
-      "excerpt": "Proportional area laws for the four contact triangles DEF and D'E'F' via Feuerbach's side-negation symmetry, sum of squared contact-triangle sides, and triple vertex-to-center distance products 4r²R (§§ 8–11)."
+      "excerpt": "Proportional area laws for the four contact triangles DEF and D'E'F' via Feuerbach's side-negation symmetry, sum of squared contact-triangle sides, and triple vertex-to-center distance products 4r²R (§§ 8–11).",
+      "subtitle_en": "Contact Triangles, Sign-Negation Symmetry, and Center Products",
+      "subtitle_de": "Berührungsdreiecke, Vorzeichenwechsel und Abstandsprodukte"
     },
     {
       "unit": "abschnitt_1/sec_12",
@@ -800,7 +810,9 @@
       "figures": [],
       "card_image": "../sec_01/0085.g1.svg",
       "media_style": "vector",
-      "excerpt": "Sub-triangle circumradii, cyclic-quadrilateral chord identities among S, S', S'', S''', the total six-edge squared sum 48R², the opposite-edge orthocentric invariant 16R², and the architectural pivot to the Second Section (§§ 12–18)."
+      "excerpt": "Sub-triangle circumradii, cyclic-quadrilateral chord identities among S, S', S'', S''', the total six-edge squared sum 48R², the opposite-edge orthocentric invariant 16R², and the architectural pivot to the Second Section (§§ 12–18).",
+      "subtitle_en": "Excentral Circumradii and Mutual Distance-Square Invariants",
+      "subtitle_de": "Umkreishalbmesser und Abstandsquadrate der Mittelpunkte"
     },
     {
       "unit": "abschnitt_2/sec_19",
@@ -821,7 +833,9 @@
       ],
       "card_image": "0085.g2.svg",
       "media_style": "vector",
-      "excerpt": "Fagnano's minimal-perimeter orthic triangle MNP, its perimeter 2Δ/R, the constant double-pedal chord Q = Δ/R, the altitude parallelepiped law, and the perimeter-to-radius proportion r : R (§§ 19–22)."
+      "excerpt": "Fagnano's minimal-perimeter orthic triangle MNP, its perimeter 2Δ/R, the constant double-pedal chord Q = Δ/R, the altitude parallelepiped law, and the perimeter-to-radius proportion r : R (§§ 19–22).",
+      "subtitle_en": "The Orthocenter and Fagnano's Minimal-Perimeter Orthic Triangle",
+      "subtitle_de": "Der Höhenschnittpunkt und das Höhenfußpunktdreieck"
     },
     {
       "unit": "abschnitt_2/sec_23",
@@ -843,7 +857,9 @@
       ],
       "card_image": "0085.g3.svg",
       "media_style": "vector",
-      "excerpt": "Area of the orthic triangle, introduction of Feuerbach's signed orthic inradius ρ = 2R cos α cos β cos γ, discovery of the nine-point radius R/2, and the quadratic invariant a² + b² + c² + r² + r'² + r''² + r'''² = 16R² (§§ 23–29)."
+      "excerpt": "Area of the orthic triangle, introduction of Feuerbach's signed orthic inradius ρ = 2R cos α cos β cos γ, discovery of the nine-point radius R/2, and the quadratic invariant a² + b² + c² + r² + r'² + r''² + r'''² = 16R² (§§ 23–29).",
+      "subtitle_en": "The Orthic Inradius ρ and the Nine-Point Radius ½R",
+      "subtitle_de": "Der Inkreisradius ρ des Fußpunktdreiecks und der Halbmesser ½R"
     },
     {
       "unit": "abschnitt_2/sec_30",
@@ -869,7 +885,9 @@
       ],
       "card_image": "0085.g4.svg",
       "media_style": "vector",
-      "excerpt": "Perpendiculars Am, Bn, Cp from vertices to orthic sides, Bernoulli–Carnot segment-product law, Carnot's sum AO + BO + CO = 2(r + R), orthocenter power 2ρR, distance-square sums, and the equal-circumradius theorem for A, B, C, O (§§ 30–40)."
+      "excerpt": "Perpendiculars Am, Bn, Cp from vertices to orthic sides, Bernoulli–Carnot segment-product law, Carnot's sum AO + BO + CO = 2(r + R), orthocenter power 2ρR, distance-square sums, and the equal-circumradius theorem for A, B, C, O (§§ 30–40).",
+      "subtitle_en": "Orthic Perpendiculars, Carnot's Identity, and Equal Circumcircles",
+      "subtitle_de": "Lote auf die Fußpunktseiten, Carnots Summe und gleiche Umkreise"
     },
     {
       "unit": "abschnitt_2/sec_41",
@@ -889,7 +907,9 @@
       ],
       "card_image": "0085.g5.svg",
       "media_style": "vector",
-      "excerpt": "Corner sub-triangle orthocenters M', N', P' (forming the copperplate parallelogram reflections ONM'P, OMN'P, OMP'N), their sum 2(R − ρ), product relations with OM, ON, OP, and the concluding squared-distance relation of the Second Section (§§ 41–44)."
+      "excerpt": "Corner sub-triangle orthocenters M', N', P' (forming the copperplate parallelogram reflections ONM'P, OMN'P, OMP'N), their sum 2(R − ρ), product relations with OM, ON, OP, and the concluding squared-distance relation of the Second Section (§§ 41–44).",
+      "subtitle_en": "Orthocenters of the Corner Subtriangles and Parallelogram Reflections",
+      "subtitle_de": "Höhenschnittpunkte der Teildreiecke und ihre Parallelogramme"
     },
     {
       "unit": "abschnitt_3/sec_45",
@@ -910,7 +930,9 @@
       ],
       "card_image": "0085.g6.svg",
       "media_style": "vector",
-      "excerpt": "Perpendiculars Ka, Kb, Kc from the circumcenter K equal half the orthocenter-vertex distances AO, BO, CO, yielding Carnot's identity Ka + Kb + Kc = r + R, quadratic and orthic-product relations, and circumradius reciprocals for triangles BCK, ACK, ABK (§§ 45–48)."
+      "excerpt": "Perpendiculars Ka, Kb, Kc from the circumcenter K equal half the orthocenter-vertex distances AO, BO, CO, yielding Carnot's identity Ka + Kb + Kc = r + R, quadratic and orthic-product relations, and circumradius reciprocals for triangles BCK, ACK, ABK (§§ 45–48).",
+      "subtitle_en": "The Circumcenter, Its Side Apothems, and Carnot's Theorem",
+      "subtitle_de": "Der Mittelpunkt des Umkreises und seine Abstände von den Seiten"
     },
     {
       "unit": "abschnitt_4/sec_49",
@@ -930,7 +952,9 @@
       ],
       "card_image": "0087.g1.svg",
       "media_style": "vector",
-      "excerpt": "Derivation of Euler's circumcenter–incenter formula KS² = R² − 2rR and its three excenter counterparts KS^(k)² = R² + 2r^(k)R, with Feuerbach's historical tribute to Euler (1765), L'Huilier (1810), and Fuß (1797) (§ 49)."
+      "excerpt": "Derivation of Euler's circumcenter–incenter formula KS² = R² − 2rR and its three excenter counterparts KS^(k)² = R² + 2r^(k)R, with Feuerbach's historical tribute to Euler (1765), L'Huilier (1810), and Fuß (1797) (§ 49).",
+      "subtitle_en": "Euler–Fuß Distances from Circumcenter to Tritangent Centers",
+      "subtitle_de": "Abstände des Umkreismittelpunktes von den vier Kreismittelpunkten"
     },
     {
       "unit": "abschnitt_4/sec_50",
@@ -947,7 +971,9 @@
       "figures": [],
       "card_image": "../sec_49/0087.g1.svg",
       "media_style": "vector",
-      "excerpt": "Summing the four circumcenter-to-tritangent-center quadrances via r' + r'' + r''' = r + 4R yields KS² + KS'² + KS''² + KS'''² = 12R², three times the squared circumdiameter (§ 50)."
+      "excerpt": "Summing the four circumcenter-to-tritangent-center quadrances via r' + r'' + r''' = r + 4R yields KS² + KS'² + KS''² + KS'''² = 12R², three times the squared circumdiameter (§ 50).",
+      "subtitle_en": "Sum of Squared Circumcenter–Tritangent Distances (12R²)",
+      "subtitle_de": "Summe der Abstandsquadrate vom Umkreismittelpunkte (12R²)"
     },
     {
       "unit": "abschnitt_4/sec_51",
@@ -968,7 +994,9 @@
       ],
       "card_image": "0087.g1.svg",
       "media_style": "vector",
-      "excerpt": "Derivation of the exact orthocenter–incenter distance formula OS² = 2r² − 2ρR via orthic inradius ρ, followed by Feuerbach's 1822 excenter extension OS^(k)² = 2r^(k)² + 2ρR and remark on obtuse triangles (§ 51)."
+      "excerpt": "Derivation of the exact orthocenter–incenter distance formula OS² = 2r² − 2ρR via orthic inradius ρ, followed by Feuerbach's 1822 excenter extension OS^(k)² = 2r^(k)² + 2ρR and remark on obtuse triangles (§ 51).",
+      "subtitle_en": "Orthocenter Distances to the Incenter and Excircles via ρ",
+      "subtitle_de": "Abstände des Höhenschnittpunktes von den Berührungsmittelpunkten"
     },
     {
       "unit": "abschnitt_4/sec_52",
@@ -988,7 +1016,9 @@
       ],
       "card_image": "0087.g1.svg",
       "media_style": "vector",
-      "excerpt": "Sum of squared distances from the orthocenter O to the four tritangent centers (§ 52) and exact derivation of the circumcenter–orthocenter quadrance KO² = R² − 4ρR (§ 53)."
+      "excerpt": "Sum of squared distances from the orthocenter O to the four tritangent centers (§ 52) and exact derivation of the circumcenter–orthocenter quadrance KO² = R² − 4ρR (§ 53).",
+      "subtitle_en": "Orthocenter Distance Sum and Circumcenter–Orthocenter Quadrance",
+      "subtitle_de": "Summe der Orthozentrumsabstände und die Entfernung KO"
     },
     {
       "unit": "abschnitt_4/sec_54",
@@ -1008,7 +1038,9 @@
       ],
       "card_image": "0087.g1.svg",
       "media_style": "vector",
-      "excerpt": "The Nine-Point Circle and Feuerbach's Fourfold Tangency Theorem: proof that nine-point center L bisects segment KO (§§ 54–55), concyclicity of altitude feet and side midpoints (§ 56), and fourfold tangency LS = R/2 − r, LS^(k) = R/2 + r^(k) (§ 57)."
+      "excerpt": "The Nine-Point Circle and Feuerbach's Fourfold Tangency Theorem: proof that nine-point center L bisects segment KO (§§ 54–55), concyclicity of altitude feet and side midpoints (§ 56), and fourfold tangency LS = R/2 − r, LS^(k) = R/2 + r^(k) (§ 57).",
+      "subtitle_en": "The Nine-Point Circle and Feuerbach's Fourfold Tangency Theorem",
+      "subtitle_de": "Der Neunpunktekreis und die vierfache Berührung der Kreise"
     },
     {
       "unit": "abschnitt_4/sec_58",
@@ -1029,7 +1061,9 @@
       ],
       "card_image": "0087.g1.svg",
       "media_style": "vector",
-      "excerpt": "Linear and quadratic distance sums from the nine-point center L to the four tritangent centers (LS + LS' + LS'' + LS''' = 6R and sum LS_i² = 13R² − 4ρR), and collinearity of the centroid G on the Euler line KO with its distances to K, O, L, and S, S', S'', S''' (§§ 58–60)."
+      "excerpt": "Linear and quadratic distance sums from the nine-point center L to the four tritangent centers (LS + LS' + LS'' + LS''' = 6R and sum LS_i² = 13R² − 4ρR), and collinearity of the centroid G on the Euler line KO with its distances to K, O, L, and S, S', S'', S''' (§§ 58–60).",
+      "subtitle_en": "Nine-Point Distance Sums and the Centroid on the Euler Line",
+      "subtitle_de": "Abstandssummen vom Neunpunktezentrum und der Schwerpunkt auf KO"
     },
     {
       "unit": "abschnitt_5/sec_61",
@@ -1049,7 +1083,9 @@
       ],
       "card_image": "0089.g1.svg",
       "media_style": "vector",
-      "excerpt": "Mean geometric proportionality and homothetic parallelism linking the orthic triangle MNP, its contact triangle def, and the reference triangle ABC (§§ 61–62, pp. 41–42)."
+      "excerpt": "Mean geometric proportionality and homothetic parallelism linking the orthic triangle MNP, its contact triangle def, and the reference triangle ABC (§§ 61–62, pp. 41–42).",
+      "subtitle_en": "Mean Proportionality and Parallelism of Orthic Contact Triangles",
+      "subtitle_de": "Mittlere Proportionalität und Parallelität der Berührungsdreiecke"
     },
     {
       "unit": "abschnitt_5/sec_63",
@@ -1073,7 +1109,9 @@
       ],
       "card_image": "0089.g2.svg",
       "media_style": "vector",
-      "excerpt": "Fourfold mean-proportional area chain of contact and nested orthic triangles, the five-triangle area partition law, half-perimeter relation, and Fraktur radii identities (§§ 63–70, pp. 43–47)."
+      "excerpt": "Fourfold mean-proportional area chain of contact and nested orthic triangles, the five-triangle area partition law, half-perimeter relation, and Fraktur radii identities (§§ 63–70, pp. 43–47).",
+      "subtitle_en": "Fourfold Area Chains, Partition Laws, and Fraktur Radii",
+      "subtitle_de": "Vierfache Flächenketten, Dreiecksteilung und Fraktur-Halbmesser"
     },
     {
       "unit": "abschnitt_5/sec_71",
@@ -1103,7 +1141,9 @@
       ],
       "card_image": "0089.g5.svg",
       "media_style": "vector",
-      "excerpt": "Corner-subtriangle inradii, symmetric distance and circumradius identities, congruence and reciprocal center-swapping of triangles O'O''O''' and DEF, shared nine-point center, and orthocenter triangle M'N'P' (§§ 71–90, pp. 48–57)."
+      "excerpt": "Corner-subtriangle inradii, symmetric distance and circumradius identities, congruence and reciprocal center-swapping of triangles O'O''O''' and DEF, shared nine-point center, and orthocenter triangle M'N'P' (§§ 71–90, pp. 48–57).",
+      "subtitle_en": "Corner-Subtriangle Incenters, Dual Triangles, and Homothetic Circles",
+      "subtitle_de": "Inkreismittelpunkte der Teildreiecke und kongruente Kreise"
     },
     {
       "unit": "anhang/anhang_01",
@@ -1124,7 +1164,9 @@
       ],
       "card_image": "0091.g1.svg",
       "media_style": "vector",
-      "excerpt": "Pure Euclidean proofs of Propositions 1–4 in Feuerbach's Appendix: AO = 2KE, CO² + AB² = 4R², the orthic perimeter rectangle 2Δ = R(MN + MP + NP), and the perimeter ratio r : R (pp. 58–59)."
+      "excerpt": "Pure Euclidean proofs of Propositions 1–4 in Feuerbach's Appendix: AO = 2KE, CO² + AB² = 4R², the orthic perimeter rectangle 2Δ = R(MN + MP + NP), and the perimeter ratio r : R (pp. 58–59).",
+      "subtitle_en": "Synthetic Proofs of AO = 2KE, CO² + AB² = 4R², and Orthic Perimeter",
+      "subtitle_de": "Geometrische Beweise für AO = 2KE und den Umfang des Fußpunktdreiecks"
     },
     {
       "unit": "anhang/anhang_05",
@@ -1143,7 +1185,9 @@
       ],
       "card_image": "0091.g2.svg",
       "media_style": "vector",
-      "excerpt": "Pure Euclidean proof that the area of the orthic triangle MNP is to the area of acute triangle ABC as the orthic inradius ρ is to the circumradius R (p. 60)."
+      "excerpt": "Pure Euclidean proof that the area of the orthic triangle MNP is to the area of acute triangle ABC as the orthic inradius ρ is to the circumradius R (p. 60).",
+      "subtitle_en": "Ratio of the Orthic Triangle Area to the Reference Triangle (ρ : R)",
+      "subtitle_de": "Verhältnis des Fußpunktdreiecks zum Hauptdreieck (ρ : R)"
     },
     {
       "unit": "anhang/anhang_06",
@@ -1162,7 +1206,9 @@
       ],
       "card_image": "0091.g2.svg",
       "media_style": "vector",
-      "excerpt": "Pure Euclidean proof that orthocenter O is the incenter of orthic triangle MNP and divides every altitude CP so that CO · OP = 2Rρ (p. 60)."
+      "excerpt": "Pure Euclidean proof that orthocenter O is the incenter of orthic triangle MNP and divides every altitude CP so that CO · OP = 2Rρ (p. 60).",
+      "subtitle_en": "Orthocenter as Orthic Incenter and Altitude Product CO · OP = 2Rρ",
+      "subtitle_de": "Der Höhenschnittpunkt als Inzentrum von MNP und CO · OP = 2Rρ"
     },
     {
       "unit": "anhang/anhang_07",
@@ -1181,7 +1227,9 @@
       ],
       "card_image": "0091.g2.svg",
       "media_style": "vector",
-      "excerpt": "Pure Euclidean proof that the sum of squares of the sides of an acute triangle ABC equals 8R² + 4ρR (p. 61)."
+      "excerpt": "Pure Euclidean proof that the sum of squares of the sides of an acute triangle ABC equals 8R² + 4ρR (p. 61).",
+      "subtitle_en": "Sum of Squared Sides Equals 8R² + 4ρR",
+      "subtitle_de": "Quadratsumme der Dreiecksseiten gleich 8R² + 4ρR"
     },
     {
       "unit": "anhang/anhang_08",
@@ -1201,7 +1249,9 @@
       ],
       "card_image": "0091.g3.svg",
       "media_style": "vector",
-      "excerpt": "Pure Euclidean reflection unfolding proving that the pedal segment GH from altitude foot P equals half the perimeter of orthic triangle MNP (pp. 61–62)."
+      "excerpt": "Pure Euclidean reflection unfolding proving that the pedal segment GH from altitude foot P equals half the perimeter of orthic triangle MNP (pp. 61–62).",
+      "subtitle_en": "Reflection Unfolding Equating Pedal Segment GH to Half Orthic Perimeter",
+      "subtitle_de": "Spiegelungsbeweis für die Strecke GH als halben Orthik-Umfang"
     },
     {
       "unit": "anhang/anhang_09",
@@ -1220,7 +1270,9 @@
       ],
       "card_image": "0091.g4.svg",
       "media_style": "vector",
-      "excerpt": "Feuerbach's closing pure Euclidean proof of the Nine-Point Circle, proving that midpoint L of OK is the circumcenter of orthic triangle MNP with radius R/2 (p. 62)."
+      "excerpt": "Feuerbach's closing pure Euclidean proof of the Nine-Point Circle, proving that midpoint L of OK is the circumcenter of orthic triangle MNP with radius R/2 (p. 62).",
+      "subtitle_en": "Pure Euclidean Proof of the Nine-Point Circle Centered at L",
+      "subtitle_de": "Rein geometrischer Beweis des Neunpunktekreises um L"
     },
     {
       "unit": "berichtigungen",
@@ -1237,7 +1289,9 @@
       "figures": [],
       "card_image": "abschnitt_4/sec_54/0087.g1.svg",
       "media_style": "vector",
-      "excerpt": "Complete English translation of all twelve printed 1822 authorial errata (Berichtigungen) at the close of Feuerbach's Nuremberg monograph (unnumbered p. [63])."
+      "excerpt": "Complete English translation of all twelve printed 1822 authorial errata (Berichtigungen) at the close of Feuerbach's Nuremberg monograph (unnumbered p. [63]).",
+      "subtitle_en": "Twelve Printed Errata of the 1822 Nuremberg First Edition",
+      "subtitle_de": "Zwölf gedruckte Druckfehler der Nürnberger Erstausgabe 1822"
     },
     {
       "unit": "tabulae",
@@ -1281,7 +1335,9 @@
       ],
       "card_image": "0087.g0.png",
       "media_style": "dark-plate",
-      "excerpt": "Complete archival gallery of all four inverted 1822 Nuremberg folding copperplates (Tabulae I–IV) alongside all seventeen calibrated interactive vector diagrams (Figs. 1–17)."
+      "excerpt": "Complete archival gallery of all four inverted 1822 Nuremberg folding copperplates (Tabulae I–IV) alongside all seventeen calibrated interactive vector diagrams (Figs. 1–17).",
+      "subtitle_en": "Four Inverted 1822 Copperplates and Seventeen Calibrated Vector Figures",
+      "subtitle_de": "Vier invertierte Kupfertafeln (1822) und siebzehn vektorisierte Figuren"
     }
   ]
 }

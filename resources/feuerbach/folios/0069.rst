@@ -3,9 +3,9 @@
 :language: de
 :unit: feuerbach_1822/abschnitt_5/sec_71
 
-d\. h. Die Summe aus den drei Abständen des Durchschnittspunkts der Perpendikel im Dreieck :math:`ABC` von den Seiten desselben, ist gleich der Summe aus den Halbmessern der in die Dreiecke :math:`ABC`, :math:`MNP`, :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise.
+d\. h. Die Summe aus den drei Abständen des Durchschnittspunkts der Perpendikel im Dreieck :g:`ABC <0089.g4:< A B C >>` von den Seiten desselben, ist gleich der Summe aus den Halbmessern der in die Dreiecke :g:`ABC <0089.g4:< A B C >>`, :g:`MNP <0089.g4:< M N P >>`, :g:`ANP <0089.g4:< A N P >>`, :g:`BMP <0089.g4:< B M P >>`, :g:`CMN <0089.g4:< C M N >>` beschriebenen Kreise.
 
-Für ein bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` ist :math:`OM - ON - OP = r - \overset{(1)}{\rho} - \rho' + \rho'' + \rho'''`.
+Für ein bei :g:`A <0089.g4:A>` stumpfwinkliges Dreieck :g:`ABC <0089.g4:< A B C >>` ist :math:`OM - ON - OP = r - \overset{(1)}{\rho} - \rho' + \rho'' + \rho'''`.
 
 §. 74.
 ------
@@ -16,7 +16,7 @@ Erhebt man die Werthe der :math:`\rho', \rho'', \rho'''` ins Quadrat, und addirt
 
    \rho'^2 + \rho''^2 + \rho'''^2 = 2\mathfrak{r}(R - \rho)
 
-d\. h. Die Summe der Quadrate von den Halbmessern der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise, ist gleich dem Rechteck aus dem Durchmesser des in das Dreieck :math:`mnp` (Fig. 9.) beschriebenen Kreises in den Unterschied der Halbmesser des um das Dreieck :math:`ABC` und in das Dreieck :math:`MNP` beschriebenen Kreises.
+d\. h. Die Summe der Quadrate von den Halbmessern der in die Dreiecke :g:`ANP <0089.g4:< A N P >>`, :g:`BMP <0089.g4:< B M P >>`, :g:`CMN <0089.g4:< C M N >>` beschriebenen Kreise, ist gleich dem Rechteck aus dem Durchmesser des in das Dreieck :math:`mnp` (Fig. 9.) beschriebenen Kreises in den Unterschied der Halbmesser des um das Dreieck :g:`ABC <0089.g4:< A B C >>` und in das Dreieck :g:`MNP <0089.g4:< M N P >>` beschriebenen Kreises.
 
 §. 75.
 ------
@@ -27,7 +27,7 @@ Weil :math:`2(\rho'\rho'' + \rho'\rho''' + \rho''\rho''') = (\rho' + \rho'' + \r
 
    \rho'\rho'' + \rho'\rho''' + \rho''\rho''' = 2\mathfrak{r}^2 + \mathfrak{r}(\rho + 2r)
 
-d\. h. Die Summe der drei Rechtecke aus je zweien Halbmessern der in die Dreiecke :math:`ANP`, :math:`BMP`, :math:`CMN` beschriebenen Kreise, ist gleich dem doppelten Quadrat vom Halbmesser des in das Dreieck :math:`mnp` (Fig. 9.) beschriebenen Kreises, sammt dem Rechteck aus diesem Halbmesser in den Halbmesser des in das Dreieck :math:`MNP` plus dem Durchmesser des in das Dreieck :math:`ABC` beschriebenen Kreises.
+d\. h. Die Summe der drei Rechtecke aus je zweien Halbmessern der in die Dreiecke :g:`ANP <0089.g4:< A N P >>`, :g:`BMP <0089.g4:< B M P >>`, :g:`CMN <0089.g4:< C M N >>` beschriebenen Kreise, ist gleich dem doppelten Quadrat vom Halbmesser des in das Dreieck :math:`mnp` (Fig. 9.) beschriebenen Kreises, sammt dem Rechteck aus diesem Halbmesser in den Halbmesser des in das Dreieck :g:`MNP <0089.g4:< M N P >>` plus dem Durchmesser des in das Dreieck :g:`ABC <0089.g4:< A B C >>` beschriebenen Kreises.
 
 §. 76.
 ------

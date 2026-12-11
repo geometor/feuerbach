@@ -1,11 +1,12 @@
 :excerpt: Fourfold mean-proportional area chain of contact and nested orthic triangles, the five-triangle area partition law, half-perimeter relation, and Fraktur radii identities (§§ 63–70, pp. 43–47).
+:subtitle: Fourfold Area Chains, Partition Laws, and Fraktur Radii
 
 .. _fb-en-s63:
 
 §§ 63–70
 ========
 
-.. rubric:: Fifth Section (pp. 43–47, Tab. III Figs. 9–10)
+.. rubric:: *Fünfter Abschnitt* (pp. 43–47, Tab. III Figs. 9–10)
 
 .. picture:: 0089.g2.svg
    :alt: Tab. III, Fig. 9 — Triangle ABC, incircle contact triangle DEF, orthocenter J, and nested orthic triangle mnp

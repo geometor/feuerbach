@@ -1,11 +1,12 @@
 :excerpt: Proportional area laws for the four contact triangles DEF and D'E'F' via Feuerbach's side-negation symmetry, sum of squared contact-triangle sides, and triple vertex-to-center distance products 4r²R (§§ 8–11).
+:subtitle: Contact Triangles, Sign-Negation Symmetry, and Center Products
 
 .. _fb-en-s08:
 
 §§ 8–11
 =======
 
-.. rubric:: First Section (pp. 5–9)
+.. rubric:: *Erster Abschnitt* (pp. 5–9)
 
 § 8
 ---

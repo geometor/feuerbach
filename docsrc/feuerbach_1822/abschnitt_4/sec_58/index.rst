@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 58–60
 :breadcrumb_title: §§ 58–60
+:subtitle: Nine-Point Distance Sums and the Centroid on the Euler Line
 :order: 6
 :folios: 0059, 0060, 0061
 :page: 39–41
@@ -14,7 +15,7 @@
 §§ 58–60
 ========
 
-.. rubric:: Fourth Section (pp. 39–41, Tab. II Fig. 7)
+.. rubric:: *Vierter Abschnitt* (pp. 39–41, Tab. II Fig. 7)
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Euler line OLGK with orthocenter O, nine-point center L, centroid G at the intersection of median Cc and KO, circumcenter K, incenter S with joining segments OS, LS, GS, KS, and excenters S', S'', S'''.
