@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 63–70
 :breadcrumb_title: §§ 63–70
+:subtitle: Fourfold Area Chains, Partition Laws, and Fraktur Radii
 :order: 2
 :folios: 0063, 0064, 0065, 0066, 0067
 :page: 43–47
@@ -14,7 +15,7 @@
 §§ 63–70
 ========
 
-.. rubric:: Fifth Section (pp. 43–47, Tab. III Figs. 9–10)
+.. rubric:: *Fünfter Abschnitt* (pp. 43–47, Tab. III Figs. 9–10)
 
 .. picture:: 0089.g2.svg
    :alt: Tab. III, Fig. 9 — Triangle ABC, incircle contact triangle DEF, orthocenter J, and nested orthic triangle mnp

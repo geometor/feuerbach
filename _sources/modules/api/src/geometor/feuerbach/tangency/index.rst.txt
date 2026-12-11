@@ -140,12 +140,15 @@ Module Contents
       :type:  sympy.Expr
 
 
-.. py:function:: construct_feuerbach_tangency(model: geometor.model.Model | None = None) -> FeuerbachTangencyResult
+.. py:function:: construct_feuerbach_tangency(model: geometor.model.Model | None = None, *, vertices: tuple[tuple[sympy.Expr | int, sympy.Expr | int], tuple[sympy.Expr | int, sympy.Expr | int], tuple[sympy.Expr | int, sympy.Expr | int]] | None = None) -> FeuerbachTangencyResult
 
    Construct the nine-point circle, tritangent circles, and four Feuerbach tangency points.
 
    :param model: Optional existing :class:`~geometor.model.Model`. When ``None``, initializes
                  a clean model with ``auto_intersect=False``.
+   :param vertices: Optional 3-tuple of exact ``(x, y)`` coordinates for ``(A, B, C)``.
+                    Defaults to the canonical acute Heronian ``(15, 13, 14)`` triangle
+                    ``((0, 0), (14, 0), (5, 12))``.
 
    :returns: :class:`FeuerbachTangencyResult` with all exact :class:`sympy.Rational` points and circles.
 

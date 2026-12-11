@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: 1.–4. Satz
 :breadcrumb_title: Propositions 1–4
+:subtitle: Synthetic Proofs of AO = 2KE, CO² + AB² = 4R², and Orthic Perimeter
 :order: 1
 :folios: 0078, 0079
 :page: 58–59
@@ -16,7 +17,7 @@
 Propositions 1–4
 ================
 
-.. rubric:: Sixth Section: Appendix of Geometric Proofs of Some Propositions Hitherto Found (pp. 58–59, Tab. IV Figs. 14–15)
+.. rubric:: *Sechster Abschnitt. Anhang von geometrischen Beweisen einiger bisher gefundenen Sätze.* (pp. 58–59, Tab. IV Figs. 14–15)
 
 .. _fb-en-satz-1:
 

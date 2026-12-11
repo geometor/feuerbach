@@ -1,4 +1,5 @@
 :layout: book
+:canonical_id: Third Section
 :order: 4
 :breadcrumb_title: Third Section
 :title: Third Section: On the Center of the Circle Circumscribed about a Triangle

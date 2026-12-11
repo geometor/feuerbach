@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 12–18
 :breadcrumb_title: §§ 12–18
+:subtitle: Excentral Circumradii and Mutual Distance-Square Invariants
 :order: 5
 :folios: 0029, 0030, 0031, 0032, 0033, 0034
 :page: 9–14
@@ -14,7 +15,7 @@
 §§ 12–18
 ========
 
-.. rubric:: First Section (pp. 9–14)
+.. rubric:: *Erster Abschnitt* (pp. 9–14)
 
 § 12
 ----

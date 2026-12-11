@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: §§ 23–29
 :breadcrumb_title: §§. 23–29.
+:subtitle: Der Inkreisradius ρ des Fußpunktdreiecks und der Halbmesser ½R
 :order: 2
 :folios: 0037, 0038, 0039, 0040
 :page: 17–20
@@ -31,29 +32,29 @@ also:
 §. 24.
 ------
 
-Wenn :math:`\rho` den Halbmesser vom innerhalb berührenden Kreise des Dreiecks :math:`MNP` vorstellt und :math:`\overset{(1)}{\rho}, \overset{(2)}{\rho}, \overset{(3)}{\rho}` der Ordnung nach die Halbmesser seiner ausserhalb berührenden in den Ebenen der Winkel :math:`PMN`, :math:`MNP`, :math:`NPM` befindlichen Kreise, so sind nach §. 2. 23. für das spitzwinklige Dreieck :math:`ABC`:
+Wenn :math:`\rho` den Halbmesser vom innerhalb berührenden Kreise des Dreiecks :math:`MNP` vorstellt und :math:`\overset{(1)}{\rho}, \overset{(2)}{\rho}, \overset{(3)}{\rho}` der Ordnung nach die Halbmesser seiner ausserhalb berührenden in den Ebenen der Winkel :math:`PMN`, :math:`MNP`, :math:`NPM` befindlichen Kreise, so sind nach §. 2. 23. für das spitzwinklige Dreieck :g:`ABC <0085.g3:< A B C >>`:
 
 .. math::
 
    \rho = \frac{4\Delta \cos \alpha \cos \beta \cos \gamma}{a \cos \alpha + b \cos \beta + c \cos \gamma}, \qquad \overset{(1)}{\rho} = \frac{4\Delta \cos \alpha \cos \beta \cos \gamma}{-a \cos \alpha + b \cos \beta + c \cos \gamma},
 
-und für ein bei :math:`A` stumpfwinkliges Dreieck :math:`ABC`:
+und für ein bei :g:`A <0085.g3:A>` stumpfwinkliges Dreieck :g:`ABC <0085.g3:< A B C >>`:
 
 .. math::
 
    \rho = -\frac{4\Delta \cos \alpha \cos \beta \cos \gamma}{-a \cos \alpha + b \cos \beta + c \cos \gamma}, \qquad \overset{(1)}{\rho} = -\frac{4\Delta \cos \alpha \cos \beta \cos \gamma}{a \cos \alpha + b \cos \beta + c \cos \gamma}.
 
-Da nun allgemein aus §. 19. :math:`a \cos \alpha + b \cos \beta + c \cos \gamma = \frac{2\Delta}{R}`, so erhält man für das spitzwinklige Dreieck :math:`ABC`:
+Da nun allgemein aus §. 19. :math:`a \cos \alpha + b \cos \beta + c \cos \gamma = \frac{2\Delta}{R}`, so erhält man für das spitzwinklige Dreieck :g:`ABC <0085.g3:< A B C >>`:
 
 .. math::
 
    \rho = 2R \cos \alpha \cos \beta \cos \gamma = \frac{(-a^2 + b^2 + c^2)(a^2 - b^2 + c^2)(a^2 + b^2 - c^2)}{16abc\Delta},
 
-hingegen für das bei :math:`A` stumpfwinklige :math:`\overset{(1)}{\rho} = -2R \cos \alpha \cos \beta \cos \gamma`; woraus man offenbar sieht, daß allgemein, wenn das Dreieck :math:`ABC` stumpfwinklig z. B. bei :math:`A` wird, der Werth von :math:`\rho` oder dem Halbmesser vom innerhalb berührenden Kreise des Dreiecks :math:`MNP` übergeht in den negativen Werth von :math:`\overset{(1)}{\rho}` oder dem Halbmesser desjenigen ausserhalb berührenden Kreises dieses Dreiecks, welcher die, diesem stumpfen Winkel :math:`A` gegenüberliegende, Seite :math:`NP` selbst berührt. Wir werden uns daher von nun an, da wir den Halbmesser :math:`\rho` in den Kalkul einführen, füglich auf das spitzwinklige Dreieck beschränken können, indem man die folgenden Sätze sogleich für das stumpfwinklige Dreieck umformen kann, wenn man :math:`\rho` in :math:`-\overset{(1)}{\rho}`, :math:`-\overset{(2)}{\rho}`, :math:`-\overset{(3)}{\rho}` verwandelt, je nachdem der Winkel :math:`A`, :math:`B`, :math:`C` stumpf angenommen wird.
+hingegen für das bei :g:`A <0085.g3:A>` stumpfwinklige :math:`\overset{(1)}{\rho} = -2R \cos \alpha \cos \beta \cos \gamma`; woraus man offenbar sieht, daß allgemein, wenn das Dreieck :g:`ABC <0085.g3:< A B C >>` stumpfwinklig z. B. bei :g:`A <0085.g3:A>` wird, der Werth von :math:`\rho` oder dem Halbmesser vom innerhalb berührenden Kreise des Dreiecks :math:`MNP` übergeht in den negativen Werth von :math:`\overset{(1)}{\rho}` oder dem Halbmesser desjenigen ausserhalb berührenden Kreises dieses Dreiecks, welcher die, diesem stumpfen Winkel :g:`A <0085.g3:A>` gegenüberliegende, Seite :math:`NP` selbst berührt. Wir werden uns daher von nun an, da wir den Halbmesser :math:`\rho` in den Kalkul einführen, füglich auf das spitzwinklige Dreieck beschränken können, indem man die folgenden Sätze sogleich für das stumpfwinklige Dreieck umformen kann, wenn man :math:`\rho` in :math:`-\overset{(1)}{\rho}`, :math:`-\overset{(2)}{\rho}`, :math:`-\overset{(3)}{\rho}` verwandelt, je nachdem der Winkel :g:`A <0085.g3:A>`, :g:`B <0085.g3:B>`, :g:`C <0085.g3:C>` stumpf angenommen wird.
 
-Man bemerke auch, daß die Winkelpunkte :math:`A, B, C` sammt dem Durchschnittspunkt :math:`O` der Perpendikel des Dreiecks :math:`ABC` zugleich die Mittelpunkte der vier Kreise sind, welche die drei Seiten des Dreiecks :math:`MNP` berühren, und daß für das spitzwinklige Dreieck :math:`ABC` der Durchschnittspunkt seiner Perpendikel für das stumpfwinklige hingegen der Scheitel des stumpfen Winkels jedesmal in den Mittelpunkt des innerhalb berührenden Kreises des Dreiecks :math:`MNP` falle. Dieses ergiebt sich sehr leicht aus der Betrachtung, daß, weil um die Vierecke :math:`ANOP`, :math:`BMOP` Kreise beschrieben werden können, der Winkel :math:`APN = BPM`; was eben so bei :math:`M` und :math:`N` statt findet. Für das stumpfwinklige Dreieck kann man sich der nämlichen Figur bedienen, wenn man nur den Buchstaben :math:`O` mit einem der Winkelpunkte :math:`A, B, C` vertauscht.
+Man bemerke auch, daß die Winkelpunkte :g:`A <0085.g3:A>`, :g:`B <0085.g3:B>`, :g:`C <0085.g3:C>` sammt dem Durchschnittspunkt :math:`O` der Perpendikel des Dreiecks :g:`ABC <0085.g3:< A B C >>` zugleich die Mittelpunkte der vier Kreise sind, welche die drei Seiten des Dreiecks :math:`MNP` berühren, und daß für das spitzwinklige Dreieck :g:`ABC <0085.g3:< A B C >>` der Durchschnittspunkt seiner Perpendikel für das stumpfwinklige hingegen der Scheitel des stumpfen Winkels jedesmal in den Mittelpunkt des innerhalb berührenden Kreises des Dreiecks :math:`MNP` falle. Dieses ergiebt sich sehr leicht aus der Betrachtung, daß, weil um die Vierecke :math:`ANOP`, :math:`BMOP` Kreise beschrieben werden können, der Winkel :math:`APN = BPM`; was eben so bei :math:`M` und :math:`N` statt findet. Für das stumpfwinklige Dreieck kann man sich der nämlichen Figur bedienen, wenn man nur den Buchstaben :math:`O` mit einem der Winkelpunkte :g:`A <0085.g3:A>`, :g:`B <0085.g3:B>`, :g:`C <0085.g3:C>` vertauscht.
 
-Nach diesem allgemeinen Gesichtspunkt stellt demnach :math:`\rho` oder :math:`\overset{(1)}{\rho}, \overset{(2)}{\rho}, \overset{(3)}{\rho}`, je nachdem das Dreieck :math:`ABC` spitzwinklig oder bei :math:`A, B, C` stumpfwinklig ist, jedesmal den Halbmesser desjenigen die drei Seiten des Dreiecks :math:`MNP` berührenden Kreises vor, dessen Mittelpunkt in dem Durchschnittspunkte :math:`O` der Perpendikel des Dreiecks :math:`ABC` liegt.
+Nach diesem allgemeinen Gesichtspunkt stellt demnach :math:`\rho` oder :math:`\overset{(1)}{\rho}, \overset{(2)}{\rho}, \overset{(3)}{\rho}`, je nachdem das Dreieck :g:`ABC <0085.g3:< A B C >>` spitzwinklig oder bei :g:`A <0085.g3:A>`, :g:`B <0085.g3:B>`, :g:`C <0085.g3:C>` stumpfwinklig ist, jedesmal den Halbmesser desjenigen die drei Seiten des Dreiecks :math:`MNP` berührenden Kreises vor, dessen Mittelpunkt in dem Durchschnittspunkte :math:`O` der Perpendikel des Dreiecks :g:`ABC <0085.g3:< A B C >>` liegt.
 
 §. 25.
 ------
@@ -64,14 +65,14 @@ Da also :math:`\rho = 2R \cos \alpha \cos \beta \cos \gamma` und aus §. 23. :ma
 
    \triangle MNP : \Delta = \rho : R
 
-d. h. Der Inhalt des Dreiecks :math:`MNP` verhält sich zum Inhalt des Dreiecks :math:`ABC` wie der Halbmesser des in das erste zum Halbmesser des um das zweite Dreieck beschriebenen Kreises.
+d. h. Der Inhalt des Dreiecks :math:`MNP` verhält sich zum Inhalt des Dreiecks :g:`ABC <0085.g3:< A B C >>` wie der Halbmesser des in das erste zum Halbmesser des um das zweite Dreieck beschriebenen Kreises.
 
 §. 26.
 ------
 
 Der Halbmesser des um das Dreieck :math:`MNP` beschriebenen Kreises ist gleich :math:`\frac{MN \cdot MP \cdot NP}{4 \triangle MNP} = \frac{abc \cos \alpha \cos \beta \cos \gamma}{8\Delta \cos \alpha \cos \beta \cos \gamma} = \frac{1}{2} R`,
 
-d. h. gleich der Hälfte vom Halbmesser des um das Dreieck :math:`ABC` beschriebenen Kreises.
+d. h. gleich der Hälfte vom Halbmesser des um das Dreieck :g:`ABC <0085.g3:< A B C >>` beschriebenen Kreises.
 
 §. 27.
 ------
@@ -88,7 +89,7 @@ Weil :math:`\rho = 2R \cos \alpha \cos \beta \cos \gamma` (§. 24.) so ist :math
 
    a^2 + b^2 + c^2 = 4R(\rho + 2R) = 4\rho R + 8R^2
 
-d. h. Die Summe der Quadrate von den Seiten des Dreiecks :math:`ABC` ist gleich dem Rechteck aus den Durchmessern des in das Dreieck :math:`MNP` und um das Dreieck :math:`ABC` beschriebenen Kreises, sammt dem doppelten Quadrat vom letzten Durchmesser.
+d. h. Die Summe der Quadrate von den Seiten des Dreiecks :g:`ABC <0085.g3:< A B C >>` ist gleich dem Rechteck aus den Durchmessern des in das Dreieck :math:`MNP` und um das Dreieck :g:`ABC <0085.g3:< A B C >>` beschriebenen Kreises, sammt dem doppelten Quadrat vom letzten Durchmesser.
 
 Mit Hülfe des vorigen §. wird man leicht erkennen, daß dieser Satz kein anderer ist, als der erste im §. 16. behauptete und nur in das gegenwärtig betrachtete System übersetzt ist.
 
@@ -107,7 +108,7 @@ und wenn man auf beiden Seiten dieser Gleichung :math:`2(a^2 + b^2 + c^2)` hinzu
 
    r^2 + r'^2 + r''^2 + r'''^2 = 4R(2R - \rho) = 8R^2 - 4\rho R
 
-d. h. In jedem spitzwinkligen Dreieck :math:`ABC` ist die Summe der Quadrate von den Halbmessern seiner vier berührenden Kreise gleich dem doppelten Quadrate vom Durchmesser des umbeschriebenen Kreises, weniger dem Rechteck aus diesem Durchmesser in den Durchmesser des in das Dreieck :math:`MNP` beschriebenen.
+d. h. In jedem spitzwinkligen Dreieck :g:`ABC <0085.g3:< A B C >>` ist die Summe der Quadrate von den Halbmessern seiner vier berührenden Kreise gleich dem doppelten Quadrate vom Durchmesser des umbeschriebenen Kreises, weniger dem Rechteck aus diesem Durchmesser in den Durchmesser des in das Dreieck :math:`MNP` beschriebenen.
 
 §. 29.
 ------

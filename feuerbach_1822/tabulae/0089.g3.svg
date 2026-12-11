@@ -81,8 +81,9 @@
       stroke-width: 1.2;
     }
     .geom-label {
-      font-family: "EB Garamond", Georgia, "Times New Roman", serif;
-      font-style: italic;
+      font-family: "Fira Sans Condensed", "Fira Sans", "Liberation Sans", sans-serif;
+      font-weight: 700;
+      font-style: normal;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -156,14 +157,14 @@
     <circle class="point geom-point" data-id="p1" data-ref="p1" data-aliases="p'|p′" cx="568.05" cy="808.27" r="2.80" fill="#18181b" stroke="#ffffff" stroke-width="1.2"/>
   </g>
   <g id="layer-labels" data-layer="labels">
-    <text class="label geom-label" data-id="A" data-ref="A" data-point-id="A" x="63.00" y="805.00" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#18181b">A</text>
-    <text class="label geom-label" data-id="B" data-ref="B" data-point-id="B" x="677.00" y="820.00" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#18181b">B</text>
-    <text class="label geom-label" data-id="C" data-ref="C" data-point-id="C" x="295.00" y="458.00" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">C</text>
-    <text class="label geom-label" data-id="D1" data-ref="D1" data-aliases="D'|D′" data-point-id="D1" x="530.68" y="689.49" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">D′</text>
-    <text class="label geom-label" data-id="E1" data-ref="E1" data-aliases="E'|E′" data-point-id="E1" x="476.09" y="176.48" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">E′</text>
-    <text class="label geom-label" data-id="F1" data-ref="F1" data-aliases="F'|F′" data-point-id="F1" x="832.64" y="807.04" text-anchor="start" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#18181b">F′</text>
-    <text class="label geom-label" data-id="m1" data-ref="m1" data-aliases="m'|m′" data-point-id="m1" x="731.18" y="590.49" text-anchor="start" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#18181b">m′</text>
-    <text class="label geom-label" data-id="n1" data-ref="n1" data-aliases="n'|n′" data-point-id="n1" x="321.03" y="596.93" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#18181b">n′</text>
-    <text class="label geom-label" data-id="p1" data-ref="p1" data-aliases="p'|p′" data-point-id="p1" x="562.05" y="844.27" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#18181b">p′</text>
+    <text class="label geom-label" data-id="A" data-ref="A" data-point-id="A" x="63.00" y="805.00" text-anchor="end" font-size="30" fill="#18181b">A</text>
+    <text class="label geom-label" data-id="B" data-ref="B" data-point-id="B" x="677.00" y="820.00" text-anchor="middle" font-size="30" fill="#18181b">B</text>
+    <text class="label geom-label" data-id="C" data-ref="C" data-point-id="C" x="295.00" y="458.00" text-anchor="end" font-size="28" fill="#18181b">C</text>
+    <text class="label geom-label" data-id="D1" data-ref="D1" data-aliases="D'|D′" data-point-id="D1" x="530.68" y="689.49" text-anchor="end" font-size="28" fill="#18181b">D′</text>
+    <text class="label geom-label" data-id="E1" data-ref="E1" data-aliases="E'|E′" data-point-id="E1" x="476.09" y="176.48" text-anchor="end" font-size="28" fill="#18181b">E′</text>
+    <text class="label geom-label" data-id="F1" data-ref="F1" data-aliases="F'|F′" data-point-id="F1" x="832.64" y="807.04" text-anchor="start" font-size="28" fill="#18181b">F′</text>
+    <text class="label geom-label" data-id="m1" data-ref="m1" data-aliases="m'|m′" data-point-id="m1" x="731.18" y="590.49" text-anchor="start" font-size="26" fill="#18181b">m′</text>
+    <text class="label geom-label" data-id="n1" data-ref="n1" data-aliases="n'|n′" data-point-id="n1" x="321.03" y="596.93" text-anchor="end" font-size="26" fill="#18181b">n′</text>
+    <text class="label geom-label" data-id="p1" data-ref="p1" data-aliases="p'|p′" data-point-id="p1" x="562.05" y="844.27" text-anchor="middle" font-size="26" fill="#18181b">p′</text>
   </g>
 </svg>

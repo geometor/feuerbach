@@ -1,4 +1,5 @@
 :layout: book
+:canonical_id: Fourth Section
 :order: 5
 :breadcrumb_title: Fourth Section
 :title: Fourth Section: Determination of the Mutual Position of the Principal Points Considered Hitherto

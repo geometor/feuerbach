@@ -1,4 +1,5 @@
 :layout: book
+:canonical_id: First Section
 :order: 2
 :breadcrumb_title: First Section
 :title: First Section: On the Centers of the Circles Touching the Three Sides of a Triangle

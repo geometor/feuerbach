@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: § 51
 :breadcrumb_title: § 51
+:subtitle: Orthocenter Distances to the Incenter and Excircles via ρ
 :order: 3
 :folios: 0054, 0055, 0056
 :page: 34–36
@@ -14,7 +15,7 @@
 § 51
 ====
 
-.. rubric:: Fourth Section (pp. 34–36, Tab. II Fig. 7)
+.. rubric:: *Vierter Abschnitt* (pp. 34–36, Tab. II Fig. 7)
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Triangle ABC with altitudes AM, BN, CP concurring at orthocenter O, incircle (S) with perpendicular SF, joining segment OS, and excircles (S'), (S''), (S''').

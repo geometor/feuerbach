@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: §§ 52–53
 :breadcrumb_title: §§. 52–53.
+:subtitle: Summe der Orthozentrumsabstände und die Entfernung KO
 :order: 4
 :folios: 0056, 0057
 :page: 36–37
@@ -27,7 +28,7 @@ d. h. In jedem spitzwinkligen Dreieck liegt der Durchschnittspunkt seiner Perpen
 §. 53.
 ------
 
-Verbindet man die Punkte :math:`K, O` durch eine Gerade, so ist das Quadrat derselben:
+Verbindet man die Punkte :g:`K <0087.g1:K>`, :g:`O <0087.g1:O>` durch eine Gerade, so ist das Quadrat derselben:
 
 .. math::
 

@@ -6,7 +6,7 @@
 :breadcrumb_title: Remarkable Points
 :title: Properties of Remarkable Points of the Rectilinear Triangle
 :book_title: Properties of Remarkable Points of the Rectilinear Triangle
-:book_subtitle: Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks — K. W. Feuerbach (1822)
+:book_subtitle: Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks
 :author: Karl Wilhelm Feuerbach
 :publisher: Bei Riegel und Wießner
 :location: Nürnberg

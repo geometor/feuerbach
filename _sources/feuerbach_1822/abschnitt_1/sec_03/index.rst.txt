@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 3–7
 :breadcrumb_title: §§ 3–7
+:subtitle: Elementary Symmetric Identities Among the Tritangent Radii
 :order: 3
 :folios: 0023, 0024, 0025
 :page: 3–5
@@ -14,7 +15,7 @@
 §§ 3–7
 ======
 
-.. rubric:: First Section (pp. 3–5)
+.. rubric:: *Erster Abschnitt* (pp. 3–5)
 
 § 3
 ---

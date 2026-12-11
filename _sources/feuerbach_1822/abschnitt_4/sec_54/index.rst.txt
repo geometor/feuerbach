@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 54–57
 :breadcrumb_title: §§ 54–57
+:subtitle: The Nine-Point Circle and Feuerbach's Fourfold Tangency Theorem
 :order: 5
 :folios: 0057, 0058
 :page: 37–38
@@ -16,7 +17,7 @@
 §§ 54–57
 ========
 
-.. rubric:: Fourth Section (pp. 37–38, Tab. II Fig. 7)
+.. rubric:: *Vierter Abschnitt* (pp. 37–38, Tab. II Fig. 7)
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Feuerbach's masterplate demonstrating the Nine-Point Circle (L, LP) passing through altitude feet P, M, N and side midpoint c, touching incircle (S, SF) internally and excircles (S'), (S''), (S''') externally along the Euler line OLGK.

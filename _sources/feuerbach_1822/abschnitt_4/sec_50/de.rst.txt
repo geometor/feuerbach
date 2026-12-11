@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: § 50
 :breadcrumb_title: §. 50.
+:subtitle: Summe der Abstandsquadrate vom Umkreismittelpunkte (12R²)
 :order: 2
 :folios: 0054
 :page: 34

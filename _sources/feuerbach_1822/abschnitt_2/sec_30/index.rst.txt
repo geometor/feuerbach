@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 30–40
 :breadcrumb_title: §§ 30–40
+:subtitle: Orthic Perpendiculars, Carnot's Identity, and Equal Circumcircles
 :order: 3
 :folios: 0040, 0041, 0042, 0043, 0044, 0045, 0046, 0047
 :page: 20–27
@@ -14,7 +15,7 @@
 §§ 30–40
 ========
 
-.. rubric:: Second Section (pp. 20–27, Tab. I Fig. 4)
+.. rubric:: *Zweiter Abschnitt* (pp. 20–27, Tab. I Fig. 4)
 
 .. picture:: 0085.g4.svg
    :alt: Tab. I, Fig. 4 — Triangle ABC with altitudes AM, BN, CP meeting at O, orthic triangle MNP, and perpendiculars Am, Bn, Cp dropped from A, B, C onto NP, MP, MN

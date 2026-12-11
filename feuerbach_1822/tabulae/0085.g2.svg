@@ -120,19 +120,19 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'STIX Two Text', 'DejaVu Serif', Georgia, serif;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
       font-size: 28.0px;
-      font-weight: 600;
-      font-style: italic;
+      font-weight: 700;
+      font-style: normal;
       fill: #18181b;
       fill: var(--geom-fg, #18181b);
       user-select: none;
     }
     .geom-label-sm {
-      font-family: 'STIX Two Text', 'DejaVu Serif', Georgia, serif;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
       font-size: 22.0px;
-      font-weight: 600;
-      font-style: italic;
+      font-weight: 700;
+      font-style: normal;
       fill: #18181b;
       fill: var(--geom-fg, #18181b);
       user-select: none;

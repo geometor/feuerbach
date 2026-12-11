@@ -120,19 +120,19 @@
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
-      font-family: 'STIX Two Text', 'DejaVu Serif', Georgia, serif;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
       font-size: 28.0px;
-      font-weight: 600;
-      font-style: italic;
+      font-weight: 700;
+      font-style: normal;
       fill: #18181b;
       fill: var(--geom-fg, #18181b);
       user-select: none;
     }
     .geom-label-sm {
-      font-family: 'STIX Two Text', 'DejaVu Serif', Georgia, serif;
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'Liberation Sans', sans-serif;
       font-size: 22.0px;
-      font-weight: 600;
-      font-style: italic;
+      font-weight: 700;
+      font-style: normal;
       fill: #18181b;
       fill: var(--geom-fg, #18181b);
       user-select: none;
@@ -265,13 +265,13 @@
     <circle id="pt-p" data-id="p" data-ref="p" data-type="point" cx="363.46" cy="197.97" r="4.00" class="geom-point" />
   </g>
   <g id="layer-labels" data-layer="labels">
-    <text id="lbl-A" data-id="A" data-ref="A" data-point-id="A" x="58.22" y="444.18" text-anchor="end" class="geom-label">A</text>
+    <text id="lbl-A" data-id="A" data-ref="A" data-point-id="A" x="54.00" y="448.00" text-anchor="end" class="geom-label">A</text>
     <text id="lbl-B" data-id="B" data-ref="B" data-point-id="B" x="598.76" y="447.04" text-anchor="start" class="geom-label">B</text>
     <text id="lbl-C" data-id="C" data-ref="C" data-point-id="C" x="395.41" y="55.76" text-anchor="middle" class="geom-label">C</text>
     <text id="lbl-M" data-id="M" data-ref="M" data-point-id="M" x="493.99" y="232.01" text-anchor="start" class="geom-label">M</text>
     <text id="lbl-N" data-id="N" data-ref="N" data-point-id="N" x="281.07" y="175.42" text-anchor="end" class="geom-label">N</text>
     <text id="lbl-P" data-id="P" data-ref="P" data-point-id="P" x="394.79" y="466.72" text-anchor="middle" class="geom-label">P</text>
-    <text id="lbl-O" data-id="O" data-ref="O" data-aliases="X(4)|X_4" data-point-id="O" x="407.07" y="251.74" text-anchor="start" class="geom-label">O</text>
+    <text id="lbl-O" data-id="O" data-ref="O" data-aliases="X(4)|X_4" data-point-id="O" x="378.00" y="265.00" text-anchor="start" class="geom-label">O</text>
     <text id="lbl-m" data-id="m" data-ref="m" data-point-id="m" x="336.76" y="320.64" text-anchor="end" class="geom-label-sm">m</text>
     <text id="lbl-n" data-id="n" data-ref="n" data-point-id="n" x="433.81" y="365.03" text-anchor="start" class="geom-label-sm">n</text>
     <text id="lbl-p" data-id="p" data-ref="p" data-point-id="p" x="375.46" y="189.97" text-anchor="start" class="geom-label-sm">p</text>

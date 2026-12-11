@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 71–90
 :breadcrumb_title: §§ 71–90
+:subtitle: Corner-Subtriangle Incenters, Dual Triangles, and Homothetic Circles
 :order: 3
 :folios: 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077
 :page: 48–57
@@ -14,7 +15,7 @@
 §§ 71–90
 ========
 
-.. rubric:: Fifth Section (pp. 48–57, Tab. III Figs. 11–13)
+.. rubric:: *Fünfter Abschnitt* (pp. 48–57, Tab. III Figs. 11–13)
 
 .. _fb-en-sec71:
 

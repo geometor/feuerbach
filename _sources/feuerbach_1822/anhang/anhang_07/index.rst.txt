@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: 7. Satz
 :breadcrumb_title: Proposition 7
+:subtitle: Sum of Squared Sides Equals 8R² + 4ρR
 :order: 4
 :folios: 0081
 :page: 61
@@ -14,7 +15,7 @@
 Proposition 7
 =============
 
-.. rubric:: Sixth Section (p. 61, Tab. IV Fig. 15)
+.. rubric:: *Sechster Abschnitt / Anhang* (p. 61, Tab. IV Fig. 15)
 
 .. picture:: 0091.g2.svg
    :alt: Tab. IV, Fig. 15 — Triangle ABC with median CD, altitude CP, midpoint D of AB, orthocenter O, and circumcircle (K)

@@ -1,4 +1,5 @@
 :layout: book
+:canonical_id: Second Section
 :order: 3
 :breadcrumb_title: Second Section
 :title: Second Section: On the Intersection Point of the Perpendiculars Dropped from the Vertices of a Triangle onto the Opposite Sides

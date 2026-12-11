@@ -1,7 +1,7 @@
 :type: reference
 :year: 1775
 :citation_key: fagnano_1775
-:description: Citation Key: fagnano_1775 Publication / Locus: Nova Acta Eruditorum, Leipzig, 1775. Context: Cited by Feuerbach in § 19 (p. 15) for the minimal-perimeter property of the orthic triangle \triangle MNP.
+:description: Citation Key: fagnano_1775 Publication / Locus: Nova Acta Eruditorum, Leipzig, 1775. Context: Cited by Feuerbach in § 19 (p. 15) for the minimal-perimeter property of the orthic triangle △ MNP.
 
 .. _cite-fagnano-1775:
 

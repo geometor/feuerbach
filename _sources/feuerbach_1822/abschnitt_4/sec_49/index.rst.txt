@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: § 49
 :breadcrumb_title: § 49
+:subtitle: Euler–Fuß Distances from Circumcenter to Tritangent Centers
 :order: 1
 :folios: 0053, 0054
 :page: 33–34
@@ -14,7 +15,7 @@
 § 49
 ====
 
-.. rubric:: Fourth Section: Determination of the Mutual Position of the Principal Points Considered Hitherto (pp. 33–34, Tab. II Fig. 7)
+.. rubric:: *Vierter Abschnitt. Bestimmung der gegenseitigen Lage der vornehmsten bisher betrachteten Punkte.* (pp. 33–34, Tab. II Fig. 7)
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Feuerbach's masterplate showing triangle ABC, incircle (S) with perpendicular SF, excircles (S'), (S''), (S'''), altitudes AM, BN, CP meeting at O, circumcenter K with perpendicular Kc, nine-point center L with circle (LP), centroid G on median Cc, and the Euler line OLGK.

@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: §§ 58–60
 :breadcrumb_title: §§. 58–60.
+:subtitle: Abstandssummen vom Neunpunktezentrum und der Schwerpunkt auf KO
 :order: 6
 :folios: 0059, 0060, 0061
 :page: 39–41
@@ -44,7 +45,7 @@ d. h. weil :math:`\overline{KO}^2 = 4\overline{KL}^2`: In jedem Dreieck liegen d
 §. 60.
 ------
 
-Es wird nicht uninteressant seyn, hier zu bemerken, daß, wie schon *Carnot* (a. O.) gefunden hat, der Schwerpunkt des Dreiecks :math:`ABC` ebenfalls in der Geraden :math:`KO` liegt, und zwar, nachdem man dieselbe in drei gleiche Theile getheilt hat, im ersten Theilungspunkte von :math:`K` an. Denn wenn man die Gerade :math:`Cc` zieht, welche die :math:`KO` in :math:`G` schneide, so ist, weil :math:`CO` mit :math:`Kc` parallel geht, :math:`Gc : GC = Kc : OC`. Nun ist aber (§. 45.) :math:`OC = 2Kc` also auch :math:`GC = 2Gc`, woher offenbar :math:`G` der Schwerpunkt des Dreiecks :math:`ABC`. — Man wird hieraus die Abstände dieses Punkts von den bisher betrachteten ohne Schwierigkeit bestimmen können. Weil :math:`GK = \frac{1}{3} KO, GO = \frac{2}{3} KO, GL = \frac{1}{6} KO`, so hat man sogleich (§. 53.):
+Es wird nicht uninteressant seyn, hier zu bemerken, daß, wie schon *Carnot* (a. O.) gefunden hat, der Schwerpunkt des Dreiecks :g:`ABC <0087.g1:< A B C >>` ebenfalls in der Geraden :g:`KO <0087.g1:/ O K />` liegt, und zwar, nachdem man dieselbe in drei gleiche Theile getheilt hat, im ersten Theilungspunkte von :g:`K <0087.g1:K>` an. Denn wenn man die Gerade :g:`Cc <0087.g1:/ C c />` zieht, welche die :g:`KO <0087.g1:/ O K />` in :g:`G <0087.g1:G>` schneide, so ist, weil :math:`CO` mit :g:`Kc <0087.g1:/ K c />` parallel geht, :math:`Gc : GC = Kc : OC`. Nun ist aber (§. 45.) :math:`OC = 2Kc` also auch :math:`GC = 2Gc`, woher offenbar :g:`G <0087.g1:G>` der Schwerpunkt des Dreiecks :g:`ABC <0087.g1:< A B C >>`. — Man wird hieraus die Abstände dieses Punkts von den bisher betrachteten ohne Schwierigkeit bestimmen können. Weil :math:`GK = \frac{1}{3} KO, GO = \frac{2}{3} KO, GL = \frac{1}{6} KO`, so hat man sogleich (§. 53.):
 
 .. math::
 
@@ -52,13 +53,13 @@ Es wird nicht uninteressant seyn, hier zu bemerken, daß, wie schon *Carnot* (a.
    \overline{GO}^2 &= \frac{4}{9}(R^2 - 4\rho R) \\
    \overline{GL}^2 &= \frac{1}{36}(R^2 - 4\rho R).
 
-Ferner ziehe man die Gerade :math:`GS`, so ist :math:`\overline{GS}^2 = \overline{KS}^2 + \frac{1}{9}\overline{KO}^2 - \frac{2}{3} KS \cdot KO \cdot \cos SKO`. Nun ist aber :math:`\cos SKO = \frac{-\overline{OS}^2 + \overline{KS}^2 + \overline{KO}^2}{2KS \cdot KO}`, also :math:`\overline{GS}^2 = \frac{1}{9}(6\overline{KS}^2 + 3\overline{OS}^2 - 2\overline{KO}^2)` und, wenn man hierin die (§. 49. 51. 53.) gefundenen Werthe der Quadrate von :math:`KS, OS, KO` substituirt, so ergiebt sich endlich:
+Ferner ziehe man die Gerade :g:`GS <0087.g1:/ S G />`, so ist :math:`\overline{GS}^2 = \overline{KS}^2 + \frac{1}{9}\overline{KO}^2 - \frac{2}{3} KS \cdot KO \cdot \cos SKO`. Nun ist aber :math:`\cos SKO = \frac{-\overline{OS}^2 + \overline{KS}^2 + \overline{KO}^2}{2KS \cdot KO}`, also :math:`\overline{GS}^2 = \frac{1}{9}(6\overline{KS}^2 + 3\overline{OS}^2 - 2\overline{KO}^2)` und, wenn man hierin die (§. 49. 51. 53.) gefundenen Werthe der Quadrate von :g:`KS <0087.g1:/ S K />`, :g:`OS <0087.g1:/ O S />`, :g:`KO <0087.g1:/ O K />` substituirt, so ergiebt sich endlich:
 
 .. math::
 
    \overline{GS}^2 = \frac{2}{9} R(2R + \rho) - \frac{2}{3} r(2R - r).
 
-Um die Abstände des Punkts :math:`G` von den Mittelpunkten :math:`S', S'', S'''` zu erhalten, setze man nur in diesem Ausdruck nach und nach :math:`a, b, c` negativ, so kommt ferner:
+Um die Abstände des Punkts :g:`G <0087.g1:G>` von den Mittelpunkten :g:`S' <0087.g1:S'>`, :g:`S'' <0087.g1:S''>`, :g:`S''' <0087.g1:S'''>` zu erhalten, setze man nur in diesem Ausdruck nach und nach :math:`a, b, c` negativ, so kommt ferner:
 
 .. math::
 
@@ -74,7 +75,7 @@ Addirt man diese Werthe der Quadrate von :math:`GS, GS', GS'', GS'''`, so erhäl
 
 d. h. In jedem spitzwinkligen Dreieck ist die Summe der Qnadrate der Abstände seines Schwerpunkts von den Mittelpunkten seiner vier berührenden Kreise, gleich vierzehn Neuntel des Rechtecks aus dem Durchmesser des umbeschriebenen Kreises in den Überschuß dieses doppelten Durchmessers über den Halbmesser desjenigen Kreises, welcher in das durch die Fußpunkte der Perpendikel bestimmte Dreieck beschrieben ist.
 
-Da wir (§. 52.) :math:`\overline{OS}^2 + \overline{OS'}^2 + \overline{OS''}^2 + \overline{OS'''}^2 = 4R(4R - \rho)` gefunden haben, und für ein z. B. bei :math:`A` stumpfwinkliges Dreieck :math:`ABC` der Ausdruck :math:`4R - \rho` in :math:`4R + \overset{(1)}{\rho}` übergeht, so erhält man allgemein noch folgende Relation:
+Da wir (§. 52.) :math:`\overline{OS}^2 + \overline{OS'}^2 + \overline{OS''}^2 + \overline{OS'''}^2 = 4R(4R - \rho)` gefunden haben, und für ein z. B. bei :g:`A <0087.g1:A>` stumpfwinkliges Dreieck :g:`ABC <0087.g1:< A B C >>` der Ausdruck :math:`4R - \rho` in :math:`4R + \overset{(1)}{\rho}` übergeht, so erhält man allgemein noch folgende Relation:
 
 .. math::
 

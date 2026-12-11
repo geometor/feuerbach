@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: § 49
 :breadcrumb_title: §. 49.
+:subtitle: Abstände des Umkreismittelpunktes von den vier Kreismittelpunkten
 :order: 1
 :folios: 0053, 0054
 :page: 33–34
@@ -17,7 +18,7 @@
 
 *Fig. 7.*
 
-Wenn :math:`K` und :math:`S` die Mittelpunkte der um und in das Dreieck :math:`ABC` beschriebenen Kreise sind, und man fällt aus denselben auf die Seite :math:`AB` die Senkrechten :math:`Kc, SF`, so ist:
+Wenn :g:`K <0087.g1:K>` und :g:`S <0087.g1:S>` die Mittelpunkte der um und in das Dreieck :g:`ABC <0087.g1:< A B C >>` beschriebenen Kreise sind, und man fällt aus denselben auf die Seite :g:`AB <0087.g1:/ A B />` die Senkrechten :g:`Kc <0087.g1:/ K c />`, :g:`SF <0087.g1:/ S F />`, so ist:
 
 .. math::
 
@@ -49,7 +50,7 @@ woraus sich durch die bekannten Werthe der Kreishalbmesser :math:`r` und :math:`
 
 d. h. In jedem Dreieck ist das Quadrat vom Abstande der beiden Mittelpunkte des ein- und umbeschriebenen Kreises von einander, gleich dem Quadrat vom Halbmesser des umbeschriebenen Kreises, weniger dem doppelten Rechteck aus diesem Halbmesser in den Halbmesser des einbeschriebenen.
 
-Wenn ferner eben so wie in §. 1. :math:`S', S'', S'''` die Mittelpunkte der ausserhalb berührenden Kreise des Dreiecks :math:`ABC` sind, so wird man die Abstände derselben vom Punkte :math:`K` erhalten, wenn man in dem so eben gefundenen Ausdruck nach und nach :math:`a, b, c` negativ setzt; woher sich ergiebt:
+Wenn ferner eben so wie in §. 1. :g:`S' <0087.g1:S'>`, :g:`S'' <0087.g1:S''>`, :g:`S''' <0087.g1:S'''>` die Mittelpunkte der ausserhalb berührenden Kreise des Dreiecks :g:`ABC <0087.g1:< A B C >>` sind, so wird man die Abstände derselben vom Punkte :g:`K <0087.g1:K>` erhalten, wenn man in dem so eben gefundenen Ausdruck nach und nach :math:`a, b, c` negativ setzt; woher sich ergiebt:
 
 .. math::
 

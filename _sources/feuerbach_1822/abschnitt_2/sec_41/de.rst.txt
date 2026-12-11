@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: §§ 41–44
 :breadcrumb_title: §§. 41–44.
+:subtitle: Höhenschnittpunkte der Teildreiecke und ihre Parallelogramme
 :order: 4
 :folios: 0048, 0049
 :page: 28–29
@@ -18,7 +19,7 @@
 
 *Fig. 5.*
 
-Wenn :math:`M', N', P'` die Durchschnittspunkte der Perpendikel in den Dreiecken :math:`ANP, BMP, CMN` vorstellen, und man zieht aus denselben der Ordnung nach an die Winkelpunkte :math:`A, B, C` des Dreiecks :math:`ABC` die Geraden :math:`AM', BN', CP'`, so ist nach §. 32., weil :math:`AO` zugleich der Durchmesser des um das Dreieck :math:`ANP` beschriebenen Kreises ist, :math:`AM' = AO \cos \alpha`; also, da :math:`AO = 2R \cos \alpha`:
+Wenn :g:`M' <0085.g5:M'>`, :g:`N' <0085.g5:N'>`, :g:`P' <0085.g5:P'>` die Durchschnittspunkte der Perpendikel in den Dreiecken :math:`ANP, BMP, CMN` vorstellen, und man zieht aus denselben der Ordnung nach an die Winkelpunkte :g:`A <0085.g5:A>`, :g:`B <0085.g5:B>`, :g:`C <0085.g5:C>` des Dreiecks :g:`ABC <0085.g5:< A B C >>` die Geraden :math:`AM', BN', CP'`, so ist nach §. 32., weil :math:`AO` zugleich der Durchmesser des um das Dreieck :math:`ANP` beschriebenen Kreises ist, :math:`AM' = AO \cos \alpha`; also, da :math:`AO = 2R \cos \alpha`:
 
 .. math::
 
@@ -30,7 +31,7 @@ Addirt man diese drei Werthe, so kommt, weil :math:`\cos \alpha^2 + \cos \beta^2
 
    AM' + BN' + CP' = 2(R - \rho)
 
-d. h. Die Summe aus den drei Abständen der Winkelpunkte :math:`A, B, C` des Dreiecks :math:`ABC` von den Durchschnittspunkten der Perpendikel in den Dreiecken :math:`ANP, BMP, CMN`, ist gleich dem Durchmesser des um das Dreieck :math:`ABC` beschriebenen Kreises, weniger dem Durchmesser des in das Dreieck :math:`MNP` beschriebenen.
+d. h. Die Summe aus den drei Abständen der Winkelpunkte :g:`A <0085.g5:A>`, :g:`B <0085.g5:B>`, :g:`C <0085.g5:C>` des Dreiecks :g:`ABC <0085.g5:< A B C >>` von den Durchschnittspunkten der Perpendikel in den Dreiecken :math:`ANP, BMP, CMN`, ist gleich dem Durchmesser des um das Dreieck :g:`ABC <0085.g5:< A B C >>` beschriebenen Kreises, weniger dem Durchmesser des in das Dreieck :g:`MNP <0085.g5:< M N P >>` beschriebenen.
 
 §. 42.
 ------
@@ -53,7 +54,7 @@ Und:
 
    BN' \cdot CP' = \overline{OM}^2
 
-d. h. Der Durchschnittspunkt :math:`O` der Perpendikel im Dreieck :math:`ABC` hat die Beschaffenheit, daß das Quadrat seines Abstands von irgend einer Seite :math:`AB` gleich ist dem Rechteck aus den Abständen der, dieser Seite anliegenden, Winkelpunkte :math:`A, B` von den Durchschnittspunkten :math:`M', N'` der Perpendikel in den Dreiecken :math:`ANP, BMP`.
+d. h. Der Durchschnittspunkt :g:`O <0085.g5:O>` der Perpendikel im Dreieck :g:`ABC <0085.g5:< A B C >>` hat die Beschaffenheit, daß das Quadrat seines Abstands von irgend einer Seite :g:`AB <0085.g5:/ A B />` gleich ist dem Rechteck aus den Abständen der, dieser Seite anliegenden, Winkelpunkte :g:`A <0085.g5:A>`, :g:`B <0085.g5:B>` von den Durchschnittspunkten :g:`M' <0085.g5:M'>`, :g:`N' <0085.g5:N'>` der Perpendikel in den Dreiecken :math:`ANP, BMP`.
 
 Multiplicirt man diese drei Gleichheiten in einander, so folgt auch:
 
@@ -61,7 +62,7 @@ Multiplicirt man diese drei Gleichheiten in einander, so folgt auch:
 
    OM \cdot ON \cdot OP = AM' \cdot BN' \cdot CP'
 
-d. h. Das senkrechte Parallelepiped aus den drei Abständen des Punkts :math:`O` von den Seiten des Dreiecks :math:`ABC`, ist gleich dem senkrechten Parallelepiped aus den drei Abständen der Winkelpunkte :math:`A, B, C` von den Durchschnittspunkten :math:`M', N', P'` der Perpendikel in den Dreiecken :math:`ANP, BMP, CMN`.
+d. h. Das senkrechte Parallelepiped aus den drei Abständen des Punkts :g:`O <0085.g5:O>` von den Seiten des Dreiecks :g:`ABC <0085.g5:< A B C >>`, ist gleich dem senkrechten Parallelepiped aus den drei Abständen der Winkelpunkte :g:`A <0085.g5:A>`, :g:`B <0085.g5:B>`, :g:`C <0085.g5:C>` von den Durchschnittspunkten :g:`M' <0085.g5:M'>`, :g:`N' <0085.g5:N'>`, :g:`P' <0085.g5:P'>` der Perpendikel in den Dreiecken :math:`ANP, BMP, CMN`.
 
 §. 43.
 ------
@@ -72,7 +73,7 @@ Da wir in §. 34. gefunden haben, daß :math:`\overline{AO}^2 + \overline{BO}^2 
 
    \overline{AO}^2 + \overline{BO}^2 + \overline{CO}^2 = 2R(AM' + BN' + CP')
 
-d. h. Die Summe der Quadrate von den Abständen des Punktes :math:`O` von den Winkelpunkten :math:`A, B, C` des Dreiecks :math:`ABC`, ist gleich dem Rechteck aus der Summe der Abstände dieser Winkelpunkte von den Durchschnittspunkten der Perpendikel in den Dreiecken :math:`ANP, BMP, CMN`, in den Durchmesser des um das Dreieck :math:`ABC` beschriebenen Kreises.
+d. h. Die Summe der Quadrate von den Abständen des Punktes :g:`O <0085.g5:O>` von den Winkelpunkten :g:`A <0085.g5:A>`, :g:`B <0085.g5:B>`, :g:`C <0085.g5:C>` des Dreiecks :g:`ABC <0085.g5:< A B C >>`, ist gleich dem Rechteck aus der Summe der Abstände dieser Winkelpunkte von den Durchschnittspunkten der Perpendikel in den Dreiecken :math:`ANP, BMP, CMN`, in den Durchmesser des um das Dreieck :g:`ABC <0085.g5:< A B C >>` beschriebenen Kreises.
 
 §. 44.
 ------
@@ -83,7 +84,7 @@ Es ist :math:`\overline{AM'}^2 + \overline{BN'}^2 + \overline{CP'}^2 = (AM' + BN
 
    \overline{AM'}^2 + \overline{BN'}^2 + \overline{CP'}^2 = 4R^2 + 2(\rho^2 + Q^2)
 
-d. h. Die Summe der Quadrate von den Abständen der Punkte :math:`M', N', P'` von den Winkelpunkten :math:`A, B, C` des Dreiecks :math:`ABC`, ist gleich dem Quadrat vom Durchmesser des um dasselbe beschriebenen Kreises, sammt dem doppelten Quadrat vom Halbmesser des in das Dreieck :math:`MNP` beschriebenen, sammt dem halben Quadrat vom Umfange dieses Dreiecks.
+d. h. Die Summe der Quadrate von den Abständen der Punkte :g:`M' <0085.g5:M'>`, :g:`N' <0085.g5:N'>`, :g:`P' <0085.g5:P'>` von den Winkelpunkten :g:`A <0085.g5:A>`, :g:`B <0085.g5:B>`, :g:`C <0085.g5:C>` des Dreiecks :g:`ABC <0085.g5:< A B C >>`, ist gleich dem Quadrat vom Durchmesser des um dasselbe beschriebenen Kreises, sammt dem doppelten Quadrat vom Halbmesser des in das Dreieck :g:`MNP <0085.g5:< M N P >>` beschriebenen, sammt dem halben Quadrat vom Umfange dieses Dreiecks.
 
 .. picture:: 0085.g5.svg
    :alt: Tab. I, Fig. 5 — Triangle ABC with altitudes AM, BN, CP meeting at O, orthic triangle MNP, and corner-triangle orthocenters M', N', P' completing the three parallelograms ONM'P, OMN'P, OMP'N and centrally symmetric hexagon NP'MN'PM'

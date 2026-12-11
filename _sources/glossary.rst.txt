@@ -9,7 +9,7 @@ Technical Glossary
 
 .. rubric:: Bilingual Latin, German, and Modern Triangle-Geometry Terminology
 
-Every inline ``:term:`` role links directly to its entry below.
+Cross-referenced terms throughout this edition link directly to their entries below.
 
 ----
 

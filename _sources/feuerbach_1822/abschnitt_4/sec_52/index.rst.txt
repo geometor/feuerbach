@@ -1,6 +1,7 @@
 :layout: book
 :canonical_id: §§ 52–53
 :breadcrumb_title: §§ 52–53
+:subtitle: Orthocenter Distance Sum and Circumcenter–Orthocenter Quadrance
 :order: 4
 :folios: 0056, 0057
 :page: 36–37
@@ -14,7 +15,7 @@
 §§ 52–53
 ========
 
-.. rubric:: Fourth Section (pp. 36–37, Tab. II Fig. 7)
+.. rubric:: *Vierter Abschnitt* (pp. 36–37, Tab. II Fig. 7)
 
 .. picture:: 0087.g1.svg
    :alt: Tab. II, Fig. 7 — Triangle ABC with altitudes AM, BN, CP meeting at orthocenter O, circumcenter K with perpendicular Kc onto AB, and the Euler-line segment KO.

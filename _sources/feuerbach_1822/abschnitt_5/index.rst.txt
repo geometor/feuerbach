@@ -1,4 +1,5 @@
 :layout: book
+:canonical_id: Fifth Section
 :order: 6
 :breadcrumb_title: Fifth Section
 :title: Fifth Section: Propositions Arising from Comparative Consideration and Mutual Combination of Those Hitherto Presented

@@ -3,6 +3,7 @@
 :language: de
 :canonical_id: § 51
 :breadcrumb_title: §. 51.
+:subtitle: Abstände des Höhenschnittpunktes von den Berührungsmittelpunkten
 :order: 3
 :folios: 0054, 0055, 0056
 :page: 34–36
@@ -13,7 +14,7 @@
 
 .. rst-class:: german-source
 
-Wenn :math:`O` wie bisher der Durchschnittspunkt der Perpendikel :math:`AM, BN, CP` des Dreiecks :math:`ABC` ist, und man zieht :math:`OS`, so ist:
+Wenn :g:`O <0087.g1:O>` wie bisher der Durchschnittspunkt der Perpendikel :g:`AM <0087.g1:/ A M />`, :g:`BN <0087.g1:/ B N />`, :g:`CP <0087.g1:/ C P />` des Dreiecks :g:`ABC <0087.g1:< A B C >>` ist, und man zieht :g:`OS <0087.g1:/ O S />`, so ist:
 
 .. math::
 
@@ -45,7 +46,7 @@ woraus sich durch Einführung der Kreishalbmesser :math:`r, \rho, R` ergiebt:
 
 d. h. In jedem spitzwinkligen Dreieck ist das Quadrat vom Abstand des Durchschnittspunkts seiner Perpendikel vom Mittelpunkt des einbeschriebenen Kreises, gleich dem doppelten Quadrat vom Halbmesser dieses Kreises, weniger dem Rechteck aus dem Durchmesser des umbeschriebenen in den Halbmesser desjenigen Kreises, welcher in das durch die Fußpunkte jener Perpendikel bestimmte Dreieck beschrieben ist.
 
-Setzt man in diesem Ausdruck nach einander :math:`a, b, c` negativ, so erhält man für die Abstände des Punkts :math:`O` von den Mittelpunkten :math:`S', S'', S'''` diese Ausdrücke:
+Setzt man in diesem Ausdruck nach einander :math:`a, b, c` negativ, so erhält man für die Abstände des Punkts :g:`O <0087.g1:O>` von den Mittelpunkten :g:`S' <0087.g1:S'>`, :g:`S'' <0087.g1:S''>`, :g:`S''' <0087.g1:S'''>` diese Ausdrücke:
 
 .. math::
 
